@@ -29,7 +29,11 @@ const cxHtml=w=>{if(!w||!w.cx)return"";const[e,k,tf]=w.cx;let h=esc(e);const ek=
 const iso=d=>new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10),today=()=>iso(new Date()),yest=()=>iso(new Date(Date.now()-864e5));
 const gap=()=>S.last?Math.round((new Date(today())-new Date(S.last))/864e5):99;
 const curStreak=()=>{const g=gap();return g<=1||g-1<=S.fz?S.streak:0};
-const lvl=w=>S.lv[w.id]||0,isDue=w=>S.due[w.id]!==undefined&&S.due[w.id]<=Date.now();
+let _cn=null;const cnv=()=>_cn===null?(_cn=curNv()):_cn;
+/* Option : réviser aussi les niveaux précédents (par défaut oui). Désactivée, les révisions automatiques
+   ne portent que sur le niveau en cours et les suivants ; les anciens niveaux restent révisables à la demande. */
+const inSc=w=>S.rvLow!==false||w.li===undefined||nvOf(w.li)>=cnv();
+const lvl=w=>S.lv[w.id]||0,isDueRaw=w=>S.due[w.id]!==undefined&&S.due[w.id]<=Date.now(),isDue=w=>isDueRaw(w)&&inSc(w);
 const IC=(d,c="")=>`<svg class="ic ${c}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const I={dl:'<path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/>',plus:'<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/>',play:'<path d="M8 5l11 7-11 7z"/>',fire:'<path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-4 3-7 1 2 2 3 2 4 1-3 1-5 1-8z"/>',gem:'<path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M12 21 8 9l4-6 4 6z"/>',star:'<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>',moon:'<path d="M20 15A8 8 0 1 1 9 4a6.5 6.5 0 0 0 11 11z"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',map:'<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/>',rev:'<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/>',book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>',spk:'<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/>',check:'<path d="m5 12 5 5 9-10"/>',cup:'<path d="M7 4h10v4a5 5 0 0 1-10 0zM5 5H3v2a3 3 0 0 0 4 2M19 5h2v2a3 3 0 0 1-4 2M12 13v4M8 20h8"/>',info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>',chat:'<path d="M4 5h16v10H9l-5 4z"/>',quote:'<path d="M5 7h5v5c0 3-2 5-5 6M14 7h5v5c0 3-2 5-5 6"/>',x:'<path d="M6 6l12 12M18 6 6 18"/>'};
 const SPK=IC(I.spk);
@@ -41,7 +45,7 @@ const curNv=()=>{const a=NVS();return a.includes(S.nv)?S.nv:a[0]||1};
 const lnum=i=>LESSONS.slice(0,i+1).filter(l=>(l.nv||1)==nvOf(i)).length;
 const arN=s=>String(s).replace(/[\u064B-\u065F\u0670\u0640]/g,"").replace(/[أإآٱ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه");
 const nvBar=()=>NVS().length>1?`<div class="nvsel" role="group" aria-label="Choisir le niveau">${NVS().map(n=>{const ws=LESSONS.filter(l=>(l.nv||1)==n).flatMap(l=>l.w),m=ws.filter(w=>lvl(w)>=3).length,vu=ws.filter(w=>S.due[w.id]!==undefined).length;return`<button type="button" class="th-${THK[n-1]} ${n==curNv()?"on":""}" data-nv="${n}" aria-pressed="${n==curNv()}"><b>${THN[THK[n-1]][0]}</b><small>${vu}/${ws.length} vus</small><small>${m} maîtrisé${m>1?"s":""}</small></button>`}).join("")}</div>`:"";
-const nvWire=v=>v.querySelectorAll("[data-nv]").forEach(b=>b.onclick=()=>{S.nv=+b.dataset.nv;save();render();scrollTo(0,0)});
+const nvWire=v=>v.querySelectorAll("[data-nv]").forEach(b=>b.onclick=()=>{S.nv=+b.dataset.nv;_cn=null;save();render();scrollTo(0,0)});
 const STRN=w=>{if(S.due[w.id]===undefined)return["nv","Nouveau"];const l=lvl(w);return l<=1?["fb","Faible"]:l<3?["mo","Moyen"]:["so","Maîtrisé"]};
 const dA=a=>String(a).replace(/ \(\d+\)$/,"");
 const arSplit=a=>{a=dA(a);if(/[≠=]/.test(a))return[a,""];const p=a.split(" / ");return[p[0],p.slice(1).join(" · ")]};
@@ -219,6 +223,7 @@ function importProg(f){const o=document.createElement("div");o.className="ov";
 function bumpStreak(msgs){const t=today();if(S.last===t)return;const g=gap(),mq=g-1;if(g==1)S.streak++;else if(S.last&&mq>=1&&mq<=S.fz){S.fz-=mq;S.streak++;msgs.push(`🧊 ${mq>1?mq+" gels":"Gel"} de série utilisé${mq>1?"s":""} : série sauvée !`)}else{if(S.streak>=3&&S.last)S.ls={v:S.streak,d:t};S.streak=1}S.last=t}
 function addXP(x,msgs){const t=today(),b=S.days[t]||0;S.xp+=x;S.days[t]=b+x;dq().xp+=x;if(b<S.goal&&b+x>=S.goal){S.gem+=5;msgs.push("🎯 Objectif du jour atteint (+💎5)");return 5}return 0}
 let lastTab=null,FC=0;function render(){
+ _cn=null;
  if(lastTab!==tab){lastTab=tab;scrollTo(0,0)}
  app.innerHTML=`<header><h1><img class="logo" src="assets/icons/logo.png" width="38" height="38" alt=""><span class="brand">Nakhla</span></h1><span class="chip c-fire">${IC(I.fire)}${curStreak()}</span><span class="chip c-gem">${IC(I.gem)}${S.gem}</span><span class="chip c-star">${IC(I.star)}${S.days[today()]||0}/${S.goal}</span><button class="chip c-th" id="th" aria-label="Changer de thème (jour / nuit)">${IC(isDark()?I.sun:I.moon)}</button></header><main id="v"></main><nav>${[["path",I.map,"Parcours"],["rev",I.rev,"Révision"],["words",I.book,"Mots"],["me",I.user,"Profil"],["info",I.info,"À propos"]].map(([k,i,n])=>`<button data-t="${k}" class="${tab==k?"on":""}">${IC(i)}${n}</button>`).join("")}</nav>`;
  $("#th").onclick=()=>{theme();render()};app.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{tab=b.dataset.t;render()});
@@ -266,9 +271,26 @@ function autoPlan(){const dn=ALL.filter(isDue).length,ex=exSet(),pd=phDue().leng
 function autoGo(){const a=autoPlan();S.lastAuto=a.k;if(a.k!=="w")S.lastSp=a.k;save();if(a.k=="ex")return session(a.ws,a.t,null,"ex");if(a.k=="ph")return session(a.ws,a.t,null);if(a.nw.length)return mixSheet(a.t,a.nw,a.rv);session(shuffle(a.ws),a.t,ALL)}
 const CHEV='<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
 function questSheet(){const d=document.createElement("div");d.className="ov";d.innerHTML=`<div class="sh" role="dialog" aria-label="Quêtes du jour">${questsHtml().replace("<details class=\"card\">","<div class=\"qsh\">").replace("</details>","</div>").replace(/<summary>(.*?)<\/summary>/,"<h3>$1</h3>")}<button class="btn sec" id="qkx" style="margin-top:14px">Fermer</button></div>`;d.onclick=e=>{if(e.target===d)d.remove()};d.querySelector("#qkx").onclick=()=>d.remove();document.body.appendChild(d)}
+/* ---- Révision par niveau (à la demande) ---- */
+const nvWords=n=>{const now=Date.now(),m=new Map();ALL.forEach(w=>{if(!w.x&&nvOf(w.li)===n&&S.due[w.id]!==undefined&&!m.has(w.id))m.set(w.id,w)});
+ return[...m.values()].sort((a,b)=>(S.due[a.id]<=now?0:1)-(S.due[b.id]<=now?0:1)||lvl(a)-lvl(b)||S.due[a.id]-S.due[b.id])};
+const nvPhr=n=>{const now=Date.now();return PH.filter(p=>p.li!==undefined&&nvOf(p.li)===n&&phOpen(p)).sort((a,b)=>{const ka=S.due[a.id]===undefined?1:S.due[a.id]<=now?0:2,kb=S.due[b.id]===undefined?1:S.due[b.id]<=now?0:2;return ka-kb||lvl(a)-lvl(b)})};
+const hasLow=()=>NVS().some(n=>n<cnv()&&ALL.some(w=>nvOf(w.li)===n&&S.due[w.id]!==undefined));
+function rvToggleHtml(){if(!hasLow())return"";const on=S.rvLow!==false;
+ return`<button class="tgl" id="rvlow" role="switch" aria-checked="${on}"><span class="tgt"><b>Réviser aussi les niveaux précédents</b><small>${on?"Les mots et phrases "+(cnv()>2?"des niveaux 1 à "+(cnv()-1):"du niveau 1")+" reviennent dans vos révisions automatiques.":"En pause : seules les révisions du niveau "+cnv()+" vous sont proposées. Les niveaux précédents restent révisables ci-dessous."}</small></span><span class="sw${on?" on":""}" aria-hidden="true"><i></i></span></button>`}
+function rvToggleWire(v){const b=v.querySelector("#rvlow");if(!b)return;b.onclick=()=>{S.rvLow=S.rvLow===false?true:false;_cn=null;save();
+ const n=ALL.filter(isDue).length;toast(S.rvLow?"Niveaux précédents réintégrés : "+n+" mot"+(n>1?"s":"")+" à réviser"+(n>=GATE2?" (pensez à « Étaler mon retard » si c’est trop)":""):"Révisions des niveaux précédents en pause. Vous pouvez toujours les réviser à la demande.");
+ document.querySelectorAll(".ov").forEach(o=>o.remove());render()}}
+function lvlRevHtml(){const rows=NVS().map(n=>{const ws=ALL.filter(w=>!w.x&&nvOf(w.li)===n),seen=new Set(ws.filter(w=>S.due[w.id]!==undefined).map(w=>w.id));if(!seen.size)return"";
+  const due=new Set(ws.filter(w=>isDueRaw(w)).map(w=>w.id)).size,ph=nvPhr(n).length,cur=n===cnv();
+  return`<div class="lvrow"><span class="lvn"><b>${THN[THK[n-1]][0]}${cur?" <small class=\"tg\">en cours</small>":""}</b><small class="sub">${due?due+" à revoir · ":""}${seen.size} mot${seen.size>1?"s":""} vu${seen.size>1?"s":""}${ph?" · "+ph+" phrase"+(ph>1?"s":""):""}</small></span><button class="btn sec" data-lw="${n}">Mots</button><button class="btn sec" data-lp="${n}"${ph?"":" disabled"}>Phrases</button></div>`}).join("");
+ if(!rows)return"";return`<div class="card lvr"><b>📚 Réviser par niveau</b>${rvToggleHtml()}<div class="lvrows">${rows}</div></div>`}
+function lvlRevWire(v){rvToggleWire(v);
+ v.querySelectorAll("[data-lw]").forEach(b=>b.onclick=()=>{const n=+b.dataset.lw,ws=nvWords(n).slice(0,10);if(ws.length)session(shuffle(ws),"Révision · "+THN[THK[n-1]][0],ALL)});
+ v.querySelectorAll("[data-lp]").forEach(b=>b.onclick=()=>{const n=+b.dataset.lp,ps=nvPhr(n).slice(0,6);if(ps.length)session(ps,"Phrases · "+THN[THK[n-1]][0],null)})}
 function pickSheet(){const d=document.createElement("div");d.className="ov";
- d.innerHTML=`<div class="sh" role="dialog" aria-label="Parcours"><h3>Parcours</h3>${NVS().length>1?`<p class="sub" style="margin:8px 0 6px">Niveau</p>${nvBar()}`:""}${ordBar()}<button class="btn sec" id="pkx" style="margin-top:14px">Fermer</button></div>`;
- d.onclick=e=>{if(e.target===d)d.remove()};document.body.appendChild(d);nvWire(d);ordWire(d);
+ d.innerHTML=`<div class="sh" role="dialog" aria-label="Parcours"><h3>Parcours</h3>${NVS().length>1?`<p class="sub" style="margin:8px 0 6px">Niveau</p>${nvBar()}`:""}${rvToggleHtml()}${ordBar()}<button class="btn sec" id="pkx" style="margin-top:14px">Fermer</button></div>`;
+ d.onclick=e=>{if(e.target===d)d.remove()};document.body.appendChild(d);nvWire(d);ordWire(d);rvToggleWire(d);
  d.querySelectorAll("[data-nv],[data-ord]").forEach(b=>b.addEventListener("click",()=>d.remove()));d.querySelector("#pkx").onclick=()=>d.remove()}
 function toast(t){const e=document.createElement("div");e.className="toast";e.textContent=t;document.body.appendChild(e);setTimeout(()=>e.remove(),3500)}
 function spread(){const d=dueSorted(),rest=d.slice(KEEP),n=Date.now();rest.forEach((w,i)=>{S.due[w.id]=n+(1+Math.floor(i/PERDAY))*864e5+Math.random()*6*36e5});save();return rest.length}
@@ -303,9 +325,9 @@ const dueTxt=w=>{const t=S.due[w.id];if(t===undefined)return"";const d=Math.ceil
 function vRev(v){
  const seenW=ALL.filter(w=>S.due[w.id]!==undefined),due=shuffle(ALL.filter(isDue)).sort((a,b)=>lvl(a)-lvl(b)),nw=ALL.length-seenW.length;
  const G=STR.map(([k,n,f])=>[k,n,seenW.filter(f).sort((a,b)=>lvl(a)-lvl(b)||(S.due[a.id]-S.due[b.id]))]);
- const fc=[...Array(7)].map((_,i)=>{const e=new Date();e.setHours(23,59,59,999);const end=e.getTime()+i*864e5,st=i?end-864e5:-Infinity;return seenW.filter(w=>S.due[w.id]>st&&S.due[w.id]<=end).length}),mx=Math.max(1,...fc);
- const nxt=seenW.filter(w=>!isDue(w)).sort((a,b)=>S.due[a.id]-S.due[b.id])[0];
- let h=`<div class="card"><b>🧠 Aujourd’hui</b><div style="font-size:1.6rem;font-weight:800;margin:6px 0">${due.length} mot${due.length>1?"s":""} à revoir</div>${due.length?`<button class="btn" id="rdo" style="width:100%">Réviser maintenant (${Math.min(10,due.length)})</button>`:`<div class="sub">Rien à revoir pour l’instant${nxt?" · prochaine révision : "+dueTxt(nxt):""}. Continuez le parcours pour découvrir de nouveaux mots.</div>`}</div>`;
+ const fc=[...Array(7)].map((_,i)=>{const e=new Date();e.setHours(23,59,59,999);const end=e.getTime()+i*864e5,st=i?end-864e5:-Infinity;return seenW.filter(w=>inSc(w)&&S.due[w.id]>st&&S.due[w.id]<=end).length}),mx=Math.max(1,...fc);
+ const nxt=seenW.filter(w=>inSc(w)&&!isDue(w)).sort((a,b)=>S.due[a.id]-S.due[b.id])[0];
+ let h=`<div class="card"><b>🧠 Aujourd’hui</b><div style="font-size:1.6rem;font-weight:800;margin:6px 0">${due.length} mot${due.length>1?"s":""} à revoir</div>${due.length?`<button class="btn" id="rdo" style="width:100%">Réviser maintenant (${Math.min(10,due.length)})</button>`:`<div class="sub">Rien à revoir pour l’instant${nxt?" · prochaine révision : "+dueTxt(nxt):""}. Continuez le parcours pour découvrir de nouveaux mots.</div>`}</div>`+lvlRevHtml();
  const HL=hardList();h+=`<details class="card hd"${HL.length?" open":""}><summary><b>📕 Carnet des mots difficiles</b> <span class="sub">· ${HL.length} mot${HL.length>1?"s":""}</span></summary><div class="sub" style="margin:6px 0 8px">Un mot raté 2 fois y entre automatiquement et en sort après 3 bonnes réponses d’affilée. Vous pouvez aussi en ajouter depuis la fiche d’un mot (☆).</div>${HL.length?`<button class="btn" id="hdo" style="width:100%;margin-bottom:8px">S’entraîner sur le carnet (${Math.min(10,HL.length)})</button>`+HL.slice(0,300).map(w=>`<div class="wr" data-a="${esc(w.a)}"><span class="wf">${esc(w.f)}<br><small class="tg du">${S.pin.includes(w.id)?"ajouté par vous":"raté "+(S.err[w.id]||0)+" fois"}</small> <small class="sub">${S.ok[w.id]?S.ok[w.id]+"/3 réussites":""}</small></span><span class="ar wa">${arHtml(w.a)}</span></div>`).join(""):`<div class="sub">Aucun mot difficile pour l’instant.</div>`}</details>`;
  h+=`<div class="card"><b>Force de vos mots</b><div class="seg">${G.map(([k,n,ws])=>ws.length?`<i class="${k}" style="flex:${ws.length}"></i>`:"").join("")}${nw?`<i class="nv" style="flex:${nw}"></i>`:""}</div><div class="lg">${G.map(([k,n,ws])=>`<span><i class="${k}"></i>${n} ${ws.length}</span>`).join("")}<span><i class="nv"></i>Pas encore vus ${nw}</span></div></div>`;
  h+=`<div class="card"><b>Révisions des 7 prochains jours</b><div class="wk">${fc.map((x,i)=>`<div><b class="sub" style="font-size:.7rem">${x||""}</b><i style="height:${x/mx*70}px"></i><small>${i?"DLMMJVS"[new Date(Date.now()+i*864e5).getDay()]:"Auj."}</small></div>`).join("")}</div></div>`;
@@ -314,6 +336,7 @@ function vRev(v){
  v.innerHTML=h;
  if($("#hdo"))$("#hdo").onclick=()=>session(shuffle(HL.slice(0,10)),"Carnet des mots difficiles",ALL);
  if($("#rdo"))$("#rdo").onclick=()=>session(dueSorted().slice(0,10),"Révision",ALL);
+ lvlRevWire(v);
  v.querySelectorAll("[data-tr]").forEach(b=>b.onclick=()=>{const ws=G.find(g=>g[0]==b.dataset.tr)[2];const pr=[...ws.filter(isDue),...ws.filter(w=>!isDue(w))];session(pr.slice(0,10),"Révision · "+STR.find(x=>x[0]==b.dataset.tr)[1],ALL)});
  v.querySelectorAll(".wr").forEach(r=>r.onclick=()=>fiche(ALL.find(x=>x.a===r.dataset.a)));
 }
@@ -381,7 +404,7 @@ function uniqPairs(ws){const u=new Set(),r=[];for(const w of shuffle(ws)){if(!u.
 /* ---- Phrases : débloquées quand tous leurs mots ont été vus ---- */
 let PH=[],PHL={};const PTK=/[\u0621-\u064A\u064B-\u065F\u0670\u0671\u06D6-\u06ED]+/g;
 function buildPh(){const F=((J0&&J0.lecons)||[]).flatMap(l=>l.mots.map(m=>m.ar)),L={};LESSONS.forEach((l,i)=>(l.w||[]).forEach(w=>{if(L[w.id]===undefined)L[w.id]=i}));
- PH=((J0&&J0.phrases)||[]).map(p=>({id:"ph:"+F[p[2]]+"|"+p[0],a:p[0],f:p[1],src:F[p[2]],k:p[3],req:p[4].filter(x=>x>=0).map(x=>F[x]),q:p[5],ph:1,x:1,tk:p[0].match(PTK)||[]})).filter(p=>p.src!==undefined&&p.tk[p.k]);
+ PH=((J0&&J0.phrases)||[]).map(p=>({id:"ph:"+F[p[2]]+"|"+p[0],a:p[0],f:p[1],src:F[p[2]],k:p[3],req:p[4].filter(x=>x>=0).map(x=>F[x]),q:p[5],ph:1,x:1,tk:p[0].match(PTK)||[]})).filter(p=>p.src!==undefined&&p.tk[p.k]);PH.forEach(p=>p.li=L[p.src]);
  PHL={};PH.forEach(p=>{const li=L[p.src];if(li!==undefined)(PHL[li]=PHL[li]||[]).push(p)})}
 const phOpen=p=>S.due[p.src]!==undefined&&p.req.every(id=>S.due[id]!==undefined);
 const phOrd=p=>!p.q&&p.tk.length>=3&&p.tk.length<=9;
