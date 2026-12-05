@@ -157,7 +157,7 @@ function progName(ext){return"nakhla-progression-"+today()+"."+(ext||"json")}
 function markBk(){S.bk=today();save()}
 function closeOv(){document.querySelectorAll(".ov").forEach(o=>o.remove())}
 /* Fenêtre d'export : fichier, partage, ou code à copier */
-function exportProg(){const d=progData(),kb=Math.max(1,Math.round(d.length/1024)),canShare=!!(navigator.share&&navigator.canShare);
+function exportProg(){const d=progData(),kb=Math.max(1,Math.round(d.length/1024)),canShare=!!navigator.share;
  const o=document.createElement("div");o.className="ov";
  o.innerHTML=`<div class="sh bk" role="dialog" aria-label="Exporter la progression"><h3>Exporter ma progression</h3><p class="sub" style="margin:4px 0 12px">${Object.keys(S.due).length} mots vus · ${S.xp||0} XP · ${kb} Ko. Choisissez une méthode :</p>
  <button class="btn" id="bxf" style="width:100%">${IC(I.dl)} Enregistrer le fichier</button>
@@ -169,8 +169,14 @@ function exportProg(){const d=progData(),kb=Math.max(1,Math.round(d.length/1024)
  document.body.appendChild(o);o.onclick=e=>{if(e.target===o)o.remove()};const m=o.querySelector("#bxm"),msg=(t,ok)=>{m.textContent=t;m.classList.toggle("ok",!!ok)};
  o.querySelector("#bxx").onclick=()=>o.remove();
  o.querySelector("#bxf").onclick=()=>{try{const u=URL.createObjectURL(new Blob([d],{type:"application/json"})),a=document.createElement("a");a.href=u;a.download=progName();document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),8000);markBk();msg("✓ Fichier « "+progName()+" » enregistré dans vos Téléchargements. S’il n’apparaît pas, utilisez « Partager » ou « Copier le code ».",1)}catch(e){msg("Le téléchargement n’a pas fonctionné ici : utilisez « Partager » ou « Copier le code ».")}};
- const bs=o.querySelector("#bxs");if(bs)bs.onclick=async()=>{let f=null;for(const [ext,type] of [["json","application/json"],["txt","text/plain"]]){try{const x=new File([d],progName(ext),{type});if(navigator.canShare({files:[x]})){f=x;break}}catch(e){}}
-  try{if(f)await navigator.share({files:[f],title:"Progression Nakhla"});else await navigator.share({title:"Progression Nakhla",text:d});markBk();msg("✓ Sauvegarde envoyée.",1)}catch(e){if(e&&e.name!=="AbortError")msg("Le partage n’a pas fonctionné : utilisez « Copier le code ».")}};
+ const bs=o.querySelector("#bxs");if(bs)bs.onclick=async()=>{bs.disabled=true;msg("Ouverture du partage…");
+  /* essais successifs : fichier .txt (accepté partout), fichier .json, puis texte brut */
+  const mk=(ext,type)=>{try{const f=new File([d],progName(ext),{type});return !navigator.canShare||navigator.canShare({files:[f]})?{files:[f],title:"Progression Nakhla"}:null}catch(e){return null}};
+  const tries=[mk("txt","text/plain"),mk("json","application/json"),{title:"Progression Nakhla",text:d}].filter(Boolean);let last=null;
+  for(const t of tries){try{await navigator.share(t);markBk();bs.disabled=false;return msg("✓ Sauvegarde envoyée. Pour la restaurer : Importer › Choisir un fichier (ou Coller un code).",1)}catch(e){if(e&&e.name==="AbortError"){bs.disabled=false;return msg("")}last=e}}
+  bs.disabled=false;const ta=o.querySelector("#bxt");ta.value=d;ta.hidden=false;let ok=false;try{await navigator.clipboard.writeText(d);ok=true}catch(e){}
+  if(!ok){ta.focus();ta.select();try{ok=document.execCommand("copy")}catch(e){}}
+  if(ok)markBk();msg("Votre navigateur a refusé le partage ("+(last&&last.name||"erreur")+"). "+(ok?"Le code de sauvegarde a été copié à la place : collez-le dans une note, un e-mail ou un message.":"Sélectionnez le code ci-dessous et copiez-le."),ok)};
  o.querySelector("#bxc").onclick=async()=>{const t=o.querySelector("#bxt");t.value=d;t.hidden=false;let ok=false;try{await navigator.clipboard.writeText(d);ok=true}catch(e){}
   if(!ok){t.focus();t.select();try{ok=document.execCommand("copy")}catch(e){}}
   if(ok){markBk();msg("✓ Code copié. Collez-le dans une note, un e-mail ou un message pour le garder ; pour le restaurer : Importer › Coller un code.",1)}else msg("Sélectionnez tout le code ci-dessous et copiez-le.")}}
@@ -487,7 +493,7 @@ const isStandalone=()=>matchMedia("(display-mode: standalone)").matches||navigat
 const isIOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
 const isChromium=!/Firefox|FxiOS/.test(navigator.userAgent)&&!!(navigator.userAgentData&&navigator.userAgentData.brands&&navigator.userAgentData.brands.some(b=>/Chrom|Edge/.test(b.brand)))||(/Chrome|CriOS|Edg\//.test(navigator.userAgent)&&!/Firefox|FxiOS/.test(navigator.userAgent));
 function instMode(){if(isStandalone())return null;if(PWA.installed)return"done";if(PWA.dip)return"prompt";if(isIOS)return"ios";if(isChromium&&!PWA.refused)return null;return"other"}
-function offHtml(){if(PWA.st=="ok")return"✓ Application entière disponible hors connexion";if(PWA.st=="dl")return"Téléchargement pour l’utilisation hors connexion… "+(PWA.total?Math.floor(100*PWA.done/PWA.total):0)+" %";return""}
+function offHtml(){if(PWA.st=="ok")return"✓ Application entière disponible hors connexion"+(PWA.v?" · version "+PWA.v.slice(0,7):"");if(PWA.st=="dl")return"Téléchargement pour l’utilisation hors connexion… "+(PWA.total?Math.floor(100*PWA.done/PWA.total):0)+" %";return""}
 function instHtml(cls){const m=instMode();if(!m)return"";if(m=="done")return`<p class="instok">✓ Application installée</p>`;return`<button class="instb ${cls||""}" data-inst>${IC(I.dl)}Installer l’application</button>`}
 function pwaRefresh(){document.querySelectorAll("[data-instw]").forEach(w=>{const h=instHtml(w.dataset.instw);if(w.innerHTML!==h)w.innerHTML=h});document.querySelectorAll("[data-offst]").forEach(e=>{e.textContent=offHtml();e.classList.toggle("ok",PWA.st=="ok")})}
 function helpSheet(title,body){const d=document.createElement("div");d.className="ov";d.innerHTML=`<div class="sh" role="dialog" aria-label="${title}"><h3>${title}</h3>${body}<button class="btn sec" style="width:100%;margin-top:14px">J’ai compris</button></div>`;d.onclick=e=>{if(e.target===d)d.remove()};d.querySelector("button").onclick=()=>d.remove();document.body.appendChild(d)}
@@ -502,8 +508,9 @@ if("serviceWorker"in navigator&&/^https?:$/.test(location.protocol)&&typeof VOCA
  PWA.st="dl";
  try{const bc=new BroadcastChannel("nakhla-sw");bc.onmessage=e=>{const d=e.data||{};if(d.t=="progress"){PWA.done=d.done;PWA.total=d.total;if(PWA.st!="ok")PWA.st=d.done>=d.total?"ok":"dl";pwaRefresh()}}}catch(e){}
  const ask=w=>new Promise(ok=>{const ch=new MessageChannel();ch.port1.onmessage=e=>ok(e.data);w.postMessage("status",[ch.port2]);setTimeout(()=>ok(null),4000)});
- const check=()=>navigator.serviceWorker.ready.then(r=>r.active&&ask(r.active)).then(d=>{if(!d)return;PWA.done=d.done;PWA.total=d.total;PWA.st=d.done>=d.total?"ok":"dl";pwaRefresh();if(PWA.st!="ok")setTimeout(check,1500)});
- navigator.serviceWorker.register("sw.js").then(()=>{check();navigator.serviceWorker.addEventListener("controllerchange",check)}).catch(()=>{PWA.st="";pwaRefresh()});
+ const check=()=>navigator.serviceWorker.ready.then(r=>r.active&&ask(r.active)).then(d=>{if(!d)return;PWA.v=d.version;PWA.done=d.done;PWA.total=d.total;PWA.st=d.done>=d.total?"ok":"dl";pwaRefresh();if(PWA.st!="ok")setTimeout(check,1500)});
+ const hadCtl=!!navigator.serviceWorker.controller;let reloaded=false;
+ navigator.serviceWorker.register("sw.js").then(r=>{check();r.update&&r.update().catch(()=>{});navigator.serviceWorker.addEventListener("controllerchange",()=>{/* nouvelle version installée : on recharge tout de suite si rien n’est en cours */if(hadCtl&&!reloaded&&!document.querySelector(".ex,.end,.ov")){reloaded=true;location.reload()}else check()})}).catch(()=>{PWA.st="";pwaRefresh()});
 }
 init();
 idbGet().then(str=>{IDB_READY=true;const o=str?JSON.parse(str):null;if(o&&(o._t||0)>(S._t||0)){Object.assign(S,o);setVocab(J0);if(!document.querySelector(".ex,.end"))render();if(PENDING)save()}else if(!o||PENDING||(S._t||0)>(o._t||0))save()},()=>{IDB_READY=true;if(PENDING)save()});
