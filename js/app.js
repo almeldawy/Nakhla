@@ -7,9 +7,10 @@ let S={xp:0,streak:0,last:"",lv:{},due:{},days:{},custom:[],snd:1,goal:100,gem:0
 /* ---- Stockage de la progression : localStorage (clé propre à Nakhla) + copie de secours dans IndexedDB ---- */
 const SK="nakhla-progression";let SAVE_KO=0,IDB_READY=false,PENDING=0;
 try{Object.assign(S,JSON.parse(localStorage.getItem(SK)||localStorage.getItem("av2")||localStorage.getItem("av1")||"{}"))}catch(e){}
-function idb(){return new Promise((ok,ko)=>{try{const r=indexedDB.open("nakhla",1);r.onupgradeneeded=()=>r.result.createObjectStore("kv");r.onsuccess=()=>ok(r.result);r.onerror=()=>ko(r.error)}catch(e){ko(e)}})}
-function idbPut(v){return idb().then(db=>new Promise((ok,ko)=>{const t=db.transaction("kv","readwrite");t.objectStore("kv").put(v,"S");t.oncomplete=()=>ok(true);t.onerror=t.onabort=()=>ko(t.error)}))}
-function idbGet(){return idb().then(db=>new Promise((ok,ko)=>{const r=db.transaction("kv").objectStore("kv").get("S");r.onsuccess=()=>ok(r.result);r.onerror=()=>ko(r.error)}))}
+const TMO=(pr,ms,v)=>Promise.race([pr,new Promise(r=>setTimeout(()=>r(v),ms))]);
+function idb(){return new Promise((ok,ko)=>{setTimeout(()=>ko(new Error("idb-timeout")),2500);try{const r=indexedDB.open("nakhla",1);r.onupgradeneeded=()=>r.result.createObjectStore("kv");r.onsuccess=()=>ok(r.result);r.onerror=()=>ko(r.error)}catch(e){ko(e)}})}
+function idbPut(v){return TMO(idb().then(db=>new Promise((ok,ko)=>{const t=db.transaction("kv","readwrite");t.objectStore("kv").put(v,"S");t.oncomplete=()=>ok(true);t.onerror=t.onabort=()=>ko(t.error)})),3000,false).then(r=>{if(r===false)throw new Error("idb");return r})}
+function idbGet(){return TMO(idb().then(db=>new Promise((ok,ko)=>{const r=db.transaction("kv").objectStore("kv").get("S");r.onsuccess=()=>ok(r.result);r.onerror=()=>ko(r.error)})),3000,undefined)}
 function lsPut(str){try{localStorage.setItem(SK,str);return localStorage.getItem(SK)===str}catch(e){return false}}
 const save=()=>{if(!IDB_READY){PENDING=1;return Promise.resolve(true)}S._t=Date.now();const str=JSON.stringify(S);const ok=lsPut(str);
  if(ok){try{localStorage.removeItem("av2");localStorage.removeItem("av1")}catch(e){}}
@@ -152,13 +153,26 @@ const famOf=w=>(w&&w.r&&ROOTS[w.r]&&ROOTS[w.r].length>1)?ROOTS[w.r]:null;
 const famHtml=w=>{const f=famOf(w);if(!f)return"";return`<div class="fam"><div class="fh"><b>Famille de la racine <span class="ar">${esc(w.r)}</span></b><span class="sub">${f.length} mots</span></div><div class="fl">${f.map(x=>`<button type="button" class="fw ${x===w?"me":""}" data-fa="${esc(x.a)}"><span class="ar">${esc(arSplit(x.a)[0])}</span><small>${esc(x.f)}</small></button>`).join("")}</div><button class="btn sec" id="ftr" style="width:100%;margin-top:10px">S’entraîner sur cette famille</button><div class="sub" style="font-size:.72rem;margin-top:6px">Familles regroupées automatiquement : quelques erreurs sont possibles.</div></div>`};
 const famSet=f=>[...f.filter(isDue),...f.filter(w=>S.due[w.id]===undefined),...f.filter(w=>S.due[w.id]!==undefined&&!isDue(w)).sort((a,b)=>lvl(a)-lvl(b))].slice(0,10);
 /* ---- Sauvegarde ---- */
+const B64=u8=>{let s="";for(let i=0;i<u8.length;i+=0x8000)s+=String.fromCharCode.apply(null,u8.subarray(i,i+0x8000));return btoa(s)};
+const U8=b=>Uint8Array.from(atob(b),c=>c.charCodeAt(0));
+async function progCode(){const raw=new TextEncoder().encode(progData());
+ if(typeof CompressionStream=="function"){try{const z=new Uint8Array(await new Response(new Blob([raw]).stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer());return"NAKHLA1:"+B64(z)+"."}catch(e){}}
+ return"NAKHLA0:"+B64(raw)+"."}
+/* Lit un fichier ou un code de sauvegarde, quel que soit son format */
+async function readBackup(t){t=String(t||"").replace(/^\uFEFF/,"").trim();const m=t.match(/NAKHLA([01]):([A-Za-z0-9+/=\s]+)(\.?)/);
+ if(m){if(!m[3])throw"incomplet";const b=m[2].replace(/\s+/g,"");let u;try{u=U8(b)}catch(e){throw"incomplet"}
+  if(m[1]=="1"){if(typeof DecompressionStream!="function")throw"ancien";try{u=new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer())}catch(e){throw"incomplet"}}
+  t=new TextDecoder().decode(u)}
+ t=t.replace(/[\u201C\u201D\u201E\u00AB\u00BB]/g,'"');const a=t.indexOf("{"),z=t.lastIndexOf("}");if(a<0)throw"invalide";if(z<a)throw"incomplet";
+ try{return JSON.parse(t.slice(a,z+1))}catch(e){throw t.length>200&&!/\}\s*\}\s*$/.test(t.slice(a,z+1))?"incomplet":"invalide"}}
+const readFile=f=>f.text?f.text():new Promise((ok,ko)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=()=>ko(r.error);r.readAsText(f)});
 function progData(){return JSON.stringify({app:"nakhla",v:2,date:new Date().toISOString(),S})}
 function progName(ext){return"nakhla-progression-"+today()+"."+(ext||"json")}
 function markBk(){S.bk=today();save()}
 function closeOv(){document.querySelectorAll(".ov").forEach(o=>o.remove())}
 /* Fenêtre d'export : fichier, partage, ou code à copier */
 function exportProg(){const d=progData(),kb=Math.max(1,Math.round(d.length/1024)),canShare=!!navigator.share;
- const o=document.createElement("div");o.className="ov";
+ let CODE="";progCode().then(c=>CODE=c);const o=document.createElement("div");o.className="ov";
  o.innerHTML=`<div class="sh bk" role="dialog" aria-label="Exporter la progression"><h3>Exporter ma progression</h3><p class="sub" style="margin:4px 0 12px">${Object.keys(S.due).length} mots vus · ${S.xp||0} XP · ${kb} Ko. Choisissez une méthode :</p>
  <button class="btn" id="bxf" style="width:100%">${IC(I.dl)} Enregistrer le fichier</button>
  ${canShare?`<button class="btn sec" id="bxs" style="width:100%;margin-top:10px">Partager / envoyer le fichier</button>`:""}
@@ -172,12 +186,12 @@ function exportProg(){const d=progData(),kb=Math.max(1,Math.round(d.length/1024)
  const bs=o.querySelector("#bxs");if(bs)bs.onclick=async()=>{bs.disabled=true;msg("Ouverture du partage…");
   /* essais successifs : fichier .txt (accepté partout), fichier .json, puis texte brut */
   const mk=(ext,type)=>{try{const f=new File([d],progName(ext),{type});return !navigator.canShare||navigator.canShare({files:[f]})?{files:[f],title:"Progression Nakhla"}:null}catch(e){return null}};
-  const tries=[mk("txt","text/plain"),mk("json","application/json"),{title:"Progression Nakhla",text:d}].filter(Boolean);let last=null;
+  const tries=[mk("txt","text/plain"),mk("json","application/json"),{title:"Progression Nakhla",text:CODE||d}].filter(Boolean);let last=null;
   for(const t of tries){try{await navigator.share(t);markBk();bs.disabled=false;return msg("✓ Sauvegarde envoyée. Pour la restaurer : Importer › Choisir un fichier (ou Coller un code).",1)}catch(e){if(e&&e.name==="AbortError"){bs.disabled=false;return msg("")}last=e}}
-  bs.disabled=false;const ta=o.querySelector("#bxt");ta.value=d;ta.hidden=false;let ok=false;try{await navigator.clipboard.writeText(d);ok=true}catch(e){}
+  bs.disabled=false;const ta=o.querySelector("#bxt");ta.value=CODE||d;ta.hidden=false;let ok=false;try{await navigator.clipboard.writeText(ta.value);ok=true}catch(e){}
   if(!ok){ta.focus();ta.select();try{ok=document.execCommand("copy")}catch(e){}}
   if(ok)markBk();msg("Votre navigateur a refusé le partage ("+(last&&last.name||"erreur")+"). "+(ok?"Le code de sauvegarde a été copié à la place : collez-le dans une note, un e-mail ou un message.":"Sélectionnez le code ci-dessous et copiez-le."),ok)};
- o.querySelector("#bxc").onclick=async()=>{const t=o.querySelector("#bxt");t.value=d;t.hidden=false;let ok=false;try{await navigator.clipboard.writeText(d);ok=true}catch(e){}
+ o.querySelector("#bxc").onclick=async()=>{const t=o.querySelector("#bxt"),code=await progCode();t.value=code;t.hidden=false;let ok=false;try{await navigator.clipboard.writeText(code);ok=true}catch(e){}
   if(!ok){t.focus();t.select();try{ok=document.execCommand("copy")}catch(e){}}
   if(ok){markBk();msg("✓ Code copié. Collez-le dans une note, un e-mail ou un message pour le garder ; pour le restaurer : Importer › Coller un code.",1)}else msg("Sélectionnez tout le code ci-dessous et copiez-le.")}}
 /* Fenêtre d'import : fichier ou code collé, avec confirmation dans la page */
@@ -189,18 +203,19 @@ function importProg(f){const o=document.createElement("div");o.className="ov";
  <button class="btn sec" id="bix" style="width:100%;margin-top:12px">Fermer</button></div>`;
  document.body.appendChild(o);o.onclick=e=>{if(e.target===o)o.remove()};o.querySelector("#bix").onclick=()=>o.remove();
  const m=o.querySelector("#bim2"),c=o.querySelector("#bic"),msg=(t,ok)=>{m.textContent=t;m.classList.toggle("ok",!!ok)};
- const check=t=>{c.innerHTML="";let d;try{d=JSON.parse(String(t).trim().replace(/^﻿/,""))}catch(e){return msg("Ce fichier ou ce code n’est pas une sauvegarde Nakhla valide.")}
+ const ERR={incomplet:"Ce code est incomplet : il a sans doute été coupé en le copiant ou en l’envoyant. Recopiez-le en entier.",ancien:"Ce code a été fait sur un appareil plus récent : importez plutôt le fichier de sauvegarde.",invalide:"Ce fichier ou ce code n’est pas une sauvegarde Nakhla valide."};
+ const check=async t=>{c.innerHTML="";let d;try{d=await readBackup(t)}catch(e){return msg(ERR[e]||ERR.invalide)}
   const x=d&&(d.S||d);if(!x||typeof x.lv!=="object"||typeof x.due!=="object")return msg("Ce fichier ou ce code n’est pas une sauvegarde Nakhla valide.");
   const dt=d.date?new Date(d.date).toLocaleDateString("fr-FR"):"date inconnue";msg("");
   c.innerHTML=`<div class="card bkok"><b>Sauvegarde du ${dt}</b><div class="sub">${Object.keys(x.due).length} mots vus · ${x.xp||0} XP · série de ${x.streak||0} jour${(x.streak||0)>1?"s":""}</div><p class="sub" style="margin-top:6px">Elle remplacera votre progression actuelle (${Object.keys(S.due).length} mots vus, ${S.xp||0} XP).</p><button class="btn" id="bigo" style="width:100%;margin-top:10px">Remplacer ma progression</button></div>`;
-  c.querySelector("#bigo").onclick=async()=>{Object.assign(S,{err:{},ok:{},k:{},pin:[]},JSON.parse(JSON.stringify(x)));migrate();const ok=await save();setVocab(J0);
-   let back=null;try{back=JSON.parse(localStorage.getItem(SK)||"null")}catch(e){}if(!back||Object.keys(back.due||{}).length!==Object.keys(S.due).length){try{back=JSON.parse(await idbGet())}catch(e){back=null}}
+  c.querySelector("#bigo").onclick=async()=>{Object.assign(S,{err:{},ok:{},k:{},pin:[]},JSON.parse(JSON.stringify(x)));migrate();IDB_READY=true;const b=c.querySelector("#bigo");b.disabled=true;b.textContent="Enregistrement…";const ok=await TMO(save(),5000,false);setVocab(J0);
+   let back=null;try{back=JSON.parse(localStorage.getItem(SK)||"null")}catch(e){}if(!back||Object.keys(back.due||{}).length!==Object.keys(S.due).length){try{back=JSON.parse(await idbGet()||"null")}catch(e){back=null}}
    closeOv();render();
    if(ok&&back&&Object.keys(back.due||{}).length===Object.keys(S.due).length)toast("✓ Progression restaurée et enregistrée : "+Object.keys(S.due).length+" mots vus");
    else toast("⚠️ Progression chargée mais le navigateur refuse de l’enregistrer (mémoire pleine ou navigation privée). Elle sera perdue à la fermeture.")}};
- const inp=o.querySelector("#bif");inp.onchange=()=>{const fl=inp.files[0];if(fl)fl.text().then(check,()=>msg("Impossible de lire ce fichier."))};
+ const inp=o.querySelector("#bif");inp.onchange=()=>{const fl=inp.files[0];if(fl){msg("Lecture du fichier…");readFile(fl).then(check,()=>msg("Impossible de lire ce fichier."))}};
  o.querySelector("#bit").addEventListener("input",e=>{if(e.target.value.trim().length>10)check(e.target.value)});
- if(f)f.text().then(check)}
+ if(f)readFile(f).then(check)}
 function bumpStreak(msgs){const t=today();if(S.last===t)return;const g=gap(),mq=g-1;if(g==1)S.streak++;else if(S.last&&mq>=1&&mq<=S.fz){S.fz-=mq;S.streak++;msgs.push(`🧊 ${mq>1?mq+" gels":"Gel"} de série utilisé${mq>1?"s":""} : série sauvée !`)}else{if(S.streak>=3&&S.last)S.ls={v:S.streak,d:t};S.streak=1}S.last=t}
 function addXP(x,msgs){const t=today(),b=S.days[t]||0;S.xp+=x;S.days[t]=b+x;dq().xp+=x;if(b<S.goal&&b+x>=S.goal){S.gem+=5;msgs.push("🎯 Objectif du jour atteint (+💎5)");return 5}return 0}
 let lastTab=null,FC=0;function render(){
@@ -513,6 +528,7 @@ if("serviceWorker"in navigator&&/^https?:$/.test(location.protocol)&&typeof VOCA
  navigator.serviceWorker.register("sw.js").then(r=>{check();r.update&&r.update().catch(()=>{});navigator.serviceWorker.addEventListener("controllerchange",()=>{/* nouvelle version installée : on recharge tout de suite si rien n’est en cours */if(hadCtl&&!reloaded&&!document.querySelector(".ex,.end,.ov")){reloaded=true;location.reload()}else check()})}).catch(()=>{PWA.st="";pwaRefresh()});
 }
 init();
-idbGet().then(str=>{IDB_READY=true;const o=str?JSON.parse(str):null;if(o&&(o._t||0)>(S._t||0)){Object.assign(S,o);setVocab(J0);if(!document.querySelector(".ex,.end"))render();if(PENDING)save()}else if(!o||PENDING||(S._t||0)>(o._t||0))save()},()=>{IDB_READY=true;if(PENDING)save()});
+setTimeout(()=>{if(!IDB_READY){IDB_READY=true;if(PENDING)save()}},3500);
+idbGet().then(str=>{if(IDB_READY&&!str)return;IDB_READY=true;const o=str?JSON.parse(str):null;if(o&&(o._t||0)>(S._t||0)){Object.assign(S,o);setVocab(J0);if(!document.querySelector(".ex,.end"))render();if(PENDING)save()}else if(!o||PENDING||(S._t||0)>(o._t||0))save()},()=>{IDB_READY=true;if(PENDING)save()});
 try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
 addEventListener("storage",e=>{if(e.key!==SK||!e.newValue)return;try{const o=JSON.parse(e.newValue);if((o._t||0)>(S._t||0)){Object.assign(S,o);if(!document.querySelector(".ex,.end,.ov"))render()}}catch(x){}});
