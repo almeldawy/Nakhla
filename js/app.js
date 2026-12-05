@@ -197,7 +197,7 @@ function exportProg(){const d=progData(),kb=Math.max(1,Math.round(d.length/1024)
 /* Fenêtre d'import : fichier ou code collé, avec confirmation dans la page */
 function importProg(f){const o=document.createElement("div");o.className="ov";
  o.innerHTML=`<div class="sh bk" role="dialog" aria-label="Importer une progression"><h3>Importer une progression</h3><p class="sub" style="margin:4px 0 12px">Depuis un fichier de sauvegarde, ou en collant un code de sauvegarde.</p>
- <label class="btn" style="display:flex;justify-content:center;width:100%;box-sizing:border-box;cursor:pointer">Choisir un fichier<input type="file" id="bif" hidden></label>
+ <label class="btn" style="display:flex;justify-content:center;width:100%;box-sizing:border-box;cursor:pointer">Choisir un fichier<input type="file" id="bif" accept=".txt,.json,text/plain,application/json" hidden></label>
  <textarea id="bit" class="in bkcode" placeholder="…ou collez ici le code de sauvegarde"></textarea>
  <p class="sub bkmsg" id="bim2" role="status" aria-live="polite"></p><div id="bic"></div>
  <button class="btn sec" id="bix" style="width:100%;margin-top:12px">Fermer</button></div>`;
