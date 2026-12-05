@@ -155,7 +155,8 @@ var VOCAB_FILE={
 "enfin",
 "finalement"
 ],
-"exf": "≠ d'abord. « Enfin, Ahmad est arrivé à l'aéroport. »"
+"exf": "≠ d'abord. « Enfin, Ahmad est arrivé à l'aéroport. »",
+"r": "أ خ ر"
 },
 {
 "ar": "أَدَاءٌ (مص)",
@@ -166,7 +167,8 @@ var VOCAB_FILE={
 "sk": [
 "accomplissement"
 ],
-"exf": "Addâ / yu'addî (verbe). « Le musulman accomplit la prière. »"
+"exf": "Addâ / yu'addî (verbe). « Le musulman accomplit la prière. »",
+"r": "أ د ي"
 },
 {
 "ar": "إِذَا",
@@ -320,7 +322,8 @@ var VOCAB_FILE={
 "sk": [
 "confirmation"
 ],
-"exf": "Akkada / yu'akkidu (verbe)."
+"exf": "Akkada / yu'akkidu (verbe).",
+"r": "أ ك د"
 },
 {
 "ar": "أَكَلَ / يَأْكُلُ",
@@ -469,7 +472,8 @@ var VOCAB_FILE={
 "sk": [
 "allah"
 ],
-"exf": "« La louange est à Allah. »"
+"exf": "« La louange est à Allah. »",
+"r": "أ ل ه"
 },
 {
 "ar": "أَمْ",
@@ -526,7 +530,8 @@ var VOCAB_FILE={
 "sk": [
 "mère"
 ],
-"exf": "= mère."
+"exf": "= mère.",
+"r": "أ م م"
 },
 {
 "ar": "إِمَامٌ",
@@ -574,7 +579,8 @@ var VOCAB_FILE={
 "sk": [
 "mettre en sécurité"
 ],
-"exf": "(= le mettre en sécurité). « Allah a préservé Quraych de la peur. »"
+"exf": "(= le mettre en sécurité). « Allah a préservé Quraych de la peur. »",
+"r": "أ م ن"
 }
 ]
 },
@@ -737,7 +743,8 @@ var VOCAB_FILE={
 "humain",
 "homme"
 ],
-"exf": "Un des humains. « Adam (sur lui la paix) est le premier être humain. »"
+"exf": "Un des humains. « Adam (sur lui la paix) est le premier être humain. »",
+"r": "أ ن س"
 },
 {
 "ar": "النَّاسُ",
@@ -771,7 +778,8 @@ var VOCAB_FILE={
 "sk": [
 "bienvenue"
 ],
-"exf": "« Bienvenue ! »"
+"exf": "« Bienvenue ! »",
+"r": "أ ه ل"
 },
 {
 "ar": "أَهْلٌ",
@@ -807,7 +815,8 @@ var VOCAB_FILE={
 "aussi",
 "également"
 ],
-"exf": "ʿUmar : tu pars en voyage ? Ahmad : oui. ʿUmar : « moi aussi, je pars. »"
+"exf": "ʿUmar : tu pars en voyage ? Ahmad : oui. ʿUmar : « moi aussi, je pars. »",
+"r": "أ ي ض"
 },
 {
 "ar": "الْآنَ",
@@ -920,7 +929,8 @@ var VOCAB_FILE={
 "sk": [
 "sans postérité"
 ],
-"exf": "Qui n'a pas d'enfant. « Celui qui te hait sera certes sans postérité. »"
+"exf": "Qui n'a pas d'enfant. « Celui qui te hait sera certes sans postérité. »",
+"r": "ب ت ر"
 },
 {
 "ar": "بَحْرِيٌّ – بَحْرِيَّةٌ",
@@ -981,7 +991,8 @@ var VOCAB_FILE={
 "sk": [
 "terrestre"
 ],
-"exf": "≠ maritime. « Le voyage par avion est plus rapide que le voyage par route. »"
+"exf": "≠ maritime. « Le voyage par avion est plus rapide que le voyage par route. »",
+"r": "ب ر ر"
 },
 {
 "ar": "بَرْقِيَّةٌ",
@@ -1008,7 +1019,8 @@ var VOCAB_FILE={
 "pl": [
 "بَرْقِيَّةٌ",
 "بَرْقِيَّاتٌ"
-]
+],
+"r": "ب ر ق"
 },
 {
 "ar": "الْبَسْمَلَةُ",
@@ -1044,7 +1056,8 @@ var VOCAB_FILE={
 "carte",
 "fiche"
 ],
-"exf": "« Ahmad remplit une fiche qu'il a prise au bureau des passeports. »"
+"exf": "« Ahmad remplit une fiche qu'il a prise au bureau des passeports. »",
+"r": "ب ط ق"
 },
 {
 "ar": "الْبِطَاقَةُ الشَّخْصِيَّةُ",
@@ -1055,7 +1068,8 @@ var VOCAB_FILE={
 "sk": [
 "carte d identité"
 ],
-"exf": "« Ma photo est sur ma carte d'identité. »"
+"exf": "« Ma photo est sur ma carte d'identité. »",
+"r": "ب ط ق"
 },
 {
 "ar": "بَطْنٌ",
@@ -1162,7 +1176,8 @@ var VOCAB_FILE={
 "partie",
 "quelques"
 ],
-"exf": "≠ tout."
+"exf": "≠ tout.",
+"r": "ب ع ض"
 },
 {
 "ar": "أَبْغَضَ / يُبْغِضُ",
@@ -1209,7 +1224,8 @@ var VOCAB_FILE={
 "sk": [
 "café grains"
 ],
-"exf": "« Dans le café, il y a des grains et de l'eau. »"
+"exf": "« Dans le café, il y a des grains et de l'eau. »",
+"r": "ب ن ن"
 },
 {
 "ar": "ابْنٌ (مذ)",
@@ -1232,7 +1248,8 @@ var VOCAB_FILE={
 "sk": [
 "fille enfant"
 ],
-"exf": "= fille. Ibn (masc.). « Ma fille s'appelle Suʿâd. »"
+"exf": "= fille. Ibn (masc.). « Ma fille s'appelle Suʿâd. »",
+"r": "ب ن ي"
 },
 {
 "ar": "بِنْتٌ",
@@ -1357,7 +1374,8 @@ var VOCAB_FILE={
 "données",
 "renseignements"
 ],
-"exf": "« Le voyageur a écrit les données sur la fiche. »"
+"exf": "« Le voyageur a écrit les données sur la fiche. »",
+"r": "ب ي ن"
 }
 ]
 },
@@ -1388,7 +1406,8 @@ var VOCAB_FILE={
 "sk": [
 "périr"
 ],
-"exf": "= périr. « Que périssent les deux mains d'Abû Lahab, et qu'il périsse lui-même ! »"
+"exf": "= périr. « Que périssent les deux mains d'Abû Lahab, et qu'il périsse lui-même ! »",
+"r": "ت ب ب"
 },
 {
 "ar": "تِجَارَةٌ",
@@ -1411,7 +1430,8 @@ var VOCAB_FILE={
 "sk": [
 "sous"
 ],
-"exf": "≠ au-dessus. « Le livre est sous le bureau. »"
+"exf": "≠ au-dessus. « Le livre est sous le bureau. »",
+"r": "ت ح ت"
 },
 {
 "ar": "تُرَابٌ",
@@ -1495,7 +1515,8 @@ var VOCAB_FILE={
 "sk": [
 "quatrevingtdix"
 ],
-"exf": "(90)."
+"exf": "(90).",
+"r": "ت س ع"
 },
 {
 "ar": "تَعَبٌ (مص)",
@@ -1543,7 +1564,8 @@ var VOCAB_FILE={
 "exactement",
 "pile"
 ],
-"exf": "« Il est neuf heures pile. »"
+"exf": "« Il est neuf heures pile. »",
+"r": "ت م م"
 },
 {
 "ar": "تَائِبٌ – تَائِبَةٌ",
@@ -1602,7 +1624,8 @@ var VOCAB_FILE={
 "sk": [
 "figues"
 ],
-"exf": "(Un fruit.)"
+"exf": "(Un fruit.)",
+"r": "ت ي ن"
 },
 {
 "ar": "تَاهَ / يَتِيهُ",
@@ -1683,7 +1706,8 @@ var VOCAB_FILE={
 "sk": [
 "trente"
 ],
-"exf": "(30)."
+"exf": "(30).",
+"r": "ث ل ث"
 },
 {
 "ar": "ثَلَّاجَةٌ",
@@ -1730,7 +1754,8 @@ var VOCAB_FILE={
 "sk": [
 "quatrevingts"
 ],
-"exf": "(80)."
+"exf": "(80).",
+"r": "ث م ن"
 },
 {
 "ar": "ثَمَانٍ – ثَمَانِيَةٌ",
@@ -1741,7 +1766,8 @@ var VOCAB_FILE={
 "sk": [
 "huit"
 ],
-"exf": "(8)."
+"exf": "(8).",
+"r": "ث م ن"
 },
 {
 "ar": "اثْنَانِ",
@@ -1752,7 +1778,8 @@ var VOCAB_FILE={
 "sk": [
 "deux"
 ],
-"exf": "(2). « Un + un = deux. »"
+"exf": "(2). « Un + un = deux. »",
+"r": "ث ن ي"
 },
 {
 "ar": "الثَّانِي – الثَّانِيَةُ",
@@ -1822,7 +1849,8 @@ var VOCAB_FILE={
 "sk": [
 "chirurgical"
 ],
-"exf": "« Une opération chirurgicale. »"
+"exf": "« Une opération chirurgicale. »",
+"r": "ج ر ح"
 },
 {
 "ar": "جُرُوحٌ (ج)",
@@ -1833,7 +1861,8 @@ var VOCAB_FILE={
 "sk": [
 "blessures"
 ],
-"exf": "« Le blessé a de nombreuses blessures. »"
+"exf": "« Le blessé a de nombreuses blessures. »",
+"r": "ج ر ح"
 },
 {
 "ar": "أَجْرَى / يُجْرِي",
@@ -1858,7 +1887,8 @@ var VOCAB_FILE={
 "formalités",
 "démarches"
 ],
-"exf": "« Réserver dans l'avion et faire établir le passeport font partie des formalités du voyage. »"
+"exf": "« Réserver dans l'avion et faire établir le passeport font partie des formalités du voyage. »",
+"r": "ج ر ي"
 },
 {
 "ar": "جُزْءٌ",
@@ -1883,7 +1913,8 @@ var VOCAB_FILE={
 "sk": [
 "beaucoup merci beaucoup"
 ],
-"exf": "= beaucoup. « Merci beaucoup. »"
+"exf": "= beaucoup. « Merci beaucoup. »",
+"r": "ج ز ل"
 },
 {
 "ar": "جِسْمٌ",
@@ -2124,7 +2155,8 @@ var VOCAB_FILE={
 "sk": [
 "djinns aljinna"
 ],
-"exf": "= les djinns. « Je cherche refuge auprès d'Allah contre le mal des djinns. »"
+"exf": "= les djinns. « Je cherche refuge auprès d'Allah contre le mal des djinns. »",
+"r": "ج ن ن"
 },
 {
 "ar": "جِيدٌ",
@@ -2185,7 +2217,8 @@ var VOCAB_FILE={
 "sk": [
 "passeport"
 ],
-"exf": "« Le passeport. »"
+"exf": "« Le passeport. »",
+"r": "ج و ز"
 },
 {
 "ar": "الْجُوعُ (مص)",
@@ -2232,7 +2265,8 @@ var VOCAB_FILE={
 "sk": [
 "aérien"
 ],
-"exf": "« Je suis allé à l'agence des lignes aériennes pour réserver un voyage en avion. »"
+"exf": "« Je suis allé à l'agence des lignes aériennes pour réserver un voyage en avion. »",
+"r": "ج و و"
 },
 {
 "ar": "جَاءَ / يَجِيءُ",
@@ -2244,7 +2278,8 @@ var VOCAB_FILE={
 "venir",
 "arriver"
 ],
-"exf": "≠ partir. « L'enseignant est venu de l'école. »"
+"exf": "≠ partir. « L'enseignant est venu de l'école. »",
+"r": "ج ي أ"
 },
 {
 "ar": "جَيْشٌ",
@@ -2277,7 +2312,8 @@ var VOCAB_FILE={
 "amour",
 "affection"
 ],
-"exf": "Ahabba / yuhibbu (verbe). « Mon amour pour mon père est grand. »"
+"exf": "Ahabba / yuhibbu (verbe). « Mon amour pour mon père est grand. »",
+"r": "ح ب ب"
 },
 {
 "ar": "أَحَبَّ / يُحِبُّ",
@@ -2290,7 +2326,8 @@ var VOCAB_FILE={
 "adorer",
 "vouloir"
 ],
-"exf": "≠ détester. « La mère aime beaucoup son fils. »"
+"exf": "≠ détester. « La mère aime beaucoup son fils. »",
+"r": "ح ب ب"
 },
 {
 "ar": "حَبَّةٌ (لِلدَّوَاءِ) (م)",
@@ -2305,7 +2342,8 @@ var VOCAB_FILE={
 "pl": [
 "حَبَّةٌ",
 "حُبُوبٌ"
-]
+],
+"r": "ح ب ب"
 },
 {
 "ar": "حُبُوبٌ (لِلدَّوَاءِ) (ج)",
@@ -2320,7 +2358,8 @@ var VOCAB_FILE={
 "pl": [
 "حَبَّةٌ",
 "حُبُوبٌ"
-]
+],
+"r": "ح ب ب"
 },
 {
 "ar": "حَبْلٌ",
@@ -2344,7 +2383,8 @@ var VOCAB_FILE={
 "inciter",
 "exhorter"
 ],
-"exf": "= exhorter. « Le croyant incite les autres au bien. »"
+"exf": "= exhorter. « Le croyant incite les autres au bien. »",
+"r": "ح ث ث"
 },
 {
 "ar": "الْحَجُّ",
@@ -2355,7 +2395,8 @@ var VOCAB_FILE={
 "sk": [
 "pèlerinage hajj"
 ],
-"exf": "« Le pèlerinage se fait à La Mecque et à ʿArafa. »"
+"exf": "« Le pèlerinage se fait à La Mecque et à ʿArafa. »",
+"r": "ح ج ج"
 },
 {
 "ar": "حَجَرٌ (الْحَجَرُ الْأَسْوَدُ)",
@@ -2606,7 +2647,8 @@ var VOCAB_FILE={
 "d accord",
 "bien#accord"
 ],
-"exf": "Ahmad : « je veux acheter du pain. » Le père : « d'accord… vas-y. »"
+"exf": "Ahmad : « je veux acheter du pain. » Le père : « d'accord… vas-y. »",
+"r": "ح س ن"
 },
 {
 "ar": "حَصَلَ / يَحْصُلُ (عَلَى)",
@@ -2632,7 +2674,8 @@ var VOCAB_FILE={
 "obtention",
 "survenue"
 ],
-"exf": "Hasala / yahsulu (ʿalâ) (verbe). « Je ne peux pas acheter avant d'avoir reçu l'argent. »"
+"exf": "Hasala / yahsulu (ʿalâ) (verbe). « Je ne peux pas acheter avant d'avoir reçu l'argent. »",
+"r": "ح ص ل"
 },
 {
 "ar": "حَضَرَ / يَحْضُرُ",
@@ -2693,7 +2736,8 @@ var VOCAB_FILE={
 "sk": [
 "inciter"
 ],
-"exf": "= inciter. « Le croyant exhorte les musulmans au bien. »"
+"exf": "= inciter. « Le croyant exhorte les musulmans au bien. »",
+"r": "ح ض ض"
 },
 {
 "ar": "الْحَطَبُ",
@@ -2729,7 +2773,8 @@ var VOCAB_FILE={
 "station",
 "gare"
 ],
-"exf": "« Le bus s'est arrêté à la gare. »"
+"exf": "« Le bus s'est arrêté à la gare. »",
+"r": "ح ط ط"
 },
 {
 "ar": "حَفِظَ / يَحْفَظُ",
@@ -2766,7 +2811,8 @@ var VOCAB_FILE={
 "sk": [
 "autobus"
 ],
-"exf": "(Grand véhicule pour les passagers.)"
+"exf": "(Grand véhicule pour les passagers.)",
+"r": "ح ف ل"
 },
 {
 "ar": "حَقِيبَةٌ",
@@ -2778,7 +2824,8 @@ var VOCAB_FILE={
 "valise",
 "sac"
 ],
-"exf": "(On y met les affaires en voyage.)"
+"exf": "(On y met les affaires en voyage.)",
+"r": "ح ق ب"
 },
 {
 "ar": "حَقَائِبُ (ج)",
@@ -2793,7 +2840,8 @@ var VOCAB_FILE={
 "pl": [
 "حَقِيبَةٌ",
 "حَقَائِبُ"
-]
+],
+"r": "ح ق ب"
 },
 {
 "ar": "حَقًّا",
@@ -2805,7 +2853,8 @@ var VOCAB_FILE={
 "vraiment",
 "en vérité"
 ],
-"exf": "« Vraiment, je suis malade aujourd'hui. » « Allah est vraiment Unique. » « Je t'aime vraiment. »"
+"exf": "« Vraiment, je suis malade aujourd'hui. » « Allah est vraiment Unique. » « Je t'aime vraiment. »",
+"r": "ح ق ق"
 }
 ]
 },
@@ -3229,7 +3278,8 @@ var VOCAB_FILE={
 "sk": [
 "lignes aériennes"
 ],
-"exf": "« J'ai voyagé sur les lignes aériennes saoudiennes. »"
+"exf": "« J'ai voyagé sur les lignes aériennes saoudiennes. »",
+"r": "خ ط ط"
 }
 ]
 },
@@ -3249,7 +3299,8 @@ var VOCAB_FILE={
 "sk": [
 "rendre éternel"
 ],
-"exf": "« Allah fera demeurer Iblîs éternellement dans le Feu. »"
+"exf": "« Allah fera demeurer Iblîs éternellement dans le Feu. »",
+"r": "خ ل د"
 },
 {
 "ar": "إِخْلَاصٌ",
@@ -3349,7 +3400,8 @@ var VOCAB_FILE={
 "sk": [
 "cinquante"
 ],
-"exf": "(50)."
+"exf": "(50).",
+"r": "خ م س"
 },
 {
 "ar": "الْخَنَّاسُ",
@@ -3421,7 +3473,8 @@ var VOCAB_FILE={
 "poules",
 "poulet"
 ],
-"exf": "(Un oiseau.)"
+"exf": "(Un oiseau.)",
+"r": "د ج ج"
 },
 {
 "ar": "دَخَلَ / يَدْخُلُ (ادْخُلْ)",
@@ -3646,7 +3699,8 @@ var VOCAB_FILE={
 "sk": [
 "repousser brutalement"
 ],
-"exf": "« Ne repousse pas l'orphelin » : (ne fais pas de mal à l'orphelin)."
+"exf": "« Ne repousse pas l'orphelin » : (ne fais pas de mal à l'orphelin).",
+"r": "د ع ع"
 },
 {
 "ar": "دَعَا / يَدْعُو",
@@ -3760,7 +3814,8 @@ var VOCAB_FILE={
 "indiquer",
 "guider"
 ],
-"exf": "= guider. « Ibrâhîm a indiqué à Ahmad où il habitait. »"
+"exf": "= guider. « Ibrâhîm a indiqué à Ahmad où il habitait. »",
+"r": "د ل ل"
 },
 {
 "ar": "دَمٌ",
@@ -3808,7 +3863,8 @@ var VOCAB_FILE={
 "toujours",
 "constamment"
 ],
-"exf": "« J'étudie toujours mes leçons. » « Les rues de Jakarta sont toujours propres. »"
+"exf": "« J'étudie toujours mes leçons. » « Les rues de Jakarta sont toujours propres. »",
+"r": "د و م"
 },
 {
 "ar": "دَوَاءٌ",
@@ -4064,7 +4120,8 @@ var VOCAB_FILE={
 "sk": [
 "seigneur des mondes"
 ],
-"exf": "Dieu, être adoré. « La louange est à Allah, Seigneur des mondes. »"
+"exf": "Dieu, être adoré. « La louange est à Allah, Seigneur des mondes. »",
+"r": "ر ب ب"
 },
 {
 "ar": "رُبَّ (حَرْفُ جَرٍّ)",
@@ -4134,7 +4191,8 @@ var VOCAB_FILE={
 "sk": [
 "quarante"
 ],
-"exf": "(40)."
+"exf": "(40).",
+"r": "ر ب ع"
 },
 {
 "ar": "أَرْبَعُ مِئَةٍ",
@@ -4208,7 +4266,8 @@ var VOCAB_FILE={
 "sk": [
 "toutmiséricordieux"
 ],
-"exf": "= le Très Miséricordieux."
+"exf": "= le Très Miséricordieux.",
+"r": "ر ح م"
 },
 {
 "ar": "الرَّحِيمُ",
@@ -4265,7 +4324,8 @@ var VOCAB_FILE={
 "sk": [
 "bienvenue"
 ],
-"exf": "« Bienvenue à toi, Adam » : sois le bienvenu."
+"exf": "« Bienvenue à toi, Adam » : sois le bienvenu.",
+"r": "ر ح ب"
 },
 {
 "ar": "رَخِيصٌ – رَخِيصَةٌ (وصف)",
@@ -4288,7 +4348,8 @@ var VOCAB_FILE={
 "sk": [
 "riz"
 ],
-"exf": "« Je préfère la viande avec du riz. »"
+"exf": "« Je préfère la viande avec du riz. »",
+"r": "ر ز ز"
 },
 {
 "ar": "أَرْسَلَ / يُرْسِلُ",
@@ -4441,7 +4502,8 @@ var VOCAB_FILE={
 "pl": [
 "رَفٌّ",
 "رُفُوفٌ"
-]
+],
+"r": "ر ف ف"
 },
 {
 "ar": "رُفُوفٌ (ج)",
@@ -4456,7 +4518,8 @@ var VOCAB_FILE={
 "pl": [
 "رَفٌّ",
 "رُفُوفٌ"
-]
+],
+"r": "ر ف ف"
 },
 {
 "ar": "رَافَقَ / يُرَافِقُ",
@@ -4630,7 +4693,8 @@ var VOCAB_FILE={
 "sk": [
 "ramadan"
 ],
-"exf": "« Ramadan est le mois du jeûne. »"
+"exf": "« Ramadan est le mois du jeûne. »",
+"r": "ر م ض"
 },
 {
 "ar": "رَمَى / يَرْمِي",
@@ -4726,7 +4790,8 @@ var VOCAB_FILE={
 "sk": [
 "plumes"
 ],
-"exf": "« Les poules ont des plumes. »"
+"exf": "« Les poules ont des plumes. »",
+"r": "ر ي ش"
 }
 ]
 },
@@ -4844,7 +4909,8 @@ var VOCAB_FILE={
 "enlever",
 "ôter"
 ],
-"exf": "« Qu'Allah t'ôte la douleur, Mahmûd. »"
+"exf": "« Qu'Allah t'ôte la douleur, Mahmûd. »",
+"r": "ز و ل"
 },
 {
 "ar": "زَوَالُ (النِّعْمَةِ) (مص)",
@@ -4974,7 +5040,8 @@ var VOCAB_FILE={
 "sk": [
 "gloire à allah"
 ],
-"exf": "(Proclamer Allah exempt de toute imperfection.)"
+"exf": "(Proclamer Allah exempt de toute imperfection.)",
+"r": "س ب ح"
 },
 {
 "ar": "سَبُّورَةٌ",
@@ -5020,7 +5087,8 @@ var VOCAB_FILE={
 "sk": [
 "soixantedix"
 ],
-"exf": "(70)."
+"exf": "(70).",
+"r": "س ب ع"
 },
 {
 "ar": "أُسْبُوعٌ",
@@ -5190,7 +5258,8 @@ var VOCAB_FILE={
 "sk": [
 "sorcières"
 ],
-"exf": "« Les sorcières font des nœuds et soufflent dessus. »"
+"exf": "« Les sorcières font des nœuds et soufflent dessus. »",
+"r": "س ح ر"
 },
 {
 "ar": "السَّادِسُ – السَّادِسَةُ",
@@ -5353,7 +5422,8 @@ var VOCAB_FILE={
 "sk": [
 "arabie saoudite"
 ],
-"exf": "« Le Royaume d'Arabie saoudite. »"
+"exf": "« Le Royaume d'Arabie saoudite. »",
+"r": "س ع د"
 },
 {
 "ar": "سِعْرٌ",
@@ -5438,7 +5508,8 @@ var VOCAB_FILE={
 "sk": [
 "say"
 ],
-"exf": "Saʿâ / yasʿâ (verbe)."
+"exf": "Saʿâ / yasʿâ (verbe).",
+"r": "س ع ي"
 },
 {
 "ar": "سَفَرٌ (مص)",
@@ -5715,7 +5786,8 @@ var VOCAB_FILE={
 "sk": [
 "sunna"
 ],
-"exf": "« Applique la Sunna du Prophète, Mahmûd » : (ce que le Messager ﷺ a fait)."
+"exf": "« Applique la Sunna du Prophète, Mahmûd » : (ce que le Messager ﷺ a fait).",
+"r": "س ن ن"
 },
 {
 "ar": "أَسْنَانٌ (ج)",
@@ -5753,7 +5825,8 @@ var VOCAB_FILE={
 "négligents",
 "distraits"
 ],
-"exf": "= insouciants. « Ceux qui négligent leur prière » : ceux qui ne la font pas à son heure."
+"exf": "= insouciants. « Ceux qui négligent leur prière » : ceux qui ne la font pas à son heure.",
+"r": "س ه و"
 },
 {
 "ar": "السُّودَانُ",
@@ -5836,7 +5909,8 @@ var VOCAB_FILE={
 "sk": [
 "touristique classe économique"
 ],
-"exf": "« J'ai voyagé en classe touristique en avion, car c'est bon marché. »"
+"exf": "« J'ai voyagé en classe touristique en avion, car c'est bon marché. »",
+"r": "س ي ح"
 },
 {
 "ar": "سَارَ / يَسِيرُ (سِرْ)",
@@ -6027,7 +6101,8 @@ var VOCAB_FILE={
 "sk": [
 "mal"
 ],
-"exf": "≠ bien."
+"exf": "≠ bien.",
+"r": "ش ر ر"
 },
 {
 "ar": "شَارِعٌ",
@@ -6177,7 +6252,8 @@ var VOCAB_FILE={
 "sk": [
 "lèvre"
 ],
-"exf": "« J'ai deux lèvres et des dents. »"
+"exf": "« J'ai deux lèvres et des dents. »",
+"r": "ش ف ه"
 },
 {
 "ar": "شَفَى / يَشْفِي (فع)",
@@ -6224,7 +6300,8 @@ var VOCAB_FILE={
 "sk": [
 "remercier"
 ],
-"exf": "Il a dit : merci. « Je te remercie. »"
+"exf": "Il a dit : merci. « Je te remercie. »",
+"r": "ش ك ر"
 },
 {
 "ar": "شُكْرًا (مص)",
@@ -6236,7 +6313,8 @@ var VOCAB_FILE={
 "merci",
 "remerciement"
 ],
-"exf": "Chakara / yachkuru (verbe)."
+"exf": "Chakara / yachkuru (verbe).",
+"r": "ش ك ر"
 },
 {
 "ar": "أَشْكَالٌ",
@@ -6271,7 +6349,8 @@ var VOCAB_FILE={
 "sk": [
 "soleil"
 ],
-"exf": "(Il éclaire le jour.)"
+"exf": "(Il éclaire le jour.)",
+"r": "ش م س"
 },
 {
 "ar": "شَانِئٌ",
@@ -6282,7 +6361,8 @@ var VOCAB_FILE={
 "sk": [
 "qui te hait"
 ],
-"exf": "« Celui qui te hait » : (celui qui te dénigre et te déteste)."
+"exf": "« Celui qui te hait » : (celui qui te dénigre et te déteste).",
+"r": "ش ن أ"
 },
 {
 "ar": "شَاهَدَ / يُشَاهِدُ",
@@ -6673,7 +6753,8 @@ var VOCAB_FILE={
 "sk": [
 "rang"
 ],
-"exf": "« Prier au premier rang est meilleur. »"
+"exf": "« Prier au premier rang est meilleur. »",
+"r": "ص ف ف"
 },
 {
 "ar": "الصَّفَا (جَبَلٌ)",
@@ -6733,7 +6814,8 @@ var VOCAB_FILE={
 "sk": [
 "celui qui prie"
 ],
-"exf": "Celui qui prie."
+"exf": "Celui qui prie.",
+"r": "ص ل و"
 },
 {
 "ar": "الصَّمَدُ",
@@ -6882,7 +6964,8 @@ var VOCAB_FILE={
 "sk": [
 "été"
 ],
-"exf": "≠ l'hiver. « Les grandes vacances sont en été. »"
+"exf": "≠ l'hiver. « Les grandes vacances sont en été. »",
+"r": "ص ي ف"
 }
 ]
 },
@@ -6926,7 +7009,8 @@ var VOCAB_FILE={
 "sk": [
 "bête sacrifiée aïd"
 ],
-"exf": "« J'égorgerai cette bête de sacrifice le dix du mois du pèlerinage. »"
+"exf": "« J'égorgerai cette bête de sacrifice le dix du mois du pèlerinage. »",
+"r": "ض ح ي"
 },
 {
 "ar": "ضَخْمٌ – ضَخْمَةٌ (وصف)",
@@ -6961,7 +7045,8 @@ var VOCAB_FILE={
 "sk": [
 "égarés"
 ],
-"exf": "≠ les bien-guidés. (Ceux qui sont loin du droit chemin.)"
+"exf": "≠ les bien-guidés. (Ceux qui sont loin du droit chemin.)",
+"r": "ض ل ل"
 },
 {
 "ar": "تَضْلِيلٌ",
@@ -6984,7 +7069,8 @@ var VOCAB_FILE={
 "sk": [
 "plus sûr"
 ],
-"exf": "« Le courrier recommandé est plus sûr que le courrier ordinaire. »"
+"exf": "« Le courrier recommandé est plus sûr que le courrier ordinaire. »",
+"r": "ض م ن"
 }
 ]
 },
@@ -7282,7 +7368,8 @@ var VOCAB_FILE={
 "sk": [
 "tourner autour tawâf"
 ],
-"exf": "« Les musulmans tournent autour de la Kaaba. »"
+"exf": "« Les musulmans tournent autour de la Kaaba. »",
+"r": "ط و ف"
 },
 {
 "ar": "طَوَافٌ (مص)",
@@ -7404,7 +7491,8 @@ var VOCAB_FILE={
 "argile",
 "boue"
 ],
-"exf": "(Terre mêlée d'eau.) « Allah a créé Adam d'argile. »"
+"exf": "(Terre mêlée d'eau.) « Allah a créé Adam d'argile. »",
+"r": "ط ي ن"
 }
 ]
 },
@@ -7437,7 +7525,8 @@ var VOCAB_FILE={
 "penser",
 "croire"
 ],
-"exf": "« J'ai cru que l'infirmier était médecin, puis j'ai su qu'il était infirmier. »"
+"exf": "« J'ai cru que l'infirmier était médecin, puis j'ai su qu'il était infirmier. »",
+"r": "ظ ن ن"
 },
 {
 "ar": "ظَهَرَ / يَظْهَرُ",
@@ -7491,7 +7580,8 @@ var VOCAB_FILE={
 "sk": [
 "à midi"
 ],
-"exf": "« Je déjeune à midi, à une heure. »"
+"exf": "« Je déjeune à midi, à une heure. »",
+"r": "ظ ه ر"
 }
 ]
 },
@@ -7587,7 +7677,8 @@ var VOCAB_FILE={
 "sk": [
 "dentifrice"
 ],
-"exf": "(Nous nous nettoyons les dents avec.)"
+"exf": "(Nous nous nettoyons les dents avec.)",
+"r": "ع ج ن"
 },
 {
 "ar": "عَدَّ / يَعُدُّ (عُدَّ)",
@@ -7598,7 +7689,8 @@ var VOCAB_FILE={
 "sk": [
 "compter"
 ],
-"exf": "(Il a dit : un… deux… trois… etc.) « L'épicier a compté son argent. »"
+"exf": "(Il a dit : un… deux… trois… etc.) « L'épicier a compté son argent. »",
+"r": "ع د د"
 },
 {
 "ar": "اسْتَعَدَّ / يَسْتَعِدُّ (اسْتَعِدَّ)",
@@ -7609,7 +7701,8 @@ var VOCAB_FILE={
 "sk": [
 "se préparer"
 ],
-"exf": "« Sâlim s'est préparé au voyage » : il a mis les vêtements dans la valise, acheté le billet et réservé."
+"exf": "« Sâlim s'est préparé au voyage » : il a mis les vêtements dans la valise, acheté le billet et réservé.",
+"r": "ع د د"
 },
 {
 "ar": "اسْتِعْدَادٌ (مص)",
@@ -7669,7 +7762,8 @@ var VOCAB_FILE={
 "sk": [
 "arabe"
 ],
-"exf": "« J'aime la langue arabe. »"
+"exf": "« J'aime la langue arabe. »",
+"r": "ع ر ب"
 },
 {
 "ar": "عَرَفَ / يَعْرِفُ",
@@ -7742,7 +7836,8 @@ var VOCAB_FILE={
 "sk": [
 "vingt"
 ],
-"exf": "(20)."
+"exf": "(20).",
+"r": "ع ش ر"
 },
 {
 "ar": "الْعِشَاءُ",
@@ -7897,7 +7992,8 @@ var VOCAB_FILE={
 "de rien",
 "pardon"
 ],
-"exf": "Ahmad : « merci, Mahmûd. » Mahmûd : « de rien. »"
+"exf": "Ahmad : « merci, Mahmûd. » Mahmûd : « de rien. »",
+"r": "ع ف و"
 },
 {
 "ar": "الْعَقِيدَةُ",
@@ -8103,7 +8199,8 @@ var VOCAB_FILE={
 "sk": [
 "viens"
 ],
-"exf": "« Viens, allons à l'institut. »"
+"exf": "« Viens, allons à l'institut. »",
+"r": "ع ل و"
 },
 {
 "ar": "عَلَى",
@@ -8295,7 +8392,8 @@ var VOCAB_FILE={
 "sk": [
 "oncle paternel"
 ],
-"exf": "(Le frère du père.)"
+"exf": "(Le frère du père.)",
+"r": "ع م م"
 },
 {
 "ar": "عَمَّةٌ",
@@ -8306,7 +8404,8 @@ var VOCAB_FILE={
 "sk": [
 "tante paternelle"
 ],
-"exf": "La sœur du père."
+"exf": "La sœur du père.",
+"r": "ع م م"
 }
 ]
 },
@@ -8580,7 +8679,8 @@ var VOCAB_FILE={
 "quitter",
 "partir"
 ],
-"exf": "= partir, quitter le lieu. « L'avion va quitter l'aéroport. »"
+"exf": "= partir, quitter le lieu. « L'avion va quitter l'aéroport. »",
+"r": "غ د ر"
 },
 {
 "ar": "مُغَادَرَةٌ (مص)",
@@ -8591,7 +8691,8 @@ var VOCAB_FILE={
 "sk": [
 "départ"
 ],
-"exf": "= départ. Ghâdara / yughâdiru (verbe)."
+"exf": "= départ. Ghâdara / yughâdiru (verbe).",
+"r": "غ د ر"
 },
 {
 "ar": "غَدًا",
@@ -8602,7 +8703,8 @@ var VOCAB_FILE={
 "sk": [
 "demain"
 ],
-"exf": "Le jour qui suit aujourd'hui. « Aujourd'hui c'est vendredi, et demain c'est samedi. »"
+"exf": "Le jour qui suit aujourd'hui. « Aujourd'hui c'est vendredi, et demain c'est samedi. »",
+"r": "غ د و"
 },
 {
 "ar": "غَدَاءٌ",
@@ -8702,7 +8804,8 @@ var VOCAB_FILE={
 "sk": [
 "nuit obscure"
 ],
-"exf": "La nuit lorsqu'elle s'est assombrie."
+"exf": "La nuit lorsqu'elle s'est assombrie.",
+"r": "غ س ق"
 },
 {
 "ar": "غَسَلَ / يَغْسِلُ (فع)",
@@ -8811,7 +8914,8 @@ var VOCAB_FILE={
 "sk": [
 "fermé"
 ],
-"exf": "= verrouillé. Personne ne l'a ouvert. « La porte est fermée. »"
+"exf": "= verrouillé. Personne ne l'a ouvert. « La porte est fermée. »",
+"r": "غ ل ق"
 },
 {
 "ar": "الْغَالِي – الْغَالِيَةُ",
@@ -9043,7 +9147,8 @@ var VOCAB_FILE={
 "occasion enchanté",
 "chance"
 ],
-"exf": "« Une bonne occasion (enchanté). »"
+"exf": "« Une bonne occasion (enchanté). »",
+"r": "ف ر ص"
 },
 {
 "ar": "فَرِيضَةٌ",
@@ -9257,7 +9362,8 @@ var VOCAB_FILE={
 "pl": [
 "الْفَاكِهَةُ",
 "الْفَوَاكِهُ"
-]
+],
+"r": "ف ك ه"
 },
 {
 "ar": "الْفَوَاكِهُ (ج)",
@@ -9324,7 +9430,8 @@ var VOCAB_FILE={
 "groupes",
 "foules"
 ],
-"exf": "Des groupes."
+"exf": "Des groupes.",
+"r": "ف و ج"
 },
 {
 "ar": "فَوْقَ",
@@ -9362,7 +9469,8 @@ var VOCAB_FILE={
 "sk": [
 "utile"
 ],
-"exf": "Utile aux gens. « Les fruits sont utiles. »"
+"exf": "Utile aux gens. « Les fruits sont utiles. »",
+"r": "ف ي د"
 },
 {
 "ar": "فِيلٌ",
@@ -9607,7 +9715,8 @@ var VOCAB_FILE={
 "sk": [
 "à l avance"
 ],
-"exf": "« J'ai payé l'argent à l'avance » : avant toute chose."
+"exf": "« J'ai payé l'argent à l'avance » : avant toute chose.",
+"r": "ق د م"
 }
 ]
 },
@@ -9702,7 +9811,8 @@ var VOCAB_FILE={
 "environ",
 "à peu près"
 ],
-"exf": "« Il est environ une heure. »"
+"exf": "« Il est environ une heure. »",
+"r": "ق ر ب"
 },
 {
 "ar": "قَرَّرَ / يُقَرِّرُ",
@@ -9908,7 +10018,8 @@ var VOCAB_FILE={
 "sk": [
 "moins au moins"
 ],
-"exf": "« J'ai acheté au moins cinq livres. »"
+"exf": "« J'ai acheté au moins cinq livres. »",
+"r": "ق ل ل"
 },
 {
 "ar": "قَلَمٌ",
@@ -9948,7 +10059,8 @@ var VOCAB_FILE={
 "sk": [
 "café"
 ],
-"exf": "« Je bois un café le matin. »"
+"exf": "« Je bois un café le matin. »",
+"r": "ق ه و"
 },
 {
 "ar": "قَالَ / يَقُولُ",
@@ -10140,7 +10252,8 @@ var VOCAB_FILE={
 "sk": [
 "takbîr"
 ],
-"exf": "(Allahu akbar.) « Le musulman commence sa prière par un takbîr. »"
+"exf": "(Allahu akbar.) « Le musulman commence sa prière par un takbîr. »",
+"r": "ك ب ر"
 },
 {
 "ar": "كَبَّرَ / يُكَبِّرُ (لِلصَّلَاةِ)",
@@ -10271,7 +10384,8 @@ var VOCAB_FILE={
 "sk": [
 "alkawthar abondance"
 ],
-"exf": "= le bien abondant. « Nous t'avons certes accordé l'Abondance (al-Kawthar). »"
+"exf": "= le bien abondant. « Nous t'avons certes accordé l'Abondance (al-Kawthar). »",
+"r": "ك ث ر"
 },
 {
 "ar": "كَذَّبَ / يُكَذِّبُ",
@@ -10291,7 +10405,7 @@ var VOCAB_FILE={
 "ex": "(نَجْلِسُ عَلَيْهِ).",
 "q": 4.34,
 "t": "mais",
-"r": "ك ر س ي",
+"r": "ك ر س",
 "sk": [
 "chaise"
 ],
@@ -10306,7 +10420,8 @@ var VOCAB_FILE={
 "sk": [
 "cahier"
 ],
-"exf": "= cahier. « Il y a un cahier dans le sac. »"
+"exf": "= cahier. « Il y a un cahier dans le sac. »",
+"r": "ك ر س"
 },
 {
 "ar": "مَكْرُوهٌ",
@@ -10412,7 +10527,8 @@ var VOCAB_FILE={
 "sk": [
 "paume"
 ],
-"exf": "(L'intérieur de la main.)"
+"exf": "(L'intérieur de la main.)",
+"r": "ك ف ف"
 },
 {
 "ar": "كَلَّفَ / يُكَلِّفُ",
@@ -10437,7 +10553,8 @@ var VOCAB_FILE={
 "chaque",
 "ensemble"
 ],
-"exf": "≠ une partie. « Tous les voyageurs sont montés dans l'avion. »"
+"exf": "≠ une partie. « Tous les voyageurs sont montés dans l'avion. »",
+"r": "ك ل ل"
 },
 {
 "ar": "كَلَّا",
@@ -10567,7 +10684,8 @@ var VOCAB_FILE={
 "sk": [
 "au passé"
 ],
-"exf": "« La nourriture était délicieuse hier. »"
+"exf": "« La nourriture était délicieuse hier. »",
+"r": "ك و ن"
 },
 {
 "ar": "مَكَانٌ",
@@ -10952,7 +11070,8 @@ var VOCAB_FILE={
 "sk": [
 "diffamateur"
 ],
-"exf": "Celui qui critique toujours les autres."
+"exf": "Celui qui critique toujours les autres.",
+"r": "ل م ز"
 },
 {
 "ar": "لَنْ",
@@ -11045,7 +11164,8 @@ var VOCAB_FILE={
 "sk": [
 "nuit du destin"
 ],
-"exf": "« La Nuit du Destin est une nuit de bien. »"
+"exf": "« La Nuit du Destin est une nuit de bien. »",
+"r": "ل ي ل"
 }
 ]
 },
@@ -11065,7 +11185,8 @@ var VOCAB_FILE={
 "sk": [
 "cent"
 ],
-"exf": "(100)."
+"exf": "(100).",
+"r": "م أ ي"
 },
 {
 "ar": "مَا (لِلِاسْتِفْهَامِ)",
@@ -11188,7 +11309,8 @@ var VOCAB_FILE={
 "femme",
 "épouse"
 ],
-"exf": "« Cette femme est médecin. »"
+"exf": "« Cette femme est médecin. »",
+"r": "م ر أ"
 },
 {
 "ar": "مَرَّ / يَمُرُّ (بِـ)",
@@ -11199,7 +11321,8 @@ var VOCAB_FILE={
 "sk": [
 "passer par"
 ],
-"exf": "« Il est passé par la bibliothèque. »"
+"exf": "« Il est passé par la bibliothèque. »",
+"r": "م ر ر"
 },
 {
 "ar": "مَرَّةٌ",
@@ -11210,7 +11333,8 @@ var VOCAB_FILE={
 "sk": [
 "fois"
 ],
-"exf": "« Je suis allé au hajj une seule fois. »"
+"exf": "« Je suis allé au hajj une seule fois. »",
+"r": "م ر ر"
 },
 {
 "ar": "مَرَضٌ (مص)",
@@ -11270,7 +11394,8 @@ var VOCAB_FILE={
 "sk": [
 "almarwa"
 ],
-"exf": "« Nous avons fait le sa‘y entre as-Safâ et al-Marwa à La Mecque. »"
+"exf": "« Nous avons fait le sa‘y entre as-Safâ et al-Marwa à La Mecque. »",
+"r": "م ر و"
 }
 ]
 },
@@ -11290,7 +11415,8 @@ var VOCAB_FILE={
 "sk": [
 "fibre de palmier"
 ],
-"exf": "= fibre. « Voici une corde de fibres de palmier. »"
+"exf": "= fibre. « Voici une corde de fibres de palmier. »",
+"r": "م س د"
 },
 {
 "ar": "مَسَحَ / يَمْسَحُ",
@@ -11386,7 +11512,8 @@ var VOCAB_FILE={
 "sk": [
 "à pied"
 ],
-"exf": "≠ en véhicule. « Je suis allé à l'université à pied. »"
+"exf": "≠ en véhicule. « Je suis allé à l'université à pied. »",
+"r": "م ش ي"
 },
 {
 "ar": "مَعَ",
@@ -11446,7 +11573,8 @@ var VOCAB_FILE={
 "rester",
 "demeurer"
 ],
-"exf": "(= rester assis). « Je suis resté deux heures à l'aéroport. »"
+"exf": "(= rester assis). « Je suis resté deux heures à l'aéroport. »",
+"r": "م ك ث"
 },
 {
 "ar": "أَمْكَنَ / يُمْكِنُ",
@@ -11661,7 +11789,8 @@ var VOCAB_FILE={
 "mourir",
 "décéder"
 ],
-"exf": "« Le malade est mort après son arrivée à l'hôpital. »"
+"exf": "« Le malade est mort après son arrivée à l'hôpital. »",
+"r": "م و ت"
 },
 {
 "ar": "مَالٌ",
@@ -11780,7 +11909,8 @@ var VOCAB_FILE={
 "jeter",
 "rejeter"
 ],
-"exf": "Jeter. « Il sera jeté dans la Hutama. »"
+"exf": "Jeter. « Il sera jeté dans la Hutama. »",
+"r": "ن ب ذ"
 },
 {
 "ar": "نَتِيجَةٌ",
@@ -11804,7 +11934,8 @@ var VOCAB_FILE={
 "sk": [
 "expulsion de l eau du nez"
 ],
-"exf": "≠ aspiration (de l'eau par le nez)."
+"exf": "≠ aspiration (de l'eau par le nez).",
+"r": "ن ث ر"
 },
 {
 "ar": "نَجَاحٌ",
@@ -11962,7 +12093,8 @@ var VOCAB_FILE={
 "sk": [
 "aspiration de l eau par le nez"
 ],
-"exf": "(Faire entrer l'eau dans le nez pendant les ablutions.)"
+"exf": "(Faire entrer l'eau dans le nez pendant les ablutions.)",
+"r": "ن ش ق"
 }
 ]
 },
@@ -12108,7 +12240,8 @@ var VOCAB_FILE={
 "sk": [
 "plus propre"
 ],
-"exf": "Nazîf (adjectif). « Les vêtements d'Ahmad sont plus propres que ceux de Khâlid. »"
+"exf": "Nazîf (adjectif). « Les vêtements d'Ahmad sont plus propres que ceux de Khâlid. »",
+"r": "ن ظ ف"
 },
 {
 "ar": "نَظِيفٌ – نَظِيفَةٌ (وصف)",
@@ -12183,7 +12316,8 @@ var VOCAB_FILE={
 "sk": [
 "souffler avec salive"
 ],
-"exf": "« Ne souffle pas dans la boisson. »"
+"exf": "« Ne souffle pas dans la boisson. »",
+"r": "ن ف ث"
 },
 {
 "ar": "النَّفَّاثَاتُ",
@@ -12194,7 +12328,8 @@ var VOCAB_FILE={
 "sk": [
 "celles qui soufflent sur les noeuds"
 ],
-"exf": "« Les sorcières soufflent sur les nœuds. » « Je cherche refuge auprès d'Allah contre le mal de celles qui soufflent sur les nœuds. »"
+"exf": "« Les sorcières soufflent sur les nœuds. » « Je cherche refuge auprès d'Allah contre le mal de celles qui soufflent sur les nœuds. »",
+"r": "ن ف ث"
 },
 {
 "ar": "النَّافِخَاتُ",
@@ -12205,7 +12340,8 @@ var VOCAB_FILE={
 "sk": [
 "celles qui soufflent"
 ],
-"exf": "An-naffâthât."
+"exf": "An-naffâthât.",
+"r": "ن ف خ"
 }
 ]
 },
@@ -12225,7 +12361,8 @@ var VOCAB_FILE={
 "sk": [
 "fenêtre"
 ],
-"exf": "(Dans le mur.)"
+"exf": "(Dans le mur.)",
+"r": "ن ف ذ"
 },
 {
 "ar": "نَوَافِذُ (ج)",
@@ -12252,7 +12389,8 @@ var VOCAB_FILE={
 "sk": [
 "pétrole"
 ],
-"exf": "« L'Arabie saoudite et le Koweït extraient beaucoup de pétrole. »"
+"exf": "« L'Arabie saoudite et le Koweït extraient beaucoup de pétrole. »",
+"r": "ن ف ط"
 },
 {
 "ar": "نَفَعَ / يَنْفَعُ",
@@ -12301,7 +12439,8 @@ var VOCAB_FILE={
 "sk": [
 "pétrolier"
 ],
-"exf": "(Navire qui transporte le pétrole.)"
+"exf": "(Navire qui transporte le pétrole.)",
+"r": "ن ق ل"
 },
 {
 "ar": "نَهَارٌ",
@@ -12410,7 +12549,8 @@ var VOCAB_FILE={
 "sk": [
 "dormir"
 ],
-"exf": "Nawm (nom verbal), nâ'im (adjectif). « Saʿîd dort sur son lit. »"
+"exf": "Nawm (nom verbal), nâ'im (adjectif). « Saʿîd dort sur son lit. »",
+"r": "ن و م"
 },
 {
 "ar": "نَوْمٌ (مص)",
@@ -12655,7 +12795,8 @@ var VOCAB_FILE={
 "sk": [
 "plus important"
 ],
-"exf": "« La nourriture est plus importante que les fruits. »"
+"exf": "« La nourriture est plus importante que les fruits. »",
+"r": "ه م م"
 },
 {
 "ar": "هَنَّأَ / يُهَنِّئُ",
@@ -12711,7 +12852,8 @@ var VOCAB_FILE={
 "sk": [
 "ingénieur"
 ],
-"exf": "« Khâlid est ingénieur et son frère est médecin. »"
+"exf": "« Khâlid est ingénieur et son frère est médecin. »",
+"r": "ه ن د س"
 },
 {
 "ar": "هُنَّ",
@@ -12963,7 +13105,8 @@ var VOCAB_FILE={
 "unique",
 "quelqu un"
 ],
-"exf": "= un. « Allah est Un. » « Dis : Il est Allah, Unique. »"
+"exf": "= un. « Allah est Un. » « Dis : Il est Allah, Unique. »",
+"r": "أ ح د"
 },
 {
 "ar": "وَاحِدٌ – وَاحِدَةٌ",
@@ -12987,7 +13130,8 @@ var VOCAB_FILE={
 "sk": [
 "seul"
 ],
-"exf": "Personne d'autre n'est avec lui. « Le musulman adore Allah seul. »"
+"exf": "Personne d'autre n'est avec lui. « Le musulman adore Allah seul. »",
+"r": "و ح د"
 },
 {
 "ar": "الْحَادِي عَشَرَ",
@@ -13183,7 +13327,8 @@ var VOCAB_FILE={
 "verrouillé",
 "fermé"
 ],
-"exf": "= fermé. ≠ ouvert."
+"exf": "= fermé. ≠ ouvert.",
+"r": "و ص د"
 },
 {
 "ar": "وَصَفَ / يَصِفُ (صِفْ)",
@@ -13353,7 +13498,8 @@ var VOCAB_FILE={
 "sk": [
 "tomber la nuit"
 ],
-"exf": "« La nuit est tombée » : elle est venue, elle est entrée et s'est assombrie."
+"exf": "« La nuit est tombée » : elle est venue, elle est entrée et s'est assombrie.",
+"r": "و ق ب"
 },
 {
 "ar": "وَفَّقَ / يُوَفِّقُ",
@@ -13481,7 +13627,8 @@ var VOCAB_FILE={
 "sk": [
 "mère"
 ],
-"exf": "« Âmina est la mère de Muhammad ﷺ. »"
+"exf": "« Âmina est la mère de Muhammad ﷺ. »",
+"r": "و ل د"
 },
 {
 "ar": "مِينَاءٌ",
@@ -13492,7 +13639,8 @@ var VOCAB_FILE={
 "sk": [
 "port"
 ],
-"exf": "(Lieu d'arrêt des navires.) « Le navire est à quai au port. »"
+"exf": "(Lieu d'arrêt des navires.) « Le navire est à quai au port. »",
+"r": "و ن ي"
 },
 {
 "ar": "مَوَانِئُ (ج)",
@@ -13507,7 +13655,8 @@ var VOCAB_FILE={
 "pl": [
 "مِينَاءٌ",
 "مَوَانِئُ"
-]
+],
+"r": "و ن ي"
 },
 {
 "ar": "وَيْلٌ",
@@ -13518,7 +13667,8 @@ var VOCAB_FILE={
 "sk": [
 "malheur à"
 ],
-"exf": "(J'invoque le mal contre lui.) « Malheur à Abû Lahab, du Feu ! » « Malheur à tout calomniateur diffamateur. »"
+"exf": "(J'invoque le mal contre lui.) « Malheur à Abû Lahab, du Feu ! » « Malheur à tout calomniateur diffamateur. »",
+"r": "و ي ل"
 }
 ]
 },
@@ -13668,7 +13818,8 @@ var VOCAB_FILE={
 "sk": [
 "faire les ablutions sèches"
 ],
-"exf": "« Je n'ai pas trouvé d'eau pour les ablutions, je ferai le tayammum pour la prière. »"
+"exf": "« Je n'ai pas trouvé d'eau pour les ablutions, je ferai le tayammum pour la prière. »",
+"r": "ي م م"
 },
 {
 "ar": "يَمِينٌ",
@@ -13753,7 +13904,8 @@ var VOCAB_FILE={
 "toujours",
 "à jamais"
 ],
-"exf": "= toujours."
+"exf": "= toujours.",
+"r": "أ ب د"
 },
 {
 "ar": "آبَاءٌ (ج)",
@@ -13817,7 +13969,8 @@ var VOCAB_FILE={
 "sk": [
 "mobilier"
 ],
-"exf": "(Les choses avec lesquelles on meuble la maison.) « Le lit et la chaise font partie du mobilier de la maison. »"
+"exf": "(Les choses avec lesquelles on meuble la maison.) « Le lit et la chaise font partie du mobilier de la maison. »",
+"r": "أ ث ث"
 },
 {
 "ar": "أَثَّثَ / يُؤَثِّثُ",
@@ -13828,7 +13981,8 @@ var VOCAB_FILE={
 "sk": [
 "meubler"
 ],
-"exf": "« Il a meublé la maison » : il y a mis le mobilier, comme les lits, les chaises, etc."
+"exf": "« Il a meublé la maison » : il y a mis le mobilier, comme les lits, les chaises, etc.",
+"r": "أ ث ث"
 },
 {
 "ar": "مُؤَثَّثٌ – مُؤَثَّثَةٌ (وصف)",
@@ -13839,7 +13993,8 @@ var VOCAB_FILE={
 "sk": [
 "meublé"
 ],
-"exf": "Aththatha / yu'aththithu (verbe). « La chambre est meublée » : il y a un lit, une chaise, etc."
+"exf": "Aththatha / yu'aththithu (verbe). « La chambre est meublée » : il y a un lit, une chaise, etc.",
+"r": "أ ث ث"
 },
 {
 "ar": "الآثَارُ (القَدِيمَةُ)",
@@ -13876,7 +14031,8 @@ var VOCAB_FILE={
 "transmis",
 "apprécié"
 ],
-"exf": "Ce que les gens préfèrent à autre chose."
+"exf": "Ce que les gens préfèrent à autre chose.",
+"r": "أ ث ر"
 },
 {
 "ar": "إِيثَارٌ (مص)",
@@ -13961,7 +14117,8 @@ var VOCAB_FILE={
 "pour",
 "en vue de"
 ],
-"exf": "= à cause de. « Les Nations unies sont un organisme mondial qui œuvre pour la paix. »"
+"exf": "= à cause de. « Les Nations unies sont un organisme mondial qui œuvre pour la paix. »",
+"r": "أ ج ل"
 },
 {
 "ar": "أَجَّلَ / يُؤَجِّلُ",
@@ -14168,7 +14325,8 @@ var VOCAB_FILE={
 "sk": [
 "fait de nuire"
 ],
-"exf": "Âdhâ / yu'dhî (verbe)."
+"exf": "Âdhâ / yu'dhî (verbe).",
+"r": "أ ذ ي"
 },
 {
 "ar": "تَارِيخٌ",
@@ -14192,7 +14350,8 @@ var VOCAB_FILE={
 "sk": [
 "historiens"
 ],
-"exf": "« Beaucoup d'historiens ont écrit sur l'émigration du Messager ﷺ. »"
+"exf": "« Beaucoup d'historiens ont écrit sur l'émigration du Messager ﷺ. »",
+"r": "أ ر خ"
 },
 {
 "ar": "الأَرْضُ",
@@ -14205,7 +14364,8 @@ var VOCAB_FILE={
 "sol",
 "pays"
 ],
-"exf": "« Nous vivons sur la terre. »"
+"exf": "« Nous vivons sur la terre. »",
+"r": "أ ر ض"
 },
 {
 "ar": "أُسْتَاذٌ",
@@ -14265,7 +14425,8 @@ var VOCAB_FILE={
 "sk": [
 "faire prisonnier"
 ],
-"exf": "« Les musulmans ont fait prisonniers certains associateurs à la bataille de Badr » : ils les ont emmenés avec eux à Médine."
+"exf": "« Les musulmans ont fait prisonniers certains associateurs à la bataille de Badr » : ils les ont emmenés avec eux à Médine.",
+"r": "أ س ر"
 },
 {
 "ar": "أُسَرٌ (ج)",
@@ -14472,7 +14633,8 @@ var VOCAB_FILE={
 "sk": [
 "ordonner interdire"
 ],
-"exf": "Il lui a demandé de faire. ≠ il le lui a interdit."
+"exf": "Il lui a demandé de faire. ≠ il le lui a interdit.",
+"r": "أ م ر"
 },
 {
 "ar": "أَمْرٌ (مص)",
@@ -14509,7 +14671,8 @@ var VOCAB_FILE={
 "affaires",
 "situations"
 ],
-"exf": "= situations."
+"exf": "= situations.",
+"r": "أ م ر"
 },
 {
 "ar": "أَمِيرُ المُؤْمِنِينَ",
@@ -14517,7 +14680,7 @@ var VOCAB_FILE={
 "ex": "خَلِيفَةُ الْمُسْلِمِينَ. «عُمَرُ بْنُ الْخَطَّابِ أَمِيرُ الْمُؤْمِنِينَ».",
 "q": 4.46,
 "t": "reli",
-"r": "أ م ي ر",
+"r": "أ م ر",
 "sk": [
 "commandeur des croyants le calife"
 ],
@@ -14574,7 +14737,8 @@ var VOCAB_FILE={
 "pl": [
 "إِمَامٌ",
 "أَئِمَّةٌ"
-]
+],
+"r": "أ م م"
 },
 {
 "ar": "الأُمَمُ المُتَّحِدَةُ",
@@ -14631,7 +14795,8 @@ var VOCAB_FILE={
 "sk": [
 "confier un dépôt à qqn"
 ],
-"exf": "(Il lui a donné de l'argent ou autre chose pour qu'il le lui garde.)"
+"exf": "(Il lui a donné de l'argent ou autre chose pour qu'il le lui garde.)",
+"r": "أ م ن"
 },
 {
 "ar": "إِيمَانٌ (مص)",
@@ -14666,7 +14831,8 @@ var VOCAB_FILE={
 "sk": [
 "mettre au féminin"
 ],
-"exf": "Il l'a mis au féminin."
+"exf": "Il l'a mis au féminin.",
+"r": "أ ن ث"
 },
 {
 "ar": "مُؤَنَّثٌ",
@@ -14702,7 +14868,8 @@ var VOCAB_FILE={
 "sk": [
 "mise au féminin"
 ],
-"exf": "≠ mise au masculin. Rendre une chose féminine."
+"exf": "≠ mise au masculin. Rendre une chose féminine.",
+"r": "أ ن ث"
 },
 {
 "ar": "الأَنْدَلُسُ",
@@ -14838,7 +15005,8 @@ var VOCAB_FILE={
 "sk": [
 "refuge"
 ],
-"exf": "= la demeure. « Le Paradis est le refuge des croyants. »"
+"exf": "= la demeure. « Le Paradis est le refuge des croyants. »",
+"r": "أ و ي"
 },
 {
 "ar": "آيَةٌ",
@@ -14862,7 +15030,8 @@ var VOCAB_FILE={
 "sk": [
 "versets"
 ],
-"exf": "« La sourate al-Fâtiha compte sept versets. »"
+"exf": "« La sourate al-Fâtiha compte sept versets. »",
+"r": "أ ي ي"
 },
 {
 "ar": "أَيُّهَا",
@@ -14920,7 +15089,8 @@ var VOCAB_FILE={
 "sk": [
 "dispersé çà et là"
 ],
-"exf": "Dispersé çà et là."
+"exf": "Dispersé çà et là.",
+"r": "ب ث ث"
 },
 {
 "ar": "بَحَثَ (عَنْ) / يَبْحَثُ",
@@ -14995,7 +15165,8 @@ var VOCAB_FILE={
 "début fin",
 "commencement"
 ],
-"exf": "≠ fin. Le premier moment d'une chose."
+"exf": "≠ fin. Le premier moment d'une chose.",
+"r": "ب د أ"
 },
 {
 "ar": "المُبْتَدَأُ",
@@ -15018,7 +15189,8 @@ var VOCAB_FILE={
 "sk": [
 "qui commence par"
 ],
-"exf": "« Phrase commençant par un nom » : phrase en tête de laquelle vient un nom."
+"exf": "« Phrase commençant par un nom » : phrase en tête de laquelle vient un nom.",
+"r": "ب د أ"
 },
 {
 "ar": "بُدٌّ",
@@ -15029,7 +15201,8 @@ var VOCAB_FILE={
 "sk": [
 "échappatoire"
 ],
-"exf": "« C'est inévitable » = c'est nécessaire. « L'homme ne peut se passer d'eau » : l'eau est nécessaire à l'homme."
+"exf": "« C'est inévitable » = c'est nécessaire. « L'homme ne peut se passer d'eau » : l'eau est nécessaire à l'homme.",
+"r": "ب د د"
 },
 {
 "ar": "بَدِيعٌ – بَدِيعَةٌ",
@@ -15185,7 +15358,8 @@ var VOCAB_FILE={
 "sk": [
 "bon envers qqn parents"
 ],
-"exf": "(Il l'a honoré et lui a fait du bien.)"
+"exf": "(Il l'a honoré et lui a fait du bien.)",
+"r": "ب ر ر"
 },
 {
 "ar": "البِرُّ",
@@ -15197,7 +15371,8 @@ var VOCAB_FILE={
 "bonté",
 "piété filiale"
 ],
-"exf": "Le fait de traiter avec bonté."
+"exf": "Le fait de traiter avec bonté.",
+"r": "ب ر ر"
 },
 {
 "ar": "إِبْرِيقٌ",
@@ -15209,7 +15384,8 @@ var VOCAB_FILE={
 "cruche",
 "aiguière"
 ],
-"exf": "Récipient pour boire."
+"exf": "Récipient pour boire.",
+"r": "ب ر ق"
 },
 {
 "ar": "بَارَكَ / يُبَارِكُ",
@@ -15315,7 +15491,8 @@ var VOCAB_FILE={
 "sk": [
 "pastèque"
 ],
-"exf": "(Un fruit.)"
+"exf": "(Un fruit.)",
+"r": "ب ط خ"
 },
 {
 "ar": "بَطَرٌ",
@@ -15326,7 +15503,8 @@ var VOCAB_FILE={
 "sk": [
 "rejet hautain"
 ],
-"exf": "« Le rejet hautain de la vérité » : le fait de ne pas l'accepter."
+"exf": "« Le rejet hautain de la vérité » : le fait de ne pas l'accepter.",
+"r": "ب ط ر"
 },
 {
 "ar": "بَطَشَ / يَبْطِشُ",
@@ -15349,7 +15527,8 @@ var VOCAB_FILE={
 "sk": [
 "canard"
 ],
-"exf": "(Un oiseau.)"
+"exf": "(Un oiseau.)",
+"r": "ب ط ط"
 },
 {
 "ar": "بَاطِلٌ",
@@ -15422,7 +15601,8 @@ var VOCAB_FILE={
 "sk": [
 "éparpiller"
 ],
-"exf": "= disperser. « L'enfant a éparpillé les papiers » = il les a dispersés."
+"exf": "= disperser. « L'enfant a éparpillé les papiers » = il les a dispersés.",
+"r": "ب ع ث ر"
 }
 ]
 },
@@ -15466,7 +15646,8 @@ var VOCAB_FILE={
 "sk": [
 "chameau"
 ],
-"exf": "= le chameau."
+"exf": "= le chameau.",
+"r": "ب ع ر"
 },
 {
 "ar": "بَغْدَادُ",
@@ -15687,7 +15868,8 @@ var VOCAB_FILE={
 "sk": [
 "fils garçons"
 ],
-"exf": "Enfants de sexe masculin. ≠ filles."
+"exf": "Enfants de sexe masculin. ≠ filles.",
+"r": "ب ن ي"
 },
 {
 "ar": "بَنَى / يَبْنِي",
@@ -15972,7 +16154,8 @@ var VOCAB_FILE={
 "pendant que",
 "alors que"
 ],
-"exf": "= pendant que."
+"exf": "= pendant que.",
+"r": "ب ي ن"
 }
 ]
 },
@@ -16084,7 +16267,8 @@ var VOCAB_FILE={
 "sk": [
 "musée"
 ],
-"exf": "« Les antiquités sont exposées au musée » : on les y place pour que les gens les voient."
+"exf": "« Les antiquités sont exposées au musée » : on les y place pour que les gens les voient.",
+"r": "ت ح ف"
 },
 {
 "ar": "الأَتْرَاكُ (ج)",
@@ -16134,7 +16318,8 @@ var VOCAB_FILE={
 "sk": [
 "pomme"
 ],
-"exf": "(Un fruit.)"
+"exf": "(Un fruit.)",
+"r": "ت ف ح"
 },
 {
 "ar": "تَافِهٌ – تَافِهَةٌ",
@@ -16145,7 +16330,8 @@ var VOCAB_FILE={
 "sk": [
 "insignifiant"
 ],
-"exf": "Il n'a aucune valeur."
+"exf": "Il n'a aucune valeur.",
+"r": "ت ف ه"
 },
 {
 "ar": "تَلِفَ / يَتْلَفُ",
@@ -16216,7 +16402,8 @@ var VOCAB_FILE={
 "sk": [
 "dattes sèches"
 ],
-"exf": "Le fruit du palmier une fois séché."
+"exf": "Le fruit du palmier une fois séché.",
+"r": "ت م ر"
 },
 {
 "ar": "التَّامُّ – التَّامَّةُ",
@@ -16228,7 +16415,8 @@ var VOCAB_FILE={
 "complet",
 "parfait"
 ],
-"exf": "= complet, complète."
+"exf": "= complet, complète.",
+"r": "ت م م"
 },
 {
 "ar": "تَاجٌ",
@@ -16239,7 +16427,8 @@ var VOCAB_FILE={
 "sk": [
 "couronne"
 ],
-"exf": "(Ce que le roi porte sur la tête.)"
+"exf": "(Ce que le roi porte sur la tête.)",
+"r": "ت و ج"
 }
 ]
 },
@@ -16284,7 +16473,8 @@ var VOCAB_FILE={
 "sk": [
 "renard"
 ],
-"exf": "(Un animal.)"
+"exf": "(Un animal.)",
+"r": "ث ع ل ب"
 },
 {
 "ar": "ثِقْلٌ",
@@ -16361,7 +16551,8 @@ var VOCAB_FILE={
 "sk": [
 "son poids"
 ],
-"exf": "= son poids. « Le poids d'un atome » = le poids d'un atome."
+"exf": "= son poids. « Le poids d'un atome » = le poids d'un atome.",
+"r": "ث ق ل"
 },
 {
 "ar": "ثَمَرَةٌ (م)",
@@ -16538,7 +16729,8 @@ var VOCAB_FILE={
 "fournaise",
 "enfer"
 ],
-"exf": "= la Géhenne."
+"exf": "= la Géhenne.",
+"r": "ج ح م"
 },
 {
 "ar": "جَدٌّ",
@@ -16549,7 +16741,8 @@ var VOCAB_FILE={
 "sk": [
 "grandpère"
 ],
-"exf": "Le père du père ou le père de la mère."
+"exf": "Le père du père ou le père de la mère.",
+"r": "ج د د"
 },
 {
 "ar": "جَدَّةٌ",
@@ -16560,7 +16753,8 @@ var VOCAB_FILE={
 "sk": [
 "grandmère"
 ],
-"exf": "La mère du père ou la mère de la mère."
+"exf": "La mère du père ou la mère de la mère.",
+"r": "ج د د"
 },
 {
 "ar": "الجُدُدُ (ج)",
@@ -16600,7 +16794,8 @@ var VOCAB_FILE={
 "sk": [
 "renouveler"
 ],
-"exf": "Il l'a rendu neuf."
+"exf": "Il l'a rendu neuf.",
+"r": "ج د د"
 },
 {
 "ar": "الجُدْرَانُ (ج)",
@@ -16664,7 +16859,8 @@ var VOCAB_FILE={
 "sk": [
 "microbes"
 ],
-"exf": "Créatures très petites, cause de nombreuses maladies."
+"exf": "Créatures très petites, cause de nombreuses maladies.",
+"r": "ج ر ث م"
 },
 {
 "ar": "الجَرْحَى (ج)",
@@ -16740,7 +16936,8 @@ var VOCAB_FILE={
 "cas indirect",
 "préposition"
 ],
-"exf": "« (Fî) est une des prépositions. »"
+"exf": "« (Fî) est une des prépositions. »",
+"r": "ج ر ر"
 },
 {
 "ar": "المَجْرُورُ",
@@ -16751,7 +16948,8 @@ var VOCAB_FILE={
 "sk": [
 "au cas indirect après une préposition"
 ],
-"exf": "« Quand une préposition précède un nom, il passe au cas indirect, par exemple : l'homme est entré dans l'islam. »"
+"exf": "« Quand une préposition précède un nom, il passe au cas indirect, par exemple : l'homme est entré dans l'islam. »",
+"r": "ج ر ر"
 },
 {
 "ar": "جَرَسٌ",
@@ -16880,7 +17078,8 @@ var VOCAB_FILE={
 "sk": [
 "rétribution"
 ],
-"exf": "Jazâ / yajzî (verbe). = la récompense. « Le Paradis est la rétribution des croyants, et le Feu la rétribution des mécréants. »"
+"exf": "Jazâ / yajzî (verbe). = la récompense. « Le Paradis est la rétribution des croyants, et le Feu la rétribution des mécréants. »",
+"r": "ج ز ي"
 },
 {
 "ar": "جُسُورٌ (ج)",
@@ -16903,7 +17102,8 @@ var VOCAB_FILE={
 "sk": [
 "sécher"
 ],
-"exf": "Son eau est partie."
+"exf": "Son eau est partie.",
+"r": "ج ف ف"
 },
 {
 "ar": "مَجْلِسٌ",
@@ -16958,7 +17158,8 @@ var VOCAB_FILE={
 "revue",
 "magazine"
 ],
-"exf": "Une publication hebdomadaire, mensuelle ou autre."
+"exf": "Une publication hebdomadaire, mensuelle ou autre.",
+"r": "ج ل ل"
 },
 {
 "ar": "جَلِيلٌ",
@@ -16981,7 +17182,8 @@ var VOCAB_FILE={
 "sk": [
 "dévoiler"
 ],
-"exf": "Il l'a fait apparaître."
+"exf": "Il l'a fait apparaître.",
+"r": "ج ل و"
 },
 {
 "ar": "تَجَلَّى / يَتَجَلَّى",
@@ -16992,7 +17194,8 @@ var VOCAB_FILE={
 "sk": [
 "apparaître"
 ],
-"exf": "= apparaître."
+"exf": "= apparaître.",
+"r": "ج ل و"
 },
 {
 "ar": "جَامِدٌ",
@@ -17135,7 +17338,8 @@ var VOCAB_FILE={
 "tous ensemble",
 "tous"
 ],
-"exf": "« Ils sont venus tous ensemble » : ils sont tous venus."
+"exf": "« Ils sont venus tous ensemble » : ils sont tous venus.",
+"r": "ج م ع"
 },
 {
 "ar": "أَجْمَعِينَ",
@@ -17146,7 +17350,8 @@ var VOCAB_FILE={
 "sk": [
 "tous"
 ],
-"exf": "= tous ensemble."
+"exf": "= tous ensemble.",
+"r": "ج م ع"
 },
 {
 "ar": "جَمَلٌ (مذ)",
@@ -17334,7 +17539,8 @@ var VOCAB_FILE={
 "sk": [
 "jardins d éden"
 ],
-"exf": "Un lieu du Paradis."
+"exf": "Un lieu du Paradis.",
+"r": "ع د ن"
 },
 {
 "ar": "الجُنُونُ",
@@ -17551,7 +17757,8 @@ var VOCAB_FILE={
 "bien faire",
 "maîtriser"
 ],
-"exf": "Il l'a fait d'une bonne manière."
+"exf": "Il l'a fait d'une bonne manière.",
+"r": "ج و د"
 },
 {
 "ar": "الجَارُ",
@@ -17628,7 +17835,8 @@ var VOCAB_FILE={
 "circuler",
 "parcourir"
 ],
-"exf": "Il a marché d'un lieu à un autre."
+"exf": "Il a marché d'un lieu à un autre.",
+"r": "ج و ل"
 },
 {
 "ar": "جَوْلَةٌ",
@@ -17692,7 +17900,8 @@ var VOCAB_FILE={
 "grains",
 "céréales"
 ],
-"exf": "« Les grains comme le maïs, le riz et le blé. »"
+"exf": "« Les grains comme le maïs, le riz et le blé. »",
+"r": "ح ب ب"
 },
 {
 "ar": "المَحَبَّةُ",
@@ -17704,7 +17913,8 @@ var VOCAB_FILE={
 "amour",
 "affection"
 ],
-"exf": "= l'amour."
+"exf": "= l'amour.",
+"r": "ح ب ب"
 },
 {
 "ar": "مُسْتَحَبٌّ",
@@ -17715,7 +17925,8 @@ var VOCAB_FILE={
 "sk": [
 "recommandé réprouvé"
 ],
-"exf": "≠ détestable."
+"exf": "≠ détestable.",
+"r": "ح ب ب"
 },
 {
 "ar": "الحَبَشَةُ",
@@ -17737,7 +17948,8 @@ var VOCAB_FILE={
 "sk": [
 "incitation"
 ],
-"exf": "Haththa / yahuththu (verbe)."
+"exf": "Haththa / yahuththu (verbe).",
+"r": "ح ث ث"
 },
 {
 "ar": "حَجَّ / يَحُجُّ",
@@ -17748,7 +17960,8 @@ var VOCAB_FILE={
 "sk": [
 "faire le pèlerinage"
 ],
-"exf": "Il a accompli l'obligation du hajj."
+"exf": "Il a accompli l'obligation du hajj.",
+"r": "ح ج ج"
 },
 {
 "ar": "الحَاجُّ (م)",
@@ -17775,7 +17988,8 @@ var VOCAB_FILE={
 "pl": [
 "الْحَاجُّ",
 "الحُجَّاجُ"
-]
+],
+"r": "ح ج ج"
 },
 {
 "ar": "ذُو الحِجَّةِ",
@@ -17786,7 +18000,8 @@ var VOCAB_FILE={
 "sk": [
 "dhû lhijja 12e mois"
 ],
-"exf": "Le douzième mois de l'année de l'Hégire."
+"exf": "Le douzième mois de l'année de l'Hégire.",
+"r": "ح ج ج"
 },
 {
 "ar": "الحِجْرُ",
@@ -17811,7 +18026,8 @@ var VOCAB_FILE={
 "retenir",
 "empêcher"
 ],
-"exf": "= il l'a empêché."
+"exf": "= il l'a empêché.",
+"r": "ح ج ز"
 },
 {
 "ar": "الحِجَازُ",
@@ -17901,7 +18117,8 @@ var VOCAB_FILE={
 "border",
 "délimiter"
 ],
-"exf": "« Le Yémen borde le Royaume d'Arabie saoudite au sud. »"
+"exf": "« Le Yémen borde le Royaume d'Arabie saoudite au sud. »",
+"r": "ح د د"
 },
 {
 "ar": "حَدِيدٌ",
@@ -17912,7 +18129,8 @@ var VOCAB_FILE={
 "sk": [
 "fer"
 ],
-"exf": "« Nous fabriquons la hache avec du fer. »"
+"exf": "« Nous fabriquons la hache avec du fer. »",
+"r": "ح د د"
 },
 {
 "ar": "الحَدِيقَةُ",
@@ -17964,7 +18182,8 @@ var VOCAB_FILE={
 "sk": [
 "mettre en garde"
 ],
-"exf": "= il le lui a interdit."
+"exf": "= il le lui a interdit.",
+"r": "ح ذ ر"
 },
 {
 "ar": "التَّحْذِيرُ (مص)",
@@ -17996,7 +18215,8 @@ var VOCAB_FILE={
 "sk": [
 "supprimer"
 ],
-"exf": "= laisser. « Il l'a supprimé de la phrase » : il ne l'y a pas mentionné."
+"exf": "= laisser. « Il l'a supprimé de la phrase » : il ne l'y a pas mentionné.",
+"r": "ح ذ ف"
 },
 {
 "ar": "حِذَاءٌ",
@@ -18047,7 +18267,8 @@ var VOCAB_FILE={
 "sk": [
 "labourer"
 ],
-"exf": "« Le paysan a labouré la terre » : il l'a préparée pour la culture."
+"exf": "« Le paysan a labouré la terre » : il l'a préparée pour la culture.",
+"r": "ح ر ث"
 },
 {
 "ar": "الحَرُّ",
@@ -18058,7 +18279,8 @@ var VOCAB_FILE={
 "sk": [
 "chaleur froid"
 ],
-"exf": "≠ le froid."
+"exf": "≠ le froid.",
+"r": "ح ر ر"
 },
 {
 "ar": "حَارٌّ",
@@ -18178,7 +18400,8 @@ var VOCAB_FILE={
 "sk": [
 "brûler"
 ],
-"exf": "Il y a mis le feu."
+"exf": "Il y a mis le feu.",
+"r": "ح ر ق"
 },
 {
 "ar": "حَرَكَةٌ (عَلَى الحَرْفِ)",
@@ -18331,7 +18554,8 @@ var VOCAB_FILE={
 "sk": [
 "triste joyeux"
 ],
-"exf": "≠ joyeux."
+"exf": "≠ joyeux.",
+"r": "ح ز ن"
 },
 {
 "ar": "حَسْبُ",
@@ -18382,7 +18606,8 @@ var VOCAB_FILE={
 "sk": [
 "calculatrice"
 ],
-"exf": "(= la machine à calculer.)"
+"exf": "(= la machine à calculer.)",
+"r": "ح س ب"
 },
 {
 "ar": "حِسَابٌ (2)",
@@ -18417,7 +18642,8 @@ var VOCAB_FILE={
 "sk": [
 "ressentir"
 ],
-"exf": "= ressentir."
+"exf": "= ressentir.",
+"r": "ح س س"
 },
 {
 "ar": "حُسْنٌ",
@@ -18565,7 +18791,8 @@ var VOCAB_FILE={
 "sk": [
 "cheval"
 ],
-"exf": "(Un animal.)"
+"exf": "(Un animal.)",
+"r": "ح ص ن"
 },
 {
 "ar": "الحَصَاةُ",
@@ -18622,7 +18849,8 @@ var VOCAB_FILE={
 "enclos",
 "bergeries"
 ],
-"exf": "« Les animaux comme les moutons vivent dans les enclos. »"
+"exf": "« Les animaux comme les moutons vivent dans les enclos. »",
+"r": "ح ظ ر"
 },
 {
 "ar": "حُفْرَةٌ",
@@ -18696,7 +18924,8 @@ var VOCAB_FILE={
 "sk": [
 "entourer"
 ],
-"exf": "« Il l'a entouré » : il l'a cerné."
+"exf": "« Il l'a entouré » : il l'a cerné.",
+"r": "ح ف ف"
 },
 {
 "ar": "حَافِلٌ – حَافِلَةٌ (وصف)",
@@ -18732,7 +18961,8 @@ var VOCAB_FILE={
 "droit#dû",
 "vérité"
 ],
-"exf": "« C'est mon droit » : c'est à moi."
+"exf": "« C'est mon droit » : c'est à moi.",
+"r": "ح ق ق"
 },
 {
 "ar": "حَقٌّ (لَا بُدَّ مِنْهُ)",
@@ -18744,7 +18974,8 @@ var VOCAB_FILE={
 "vrai",
 "certain"
 ],
-"exf": "« Le Jour de la Résurrection est une vérité. »"
+"exf": "« Le Jour de la Résurrection est une vérité. »",
+"r": "ح ق ق"
 },
 {
 "ar": "أَحَقُّ",
@@ -18755,7 +18986,8 @@ var VOCAB_FILE={
 "sk": [
 "plus en droit de"
 ],
-"exf": "« Il a plus droit à la chose » : il y a plus de droit que les autres."
+"exf": "« Il a plus droit à la chose » : il y a plus de droit que les autres.",
+"r": "ح ق ق"
 },
 {
 "ar": "اسْتَحَقَّ / يَسْتَحِقُّ",
@@ -18766,7 +18998,8 @@ var VOCAB_FILE={
 "sk": [
 "mériter"
 ],
-"exf": "Il en a acquis le droit."
+"exf": "Il en a acquis le droit.",
+"r": "ح ق ق"
 },
 {
 "ar": "الحَقِيقَةُ",
@@ -18791,7 +19024,8 @@ var VOCAB_FILE={
 "frotter",
 "heurter"
 ],
-"exf": "« La voiture a frotté le mur et a été un peu abîmée. »"
+"exf": "« La voiture a frotté le mur et a été un peu abîmée. »",
+"r": "ح ك ك"
 },
 {
 "ar": "حَكَمَ / يَحْكُمُ (فع)",
@@ -18951,7 +19185,8 @@ var VOCAB_FILE={
 "sk": [
 "occuper un territoire"
 ],
-"exf": "Il a pris la terre par la force."
+"exf": "Il a pris la terre par la force.",
+"r": "ح ل ل"
 },
 {
 "ar": "مَحَلٌّ",
@@ -18974,7 +19209,8 @@ var VOCAB_FILE={
 "sk": [
 "boutiques"
 ],
-"exf": "« Au marché, il y a beaucoup de boutiques. »"
+"exf": "« Au marché, il y a beaucoup de boutiques. »",
+"r": "ح ل ل"
 },
 {
 "ar": "مَحْلُولٌ",
@@ -19021,7 +19257,8 @@ var VOCAB_FILE={
 "sk": [
 "nom avec l article ال"
 ],
-"exf": "Le nom qui commence par (al-)."
+"exf": "Le nom qui commence par (al-).",
+"r": "ح ل ي"
 },
 {
 "ar": "حَمِدَ / يَحْمَدُ",
@@ -19066,7 +19303,7 @@ var VOCAB_FILE={
 "ex": "(حَيَوَانٌ).",
 "q": 4.07,
 "t": "natu",
-"r": "ح م ا ر",
+"r": "ح م ر",
 "sk": [
 "âne"
 ],
@@ -19093,7 +19330,8 @@ var VOCAB_FILE={
 "sk": [
 "acides"
 ],
-"exf": "« On extrait certains acides de l'orange. »"
+"exf": "« On extrait certains acides de l'orange. »",
+"r": "ح م ض"
 },
 {
 "ar": "أَحْمَالٌ",
@@ -19168,7 +19406,8 @@ var VOCAB_FILE={
 "sk": [
 "brûlante"
 ],
-"exf": "Très chaude. ≠ froide."
+"exf": "Très chaude. ≠ froide.",
+"r": "ح م ي"
 },
 {
 "ar": "حِمَايَةٌ (مص)",
@@ -19294,7 +19533,8 @@ var VOCAB_FILE={
 "sk": [
 "aussitôt"
 ],
-"exf": "= rapidement, maintenant."
+"exf": "= rapidement, maintenant.",
+"r": "ح و ل"
 },
 {
 "ar": "حَالٌ",
@@ -19346,7 +19586,8 @@ var VOCAB_FILE={
 "sk": [
 "ruse"
 ],
-"exf": "Que l'homme trompe autrui de manière rusée."
+"exf": "Que l'homme trompe autrui de manière rusée.",
+"r": "ح ي ل"
 },
 {
 "ar": "احْتَالَ / يَحْتَالُ",
@@ -19383,7 +19624,8 @@ var VOCAB_FILE={
 "parfois",
 "de temps en temps"
 ],
-"exf": "≠ toujours, = à certains moments et pas à d'autres."
+"exf": "≠ toujours, = à certains moments et pas à d'autres.",
+"r": "ح ي ن"
 },
 {
 "ar": "حَيٌّ",
@@ -19575,7 +19817,8 @@ var VOCAB_FILE={
 "pl": [
 "خَرِيطَةٌ",
 "خَرَائِطُ"
-]
+],
+"r": "خ ر ط"
 },
 {
 "ar": "الخُرْطُومُ",
@@ -19622,7 +19865,8 @@ var VOCAB_FILE={
 "sk": [
 "mouton"
 ],
-"exf": "Ach-châ (masc. et fém.)."
+"exf": "Ach-châ (masc. et fém.).",
+"r": "خ ر ف"
 },
 {
 "ar": "الخَرِيفُ",
@@ -19633,7 +19877,8 @@ var VOCAB_FILE={
 "sk": [
 "automne"
 ],
-"exf": "« Après l'été vient l'automne. »"
+"exf": "« Après l'été vient l'automne. »",
+"r": "خ ر ف"
 },
 {
 "ar": "خَزَّانٌ",
@@ -19669,7 +19914,8 @@ var VOCAB_FILE={
 "sk": [
 "laitue"
 ],
-"exf": "(Un légume.)"
+"exf": "(Un légume.)",
+"r": "خ س س"
 },
 {
 "ar": "الخَشَبُ",
@@ -19737,7 +19983,8 @@ var VOCAB_FILE={
 "particulier",
 "privé"
 ],
-"exf": "« Cet hôpital est spécialisé dans les yeux » : il ne soigne que les maladies des yeux."
+"exf": "« Cet hôpital est spécialisé dans les yeux » : il ne soigne que les maladies des yeux.",
+"r": "خ ص ص"
 },
 {
 "ar": "مُتَخَصِّصٌ",
@@ -19761,7 +20008,8 @@ var VOCAB_FILE={
 "qualités",
 "traits"
 ],
-"exf": "= qualités."
+"exf": "= qualités.",
+"r": "خ ص ل"
 },
 {
 "ar": "أَخْضَرُ",
@@ -19867,7 +20115,8 @@ var VOCAB_FILE={
 "sk": [
 "léger"
 ],
-"exf": "≠ être lourd."
+"exf": "≠ être lourd.",
+"r": "خ ف ف"
 },
 {
 "ar": "خُفٌّ",
@@ -19879,7 +20128,8 @@ var VOCAB_FILE={
 "chausson de cuir",
 "bottine"
 ],
-"exf": "(Chaussure en cuir.)"
+"exf": "(Chaussure en cuir.)",
+"r": "خ ف ف"
 },
 {
 "ar": "خَفِيفٌ – خَفِيفَةٌ",
@@ -19926,7 +20176,8 @@ var VOCAB_FILE={
 "sk": [
 "éternels"
 ],
-"exf": "Ils ne meurent pas."
+"exf": "Ils ne meurent pas.",
+"r": "خ ل د"
 },
 {
 "ar": "خَلَّصَ / يُخَلِّصُ",
@@ -20108,7 +20359,8 @@ var VOCAB_FILE={
 "sk": [
 "créatures"
 ],
-"exf": "« L'homme fait partie des créatures d'Allah. »"
+"exf": "« L'homme fait partie des créatures d'Allah. »",
+"r": "خ ل ق"
 },
 {
 "ar": "خِلَالَ",
@@ -20183,7 +20435,8 @@ var VOCAB_FILE={
 "paresse",
 "torpeur"
 ],
-"exf": "= paresse. ≠ entrain."
+"exf": "= paresse. ≠ entrain.",
+"r": "خ م ل"
 },
 {
 "ar": "خَافَ / يَخَافُ",
@@ -20218,7 +20471,8 @@ var VOCAB_FILE={
 "sk": [
 "tante maternelle"
 ],
-"exf": "La sœur de la mère."
+"exf": "La sœur de la mère.",
+"r": "خ و ل"
 },
 {
 "ar": "أَخْوَالٌ",
@@ -20351,7 +20605,8 @@ var VOCAB_FILE={
 "sk": [
 "tente"
 ],
-"exf": "(Une maison en tissu.)"
+"exf": "(Une maison en tissu.)",
+"r": "خ ي م"
 }
 ]
 },
@@ -20485,7 +20740,8 @@ var VOCAB_FILE={
 "cacher",
 "corrompre l âme"
 ],
-"exf": "« Il a caché l'argent » : il n'en a parlé à personne et n'en a pas acquitté le droit d'Allah."
+"exf": "« Il a caché l'argent » : il n'en a parlé à personne et n'en a pas acquitté le droit d'Allah.",
+"r": "د س س"
 },
 {
 "ar": "دَعَا / يَدْعُو (إِلَى الإِيمَانِ)",
@@ -20613,7 +20869,8 @@ var VOCAB_FILE={
 "sk": [
 "enterrer"
 ],
-"exf": "Il l'a mis dans la tombe ou dans la terre."
+"exf": "Il l'a mis dans la tombe ou dans la terre.",
+"r": "د ف ن"
 },
 {
 "ar": "دُكَّانٌ",
@@ -20621,7 +20878,7 @@ var VOCAB_FILE={
 "ex": "= مَتْجَرٌ.",
 "q": 3.35,
 "t": "comm",
-"r": "د ك ا ن",
+"r": "د ك ن",
 "sk": [
 "boutique"
 ],
@@ -20650,7 +20907,8 @@ var VOCAB_FILE={
 "sk": [
 "anéantir"
 ],
-"exf": "« Leur Seigneur les a anéantis » : Il les a fait périr."
+"exf": "« Leur Seigneur les a anéantis » : Il les a fait périr.",
+"r": "د م د م"
 },
 {
 "ar": "دَنَانِيرُ (ج)",
@@ -20711,7 +20969,8 @@ var VOCAB_FILE={
 "sk": [
 "peintre en bâtiment"
 ],
-"exf": "Celui qui fait la peinture."
+"exf": "Celui qui fait la peinture.",
+"r": "د ه ن"
 },
 {
 "ar": "الدُّهْنِيَّةُ",
@@ -20722,7 +20981,8 @@ var VOCAB_FILE={
 "sk": [
 "matière grasse"
 ],
-"exf": "La matière blanche qui apparaît avec la viande."
+"exf": "La matière blanche qui apparaît avec la viande.",
+"r": "د ه ن"
 },
 {
 "ar": "دَاءٌ",
@@ -20733,7 +20993,8 @@ var VOCAB_FILE={
 "sk": [
 "maladie"
 ],
-"exf": "= maladie."
+"exf": "= maladie.",
+"r": "د و أ"
 },
 {
 "ar": "دَارَ / يَدُورُ",
@@ -20822,7 +21083,8 @@ var VOCAB_FILE={
 "sk": [
 "sans"
 ],
-"exf": "Sans. « Je l'ai obtenu sans fatigue. »"
+"exf": "Sans. « Je l'ai obtenu sans fatigue. »",
+"r": "د و ن"
 },
 {
 "ar": "الدَّيْنُ",
@@ -20867,7 +21129,8 @@ var VOCAB_FILE={
 "sk": [
 "loup"
 ],
-"exf": "(Animal féroce.)"
+"exf": "(Animal féroce.)",
+"r": "ذ أ ب"
 },
 {
 "ar": "الذُّبَابُ",
@@ -20878,7 +21141,8 @@ var VOCAB_FILE={
 "sk": [
 "mouches"
 ],
-"exf": "(Un insecte.)"
+"exf": "(Un insecte.)",
+"r": "ذ ب ب"
 },
 {
 "ar": "ذَبْحٌ (مص)",
@@ -20916,7 +21180,8 @@ var VOCAB_FILE={
 "bras",
 "levier d une machine"
 ],
-"exf": "(= de la machine.) C'est ce qui actionne la machine, comme le levier du téléphone à pièces."
+"exf": "(= de la machine.) C'est ce qui actionne la machine, comme le levier du téléphone à pièces.",
+"r": "ذ ر ع"
 },
 {
 "ar": "الذُّرَةُ",
@@ -20968,7 +21233,8 @@ var VOCAB_FILE={
 "pl": [
 "ذِكْرٌ",
 "الأَذْكَارُ"
-]
+],
+"r": "ذ ك ر"
 },
 {
 "ar": "ذَكَّرَ / يُذَكِّرُ",
@@ -21003,7 +21269,8 @@ var VOCAB_FILE={
 "sk": [
 "masculin"
 ],
-"exf": "≠ la mise au féminin. Le fait qu'un nom soit masculin."
+"exf": "≠ la mise au féminin. Le fait qu'un nom soit masculin.",
+"r": "ذ ك ر"
 },
 {
 "ar": "ذَكَاءٌ",
@@ -21026,7 +21293,8 @@ var VOCAB_FILE={
 "sk": [
 "humiliation"
 ],
-"exf": "Que l'homme sente qu'il a peu de valeur."
+"exf": "Que l'homme sente qu'il a peu de valeur.",
+"r": "ذ ل ل"
 },
 {
 "ar": "مَذْمُومٌ – مَذْمُومَةٌ",
@@ -21037,7 +21305,8 @@ var VOCAB_FILE={
 "sk": [
 "blâmable"
 ],
-"exf": "= laid. ≠ louable."
+"exf": "= laid. ≠ louable.",
+"r": "ذ م م"
 },
 {
 "ar": "الذَّهَبُ",
@@ -21135,7 +21404,8 @@ var VOCAB_FILE={
 "sk": [
 "montrer"
 ],
-"exf": "« Saʿîd a montré un livre à son frère » : il lui a fait voir le livre."
+"exf": "« Saʿîd a montré un livre à son frère » : il lui a fait voir le livre.",
+"r": "ر أ ي"
 },
 {
 "ar": "آرَاءٌ (ج)",
@@ -21262,7 +21532,8 @@ var VOCAB_FILE={
 "sk": [
 "rajab 7e mois"
 ],
-"exf": "Le septième mois de l'année de l'Hégire. « Après le mois de Rajab vient le mois de Chaʿbân. »"
+"exf": "Le septième mois de l'année de l'Hégire. « Après le mois de Rajab vient le mois de Chaʿbân. »",
+"r": "ر ج ب"
 },
 {
 "ar": "رَاجِعٌ (وصف)",
@@ -21466,7 +21737,8 @@ var VOCAB_FILE={
 "sk": [
 "moins cher"
 ],
-"exf": "≠ plus cher."
+"exf": "≠ plus cher.",
+"r": "ر خ ص"
 },
 {
 "ar": "رُخَامٌ",
@@ -21477,7 +21749,8 @@ var VOCAB_FILE={
 "sk": [
 "marbre"
 ],
-"exf": "Une pierre dure qui brille."
+"exf": "Une pierre dure qui brille.",
+"r": "ر خ م"
 },
 {
 "ar": "رَدَّ / يَرُدُّ",
@@ -21490,7 +21763,8 @@ var VOCAB_FILE={
 "rendre",
 "repousser"
 ],
-"exf": "(= répondre.)"
+"exf": "(= répondre.)",
+"r": "ر د د"
 },
 {
 "ar": "رَدَّهُ / يَرُدُّهُ",
@@ -21539,7 +21813,8 @@ var VOCAB_FILE={
 "restitution",
 "réponse"
 ],
-"exf": "« Restituer le dépôt » : qu'il revienne à son propriétaire. Radda (verbe)."
+"exf": "« Restituer le dépôt » : qu'il revienne à son propriétaire. Radda (verbe).",
+"r": "ر د د"
 },
 {
 "ar": "رَدٌّ (مص) (دَفْعٌ)",
@@ -21551,7 +21826,8 @@ var VOCAB_FILE={
 "refus",
 "rejet"
 ],
-"exf": "Radda (verbe), repousser avec force."
+"exf": "Radda (verbe), repousser avec force.",
+"r": "ر د د"
 },
 {
 "ar": "رَادْيُو",
@@ -21650,7 +21926,8 @@ var VOCAB_FILE={
 "sk": [
 "allaiter"
 ],
-"exf": "« La mère a allaité son enfant » : elle lui a donné le lait de son sein."
+"exf": "« La mère a allaité son enfant » : elle lui a donné le lait de son sein.",
+"r": "ر ض ع"
 },
 {
 "ar": "مُرْضِعٌ (مث)",
@@ -21708,7 +21985,8 @@ var VOCAB_FILE={
 "agréable",
 "satisfaisante"
 ],
-"exf": "Radiya (verbe). « Il sera dans une vie agréable » : une vie dont il sera satisfait."
+"exf": "Radiya (verbe). « Il sera dans une vie agréable » : une vie dont il sera satisfait.",
+"r": "ر ض ي"
 },
 {
 "ar": "رِضْوَانٌ (مص)",
@@ -21719,7 +21997,8 @@ var VOCAB_FILE={
 "sk": [
 "agrément"
 ],
-"exf": "Radiya (verbe). « Sur eux l'agrément d'Allah » : Allah les a agréés."
+"exf": "Radiya (verbe). « Sur eux l'agrément d'Allah » : Allah les a agréés.",
+"r": "ر ض ي"
 },
 {
 "ar": "الرَّطْبُ",
@@ -21962,7 +22241,8 @@ var VOCAB_FILE={
 "couché",
 "endormi"
 ],
-"exf": "= endormi."
+"exf": "= endormi.",
+"r": "ر ق د"
 },
 {
 "ar": "أَرْكَبَهُ / يُرْكِبُهُ",
@@ -21973,7 +22253,8 @@ var VOCAB_FILE={
 "sk": [
 "faire monter sur une monture"
 ],
-"exf": "Il l'a fait monter sur le dos de l'animal."
+"exf": "Il l'a fait monter sur le dos de l'animal.",
+"r": "ر ك ب"
 },
 {
 "ar": "مَرْكَزٌ",
@@ -21984,7 +22265,8 @@ var VOCAB_FILE={
 "sk": [
 "centre"
 ],
-"exf": "« Le centre islamique » : lieu où se réunissent les musulmans."
+"exf": "« Le centre islamique » : lieu où se réunissent les musulmans.",
+"r": "ر ك ز"
 },
 {
 "ar": "مَرَاكِزُ (ج)",
@@ -22049,7 +22331,8 @@ var VOCAB_FILE={
 "sk": [
 "sonner"
 ],
-"exf": "« La sonnette a sonné » : elle a émis un son."
+"exf": "« La sonnette a sonné » : elle a émis un son.",
+"r": "ر ن ن"
 },
 {
 "ar": "رَنِينٌ",
@@ -22060,7 +22343,8 @@ var VOCAB_FILE={
 "sk": [
 "sonnerie"
 ],
-"exf": "« La sonnerie du téléphone » : le son du téléphone."
+"exf": "« La sonnerie du téléphone » : le son du téléphone.",
+"r": "ر ن ن"
 },
 {
 "ar": "رُوحٌ",
@@ -22108,7 +22392,8 @@ var VOCAB_FILE={
 "soulager",
 "reposer"
 ],
-"exf": "Il l'a reposé."
+"exf": "Il l'a reposé.",
+"r": "ر و ح"
 },
 {
 "ar": "ارْتَاحَ / يَرْتَاحُ",
@@ -22226,7 +22511,8 @@ var VOCAB_FILE={
 "sk": [
 "anges gardiens de l enfer"
 ],
-"exf": "Les anges du châtiment."
+"exf": "Les anges du châtiment.",
+"r": "ز ب ن"
 },
 {
 "ar": "ازْدَحَمَ / يَزْدَحِمُ",
@@ -22249,7 +22535,8 @@ var VOCAB_FILE={
 "sk": [
 "bouton du téléphone"
 ],
-"exf": "(Du téléphone à pièces.)"
+"exf": "(Du téléphone à pièces.)",
+"r": "ز ر ر"
 },
 {
 "ar": "زَرَعَ / يَزْرَعُ",
@@ -22314,7 +22601,8 @@ var VOCAB_FILE={
 "sk": [
 "bleu"
 ],
-"exf": "(Une couleur.)"
+"exf": "(Une couleur.)",
+"r": "ز ر ق"
 },
 {
 "ar": "زَعَمَ / يَزْعُمُ",
@@ -22361,7 +22649,8 @@ var VOCAB_FILE={
 "sk": [
 "se purifier"
 ],
-"exf": "Il s'est purifié."
+"exf": "Il s'est purifié.",
+"r": "ز ك و"
 },
 {
 "ar": "زَلْزَلَ / يُزَلْزِلُ",
@@ -22372,7 +22661,8 @@ var VOCAB_FILE={
 "sk": [
 "secouer violemment"
 ],
-"exf": "« Il a secoué la terre » : il l'a fortement ébranlée."
+"exf": "« Il a secoué la terre » : il l'a fortement ébranlée.",
+"r": "ز ل ز ل"
 },
 {
 "ar": "مُزْدَلِفَةُ",
@@ -22383,7 +22673,8 @@ var VOCAB_FILE={
 "sk": [
 "muzdalifa"
 ],
-"exf": "Un lieu proche de La Mecque."
+"exf": "Un lieu proche de La Mecque.",
+"r": "ز ل ف"
 },
 {
 "ar": "زَلَّ / يَزِلُّ",
@@ -22394,7 +22685,8 @@ var VOCAB_FILE={
 "sk": [
 "glisser"
 ],
-"exf": "« Son pied a glissé » : il est tombé."
+"exf": "« Son pied a glissé » : il est tombé.",
+"r": "ز ل ل"
 },
 {
 "ar": "زُمَلَاءُ (ج)",
@@ -22525,7 +22817,8 @@ var VOCAB_FILE={
 "disparaître",
 "cesser"
 ],
-"exf": "« La fatigue a disparu » : elle est partie et a cessé."
+"exf": "« La fatigue a disparu » : elle est partie et a cessé.",
+"r": "ز و ل"
 },
 {
 "ar": "مَا زَالَ",
@@ -22537,7 +22830,8 @@ var VOCAB_FILE={
 "continuer à",
 "ne pas cesser"
 ],
-"exf": "= continuer."
+"exf": "= continuer.",
+"r": "ز و ل"
 },
 {
 "ar": "زَادَ / يَزِيدُ",
@@ -22560,7 +22854,8 @@ var VOCAB_FILE={
 "sk": [
 "donner davantage"
 ],
-"exf": "Il lui a donné un supplément."
+"exf": "Il lui a donné un supplément.",
+"r": "ز ي د"
 },
 {
 "ar": "ازْدَادَ / يَزْدَادُ",
@@ -22571,7 +22866,8 @@ var VOCAB_FILE={
 "sk": [
 "s accroître"
 ],
-"exf": "« ʿAbd ar-Rahmân s'est accru en savoir » : son savoir a augmenté."
+"exf": "« ʿAbd ar-Rahmân s'est accru en savoir » : son savoir a augmenté.",
+"r": "ز ي د"
 },
 {
 "ar": "زِيَادَةُ الأَلِفِ وَالنُّونِ (مص)",
@@ -22720,7 +23016,8 @@ var VOCAB_FILE={
 "sk": [
 "plomberie"
 ],
-"exf": "Le travail du plombier."
+"exf": "Le travail du plombier.",
+"r": "س ب ك"
 },
 {
 "ar": "السَّبَّاكُ",
@@ -22731,7 +23028,8 @@ var VOCAB_FILE={
 "sk": [
 "plombier"
 ],
-"exf": "Celui qui répare les conduites d'eau de la salle de bain et de la cuisine."
+"exf": "Celui qui répare les conduites d'eau de la salle de bain et de la cuisine.",
+"r": "س ب ك"
 },
 {
 "ar": "مُسْتَتِرٌ (الضَّمِيرُ المُسْتَتِرُ)",
@@ -22814,7 +23112,8 @@ var VOCAB_FILE={
 "sk": [
 "calme la nuit"
 ],
-"exf": "« La nuit s'est calmée » : la nuit est devenue paisible."
+"exf": "« La nuit s'est calmée » : la nuit est devenue paisible.",
+"r": "س ج و"
 },
 {
 "ar": "السُّحُبُ",
@@ -22849,7 +23148,8 @@ var VOCAB_FILE={
 "sk": [
 "réjouir"
 ],
-"exf": "Il l'a rempli de joie."
+"exf": "Il l'a rempli de joie.",
+"r": "س ر ر"
 }
 ]
 },
@@ -22897,7 +23197,8 @@ var VOCAB_FILE={
 "sk": [
 "joies"
 ],
-"exf": "Les situations qui rendent l'homme joyeux."
+"exf": "Les situations qui rendent l'homme joyeux.",
+"r": "س ر ر"
 },
 {
 "ar": "مَسْرُورٌ (وصف)",
@@ -22969,7 +23270,8 @@ var VOCAB_FILE={
 "sk": [
 "lieu du voyage nocturne alaqsâ"
 ],
-"exf": "Le lieu vers lequel le Messager ﷺ a voyagé de nuit."
+"exf": "Le lieu vers lequel le Messager ﷺ a voyagé de nuit.",
+"r": "س ر ي"
 },
 {
 "ar": "سَطْحٌ",
@@ -23009,7 +23311,8 @@ var VOCAB_FILE={
 "sk": [
 "rendre heureux"
 ],
-"exf": "Il l'a rendu heureux et joyeux."
+"exf": "Il l'a rendu heureux et joyeux.",
+"r": "س ع د"
 },
 {
 "ar": "السَّعَادَةُ",
@@ -23033,7 +23336,8 @@ var VOCAB_FILE={
 "effort",
 "oeuvre"
 ],
-"exf": "(= œuvre.)"
+"exf": "(= œuvre.)",
+"r": "س ع ي"
 },
 {
 "ar": "سَعَى / يَسْعَى",
@@ -23057,7 +23361,8 @@ var VOCAB_FILE={
 "sk": [
 "saisir violemment"
 ],
-"exf": "« Le policier a saisi le criminel » : il l'a pris avec force."
+"exf": "« Le policier a saisi le criminel » : il l'a pris avec force.",
+"r": "س ف ع"
 },
 {
 "ar": "سَافِلٌ",
@@ -23265,7 +23570,8 @@ var VOCAB_FILE={
 "sk": [
 "tortue"
 ],
-"exf": "(Un animal.)"
+"exf": "(Un animal.)",
+"r": "س ل ح ف"
 },
 {
 "ar": "سَلْخٌ",
@@ -23300,7 +23606,8 @@ var VOCAB_FILE={
 "sk": [
 "marchandises"
 ],
-"exf": "= les marchandises."
+"exf": "= les marchandises.",
+"r": "س ل ع"
 },
 {
 "ar": "سَلَكَ / يَسْلُكُ",
@@ -23348,7 +23655,8 @@ var VOCAB_FILE={
 "sk": [
 "livrer"
 ],
-"exf": "Il l'a livré à son ennemi."
+"exf": "Il l'a livré à son ennemi.",
+"r": "س ل م"
 },
 {
 "ar": "سَلَّمَ / يُسَلِّمُ (2)",
@@ -23380,7 +23688,8 @@ var VOCAB_FILE={
 "sk": [
 "préserver"
 ],
-"exf": "Il l'a tenu loin du mal."
+"exf": "Il l'a tenu loin du mal.",
+"r": "س ل م"
 },
 {
 "ar": "سُلَّمٌ",
@@ -23551,7 +23860,8 @@ var VOCAB_FILE={
 "sk": [
 "dire bismillâh"
 ],
-"exf": "Dire : au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux."
+"exf": "Dire : au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux.",
+"r": "س م و"
 },
 {
 "ar": "مُسَمًّى",
@@ -23562,7 +23872,8 @@ var VOCAB_FILE={
 "sk": [
 "ce qui est nommé"
 ],
-"exf": "Toute chose qui a un nom, par exemple : l'arbre, la ville."
+"exf": "Toute chose qui a un nom, par exemple : l'arbre, la ville.",
+"r": "س م و"
 },
 {
 "ar": "السِّنِغَالُ",
@@ -23596,7 +23907,8 @@ var VOCAB_FILE={
 "sk": [
 "année"
 ],
-"exf": "= an."
+"exf": "= an.",
+"r": "س ن و"
 },
 {
 "ar": "سِنِينَ (ج)",
@@ -23611,7 +23923,8 @@ var VOCAB_FILE={
 "pl": [
 "سَنَةٌ",
 "سِنِينَ"
-]
+],
+"r": "س ن و"
 }
 ]
 },
@@ -23659,7 +23972,8 @@ var VOCAB_FILE={
 "pl": [
 "سَهْلٌ",
 "السُّهُولُ"
-]
+],
+"r": "س ه ل"
 },
 {
 "ar": "سَيِّئَةٌ",
@@ -23671,7 +23985,8 @@ var VOCAB_FILE={
 "mauvaise action",
 "péché"
 ],
-"exf": "= péché."
+"exf": "= péché.",
+"r": "س و أ"
 },
 {
 "ar": "أَسْوَدُ",
@@ -23864,7 +24179,8 @@ var VOCAB_FILE={
 "sk": [
 "jeune homme vieillard"
 ],
-"exf": "≠ vieillard."
+"exf": "≠ vieillard.",
+"r": "ش ب ب"
 },
 {
 "ar": "الشَّبَابُ (ج)",
@@ -23879,7 +24195,8 @@ var VOCAB_FILE={
 "pl": [
 "الشَّابُّ",
 "الشَّبَابُ"
-]
+],
+"r": "ش ب ب"
 },
 {
 "ar": "الشَّبَكَةُ",
@@ -24039,7 +24356,8 @@ var VOCAB_FILE={
 "tirer",
 "serrer"
 ],
-"exf": "« Il l'a tiré » : il l'a pris avec force."
+"exf": "« Il l'a tiré » : il l'a pris avec force.",
+"r": "ش د د"
 },
 {
 "ar": "الشَّدَّةُ",
@@ -24050,7 +24368,8 @@ var VOCAB_FILE={
 "sk": [
 "chadda"
 ],
-"exf": "C'est ce signe (  ّ )."
+"exf": "C'est ce signe (  ّ ).",
+"r": "ش د د"
 },
 {
 "ar": "الشِّدَّةُ (مص)",
@@ -24062,7 +24381,8 @@ var VOCAB_FILE={
 "force",
 "intensité"
 ],
-"exf": "Le fait d'être fort."
+"exf": "Le fait d'être fort.",
+"r": "ش د د"
 },
 {
 "ar": "اشْتَدَّ / يَشْتَدُّ",
@@ -24073,7 +24393,8 @@ var VOCAB_FILE={
 "sk": [
 "s intensifier"
 ],
-"exf": "C'est devenu intense."
+"exf": "C'est devenu intense.",
+"r": "ش د د"
 },
 {
 "ar": "شَدَّدَ / يُشَدِّدُ",
@@ -24334,7 +24655,7 @@ var VOCAB_FILE={
 "ex": "«شَاطِئُ النَّهْرِ» : جَانِبُهُ.",
 "q": 4.47,
 "t": "natu",
-"r": "ش ا ط أ",
+"r": "ش ط أ",
 "sk": [
 "rive",
 "rivage"
@@ -24508,7 +24829,8 @@ var VOCAB_FILE={
 "sk": [
 "appartement"
 ],
-"exf": "« J'habite un appartement spacieux. »"
+"exf": "« J'habite un appartement spacieux. »",
+"r": "ش ق ق"
 },
 {
 "ar": "مَشَقَّةٌ",
@@ -24520,7 +24842,8 @@ var VOCAB_FILE={
 "peine",
 "difficulté"
 ],
-"exf": "= fatigue. ≠ repos."
+"exf": "= fatigue. ≠ repos.",
+"r": "ش ق ق"
 },
 {
 "ar": "أَشْقَى",
@@ -24567,7 +24890,8 @@ var VOCAB_FILE={
 "sk": [
 "doute"
 ],
-"exf": "« Il y a un doute à son sujet » : personne ne le croit."
+"exf": "« Il y a un doute à son sujet » : personne ne le croit.",
+"r": "ش ك ك"
 },
 {
 "ar": "لَا شَكَّ",
@@ -24578,7 +24902,8 @@ var VOCAB_FILE={
 "sk": [
 "sans doute"
 ],
-"exf": "= vraiment."
+"exf": "= vraiment.",
+"r": "ش ك ك"
 },
 {
 "ar": "شَكْلٌ",
@@ -24602,7 +24927,8 @@ var VOCAB_FILE={
 "problème",
 "difficulté"
 ],
-"exf": "Une chose difficile."
+"exf": "Une chose difficile.",
+"r": "ش ك ل"
 }
 ]
 },
@@ -24622,7 +24948,8 @@ var VOCAB_FILE={
 "sk": [
 "poliomyélite"
 ],
-"exf": "Maladie qui empêche l'enfant de bouger facilement les jambes."
+"exf": "Maladie qui empêche l'enfant de bouger facilement les jambes.",
+"r": "ش ل ل"
 },
 {
 "ar": "الشَّمَالُ",
@@ -24734,7 +25061,8 @@ var VOCAB_FILE={
 "sk": [
 "ce qui est désigné par un démonstratif"
 ],
-"exf": "« Cet étudiant est actif » (dans l'exemple, l'étudiant est ce qui est désigné)."
+"exf": "« Cet étudiant est actif » (dans l'exemple, l'étudiant est ce qui est désigné).",
+"r": "ش و ر"
 },
 {
 "ar": "شَوْقٌ",
@@ -24781,7 +25109,8 @@ var VOCAB_FILE={
 "sk": [
 "brebis"
 ],
-"exf": "= mouton (masc.)."
+"exf": "= mouton (masc.).",
+"r": "ش و ه"
 },
 {
 "ar": "أَشْيَاءُ (ج)",
@@ -24845,7 +25174,8 @@ var VOCAB_FILE={
 "sk": [
 "communistes"
 ],
-"exf": "Un groupe qui ne croit pas en Allah et fait de l'État le gouvernant et le propriétaire de toute chose."
+"exf": "Un groupe qui ne croit pas en Allah et fait de l'État le gouvernant et le propriétaire de toute chose.",
+"r": "ش ي ع"
 }
 ]
 },
@@ -24865,7 +25195,8 @@ var VOCAB_FILE={
 "sk": [
 "verser"
 ],
-"exf": "« ʿUmar a versé l'eau dans le récipient » : il l'a mise dans le récipient."
+"exf": "« ʿUmar a versé l'eau dans le récipient » : il l'a mise dans le récipient.",
+"r": "ص ب ب"
 },
 {
 "ar": "مَصَبٌّ",
@@ -24876,7 +25207,8 @@ var VOCAB_FILE={
 "sk": [
 "embouchure"
 ],
-"exf": "« L'embouchure du fleuve » : son extrémité. ≠ source."
+"exf": "« L'embouchure du fleuve » : son extrémité. ≠ source.",
+"r": "ص ب ب"
 },
 {
 "ar": "المِصْبَاحُ",
@@ -25002,7 +25334,8 @@ var VOCAB_FILE={
 "correct",
 "authentique"
 ],
-"exf": "C'est devenu correct, sans aucun doute."
+"exf": "C'est devenu correct, sans aucun doute.",
+"r": "ص ح ح"
 },
 {
 "ar": "الصِّحَاحُ (ج)",
@@ -25029,7 +25362,8 @@ var VOCAB_FILE={
 "sk": [
 "santé"
 ],
-"exf": "≠ maladie."
+"exf": "≠ maladie.",
+"r": "ص ح ح"
 },
 {
 "ar": "أَصَحُّ",
@@ -25041,7 +25375,8 @@ var VOCAB_FILE={
 "plus sain",
 "plus authentique"
 ],
-"exf": "Plus sain."
+"exf": "Plus sain.",
+"r": "ص ح ح"
 },
 {
 "ar": "أَصِحَّاءُ (ج)",
@@ -25093,7 +25428,8 @@ var VOCAB_FILE={
 "sain",
 "hygiénique"
 ],
-"exf": "Bénéfiques et utiles pour la santé."
+"exf": "Bénéfiques et utiles pour la santé.",
+"r": "ص ح ح"
 },
 {
 "ar": "الصَّحْرَاءُ",
@@ -25104,7 +25440,8 @@ var VOCAB_FILE={
 "sk": [
 "désert"
 ],
-"exf": "Une terre sans arbres ni eau."
+"exf": "Une terre sans arbres ni eau.",
+"r": "ص ح ر"
 },
 {
 "ar": "الصَّحْفَةُ",
@@ -25270,7 +25607,8 @@ var VOCAB_FILE={
 "sk": [
 "bourse"
 ],
-"exf": "(Un petit sac.)"
+"exf": "(Un petit sac.)",
+"r": "ص ر ر"
 },
 {
 "ar": "صَرَفَ بَصَرَهُ / يَصْرِفُهُ",
@@ -25381,7 +25719,8 @@ var VOCAB_FILE={
 "sk": [
 "aligner"
 ],
-"exf": "Il a rangé en une ou plusieurs rangées."
+"exf": "Il a rangé en une ou plusieurs rangées.",
+"r": "ص ف ف"
 },
 {
 "ar": "صَفَا / يَصْفُو",
@@ -25513,7 +25852,8 @@ var VOCAB_FILE={
 "sk": [
 "fabriquer"
 ],
-"exf": "= le faire. Sinâʿa (nom verbal)."
+"exf": "= le faire. Sinâʿa (nom verbal).",
+"r": "ص ن ع"
 },
 {
 "ar": "الصِّنَاعَةُ (مص)",
@@ -25574,7 +25914,8 @@ var VOCAB_FILE={
 "atteindre",
 "frapper"
 ],
-"exf": "« La maladie l'a atteint » : la maladie lui est venue."
+"exf": "« La maladie l'a atteint » : la maladie lui est venue.",
+"r": "ص و ب"
 },
 {
 "ar": "الصَّوْتُ",
@@ -25683,7 +26024,8 @@ var VOCAB_FILE={
 "sk": [
 "transformer en"
 ],
-"exf": "= il l'a rendu. « J'ai transformé le lait en fromage. »"
+"exf": "= il l'a rendu. « J'ai transformé le lait en fromage. »",
+"r": "ص ي ر"
 },
 {
 "ar": "الصِّينُ",
@@ -25725,7 +26067,8 @@ var VOCAB_FILE={
 "sk": [
 "halètement du cheval"
 ],
-"exf": "Le bruit du cheval."
+"exf": "Le bruit du cheval.",
+"r": "ض ب ح"
 },
 {
 "ar": "ضَجَّ / يَضِجُّ",
@@ -25736,7 +26079,8 @@ var VOCAB_FILE={
 "sk": [
 "faire du vacarme"
 ],
-"exf": "Un bruit fort s'en est dégagé."
+"exf": "Un bruit fort s'en est dégagé.",
+"r": "ض ج ج"
 },
 {
 "ar": "ضَجِيجٌ",
@@ -25747,7 +26091,8 @@ var VOCAB_FILE={
 "sk": [
 "vacarme"
 ],
-"exf": "= bruit intense. « Le vacarme des voitures » : leur bruit intense."
+"exf": "= bruit intense. « Le vacarme des voitures » : leur bruit intense.",
+"r": "ض ج ج"
 },
 {
 "ar": "ضَاحِكٌ (وصف)",
@@ -25811,7 +26156,8 @@ var VOCAB_FILE={
 "pl": [
 "الْأُضْحِيَةُ",
 "الأَضَاحِي"
-]
+],
+"r": "ض ح ي"
 },
 {
 "ar": "الضَّوَاحِي",
@@ -25834,7 +26180,8 @@ var VOCAB_FILE={
 "sk": [
 "contraire"
 ],
-"exf": "≠ pareil. « La chaleur est le contraire du froid. »"
+"exf": "≠ pareil. « La chaleur est le contraire du froid. »",
+"r": "ض د د"
 },
 {
 "ar": "اضْطَرَبَ / يَضْطَرِبُ",
@@ -25869,7 +26216,8 @@ var VOCAB_FILE={
 "sk": [
 "nuire"
 ],
-"exf": "≠ être utile."
+"exf": "≠ être utile.",
+"r": "ض ر ر"
 },
 {
 "ar": "ضَرُورِيٌّ (وصف)",
@@ -25929,7 +26277,8 @@ var VOCAB_FILE={
 "sk": [
 "rive"
 ],
-"exf": "« La rive du fleuve » : son bord."
+"exf": "« La rive du fleuve » : son bord.",
+"r": "ض ف ف"
 }
 ]
 },
@@ -25949,7 +26298,8 @@ var VOCAB_FILE={
 "sk": [
 "s égarer"
 ],
-"exf": "= se perdre. Il est allé loin et n'a pas pu revenir."
+"exf": "= se perdre. Il est allé loin et n'a pas pu revenir.",
+"r": "ض ل ل"
 },
 {
 "ar": "أَضَلَّهُ / يُضِلُّهُ",
@@ -25960,7 +26310,8 @@ var VOCAB_FILE={
 "sk": [
 "égarer"
 ],
-"exf": "≠ guider."
+"exf": "≠ guider.",
+"r": "ض ل ل"
 },
 {
 "ar": "ضَلَالٌ",
@@ -26012,7 +26363,8 @@ var VOCAB_FILE={
 "réunir",
 "joindre"
 ],
-"exf": "(… la chose) = il l'a rassemblée."
+"exf": "(… la chose) = il l'a rassemblée.",
+"r": "ض م م"
 },
 {
 "ar": "الضَّمَّةُ",
@@ -26023,7 +26375,8 @@ var VOCAB_FILE={
 "sk": [
 "damma voyelle u"
 ],
-"exf": "« Bu » (le bâ' porte une damma)."
+"exf": "« Bu » (le bâ' porte une damma).",
+"r": "ض م م"
 },
 {
 "ar": "مَضْمُومٌ",
@@ -26034,7 +26387,8 @@ var VOCAB_FILE={
 "sk": [
 "avec damma"
 ],
-"exf": "« Muhammad est en voyage », « (Muhammad) a sa finale avec damma. »"
+"exf": "« Muhammad est en voyage », « (Muhammad) a sa finale avec damma. »",
+"r": "ض م م"
 },
 {
 "ar": "ضَوْءٌ",
@@ -26169,7 +26523,8 @@ var VOCAB_FILE={
 "sk": [
 "médecine"
 ],
-"exf": "Le métier du médecin. « Le médecin apprend la médecine à l'université. »"
+"exf": "Le métier du médecin. « Le médecin apprend la médecine à l'université. »",
+"r": "ط ب ب"
 },
 {
 "ar": "الأَطِبَّاءُ (ج)",
@@ -26184,7 +26539,8 @@ var VOCAB_FILE={
 "pl": [
 "الطَّبِيبُ",
 "الأَطِبَّاءُ"
-]
+],
+"r": "ط ب ب"
 },
 {
 "ar": "مَطْبَخٌ",
@@ -26312,7 +26668,8 @@ var VOCAB_FILE={
 "sk": [
 "étendre"
 ],
-"exf": "= étendre."
+"exf": "= étendre.",
+"r": "ط ح و"
 },
 {
 "ar": "الطِّرَازُ",
@@ -26450,7 +26807,8 @@ var VOCAB_FILE={
 "transgresser",
 "tyranniser"
 ],
-"exf": "= être injuste et orgueilleux."
+"exf": "= être injuste et orgueilleux.",
+"r": "ط غ ي"
 },
 {
 "ar": "طَغْوَى",
@@ -26461,7 +26819,8 @@ var VOCAB_FILE={
 "sk": [
 "transgression"
 ],
-"exf": "= injustice."
+"exf": "= injustice.",
+"r": "ط غ ي"
 }
 ]
 },
@@ -26550,7 +26909,8 @@ var VOCAB_FILE={
 "sk": [
 "donner sur"
 ],
-"exf": "« Notre maison donne sur un beau jardin » = en dessous, il y a un beau jardin."
+"exf": "« Notre maison donne sur un beau jardin » = en dessous, il y a un beau jardin.",
+"r": "ط ل ل"
 },
 {
 "ar": "أَطْلَقَ سَرَاحَهُ / يُطْلِقُهُ",
@@ -26573,7 +26933,8 @@ var VOCAB_FILE={
 "sk": [
 "peinture enduit"
 ],
-"exf": "Mettre des couleurs sur le mur ou ailleurs."
+"exf": "Mettre des couleurs sur le mur ou ailleurs.",
+"r": "ط ل ي"
 },
 {
 "ar": "اطْمَأَنَّ / يَطْمَئِنُّ",
@@ -26678,7 +27039,8 @@ var VOCAB_FILE={
 "sk": [
 "capable"
 ],
-"exf": "Celui qui peut. Istatâʿa (verbe)."
+"exf": "Celui qui peut. Istatâʿa (verbe).",
+"r": "ط و ع"
 },
 {
 "ar": "الطَّاقَةُ (الكَهْرَبَائِيَّةُ)",
@@ -26749,7 +27111,8 @@ var VOCAB_FILE={
 "errer",
 "s égarer la main"
 ],
-"exf": "≠ rester fixe. « Sa main errait dans le plat » : elle ne restait pas au même endroit."
+"exf": "≠ rester fixe. « Sa main errait dans le plat » : elle ne restait pas au même endroit.",
+"r": "ط ي ش"
 }
 ]
 },
@@ -26794,7 +27157,8 @@ var VOCAB_FILE={
 "rester",
 "continuer"
 ],
-"exf": "Il a continué pendant la journée."
+"exf": "Il a continué pendant la journée.",
+"r": "ظ ل ل"
 },
 {
 "ar": "مُظَلَّلٌ",
@@ -27051,7 +27415,8 @@ var VOCAB_FILE={
 "expressions",
 "phrases"
 ],
-"exf": "= phrases."
+"exf": "= phrases.",
+"r": "ع ب ر"
 },
 {
 "ar": "أَعْتَقَ / يُعْتِقُ",
@@ -27158,7 +27523,8 @@ var VOCAB_FILE={
 "sk": [
 "préparer"
 ],
-"exf": "= préparer."
+"exf": "= préparer.",
+"r": "ع د د"
 },
 {
 "ar": "عِدَّةٌ",
@@ -27169,7 +27535,8 @@ var VOCAB_FILE={
 "sk": [
 "plusieurs"
 ],
-"exf": "= nombre."
+"exf": "= nombre.",
+"r": "ع د د"
 },
 {
 "ar": "مُسْتَعِدٌّ (وصف)",
@@ -27180,7 +27547,8 @@ var VOCAB_FILE={
 "sk": [
 "prêt"
 ],
-"exf": "Istaʿadda (verbe)."
+"exf": "Istaʿadda (verbe).",
+"r": "ع د د"
 },
 {
 "ar": "عَدِيدَةٌ",
@@ -27191,7 +27559,8 @@ var VOCAB_FILE={
 "sk": [
 "nombreuses"
 ],
-"exf": "= nombreuses."
+"exf": "= nombreuses.",
+"r": "ع د د"
 },
 {
 "ar": "العَدْلُ",
@@ -27320,7 +27689,8 @@ var VOCAB_FILE={
 "sk": [
 "coursiers"
 ],
-"exf": "Les chevaux qui courent vite et attaquent l'ennemi."
+"exf": "Les chevaux qui courent vite et attaquent l'ennemi.",
+"r": "ع د و"
 },
 {
 "ar": "عُدْوَانٌ",
@@ -27367,7 +27737,8 @@ var VOCAB_FILE={
 "sk": [
 "contagieuses"
 ],
-"exf": "« Les maladies contagieuses » : celles qui passent du malade au bien portant."
+"exf": "« Les maladies contagieuses » : celles qui passent du malade au bien portant.",
+"r": "ع د و"
 },
 {
 "ar": "عَذْبٌ",
@@ -27573,7 +27944,8 @@ var VOCAB_FILE={
 "sk": [
 "arafât"
 ],
-"exf": "« Les pèlerins stationnent à ʿArafât le neuvième jour de Dhû l-Hijja. »"
+"exf": "« Les pèlerins stationnent à ʿArafât le neuvième jour de Dhû l-Hijja. »",
+"r": "ع ر ف"
 },
 {
 "ar": "المَعْرِفَةُ (مص)",
@@ -27662,7 +28034,8 @@ var VOCAB_FILE={
 "gloire",
 "puissance"
 ],
-"exf": "≠ l'humiliation."
+"exf": "≠ l'humiliation.",
+"r": "ع ز ز"
 },
 {
 "ar": "العَزِيزُ",
@@ -27746,7 +28119,8 @@ var VOCAB_FILE={
 "sk": [
 "herbe"
 ],
-"exf": "Une plante que broutent les moutons."
+"exf": "Une plante que broutent les moutons.",
+"r": "ع ش ب"
 },
 {
 "ar": "المُعَاشَرَةُ",
@@ -27769,7 +28143,8 @@ var VOCAB_FILE={
 "sk": [
 "nids"
 ],
-"exf": "« Les oiseaux dorment dans leurs nids. »"
+"exf": "« Les oiseaux dorment dans leurs nids. »",
+"r": "ع ش ش"
 },
 {
 "ar": "عَصَرَهُ / يَعْصِرُهُ",
@@ -27780,7 +28155,8 @@ var VOCAB_FILE={
 "sk": [
 "presser"
 ],
-"exf": "« Il a pressé la canne » : il en a extrait le jus."
+"exf": "« Il a pressé la canne » : il en a extrait le jus.",
+"r": "ع ص ر"
 },
 {
 "ar": "عَصْرٌ",
@@ -27815,7 +28191,8 @@ var VOCAB_FILE={
 "sk": [
 "moineaux"
 ],
-"exf": "De petits oiseaux."
+"exf": "De petits oiseaux.",
+"r": "ع ص ف ر"
 }
 ]
 },
@@ -28367,7 +28744,8 @@ var VOCAB_FILE={
 "sk": [
 "signes de ponctuation"
 ],
-"exf": "« La virgule (،) et le point d'interrogation (؟) font partie des signes de ponctuation. »"
+"exf": "« La virgule (،) et le point d'interrogation (؟) font partie des signes de ponctuation. »",
+"r": "ع ل م"
 },
 {
 "ar": "عَلَامَةُ الاسْتِفْهَامِ",
@@ -28425,7 +28803,8 @@ var VOCAB_FILE={
 "sk": [
 "informations"
 ],
-"exf": "Ce que nous savons sur les choses."
+"exf": "Ce que nous savons sur les choses.",
+"r": "ع ل م"
 }
 ]
 },
@@ -28481,7 +28860,8 @@ var VOCAB_FILE={
 "sk": [
 "annonces"
 ],
-"exf": "« J'ai lu des annonces dans les journaux sur les nouvelles voitures. »"
+"exf": "« J'ai lu des annonces dans les journaux sur les nouvelles voitures. »",
+"r": "ع ل ن"
 },
 {
 "ar": "عُمُرٌ",
@@ -28521,7 +28901,8 @@ var VOCAB_FILE={
 "pl": [
 "عِمَارَةٌ",
 "عِمَارَاتٌ"
-]
+],
+"r": "ع م ر"
 },
 {
 "ar": "اسْتَعْمَرَ / يَسْتَعْمِرُ",
@@ -28556,7 +28937,8 @@ var VOCAB_FILE={
 "sk": [
 "colonie"
 ],
-"exf": "Un pays sous colonisation, comme la Palestine."
+"exf": "Un pays sous colonisation, comme la Palestine.",
+"r": "ع م ر"
 },
 {
 "ar": "عَمِيقٌ – عَمِيقَةٌ (وصف)",
@@ -28621,7 +29003,8 @@ var VOCAB_FILE={
 "se répandre",
 "envelopper"
 ],
-"exf": "= se répandre."
+"exf": "= se répandre.",
+"r": "ع م م"
 },
 {
 "ar": "عَامٌّ",
@@ -28716,7 +29099,8 @@ var VOCAB_FILE={
 "sk": [
 "de force"
 ],
-"exf": "= par la force."
+"exf": "= par la force.",
+"r": "ع ن و"
 },
 {
 "ar": "عِنَايَةٌ",
@@ -28775,7 +29159,8 @@ var VOCAB_FILE={
 "sk": [
 "laine"
 ],
-"exf": "= la laine."
+"exf": "= la laine.",
+"r": "ع ه ن"
 },
 {
 "ar": "عَادَ / يَعُودُ (2)",
@@ -28799,7 +29184,8 @@ var VOCAB_FILE={
 "faire revenir",
 "répéter"
 ],
-"exf": "Il l'a fait revenir."
+"exf": "Il l'a fait revenir.",
+"r": "ع و د"
 },
 {
 "ar": "العَادَةُ",
@@ -28958,7 +29344,8 @@ var VOCAB_FILE={
 "sk": [
 "vivre"
 ],
-"exf": "≠ mourir."
+"exf": "≠ mourir.",
+"r": "ع ي ش"
 },
 {
 "ar": "عِيشَةٌ (مص)",
@@ -29016,7 +29403,8 @@ var VOCAB_FILE={
 "sk": [
 "poussière"
 ],
-"exf": "Les particules de terre que le vent agite dans l'air."
+"exf": "Les particules de terre que le vent agite dans l'air.",
+"r": "غ ب ر"
 },
 {
 "ar": "غَذَّى / يُغَذِّي",
@@ -29140,7 +29528,8 @@ var VOCAB_FILE={
 "frelater",
 "tromper"
 ],
-"exf": "« Il a frelaté le lait » : il y a mis de l'eau."
+"exf": "« Il a frelaté le lait » : il y a mis de l'eau.",
+"r": "غ ش ش"
 },
 {
 "ar": "غَشِيَ / يَغْشَى",
@@ -29152,7 +29541,8 @@ var VOCAB_FILE={
 "couvrir",
 "envelopper"
 ],
-"exf": "« La nuit a couvert la terre de son obscurité » : elle l'a remplie de ténèbres et l'a rendue invisible."
+"exf": "« La nuit a couvert la terre de son obscurité » : elle l'a remplie de ténèbres et l'a rendue invisible.",
+"r": "غ ش ي"
 },
 {
 "ar": "الْغُصْنُ",
@@ -29187,7 +29577,8 @@ var VOCAB_FILE={
 "sk": [
 "mettre en colère"
 ],
-"exf": "Il l'a mis en colère."
+"exf": "Il l'a mis en colère.",
+"r": "غ ض ب"
 },
 {
 "ar": "غَضٌّ (مص)",
@@ -29198,7 +29589,8 @@ var VOCAB_FILE={
 "sk": [
 "fait de baisser le regard"
 ],
-"exf": "(Le regard) baisser le regard."
+"exf": "(Le regard) baisser le regard.",
+"r": "غ ض ض"
 },
 {
 "ar": "غَطَّى / يُغَطِّي",
@@ -29267,7 +29659,8 @@ var VOCAB_FILE={
 "sk": [
 "garçon"
 ],
-"exf": "= garçon."
+"exf": "= garçon.",
+"r": "غ ل م"
 },
 {
 "ar": "أَغْلَى",
@@ -29290,7 +29683,8 @@ var VOCAB_FILE={
 "sk": [
 "mépris des gens"
 ],
-"exf": "= leur mépris."
+"exf": "= leur mépris.",
+"r": "غ م ط"
 },
 {
 "ar": "الْغَامِقُ",
@@ -29301,7 +29695,8 @@ var VOCAB_FILE={
 "sk": [
 "foncé couleur"
 ],
-"exf": "(La couleur) « une couleur foncée » ≠ une couleur claire."
+"exf": "(La couleur) « une couleur foncée » ≠ une couleur claire.",
+"r": "غ م ق"
 },
 {
 "ar": "غَنَمٌ",
@@ -29439,7 +29834,8 @@ var VOCAB_FILE={
 "sk": [
 "chevaux qui chargent"
 ],
-"exf": "Les chevaux qui courent vite vers l'ennemi."
+"exf": "Les chevaux qui courent vite vers l'ennemi.",
+"r": "غ و ر"
 },
 {
 "ar": "تَغَيَّرَ / يَتَغَيَّرُ",
@@ -29510,7 +29906,8 @@ var VOCAB_FILE={
 "souris",
 "rat"
 ],
-"exf": "(Un animal.)"
+"exf": "(Un animal.)",
+"r": "ف أ ر"
 },
 {
 "ar": "فَأْسٌ",
@@ -29522,7 +29919,8 @@ var VOCAB_FILE={
 "pioche",
 "hache"
 ],
-"exf": "(Un outil.)"
+"exf": "(Un outil.)",
+"r": "ف أ س"
 },
 {
 "ar": "فَاتِحٌ",
@@ -29606,7 +30004,8 @@ var VOCAB_FILE={
 "sk": [
 "conquise"
 ],
-"exf": "« Les pays conquis » : ceux que les musulmans ont conquis et où leur armée est entrée."
+"exf": "« Les pays conquis » : ceux que les musulmans ont conquis et où leur armée est entrée.",
+"r": "ف ت ح"
 },
 {
 "ar": "مَفَاتِيحُ (ج)",
@@ -29858,7 +30257,8 @@ var VOCAB_FILE={
 "sk": [
 "meublée"
 ],
-"exf": "« Un appartement meublé » : un appartement avec des lits, des chaises et tout ce dont l'homme a besoin."
+"exf": "« Un appartement meublé » : un appartement avec des lits, des chaises et tout ce dont l'homme a besoin.",
+"r": "ف ر ش"
 },
 {
 "ar": "فِرْعَوْنُ",
@@ -29935,7 +30335,8 @@ var VOCAB_FILE={
 "sk": [
 "au détail"
 ],
-"exf": "« Le commerçant a vendu les vêtements au détail » ≠ il les a vendus en gros."
+"exf": "« Le commerçant a vendu les vêtements au détail » ≠ il les a vendus en gros.",
+"r": "ف ر ق"
 },
 {
 "ar": "مُتَفَرِّقٌ – مُتَفَرِّقَةٌ (وصف)",
@@ -29971,7 +30372,8 @@ var VOCAB_FILE={
 "sk": [
 "faire de la place"
 ],
-"exf": "= élargir. « Il lui a fait de la place dans l'assemblée » : il la lui a élargie pour qu'il s'assoie avec lui."
+"exf": "= élargir. « Il lui a fait de la place dans l'assemblée » : il la lui a élargie pour qu'il s'assoie avec lui.",
+"r": "ف س ح"
 },
 {
 "ar": "تَفَسَّحَ / يَتَفَسَّحُ (تَفَسَّحْ)",
@@ -30065,7 +30467,8 @@ var VOCAB_FILE={
 "sk": [
 "virgule"
 ],
-"exf": "(،)"
+"exf": "(،)",
+"r": "ف ص ل"
 },
 {
 "ar": "فَاصُولْيَا",
@@ -30087,7 +30490,8 @@ var VOCAB_FILE={
 "sk": [
 "argent métal"
 ],
-"exf": "« L'argent est bon marché, l'or est cher. »"
+"exf": "« L'argent est bon marché, l'or est cher. »",
+"r": "ف ض ض"
 },
 {
 "ar": "الْفَضْلُ",
@@ -30338,7 +30742,8 @@ var VOCAB_FILE={
 "sk": [
 "renonçant à leur conduite"
 ],
-"exf": "Qui cessent leurs agissements."
+"exf": "Qui cessent leurs agissements.",
+"r": "ف ك ك"
 },
 {
 "ar": "الْفُكَاهَةُ",
@@ -30410,7 +30815,8 @@ var VOCAB_FILE={
 "sk": [
 "bouche"
 ],
-"exf": "« La nourriture entre par la bouche. »"
+"exf": "« La nourriture entre par la bouche. »",
+"r": "ف و ه"
 },
 {
 "ar": "فُو",
@@ -30421,7 +30827,8 @@ var VOCAB_FILE={
 "sk": [
 "bouche forme de فم"
 ],
-"exf": "= bouche."
+"exf": "= bouche.",
+"r": "ف و ه"
 },
 {
 "ar": "الْفَنُّ",
@@ -30432,7 +30839,8 @@ var VOCAB_FILE={
 "sk": [
 "art"
 ],
-"exf": "Une belle œuvre."
+"exf": "Une belle œuvre.",
+"r": "ف ن ن"
 },
 {
 "ar": "فُنُونٌ",
@@ -30518,7 +30926,8 @@ var VOCAB_FILE={
 "profiter",
 "tirer profit"
 ],
-"exf": "« Il en a tiré profit » : il a obtenu ce qu'il voulait."
+"exf": "« Il en a tiré profit » : il a obtenu ce qu'il voulait.",
+"r": "ف ي د"
 },
 {
 "ar": "الِاسْتِفَادَةُ",
@@ -30529,7 +30938,8 @@ var VOCAB_FILE={
 "sk": [
 "profit qu on tire"
 ],
-"exf": "« En tirer profit » : obtenir ce que nous voulons."
+"exf": "« En tirer profit » : obtenir ce que nous voulons.",
+"r": "ف ي د"
 },
 {
 "ar": "الْفَوَائِدُ",
@@ -30541,7 +30951,8 @@ var VOCAB_FILE={
 "bienfaits",
 "avantages"
 ],
-"exf": "Les choses utiles. « Le jeûne a de nombreux bienfaits. »"
+"exf": "Les choses utiles. « Le jeûne a de nombreux bienfaits. »",
+"r": "ف ي د"
 },
 {
 "ar": "فَاضَ / يَفِيضُ",
@@ -31033,7 +31444,8 @@ var VOCAB_FILE={
 "sk": [
 "approuver"
 ],
-"exf": "« Il l'a approuvé » : il l'a accepté."
+"exf": "« Il l'a approuvé » : il l'a accepté.",
+"r": "ق ر ر"
 },
 {
 "ar": "قُرَّةُ عَيْنٍ",
@@ -31044,7 +31456,8 @@ var VOCAB_FILE={
 "sk": [
 "joie des yeux"
 ],
-"exf": "Une cause de joie et de bonheur."
+"exf": "Une cause de joie et de bonheur.",
+"r": "ق ر ر"
 },
 {
 "ar": "قُرَيْشٌ",
@@ -31189,7 +31602,8 @@ var VOCAB_FILE={
 "sk": [
 "paille"
 ],
-"exf": "La plante sèche."
+"exf": "La plante sèche.",
+"r": "ق ش ش"
 },
 {
 "ar": "الْقَصَبُ",
@@ -31212,7 +31626,8 @@ var VOCAB_FILE={
 "sk": [
 "se diriger vers"
 ],
-"exf": "Il s'est dirigé vers lui."
+"exf": "Il s'est dirigé vers lui.",
+"r": "ق ص د"
 },
 {
 "ar": "قَصْرٌ",
@@ -31247,7 +31662,8 @@ var VOCAB_FILE={
 "sk": [
 "raconter"
 ],
-"exf": "« Il lui a raconté la nouvelle » : il l'en a informé."
+"exf": "« Il lui a raconté la nouvelle » : il l'en a informé.",
+"r": "ق ص ص"
 },
 {
 "ar": "قِصَّةٌ",
@@ -31259,7 +31675,8 @@ var VOCAB_FILE={
 "histoire",
 "récit"
 ],
-"exf": "« Le Noble Coran a raconté l'histoire de Yûsuf (paix sur lui) » : il nous a informés de son histoire."
+"exf": "« Le Noble Coran a raconté l'histoire de Yûsuf (paix sur lui) » : il nous a informés de son histoire.",
+"r": "ق ص ص"
 },
 {
 "ar": "قِصَصٌ (ج)",
@@ -31324,7 +31741,8 @@ var VOCAB_FILE={
 "sk": [
 "jamais"
 ],
-"exf": "= jamais. « Je ne l'ai jamais vu » : je ne l'avais pas vu auparavant."
+"exf": "= jamais. « Je ne l'ai jamais vu » : je ne l'avais pas vu auparavant.",
+"r": "ق ط ط"
 }
 ]
 },
@@ -31406,7 +31824,8 @@ var VOCAB_FILE={
 "sk": [
 "base militaire"
 ],
-"exf": "« La Grande-Bretagne a fait de l'Inde une base militaire » : elle en a fait un lieu pour ses soldats."
+"exf": "« La Grande-Bretagne a fait de l'Inde une base militaire » : elle en a fait un lieu pour ses soldats.",
+"r": "ق ع د"
 },
 {
 "ar": "قَاعِدَةٌ (= فِي الْكِتَابَةِ)",
@@ -31417,7 +31836,8 @@ var VOCAB_FILE={
 "sk": [
 "règle d écriture"
 ],
-"exf": "= un principe que nous appliquons dans l'écriture."
+"exf": "= un principe que nous appliquons dans l'écriture.",
+"r": "ق ع د"
 },
 {
 "ar": "ذُو الْقَعْدَةِ",
@@ -31455,7 +31875,8 @@ var VOCAB_FILE={
 "diminuer",
 "peu nombreux"
 ],
-"exf": "C'est devenu peu."
+"exf": "C'est devenu peu.",
+"r": "ق ل ل"
 },
 {
 "ar": "قَلِيلٌ – قَلِيلَةٌ",
@@ -31479,7 +31900,8 @@ var VOCAB_FILE={
 "sk": [
 "minorités"
 ],
-"exf": "De petits groupes de gens vivant au milieu d'autres groupes nombreux."
+"exf": "De petits groupes de gens vivant au milieu d'autres groupes nombreux.",
+"r": "ق ل ل"
 },
 {
 "ar": "قَلَى / يَقْلِي",
@@ -31491,7 +31913,8 @@ var VOCAB_FILE={
 "détester",
 "délaisser"
 ],
-"exf": "= le détester et l'abandonner. « Il l'a détesté. » ≠ aimer."
+"exf": "= le détester et l'abandonner. « Il l'a détesté. » ≠ aimer.",
+"r": "ق ل ي"
 },
 {
 "ar": "الْقَمْحُ",
@@ -31502,7 +31925,8 @@ var VOCAB_FILE={
 "sk": [
 "blé"
 ],
-"exf": "« Nous faisons le pain avec du blé. »"
+"exf": "« Nous faisons le pain avec du blé. »",
+"r": "ق م ح"
 },
 {
 "ar": "الْقَمَرُ",
@@ -31513,7 +31937,8 @@ var VOCAB_FILE={
 "sk": [
 "lune"
 ],
-"exf": "« La lune est apparue la nuit. »"
+"exf": "« La lune est apparue la nuit. »",
+"r": "ق م ر"
 },
 {
 "ar": "الْأَقْمِشَةُ",
@@ -31524,7 +31949,8 @@ var VOCAB_FILE={
 "sk": [
 "tissus"
 ],
-"exf": "« Nous faisons les vêtements avec des tissus. »"
+"exf": "« Nous faisons les vêtements avec des tissus. »",
+"r": "ق م ش"
 },
 {
 "ar": "قَمِيصٌ",
@@ -31535,7 +31961,8 @@ var VOCAB_FILE={
 "sk": [
 "chemise"
 ],
-"exf": "(Un vêtement.)"
+"exf": "(Un vêtement.)",
+"r": "ق م ص"
 },
 {
 "ar": "قِنْطَارٌ",
@@ -31570,7 +31997,8 @@ var VOCAB_FILE={
 "sk": [
 "caire"
 ],
-"exf": "La capitale de l'Égypte."
+"exf": "La capitale de l'Égypte.",
+"r": "ق ه ر"
 }
 ]
 },
@@ -31705,7 +32133,8 @@ var VOCAB_FILE={
 "sk": [
 "aider à se relever"
 ],
-"exf": "Il l'a aidé à se lever."
+"exf": "Il l'a aidé à se lever.",
+"r": "ق و م"
 },
 {
 "ar": "قَائِمَةٌ (لِلْأَسْعَارِ)",
@@ -31728,7 +32157,8 @@ var VOCAB_FILE={
 "sk": [
 "de valeur"
 ],
-"exf": "« Des livres de valeur » : de bons livres."
+"exf": "« Des livres de valeur » : de bons livres.",
+"r": "ق و م"
 },
 {
 "ar": "قَوَّى / يُقَوِّي",
@@ -31911,7 +32341,8 @@ var VOCAB_FILE={
 "sk": [
 "bélier"
 ],
-"exf": "= un grand mouton."
+"exf": "= un grand mouton.",
+"r": "ك ب ش"
 },
 {
 "ar": "كَاتِبَةٌ",
@@ -31922,7 +32353,8 @@ var VOCAB_FILE={
 "sk": [
 "machine à écrire"
 ],
-"exf": "(= la machine à écrire) : une machine qui imprime les mots."
+"exf": "(= la machine à écrire) : une machine qui imprime les mots.",
+"r": "ك ت ب"
 },
 {
 "ar": "مَكَاتِبُ (ج)",
@@ -32069,7 +32501,7 @@ var VOCAB_FILE={
 "ex": "الْكُرْسِيُّ (م).",
 "q": 3.81,
 "t": "mais",
-"r": "ك ر س ي",
+"r": "ك ر س",
 "sk": [
 "chaises"
 ],
@@ -32246,7 +32678,8 @@ var VOCAB_FILE={
 "sk": [
 "faire gagner"
 ],
-"exf": "Il lui a fait gagner."
+"exf": "Il lui a fait gagner.",
+"r": "ك س ب"
 },
 {
 "ar": "كَسَرَ / يَكْسِرُ (= فِي الْكِتَابَةِ أَوِ النُّطْقِ)",
@@ -32305,7 +32738,8 @@ var VOCAB_FILE={
 "sk": [
 "paresse"
 ],
-"exf": "≠ entrain."
+"exf": "≠ entrain.",
+"r": "ك س ل"
 },
 {
 "ar": "كِسَاءٌ",
@@ -32377,7 +32811,8 @@ var VOCAB_FILE={
 "sk": [
 "rendre aveugle"
 ],
-"exf": "« Allah l'a rendu aveugle » : Il l'a privé de la vue."
+"exf": "« Allah l'a rendu aveugle » : Il l'a privé de la vue.",
+"r": "ك ف ف"
 }
 ]
 },
@@ -32397,7 +32832,8 @@ var VOCAB_FILE={
 "sk": [
 "retenir le mal"
 ],
-"exf": "Il a empêché le mal."
+"exf": "Il a empêché le mal.",
+"r": "ك ف ف"
 },
 {
 "ar": "كَلْبٌ",
@@ -32420,7 +32856,8 @@ var VOCAB_FILE={
 "sk": [
 "chaque fois que"
 ],
-"exf": "À chaque fois."
+"exf": "À chaque fois.",
+"r": "ك ل ل"
 },
 {
 "ar": "كُلِّيَّةٌ",
@@ -32503,7 +32940,8 @@ var VOCAB_FILE={
 "sk": [
 "ingrat"
 ],
-"exf": "« L'homme est ingrat envers son Seigneur » : il renie les bienfaits d'Allah."
+"exf": "« L'homme est ingrat envers son Seigneur » : il renie les bienfaits d'Allah.",
+"r": "ك ن د"
 },
 {
 "ar": "كَنَزَ / يَكْنِزُ",
@@ -32781,7 +33219,8 @@ var VOCAB_FILE={
 "sk": [
 "instant"
 ],
-"exf": "Un temps très court, le plus petit des temps."
+"exf": "Un temps très court, le plus petit des temps.",
+"r": "ل ح ظ"
 },
 {
 "ar": "الْتَحَقَ (بِهِ) / يَلْتَحِقُ",
@@ -32828,7 +33267,8 @@ var VOCAB_FILE={
 "sk": [
 "accompagner sans cesse"
 ],
-"exf": "Il était avec lui partout."
+"exf": "Il était avec lui partout.",
+"r": "ل ز م"
 },
 {
 "ar": "الْتَزَمَ / يَلْتَزِمُ",
@@ -32875,7 +33315,8 @@ var VOCAB_FILE={
 "sk": [
 "flamber"
 ],
-"exf": "« Le feu a flambé » : il s'est mis à brûler intensément."
+"exf": "« Le feu a flambé » : il s'est mis à brûler intensément.",
+"r": "ل ظ ي"
 },
 {
 "ar": "لَعِبٌ",
@@ -33009,7 +33450,8 @@ var VOCAB_FILE={
 "pl": [
 "اللُّقَيْمَةُ",
 "لُقَيْمَاتٌ"
-]
+],
+"r": "ل ق م"
 },
 {
 "ar": "لَقِيَهُ / يَلْقَاهُ",
@@ -33020,7 +33462,8 @@ var VOCAB_FILE={
 "sk": [
 "rencontrer"
 ],
-"exf": "= rencontrer."
+"exf": "= rencontrer.",
+"r": "ل ق ي"
 },
 {
 "ar": "لَاقَى / يُلَاقِي",
@@ -33055,7 +33498,8 @@ var VOCAB_FILE={
 "sk": [
 "toucher"
 ],
-"exf": "« Il a touché la porte » : il y a passé la main."
+"exf": "« Il a touché la porte » : il y a passé la main.",
+"r": "ل م س"
 },
 {
 "ar": "الْتَمَسَ / يَلْتَمِسُ",
@@ -33078,7 +33522,8 @@ var VOCAB_FILE={
 "sk": [
 "briller"
 ],
-"exf": "= éclairer."
+"exf": "= éclairer.",
+"r": "ل م ع"
 },
 {
 "ar": "لَهَثَ / يَلْهَثُ",
@@ -33089,7 +33534,8 @@ var VOCAB_FILE={
 "sk": [
 "haleter"
 ],
-"exf": "« Le chien a haleté » : il a sorti la langue en respirant."
+"exf": "« Le chien a haleté » : il a sorti la langue en respirant.",
+"r": "ل ه ث"
 },
 {
 "ar": "أَلْهَمَ / يُلْهِمُ",
@@ -33113,7 +33559,8 @@ var VOCAB_FILE={
 "distraire",
 "détourner"
 ],
-"exf": "= occuper."
+"exf": "= occuper.",
+"r": "ل ه و"
 },
 {
 "ar": "الْمُلَوَّثُ – الْمُلَوَّثَةُ",
@@ -33125,7 +33572,8 @@ var VOCAB_FILE={
 "pollué",
 "souillé"
 ],
-"exf": "≠ propre."
+"exf": "≠ propre.",
+"r": "ل و ث"
 },
 {
 "ar": "لَوْحَةٌ",
@@ -33149,7 +33597,8 @@ var VOCAB_FILE={
 "sk": [
 "amygdale"
 ],
-"exf": "« À l'intérieur de la bouche, il y a deux amygdales. »"
+"exf": "« À l'intérieur de la bouche, il y a deux amygdales. »",
+"r": "ل و ز"
 },
 {
 "ar": "لَوْلَا",
@@ -33298,7 +33747,8 @@ var VOCAB_FILE={
 "sk": [
 "tendre"
 ],
-"exf": "« Il a tendu la main » : il l'a mise devant lui."
+"exf": "« Il a tendu la main » : il l'a mise devant lui.",
+"r": "م د د"
 },
 {
 "ar": "الْمَدُّ (حُرُوفُ الْمَدِّ)",
@@ -33309,7 +33759,8 @@ var VOCAB_FILE={
 "sk": [
 "prolongation lettres de prolongation"
 ],
-"exf": "« Le wâw est une lettre de prolongation quand il est précédé d'une damma. »"
+"exf": "« Le wâw est une lettre de prolongation quand il est précédé d'une damma. »",
+"r": "م د د"
 },
 {
 "ar": "أَمَدَّ / يُمِدُّ",
@@ -33321,7 +33772,8 @@ var VOCAB_FILE={
 "pourvoir",
 "fournir"
 ],
-"exf": "= donner."
+"exf": "= donner.",
+"r": "م د د"
 },
 {
 "ar": "مُدَّةٌ",
@@ -33333,7 +33785,8 @@ var VOCAB_FILE={
 "durée",
 "période"
 ],
-"exf": "= temps."
+"exf": "= temps.",
+"r": "م د د"
 },
 {
 "ar": "امْتَدَّ / يَمْتَدُّ",
@@ -33344,7 +33797,8 @@ var VOCAB_FILE={
 "sk": [
 "s étendre"
 ],
-"exf": "(Il est devenu long.)"
+"exf": "(Il est devenu long.)",
+"r": "م د د"
 },
 {
 "ar": "مَوَادُّ غِذَائِيَّةٌ",
@@ -33355,7 +33809,8 @@ var VOCAB_FILE={
 "sk": [
 "denrées alimentaires"
 ],
-"exf": "« Le sucre et l'huile font partie des denrées alimentaires. »"
+"exf": "« Le sucre et l'huile font partie des denrées alimentaires. »",
+"r": "م د د"
 },
 {
 "ar": "مُدُنٌ (ج)",
@@ -33382,7 +33837,8 @@ var VOCAB_FILE={
 "sk": [
 "passer le temps"
 ],
-"exf": "(= s'écouler) « Beaucoup de temps a passé » : un long moment s'est écoulé."
+"exf": "(= s'écouler) « Beaucoup de temps a passé » : un long moment s'est écoulé.",
+"r": "م ر ر"
 },
 {
 "ar": "الِاسْتِمْرَارُ (مص)",
@@ -33406,7 +33862,8 @@ var VOCAB_FILE={
 "continuer",
 "persister"
 ],
-"exf": "« Il a continué à faire une chose » : c'est devenu une habitude qu'il fait tout le temps."
+"exf": "« Il a continué à faire une chose » : c'est devenu une habitude qu'il fait tout le temps.",
+"r": "م ر ر"
 },
 {
 "ar": "مَارَسَ / يُمَارِسُ",
@@ -33767,7 +34224,8 @@ var VOCAB_FILE={
 "s ennuyer",
 "se lasser"
 ],
-"exf": "= détester."
+"exf": "= détester.",
+"r": "م ل ل"
 },
 {
 "ar": "مَنَحَ / يَمْنَحُ",
@@ -33942,7 +34400,8 @@ var VOCAB_FILE={
 "sk": [
 "banane"
 ],
-"exf": "Une sorte de fruit."
+"exf": "Une sorte de fruit.",
+"r": "م و ز"
 },
 {
 "ar": "أَمْوَالٌ (ج)",
@@ -33974,7 +34433,8 @@ var VOCAB_FILE={
 "pl": [
 "الْمَاءُ",
 "الْمِيَاهُ"
-]
+],
+"r": "م و ه"
 },
 {
 "ar": "مَيْدَانٌ",
@@ -34150,7 +34610,8 @@ var VOCAB_FILE={
 "sk": [
 "enfanter"
 ],
-"exf": "« La femme a enfanté » = elle a mis au monde un enfant."
+"exf": "« La femme a enfanté » = elle a mis au monde un enfant.",
+"r": "ن ج ب"
 },
 {
 "ar": "نَجَحَ / يَنْجَحُ",
@@ -34261,7 +34722,8 @@ var VOCAB_FILE={
 "sk": [
 "astrologues"
 ],
-"exf": "Ceux qui disent aux gens qu'ils savent ce qui arrivera dans l'avenir."
+"exf": "Ceux qui disent aux gens qu'ils savent ce qui arrivera dans l'avenir.",
+"r": "ن ج م"
 },
 {
 "ar": "نَجَا / يَنْجُو",
@@ -34516,7 +34978,8 @@ var VOCAB_FILE={
 "sk": [
 "brise"
 ],
-"exf": "L'air doux."
+"exf": "L'air doux.",
+"r": "ن س م"
 },
 {
 "ar": "نَسِيَ / يَنْسَى",
@@ -34659,7 +35122,8 @@ var VOCAB_FILE={
 "sk": [
 "serviettes"
 ],
-"exf": "(Avec lesquelles on s'essuie les mains et le corps.)"
+"exf": "(Avec lesquelles on s'essuie les mains et le corps.)",
+"r": "ن ش ف"
 },
 {
 "ar": "النَّشَوِيَّاتُ",
@@ -34670,7 +35134,8 @@ var VOCAB_FILE={
 "sk": [
 "féculents"
 ],
-"exf": "« Le riz est riche en féculents. »"
+"exf": "« Le riz est riche en féculents. »",
+"r": "ن ش و"
 },
 {
 "ar": "نَصَبَ / يَنْصِبُ",
@@ -34779,7 +35244,8 @@ var VOCAB_FILE={
 "sk": [
 "texte"
 ],
-"exf": "Tout ce que nous lisons dans un livre."
+"exf": "Tout ce que nous lisons dans un livre.",
+"r": "ن ص ص"
 },
 {
 "ar": "نَاصِيَةٌ",
@@ -34791,7 +35257,8 @@ var VOCAB_FILE={
 "toupet",
 "front"
 ],
-"exf": "Le devant de la tête."
+"exf": "Le devant de la tête.",
+"r": "ن ص و"
 },
 {
 "ar": "نُطْقٌ (مص)",
@@ -34877,7 +35344,8 @@ var VOCAB_FILE={
 "sk": [
 "brebis"
 ],
-"exf": "Kharûf (masc.)."
+"exf": "Kharûf (masc.).",
+"r": "ن ع ج"
 }
 ]
 },
@@ -34898,7 +35366,8 @@ var VOCAB_FILE={
 "sandale",
 "chaussure"
 ],
-"exf": "= chaussure."
+"exf": "= chaussure.",
+"r": "ن ع ل"
 },
 {
 "ar": "النَّعِيمُ",
@@ -35025,7 +35494,8 @@ var VOCAB_FILE={
 "cardé",
 "éparpillé"
 ],
-"exf": "« La laine cardée » : la laine éparpillée qui vole dans l'air."
+"exf": "« La laine cardée » : la laine éparpillée qui vole dans l'air.",
+"r": "ن ف ش"
 },
 {
 "ar": "نَافِعٌ",
@@ -35096,7 +35566,8 @@ var VOCAB_FILE={
 "sk": [
 "actes surérogatoires"
 ],
-"exf": "« La prière de la nuit fait partie des actes surérogatoires » : elle n'est pas obligatoire."
+"exf": "« La prière de la nuit fait partie des actes surérogatoires » : elle n'est pas obligatoire.",
+"r": "ن ف ل"
 },
 {
 "ar": "النَّفْيُ",
@@ -35143,7 +35614,8 @@ var VOCAB_FILE={
 "sk": [
 "poussière soulevée"
 ],
-"exf": "De la terre qui vole dans l'air, = la poussière."
+"exf": "De la terre qui vole dans l'air, = la poussière.",
+"r": "ن ق ع"
 },
 {
 "ar": "انْتَقَلَ / يَنْتَقِلُ",
@@ -35235,7 +35707,8 @@ var VOCAB_FILE={
 "sk": [
 "tigre"
 ],
-"exf": "(Un animal.)"
+"exf": "(Un animal.)",
+"r": "ن م ر"
 },
 {
 "ar": "النَّمْلَةُ",
@@ -35258,7 +35731,8 @@ var VOCAB_FILE={
 "sk": [
 "croître"
 ],
-"exf": "= grandir peu à peu."
+"exf": "= grandir peu à peu.",
+"r": "ن م و"
 },
 {
 "ar": "نَهْرٌ",
@@ -35343,7 +35817,8 @@ var VOCAB_FILE={
 "sk": [
 "terminé"
 ],
-"exf": "Intahâ (verbe)."
+"exf": "Intahâ (verbe).",
+"r": "ن ه ي"
 },
 {
 "ar": "نَابٌ",
@@ -35614,7 +36089,8 @@ var VOCAB_FILE={
 "sk": [
 "secouer"
 ],
-"exf": "Il a remué avec force."
+"exf": "Il a remué avec force.",
+"r": "ه ز ز"
 },
 {
 "ar": "الْهَضْمُ",
@@ -35708,7 +36184,8 @@ var VOCAB_FILE={
 "important",
 "importante"
 ],
-"exf": "= nécessaire. ≠ insignifiant."
+"exf": "= nécessaire. ≠ insignifiant.",
+"r": "ه م م"
 },
 {
 "ar": "اهْتَمَّ (بِهِ) / يَهْتَمُّ",
@@ -35720,7 +36197,8 @@ var VOCAB_FILE={
 "s occuper de",
 "s intéresser à"
 ],
-"exf": "Il s'est appliqué à en prendre soin."
+"exf": "Il s'est appliqué à en prendre soin.",
+"r": "ه م م"
 },
 {
 "ar": "اهْتِمَامٌ (مص)",
@@ -35744,7 +36222,8 @@ var VOCAB_FILE={
 "sk": [
 "importance"
 ],
-"exf": "Le fait qu'une chose soit nécessaire. « L'eau a une grande importance dans la vie de l'homme, de l'animal et de la plante. »"
+"exf": "Le fait qu'une chose soit nécessaire. « L'eau a une grande importance dans la vie de l'homme, de l'animal et de la plante. »",
+"r": "ه م م"
 },
 {
 "ar": "الْيَهُودُ",
@@ -35767,7 +36246,8 @@ var VOCAB_FILE={
 "sk": [
 "abîme l enfer"
 ],
-"exf": "(= la Géhenne.)"
+"exf": "(= la Géhenne.)",
+"r": "ه و ي"
 },
 {
 "ar": "هَوَاءٌ",
@@ -35778,7 +36258,8 @@ var VOCAB_FILE={
 "sk": [
 "air"
 ],
-"exf": "« Quand nous respirons, l'air sort de nos poitrines et un autre air entre. »"
+"exf": "« Quand nous respirons, l'air sort de nos poitrines et un autre air entre. »",
+"r": "ه و ي"
 },
 {
 "ar": "هَيَّأَ / يُهَيِّئُ",
@@ -35847,7 +36328,8 @@ var VOCAB_FILE={
 "sk": [
 "épidémies"
 ],
-"exf": "Les maladies contagieuses comme la peste, le choléra et la variole."
+"exf": "Les maladies contagieuses comme la peste, le choléra et la variole.",
+"r": "و ب أ"
 },
 {
 "ar": "الْوَثْبُ",
@@ -35936,7 +36418,8 @@ var VOCAB_FILE={
 "sk": [
 "une"
 ],
-"exf": "Ahad (masc.)."
+"exf": "Ahad (masc.).",
+"r": "أ ح د"
 },
 {
 "ar": "الْوَحْيُ",
@@ -35947,7 +36430,8 @@ var VOCAB_FILE={
 "sk": [
 "révélation"
 ],
-"exf": "« Gabriel (paix sur lui) est venu avec la révélation » : il est venu avec la parole d'Allah."
+"exf": "« Gabriel (paix sur lui) est venu avec la révélation » : il est venu avec la parole d'Allah.",
+"r": "و ح ي"
 },
 {
 "ar": "أَوْحَى / يُوحِي",
@@ -35958,7 +36442,8 @@ var VOCAB_FILE={
 "sk": [
 "révéler"
 ],
-"exf": "« Allah a révélé le Coran à Muhammad ﷺ » : Allah a fait descendre le Coran sur Muhammad ﷺ."
+"exf": "« Allah a révélé le Coran à Muhammad ﷺ » : Allah a fait descendre le Coran sur Muhammad ﷺ.",
+"r": "و ح ي"
 },
 {
 "ar": "وَدَّ / يَوَدُّ",
@@ -35970,7 +36455,8 @@ var VOCAB_FILE={
 "aimer",
 "souhaiter"
 ],
-"exf": "= aimer, désirer."
+"exf": "= aimer, désirer.",
+"r": "و د د"
 },
 {
 "ar": "وَدَّعَ / يُوَدِّعُ",
@@ -36070,7 +36556,8 @@ var VOCAB_FILE={
 "sk": [
 "chevaux qui font jaillir des étincelles"
 ],
-"exf": "Les chevaux quand ils courent vite et que des étincelles jaillissent de leurs sabots."
+"exf": "Les chevaux quand ils courent vite et que des étincelles jaillissent de leurs sabots.",
+"r": "و ر ي"
 },
 {
 "ar": "الْوِزْرُ",
@@ -36185,7 +36672,8 @@ var VOCAB_FILE={
 "sk": [
 "agrandir"
 ],
-"exf": "Il l'a rendu vaste. « Le gouvernement saoudien a agrandi la Mosquée sacrée. »"
+"exf": "Il l'a rendu vaste. « Le gouvernement saoudien a agrandi la Mosquée sacrée. »",
+"r": "و س ع"
 },
 {
 "ar": "تَوَسَّعَ / يَتَوَسَّعُ (تَوَسَّعْ (فِي الْمَجْلِسِ))",
@@ -36305,7 +36793,8 @@ var VOCAB_FILE={
 "sk": [
 "pronom suffixe attaché"
 ],
-"exf": "« Dhahabtu » : (le tâ') fait partie des pronoms suffixes."
+"exf": "« Dhahabtu » : (le tâ') fait partie des pronoms suffixes.",
+"r": "و ص ل"
 },
 {
 "ar": "الِاتِّصَالُ (مص)",
@@ -36621,7 +37110,8 @@ var VOCAB_FILE={
 "sk": [
 "rappeler à lui faire mourir"
 ],
-"exf": "= Il l'a fait mourir."
+"exf": "= Il l'a fait mourir.",
+"r": "و ف ي"
 },
 {
 "ar": "أَوْقَاتٌ (ج)",
@@ -36794,7 +37284,8 @@ var VOCAB_FILE={
 "sk": [
 "plus pieux"
 ],
-"exf": "Très pieux, celui des gens qui s'éloigne le plus des interdits."
+"exf": "Très pieux, celui des gens qui s'éloigne le plus des interdits.",
+"r": "و ق ي"
 },
 {
 "ar": "الْوِقَايَةُ",
@@ -36858,7 +37349,8 @@ var VOCAB_FILE={
 "sk": [
 "générateurs"
 ],
-"exf": "Des machines qui produisent l'électricité."
+"exf": "Des machines qui produisent l'électricité.",
+"r": "و ل د"
 },
 {
 "ar": "الْمِيلَادُ (قَبْلَ الْمِيلَادِ)",
@@ -36882,7 +37374,8 @@ var VOCAB_FILE={
 "banquet",
 "festin"
 ],
-"exf": "Le repas des invités."
+"exf": "Le repas des invités.",
+"r": "و ل م"
 },
 {
 "ar": "وَلِيَ / يَلِي",
@@ -37072,7 +37565,8 @@ var VOCAB_FILE={
 "sk": [
 "réveiller"
 ],
-"exf": "Il l'a réveillé."
+"exf": "Il l'a réveillé.",
+"r": "ي ق ظ"
 },
 {
 "ar": "يَقِينٌ",
@@ -37139,7 +37633,8 @@ var VOCAB_FILE={
 "sk": [
 "chameaux"
 ],
-"exf": "= chameaux."
+"exf": "= chameaux.",
+"r": "أ ب ل"
 },
 {
 "ar": "إِبَّانٌ",
@@ -37188,7 +37683,8 @@ var VOCAB_FILE={
 "sk": [
 "égoïsme"
 ],
-"exf": "L'amour de soi. ≠ l'altruisme."
+"exf": "L'amour de soi. ≠ l'altruisme.",
+"r": "أ ث ر"
 },
 {
 "ar": "آثَرَ / يُؤْثِرُ",
@@ -37284,7 +37780,8 @@ var VOCAB_FILE={
 "sk": [
 "péchés"
 ],
-"exf": "= les péchés."
+"exf": "= les péchés.",
+"r": "أ ث م"
 },
 {
 "ar": "أَثِيمٌ",
@@ -37307,7 +37804,8 @@ var VOCAB_FILE={
 "sk": [
 "saumâtre"
 ],
-"exf": "Très salée. « L'eau de mer est saumâtre. »"
+"exf": "Très salée. « L'eau de mer est saumâtre. »",
+"r": "أ ج ج"
 },
 {
 "ar": "أُجُورٌ (ج)",
@@ -37375,7 +37873,8 @@ var VOCAB_FILE={
 "sk": [
 "arrière"
 ],
-"exf": "« L'arrière d'une chose » = sa fin."
+"exf": "« L'arrière d'une chose » = sa fin.",
+"r": "أ خ ر"
 },
 {
 "ar": "إِخْوَانٌ",
@@ -37519,7 +38018,8 @@ var VOCAB_FILE={
 "sk": [
 "humain"
 ],
-"exf": "= être humain."
+"exf": "= être humain.",
+"r": "أ د م"
 },
 {
 "ar": "إِدَاوَةٌ",
@@ -37531,7 +38031,8 @@ var VOCAB_FILE={
 "gourde",
 "cruche"
 ],
-"exf": "Un récipient dans lequel on transporte l'eau."
+"exf": "Un récipient dans lequel on transporte l'eau.",
+"r": "أ د و"
 },
 {
 "ar": "تَأْدِيَةٌ (مص)",
@@ -37542,7 +38043,8 @@ var VOCAB_FILE={
 "sk": [
 "accomplissement"
 ],
-"exf": "Addâ (verbe)."
+"exf": "Addâ (verbe).",
+"r": "أ د ي"
 },
 {
 "ar": "إِذَا (الْفُجَائِيَّةُ)",
@@ -37588,7 +38090,8 @@ var VOCAB_FILE={
 "sk": [
 "qui demande la permission"
 ],
-"exf": "Celui qui demande la permission."
+"exf": "Celui qui demande la permission.",
+"r": "أ ذ ن"
 },
 {
 "ar": "الْأَذَى (فِي الْفِقْهِ)",
@@ -37611,7 +38114,8 @@ var VOCAB_FILE={
 "sk": [
 "nuisible"
 ],
-"exf": "Ce qui cause le dommage et le mal."
+"exf": "Ce qui cause le dommage et le mal.",
+"r": "أ ذ ي"
 },
 {
 "ar": "أَرِيبٌ",
@@ -37622,7 +38126,8 @@ var VOCAB_FILE={
 "sk": [
 "très intelligent"
 ],
-"exf": "Très intelligent."
+"exf": "Très intelligent.",
+"r": "أ ر ب"
 },
 {
 "ar": "الْأُرْدُنُّ",
@@ -37665,7 +38170,8 @@ var VOCAB_FILE={
 "sk": [
 "insomnie"
 ],
-"exf": "La perte du sommeil la nuit."
+"exf": "La perte du sommeil la nuit.",
+"r": "أ ر ق"
 },
 {
 "ar": "الْأَرَائِكُ",
@@ -37676,7 +38182,8 @@ var VOCAB_FILE={
 "sk": [
 "divans"
 ],
-"exf": "Les longs sièges confortables."
+"exf": "Les longs sièges confortables.",
+"r": "أ ر ك"
 },
 {
 "ar": "إِرَمُ (مَكَانٌ)",
@@ -37785,7 +38292,8 @@ var VOCAB_FILE={
 "sk": [
 "établissements scolaires"
 ],
-"exf": "(Les écoles et les universités font partie des établissements d'enseignement.)"
+"exf": "(Les écoles et les universités font partie des établissements d'enseignement.)",
+"r": "أ س س"
 },
 {
 "ar": "الْأَسَفُ",
@@ -37809,7 +38317,8 @@ var VOCAB_FILE={
 "sk": [
 "s attrister"
 ],
-"exf": "= être triste. ≠ se réjouir."
+"exf": "= être triste. ≠ se réjouir.",
+"r": "أ س ي"
 },
 {
 "ar": "أَوَاصِرُ (ج)",
@@ -37853,7 +38362,8 @@ var VOCAB_FILE={
 "sk": [
 "horizon"
 ],
-"exf": "« Il a regardé l'horizon supérieur » : il a regardé le ciel au-dessus de lui."
+"exf": "« Il a regardé l'horizon supérieur » : il a regardé le ciel au-dessus de lui.",
+"r": "أ ف ق"
 },
 {
 "ar": "آفَةٌ",
@@ -37864,7 +38374,8 @@ var VOCAB_FILE={
 "sk": [
 "fléau"
 ],
-"exf": "Tout ce qui cause la corruption."
+"exf": "Tout ce qui cause la corruption.",
+"r": "أ و ف"
 },
 {
 "ar": "آكَدُ (لِلتَّفْضِيلِ)",
@@ -38052,7 +38563,7 @@ var VOCAB_FILE={
 "ex": "حُكَّامٌ. أَمِيرٌ (م).",
 "q": 3.79,
 "t": "poli",
-"r": "أ م ي ر",
+"r": "أ م ر",
 "sk": [
 "émirs",
 "princes"
@@ -38106,7 +38617,8 @@ var VOCAB_FILE={
 "sk": [
 "diriger la prière"
 ],
-"exf": "« Il a dirigé les gens dans la prière » : il est devenu leur imam."
+"exf": "« Il a dirigé les gens dans la prière » : il est devenu leur imam.",
+"r": "أ م م"
 },
 {
 "ar": "الْأُمِّيَّةُ",
@@ -38117,7 +38629,8 @@ var VOCAB_FILE={
 "sk": [
 "analphabétisme"
 ],
-"exf": "= ne savoir ni lire ni écrire. ≠ le savoir."
+"exf": "= ne savoir ni lire ni écrire. ≠ le savoir.",
+"r": "أ م م"
 },
 {
 "ar": "أَئِمَّةٌ (ج) (2)",
@@ -38129,7 +38642,8 @@ var VOCAB_FILE={
 "imams",
 "dirigeants"
 ],
-"exf": "(= ceux qui détiennent l'autorité.) Imâm (sing.)."
+"exf": "(= ceux qui détiennent l'autorité.) Imâm (sing.).",
+"r": "أ م م"
 },
 {
 "ar": "أَمِنَ / يَأْمَنُ",
@@ -38254,7 +38768,8 @@ var VOCAB_FILE={
 "sk": [
 "réprimander"
 ],
-"exf": "= blâmer."
+"exf": "= blâmer.",
+"r": "أ ن ب"
 },
 {
 "ar": "أُنْبُوبٌ",
@@ -38293,7 +38808,8 @@ var VOCAB_FILE={
 "sk": [
 "féminin réel"
 ],
-"exf": "Le fait qu'un nom soit réellement féminin, comme (Khadîja). ≠ féminin figuré."
+"exf": "Le fait qu'un nom soit réellement féminin, comme (Khadîja). ≠ féminin figuré.",
+"r": "أ ن ث"
 },
 {
 "ar": "تَأْنِيثٌ مَجَازِيٌّ (فِي النَّحْوِ)",
@@ -38304,7 +38820,8 @@ var VOCAB_FILE={
 "sk": [
 "féminin figuré"
 ],
-"exf": "Le fait qu'un nom soit féminin sans l'être réellement, comme (ach-chams, le soleil). « Dans (al-umm, la mère) il y a un féminin réel, et dans (ach-chams) un féminin figuré. »"
+"exf": "Le fait qu'un nom soit féminin sans l'être réellement, comme (ach-chams, le soleil). « Dans (al-umm, la mère) il y a un féminin réel, et dans (ach-chams) un féminin figuré. »",
+"r": "أ ن ث"
 },
 {
 "ar": "الْإِنْجِيلُ",
@@ -38513,7 +39030,8 @@ var VOCAB_FILE={
 "pl": [
 "الْبَاحِثُ",
 "الْبَاحِثُونَ"
-]
+],
+"r": "ب ح ث"
 },
 {
 "ar": "بُخَارٌ",
@@ -38548,7 +39066,8 @@ var VOCAB_FILE={
 "sk": [
 "navires à vapeur"
 ],
-"exf": "= navires (pl.)."
+"exf": "= navires (pl.).",
+"r": "ب خ ر"
 },
 {
 "ar": "بُخْلٌ (مص)",
@@ -38636,7 +39155,8 @@ var VOCAB_FILE={
 "sk": [
 "primitif"
 ],
-"exf": "Tout ce qui suit la manière de l'homme primitif."
+"exf": "Tout ce qui suit la manière de l'homme primitif.",
+"r": "ب د أ"
 },
 {
 "ar": "مَبْدَأٌ (م)",
@@ -38773,7 +39293,8 @@ var VOCAB_FILE={
 "sk": [
 "au lieu de"
 ],
-"exf": "« À la place de cela » : il prend sa place. « Le malade a prié assis au lieu de debout. »"
+"exf": "« À la place de cela » : il prend sa place. « Le malade a prié assis au lieu de debout. »",
+"r": "ب د ل"
 },
 {
 "ar": "تَبَادُلٌ",
@@ -38832,7 +39353,8 @@ var VOCAB_FILE={
 "sk": [
 "présence d esprit"
 ],
-"exf": "« Il a de la présence d'esprit » = il est intelligent."
+"exf": "« Il a de la présence d'esprit » = il est intelligent.",
+"r": "ب د ه"
 },
 {
 "ar": "أَبْدَى / يُبْدِي",
@@ -38857,7 +39379,8 @@ var VOCAB_FILE={
 "désert",
 "steppe"
 ],
-"exf": "= le désert."
+"exf": "= le désert.",
+"r": "ب د و"
 },
 {
 "ar": "بَرِئَ / يَبْرَأُ",
@@ -38908,7 +39431,8 @@ var VOCAB_FILE={
 "pl": [
 "بَرِيءٌ",
 "أَبْرِيَاءُ"
-]
+],
+"r": "ب ر أ"
 },
 {
 "ar": "الْبُرْجُ",
@@ -38948,7 +39472,8 @@ var VOCAB_FILE={
 "sk": [
 "quitter"
 ],
-"exf": "« Il a quitté le lieu » : il l'a laissé et en est parti."
+"exf": "« Il a quitté le lieu » : il l'a laissé et en est parti.",
+"r": "ب ر ح"
 },
 {
 "ar": "بُرْدَةٌ",
@@ -38999,7 +39524,8 @@ var VOCAB_FILE={
 "sk": [
 "isthme entre mort et résurrection"
 ],
-"exf": "Le temps qui va de la mort à la résurrection."
+"exf": "Le temps qui va de la mort à la résurrection.",
+"r": "ب ر ز خ"
 },
 {
 "ar": "بَارِعٌ",
@@ -39084,7 +39610,8 @@ var VOCAB_FILE={
 "sk": [
 "conclure un accord"
 ],
-"exf": "« Il a conclu l'affaire » : il l'a scellée et confirmée."
+"exf": "« Il a conclu l'affaire » : il l'a scellée et confirmée.",
+"r": "ب ر م"
 },
 {
 "ar": "بَرَامِجُ",
@@ -39107,7 +39634,8 @@ var VOCAB_FILE={
 "jardin",
 "verger"
 ],
-"exf": "Une terre plantée d'arbres fruitiers et de fleurs."
+"exf": "Une terre plantée d'arbres fruitiers et de fleurs.",
+"r": "ب س ت ن"
 },
 {
 "ar": "بُسُطٌ (ج)",
@@ -39251,7 +39779,8 @@ var VOCAB_FILE={
 "sk": [
 "plus horrible"
 ],
-"exf": "= plus laid. ≠ plus beau."
+"exf": "= plus laid. ≠ plus beau.",
+"r": "ب ش ع"
 },
 {
 "ar": "بَصَرٌ",
@@ -39425,7 +39954,8 @@ var VOCAB_FILE={
 "sk": [
 "ressuscités"
 ],
-"exf": "Allah les fera sortir vivants de leurs tombes le Jour de la Résurrection."
+"exf": "Allah les fera sortir vivants de leurs tombes le Jour de la Résurrection.",
+"r": "ب ع ث"
 },
 {
 "ar": "الْبِغَالُ",
@@ -39436,7 +39966,8 @@ var VOCAB_FILE={
 "sk": [
 "mulets"
 ],
-"exf": "Une sorte d'équidé dont la mère est une jument et le père un âne."
+"exf": "Une sorte d'équidé dont la mère est une jument et le père un âne.",
+"r": "ب غ ل"
 },
 {
 "ar": "ابْتَغَى / يَبْتَغِي (2)",
@@ -39679,7 +40210,8 @@ var VOCAB_FILE={
 "sk": [
 "se mouiller"
 ],
-"exf": "L'eau l'a touché. ≠ sécher."
+"exf": "L'eau l'a touché. ≠ sécher.",
+"r": "ب ل ل"
 },
 {
 "ar": "مُبَلَّلٌ",
@@ -39690,7 +40222,8 @@ var VOCAB_FILE={
 "sk": [
 "mouillé"
 ],
-"exf": "≠ sec."
+"exf": "≠ sec.",
+"r": "ب ل ل"
 },
 {
 "ar": "مَبْلُولٌ – مَبْلُولَةٌ",
@@ -39702,7 +40235,8 @@ var VOCAB_FILE={
 "humide",
 "mouillé"
 ],
-"exf": "= mouillé. ≠ sec."
+"exf": "= mouillé. ≠ sec.",
+"r": "ب ل ل"
 },
 {
 "ar": "بَلَا / يَبْلُو",
@@ -39750,7 +40284,8 @@ var VOCAB_FILE={
 "clauses",
 "articles"
 ],
-"exf": "(= les articles de la convention) : ses paragraphes."
+"exf": "(= les articles de la convention) : ses paragraphes.",
+"r": "ب ن د"
 },
 {
 "ar": "بَنَى / يَبْنِي (فِي النَّحْوِ)",
@@ -39942,7 +40477,8 @@ var VOCAB_FILE={
 "sk": [
 "qu atil donc pourquoi"
 ],
-"exf": "(Toujours annexé à un nom qui suit) = pourquoi ? « Qu'as-tu à ne pas lire ce livre ? »"
+"exf": "(Toujours annexé à un nom qui suit) = pourquoi ? « Qu'as-tu à ne pas lire ce livre ? »",
+"r": "ب و ل"
 },
 {
 "ar": "الْبِيئَةُ",
@@ -39953,7 +40489,8 @@ var VOCAB_FILE={
 "sk": [
 "environnement"
 ],
-"exf": "Tout ce qui entoure l'homme : terre, gens et choses."
+"exf": "Tout ce qui entoure l'homme : terre, gens et choses.",
+"r": "ب و أ"
 },
 {
 "ar": "بَيْتُ الْمَالِ",
@@ -40024,7 +40561,8 @@ var VOCAB_FILE={
 "sk": [
 "serment d allégeance"
 ],
-"exf": "= l'accord, = le pacte."
+"exf": "= l'accord, = le pacte.",
+"r": "ب ي ع"
 },
 {
 "ar": "الْمُبَايَعَةُ (مص)",
@@ -40107,7 +40645,8 @@ var VOCAB_FILE={
 "partisans",
 "adeptes"
 ],
-"exf": "= suiveurs, = partisans."
+"exf": "= suiveurs, = partisans.",
+"r": "ت ب ع"
 },
 {
 "ar": "تَتَبَّعَ / يَتَتَبَّعُ",
@@ -40180,7 +40719,8 @@ var VOCAB_FILE={
 "sk": [
 "côtes de la poitrine"
 ],
-"exf": "Les os de la poitrine."
+"exf": "Les os de la poitrine.",
+"r": "ت ر ب"
 },
 {
 "ar": "ذُو مَتْرَبَةٍ",
@@ -40191,7 +40731,8 @@ var VOCAB_FILE={
 "sk": [
 "misérable dans la poussière"
 ],
-"exf": "= pauvre."
+"exf": "= pauvre.",
+"r": "ت ر ب"
 },
 {
 "ar": "تَرَفٌ",
@@ -40266,7 +40807,8 @@ var VOCAB_FILE={
 "perfection",
 "maîtrise"
 ],
-"exf": "Atqana (verbe). = bien faire."
+"exf": "Atqana (verbe). = bien faire.",
+"r": "ت ق ن"
 },
 {
 "ar": "مُتْقَنٌ",
@@ -40304,7 +40846,8 @@ var VOCAB_FILE={
 "avoir lieu",
 "effectué"
 ],
-"exf": "= se terminer, devenir complet."
+"exf": "= se terminer, devenir complet.",
+"r": "ت م م"
 },
 {
 "ar": "إِتْمَامٌ (مص)",
@@ -40327,7 +40870,8 @@ var VOCAB_FILE={
 "sk": [
 "accusation"
 ],
-"exf": "(Voir : w h m.)"
+"exf": "(Voir : w h m.)",
+"r": "و ه م"
 },
 {
 "ar": "تَابَ / يَتُوبُ",
@@ -40351,7 +40895,8 @@ var VOCAB_FILE={
 "offrir",
 "permettre"
 ],
-"exf": "= accorder et donner. « Il lui a offert l'occasion » : il lui a donné l'occasion."
+"exf": "= accorder et donner. « Il lui a offert l'occasion » : il lui a donné l'occasion.",
+"r": "ت ي ح"
 }
 ]
 },
@@ -40371,7 +40916,8 @@ var VOCAB_FILE={
 "sk": [
 "vengeance"
 ],
-"exf": "« L'homme a vengé son frère » : il a tué celui qui avait tué son frère."
+"exf": "« L'homme a vengé son frère » : il a tué celui qui avait tué son frère.",
+"r": "ث أ ر"
 },
 {
 "ar": "أَثْبَتَ / يُثْبِتُ",
@@ -40444,7 +40990,8 @@ var VOCAB_FILE={
 "sk": [
 "perdition"
 ],
-"exf": "= perdition."
+"exf": "= perdition.",
+"r": "ث ب ر"
 },
 {
 "ar": "الثَّرْوَةُ",
@@ -40455,7 +41002,8 @@ var VOCAB_FILE={
 "sk": [
 "richesse"
 ],
-"exf": "Beaucoup d'argent."
+"exf": "Beaucoup d'argent.",
+"r": "ث ر و"
 },
 {
 "ar": "ثَرِيٌّ – ثَرِيَّةٌ",
@@ -40490,7 +41038,8 @@ var VOCAB_FILE={
 "sk": [
 "serpent"
 ],
-"exf": "(Un animal.)"
+"exf": "(Un animal.)",
+"r": "ث ع ب"
 },
 {
 "ar": "ثَغْرٌ",
@@ -40577,7 +41126,8 @@ var VOCAB_FILE={
 "sk": [
 "redressement de la lance"
 ],
-"exf": "« Le redressement de la lance » : son amélioration."
+"exf": "« Le redressement de la lance » : son amélioration.",
+"r": "ث ق ف"
 },
 {
 "ar": "ثَقَافَةٌ",
@@ -40770,7 +41320,8 @@ var VOCAB_FILE={
 "sk": [
 "djoubba manteau de laine"
 ],
-"exf": "Un vêtement fait de laine."
+"exf": "Un vêtement fait de laine.",
+"r": "ج ب ب"
 },
 {
 "ar": "جَبَرَهُ / يَجْبُرُهُ",
@@ -40782,7 +41333,8 @@ var VOCAB_FILE={
 "réparer",
 "combler"
 ],
-"exf": "Il a complété ce qui lui manquait."
+"exf": "Il a complété ce qui lui manquait.",
+"r": "ج ب ر"
 },
 {
 "ar": "أَجْبَرَهُ / يُجْبِرُهُ",
@@ -40793,7 +41345,8 @@ var VOCAB_FILE={
 "sk": [
 "contraindre"
 ],
-"exf": "Il l'a fait faire une chose qu'il ne désirait pas."
+"exf": "Il l'a fait faire une chose qu'il ne désirait pas.",
+"r": "ج ب ر"
 },
 {
 "ar": "إِجْبَارٌ (مص)",
@@ -40828,7 +41381,8 @@ var VOCAB_FILE={
 "sk": [
 "attelle"
 ],
-"exf": "Des baguettes que l'on pose sur le membre cassé."
+"exf": "Des baguettes que l'on pose sur le membre cassé.",
+"r": "ج ب ر"
 },
 {
 "ar": "الْجَبَائِرُ (ج)",
@@ -40843,7 +41397,8 @@ var VOCAB_FILE={
 "pl": [
 "الْجَبِيرَةُ",
 "الْجَبَائِرُ"
-]
+],
+"r": "ج ب ر"
 },
 {
 "ar": "جِبْرِيلُ",
@@ -40865,7 +41420,8 @@ var VOCAB_FILE={
 "sk": [
 "plâtre"
 ],
-"exf": "Une matière blanche qui, mêlée à l'eau, sèche et devient dure comme la pierre. « On pose le plâtre sur le membre cassé. »"
+"exf": "Une matière blanche qui, mêlée à l'eau, sèche et devient dure comme la pierre. « On pose le plâtre sur le membre cassé. »",
+"r": "ج ب س"
 },
 {
 "ar": "جُبْنٌ (2)",
@@ -40926,7 +41482,8 @@ var VOCAB_FILE={
 "aride",
 "stérile"
 ],
-"exf": "« Une terre aride » : une terre sans culture ni eau."
+"exf": "« Une terre aride » : une terre sans culture ni eau.",
+"r": "ج د ب"
 },
 {
 "ar": "جَدَّ / يَجِدُّ",
@@ -40937,7 +41494,8 @@ var VOCAB_FILE={
 "sk": [
 "nouveau"
 ],
-"exf": "C'est devenu nouveau."
+"exf": "C'est devenu nouveau.",
+"r": "ج د د"
 },
 {
 "ar": "الْجِدُّ",
@@ -40948,7 +41506,8 @@ var VOCAB_FILE={
 "sk": [
 "sérieux"
 ],
-"exf": "= l'application. ≠ la plaisanterie."
+"exf": "= l'application. ≠ la plaisanterie.",
+"r": "ج د د"
 },
 {
 "ar": "الْجَادَّةُ",
@@ -40960,7 +41519,8 @@ var VOCAB_FILE={
 "grandroute",
 "bonne voie"
 ],
-"exf": "Le milieu du chemin, (= ce qui est juste)."
+"exf": "Le milieu du chemin, (= ce qui est juste).",
+"r": "ج د د"
 },
 {
 "ar": "أَجْدَرُ",
@@ -40983,7 +41543,8 @@ var VOCAB_FILE={
 "sk": [
 "mur"
 ],
-"exf": "= mur."
+"exf": "= mur.",
+"r": "ج د ر"
 },
 {
 "ar": "جَادَلَ / يُجَادِلُ",
@@ -41144,7 +41705,8 @@ var VOCAB_FILE={
 "sk": [
 "traîner"
 ],
-"exf": "« Il l'a traîné » : il l'a tiré sur le sol en marchant."
+"exf": "« Il l'a traîné » : il l'a tiré sur le sol en marchant.",
+"r": "ج ر ر"
 },
 {
 "ar": "جَرَّ عَلَيْهِ / يَجُرُّ",
@@ -41155,7 +41717,8 @@ var VOCAB_FILE={
 "sk": [
 "attirer sur quelqu un"
 ],
-"exf": "= causer à."
+"exf": "= causer à.",
+"r": "ج ر ر"
 },
 {
 "ar": "جَرَّ / يَجُرُّ (فِي النَّحْوِ)",
@@ -41166,7 +41729,8 @@ var VOCAB_FILE={
 "sk": [
 "mettre au cas indirect"
 ],
-"exf": "« La préposition met le nom au cas indirect » : elle met une kasra à sa fin."
+"exf": "« La préposition met le nom au cas indirect » : elle met une kasra à sa fin.",
+"r": "ج ر ر"
 },
 {
 "ar": "الْجَارُّ وَالْمَجْرُورُ",
@@ -41238,7 +41802,8 @@ var VOCAB_FILE={
 "suffire",
 "tenir lieu de"
 ],
-"exf": "= le dispenser de, = tenir lieu de, = le remplacer."
+"exf": "= le dispenser de, = tenir lieu de, = le remplacer.",
+"r": "ج ز أ"
 },
 {
 "ar": "الْجَزَّارُ",
@@ -41284,7 +41849,8 @@ var VOCAB_FILE={
 "sk": [
 "au jussif"
 ],
-"exf": "« Un verbe au jussif » : une particule d'apocope le précède."
+"exf": "« Un verbe au jussif » : une particule d'apocope le précède.",
+"r": "ج ز م"
 },
 {
 "ar": "جَازَى / يُجَازِي",
@@ -41307,7 +41873,8 @@ var VOCAB_FILE={
 "sk": [
 "qui rétribue"
 ],
-"exf": "= celui qui donne."
+"exf": "= celui qui donne.",
+"r": "ج ز ي"
 },
 {
 "ar": "جِسْرٌ",
@@ -41396,7 +41963,8 @@ var VOCAB_FILE={
 "séché",
 "déshydraté"
 ],
-"exf": "Il a séché et est devenu sec après que son eau est partie."
+"exf": "Il a séché et est devenu sec après que son eau est partie.",
+"r": "ج ف ف"
 },
 {
 "ar": "جَلْبٌ (مص)",
@@ -41408,7 +41976,8 @@ var VOCAB_FILE={
 "apport",
 "importation"
 ],
-"exf": "« Apporter une chose » : la faire venir."
+"exf": "« Apporter une chose » : la faire venir.",
+"r": "ج ل ب"
 },
 {
 "ar": "جِلْدٌ",
@@ -41469,7 +42038,8 @@ var VOCAB_FILE={
 "sk": [
 "majestueux"
 ],
-"exf": "= être immense."
+"exf": "= être immense.",
+"r": "ج ل ل"
 },
 {
 "ar": "جُلٌّ",
@@ -41480,7 +42050,8 @@ var VOCAB_FILE={
 "sk": [
 "majeure partie"
 ],
-"exf": "« La majeure partie d'une chose » : la plus grande partie."
+"exf": "« La majeure partie d'une chose » : la plus grande partie.",
+"r": "ج ل ل"
 },
 {
 "ar": "جَلَالٌ",
@@ -41512,7 +42083,7 @@ var VOCAB_FILE={
 "ex": "الْحِجَارَةُ الصَّغِيرَةُ، الْحَصَى الصَّغِيرُ.",
 "q": 2.33,
 "t": "natu",
-"r": "ج م ا ر",
+"r": "ج م ر",
 "sk": [
 "petits cailloux"
 ],
@@ -41527,7 +42098,8 @@ var VOCAB_FILE={
 "sk": [
 "nettoyage avec des pierres"
 ],
-"exf": "Utiliser de petits cailloux pour nettoyer les deux voies naturelles ou l'une d'elles."
+"exf": "Utiliser de petits cailloux pour nettoyer les deux voies naturelles ou l'une d'elles.",
+"r": "ج م ر"
 },
 {
 "ar": "مُجَمِّدٌ",
@@ -41616,7 +42188,8 @@ var VOCAB_FILE={
 "sk": [
 "sociologie"
 ],
-"exf": "« La sociologie » : une science qui explique la relation de l'individu avec la société."
+"exf": "« La sociologie » : une science qui explique la relation de l'individu avec la société.",
+"r": "ج م ع"
 },
 {
 "ar": "الْمُجْتَمَعُ",
@@ -41639,7 +42212,8 @@ var VOCAB_FILE={
 "sk": [
 "participants réunion"
 ],
-"exf": "Ceux qui se réunissent pour discuter et étudier une affaire."
+"exf": "Ceux qui se réunissent pour discuter et étudier une affaire.",
+"r": "ج م ع"
 },
 {
 "ar": "جَوَامِعُ الْكَلِمِ",
@@ -41683,7 +42257,8 @@ var VOCAB_FILE={
 "sk": [
 "social"
 ],
-"exf": "Les questions liées à la société."
+"exf": "Les questions liées à la société.",
+"r": "ج م ع"
 },
 {
 "ar": "الْجِمَالُ (ج)",
@@ -41706,7 +42281,8 @@ var VOCAB_FILE={
 "sk": [
 "globalement"
 ],
-"exf": "≠ en détail."
+"exf": "≠ en détail.",
+"r": "ج م ل"
 },
 {
 "ar": "جُمْلَةٌ (مِنَ الْأُمُورِ)",
@@ -41729,7 +42305,8 @@ var VOCAB_FILE={
 "sk": [
 "abondant"
 ],
-"exf": "= abondant. ≠ peu."
+"exf": "= abondant. ≠ peu.",
+"r": "ج م م"
 },
 {
 "ar": "الْجَنْبُ",
@@ -41764,7 +42341,8 @@ var VOCAB_FILE={
 "sk": [
 "écarter"
 ],
-"exf": "Il l'a écarté."
+"exf": "Il l'a écarté.",
+"r": "ج ن ب"
 },
 {
 "ar": "الْجَنَابَةُ (مص)",
@@ -41813,7 +42391,8 @@ var VOCAB_FILE={
 "funérailles",
 "dépouille"
 ],
-"exf": "(= le mort avant son enterrement.) « La prière funéraire » : la prière sur le mort."
+"exf": "(= le mort avant son enterrement.) « La prière funéraire » : la prière sur le mort.",
+"r": "ج ن ز"
 },
 {
 "ar": "أَجِنَّةٌ (ج)",
@@ -41828,7 +42407,8 @@ var VOCAB_FILE={
 "pl": [
 "جَنِينٌ",
 "أَجِنَّةٌ"
-]
+],
+"r": "ج ن ن"
 },
 {
 "ar": "جَنَى / يَجْنِي",
@@ -41927,7 +42507,8 @@ var VOCAB_FILE={
 "joyau",
 "pierre précieuse"
 ],
-"exf": "Une pierre très précieuse."
+"exf": "Une pierre très précieuse.",
+"r": "ج و ه ر"
 },
 {
 "ar": "جَهْلٌ",
@@ -42112,7 +42693,8 @@ var VOCAB_FILE={
 "sk": [
 "noix"
 ],
-"exf": "Une seule noix."
+"exf": "Une seule noix.",
+"r": "ج و ز"
 },
 {
 "ar": "أَجَازَهُ / يُجِيزُهُ",
@@ -42123,7 +42705,8 @@ var VOCAB_FILE={
 "sk": [
 "récompenser"
 ],
-"exf": "(= il l'a récompensé.)"
+"exf": "(= il l'a récompensé.)",
+"r": "ج و ز"
 },
 {
 "ar": "جَائِزَةٌ",
@@ -42224,7 +42807,8 @@ var VOCAB_FILE={
 "sk": [
 "poche"
 ],
-"exf": "(Dans le vêtement.)"
+"exf": "(Dans le vêtement.)",
+"r": "ج ي ب"
 },
 {
 "ar": "جِيلٌ",
@@ -42272,7 +42856,8 @@ var VOCAB_FILE={
 "sk": [
 "comme c est bien"
 ],
-"exf": "« Comme l'application est bonne ! » : je loue l'application."
+"exf": "« Comme l'application est bonne ! » : je loue l'application.",
+"r": "ح ب ب"
 },
 {
 "ar": "أَحَبُّ",
@@ -42284,7 +42869,8 @@ var VOCAB_FILE={
 "plus aimé",
 "préférable"
 ],
-"exf": "Plus aimé."
+"exf": "Plus aimé.",
+"r": "ح ب ب"
 },
 {
 "ar": "تَحَابَّ / يَتَحَابُّ",
@@ -42295,7 +42881,8 @@ var VOCAB_FILE={
 "sk": [
 "s aimer mutuellement"
 ],
-"exf": "« Ils se sont aimés » : ils se sont aimés les uns les autres."
+"exf": "« Ils se sont aimés » : ils se sont aimés les uns les autres.",
+"r": "ح ب ب"
 },
 {
 "ar": "اسْتَحَبَّ / يَسْتَحِبُّ",
@@ -42307,7 +42894,8 @@ var VOCAB_FILE={
 "trouver bon",
 "recommander"
 ],
-"exf": "« Il est recommandé » : il est bien. « Il est recommandé de faire le bien. »"
+"exf": "« Il est recommandé » : il est bien. « Il est recommandé de faire le bien. »",
+"r": "ح ب ب"
 },
 {
 "ar": "مُحِبٌّ – مُحِبَّةٌ (وصف)",
@@ -42318,7 +42906,8 @@ var VOCAB_FILE={
 "sk": [
 "qui aime"
 ],
-"exf": "Ahabba (verbe)."
+"exf": "Ahabba (verbe).",
+"r": "ح ب ب"
 },
 {
 "ar": "مُتَحَابٌّ (وصف)",
@@ -42329,7 +42918,8 @@ var VOCAB_FILE={
 "sk": [
 "qui s aiment mutuellement"
 ],
-"exf": "Tahâbba (verbe)."
+"exf": "Tahâbba (verbe).",
+"r": "ح ب ب"
 },
 {
 "ar": "الْحُبُوبُ",
@@ -42340,7 +42930,8 @@ var VOCAB_FILE={
 "sk": [
 "céréales"
 ],
-"exf": "« Le riz, le blé et le maïs font partie des céréales. »"
+"exf": "« Le riz, le blé et le maïs font partie des céréales. »",
+"r": "ح ب ب"
 },
 {
 "ar": "حَبَسَ / يَحْبِسُ",
@@ -42375,7 +42966,8 @@ var VOCAB_FILE={
 "sk": [
 "rendre vain"
 ],
-"exf": "« Allah a rendu vaine son œuvre » : Il l'a annulée."
+"exf": "« Allah a rendu vaine son œuvre » : Il l'a annulée.",
+"r": "ح ب ط"
 },
 {
 "ar": "حِبَالٌ (ج)",
@@ -42426,7 +43018,8 @@ var VOCAB_FILE={
 "sk": [
 "impératif"
 ],
-"exf": "= nécessaire."
+"exf": "= nécessaire.",
+"r": "ح ت م"
 },
 {
 "ar": "حَجَبَ / يَحْجُبُ",
@@ -42513,7 +43106,8 @@ var VOCAB_FILE={
 "argument",
 "preuve"
 ],
-"exf": "= preuve."
+"exf": "= preuve.",
+"r": "ح ج ج"
 },
 {
 "ar": "الْحُجَرُ (ج)",
@@ -42588,7 +43182,8 @@ var VOCAB_FILE={
 "incident",
 "événement"
 ],
-"exf": "Une chose qui s'est produite récemment."
+"exf": "Une chose qui s'est produite récemment.",
+"r": "ح د ث"
 },
 {
 "ar": "الْأَحْدَاثُ (ج)",
@@ -42623,7 +43218,8 @@ var VOCAB_FILE={
 "sk": [
 "nouveautés innovations"
 ],
-"exf": "« Les nouveautés » : les choses nouvelles."
+"exf": "« Les nouveautés » : les choses nouvelles.",
+"r": "ح د ث"
 },
 {
 "ar": "الْمُحَادَثَةُ",
@@ -42646,7 +43242,8 @@ var VOCAB_FILE={
 "sk": [
 "peine légale"
 ],
-"exf": "« Une peine légale » : un châtiment fixé par la Loi."
+"exf": "« Une peine légale » : un châtiment fixé par la Loi.",
+"r": "ح د د"
 },
 {
 "ar": "حِدَّةٌ",
@@ -42772,7 +43369,8 @@ var VOCAB_FILE={
 "gêne",
 "scrupule"
 ],
-"exf": "Le sentiment d'être en faute."
+"exf": "Le sentiment d'être en faute.",
+"r": "ح ر ج"
 },
 {
 "ar": "حُرٌّ",
@@ -42783,7 +43381,8 @@ var VOCAB_FILE={
 "sk": [
 "libre"
 ],
-"exf": "≠ esclave."
+"exf": "≠ esclave.",
+"r": "ح ر ر"
 },
 {
 "ar": "حَرَّرَ / يُحَرِّرُ",
@@ -42806,7 +43405,8 @@ var VOCAB_FILE={
 "sk": [
 "liberté"
 ],
-"exf": "≠ l'esclavage."
+"exf": "≠ l'esclavage.",
+"r": "ح ر ر"
 },
 {
 "ar": "تَحْرِيرٌ",
@@ -42925,7 +43525,8 @@ var VOCAB_FILE={
 "sk": [
 "mouvements"
 ],
-"exf": "« Les mouvements de réforme » : les appels à la réforme."
+"exf": "« Les mouvements de réforme » : les appels à la réforme.",
+"r": "ح ر ك"
 },
 {
 "ar": "مُتَحَرِّكٌ (فِي النَّحْوِ)",
@@ -43034,7 +43635,8 @@ var VOCAB_FILE={
 "coalisés",
 "partis"
 ],
-"exf": "Les groupes de gens."
+"exf": "Les groupes de gens.",
+"r": "ح ز ب"
 },
 {
 "ar": "حَزَّ / يَحُزُّ",
@@ -43045,7 +43647,8 @@ var VOCAB_FILE={
 "sk": [
 "entailler"
 ],
-"exf": "Il y a laissé une marque avec un couteau ou autre. « Il a entaillé la branche » : il a coupé autour sans la couper entièrement."
+"exf": "Il y a laissé une marque avec un couteau ou autre. « Il a entaillé la branche » : il a coupé autour sans la couper entièrement.",
+"r": "ح ز ز"
 },
 {
 "ar": "حُزْمَةٌ",
@@ -43250,7 +43853,8 @@ var VOCAB_FILE={
 "sk": [
 "lieu du rassemblement"
 ],
-"exf": "Le lieu où les gens seront rassemblés le Jour de la Résurrection."
+"exf": "Le lieu où les gens seront rassemblés le Jour de la Résurrection.",
+"r": "ح ش ر"
 },
 {
 "ar": "حَصْرٌ (ج)",
@@ -43354,7 +43958,8 @@ var VOCAB_FILE={
 "sk": [
 "s inciter mutuellement"
 ],
-"exf": "Ils se sont incités les uns les autres."
+"exf": "Ils se sont incités les uns les autres.",
+"r": "ح ض ض"
 },
 {
 "ar": "احْتَطَبَ / يَحْتَطِبُ",
@@ -43378,7 +43983,8 @@ var VOCAB_FILE={
 "part",
 "chance"
 ],
-"exf": "(= part.)"
+"exf": "(= part.)",
+"r": "ح ظ ظ"
 },
 {
 "ar": "حَفَرَ / يَحْفِرُ",
@@ -43533,7 +44139,8 @@ var VOCAB_FILE={
 "juste",
 "dû"
 ],
-"exf": "« Le ciel a dû se fendre » : Allah le lui a imposé et il Lui a obéi."
+"exf": "« Le ciel a dû se fendre » : Allah le lui a imposé et il Lui a obéi.",
+"r": "ح ق ق"
 },
 {
 "ar": "حَقَّقَ / يُحَقِّقُ",
@@ -43569,7 +44176,8 @@ var VOCAB_FILE={
 "qui mérite",
 "ayant droit"
 ],
-"exf": "Istahaqqa (verbe)."
+"exf": "Istahaqqa (verbe).",
+"r": "ح ق ق"
 },
 {
 "ar": "الْحُقُوقُ (ج)",
@@ -43705,7 +44313,8 @@ var VOCAB_FILE={
 "sk": [
 "raconter"
 ],
-"exf": "= raconter une histoire."
+"exf": "= raconter une histoire.",
+"r": "ح ك ي"
 },
 {
 "ar": "حَلَفَ / يَحْلِفُ",
@@ -43762,7 +44371,8 @@ var VOCAB_FILE={
 "arriver",
 "survenir"
 ],
-"exf": "(= venir.)"
+"exf": "(= venir.)",
+"r": "ح ل ل"
 },
 {
 "ar": "حَلَّ / يَحِلُّ",
@@ -43773,7 +44383,8 @@ var VOCAB_FILE={
 "sk": [
 "devenir licite"
 ],
-"exf": "(= devenir licite.)"
+"exf": "(= devenir licite.)",
+"r": "ح ل ل"
 },
 {
 "ar": "حَلَّ (فِيهِ) / يَحِلُّ",
@@ -43785,7 +44396,8 @@ var VOCAB_FILE={
 "résider",
 "s installer"
 ],
-"exf": "Il y a séjourné."
+"exf": "Il y a séjourné.",
+"r": "ح ل ل"
 },
 {
 "ar": "الْحَلُّ",
@@ -43797,7 +44409,8 @@ var VOCAB_FILE={
 "solution",
 "résolution"
 ],
-"exf": "Connaître la réalité de l'affaire."
+"exf": "Connaître la réalité de l'affaire.",
+"r": "ح ل ل"
 },
 {
 "ar": "حِلٌّ",
@@ -43808,7 +44421,8 @@ var VOCAB_FILE={
 "sk": [
 "résident"
 ],
-"exf": "(= habitant et résident.)"
+"exf": "(= habitant et résident.)",
+"r": "ح ل ل"
 },
 {
 "ar": "الْحِلُّ",
@@ -43819,7 +44433,8 @@ var VOCAB_FILE={
 "sk": [
 "licite"
 ],
-"exf": "(= le licite.) ≠ l'illicite."
+"exf": "(= le licite.) ≠ l'illicite.",
+"r": "ح ل ل"
 },
 {
 "ar": "حُلَلٌ (ج)",
@@ -43846,7 +44461,8 @@ var VOCAB_FILE={
 "sk": [
 "rendre licite"
 ],
-"exf": "≠ interdire."
+"exf": "≠ interdire.",
+"r": "ح ل ل"
 },
 {
 "ar": "اخْتِلَالٌ (مص)",
@@ -43946,7 +44562,8 @@ var VOCAB_FILE={
 "sk": [
 "comme c est doux"
 ],
-"exf": "Il est doux."
+"exf": "Il est doux.",
+"r": "ح ل و"
 },
 {
 "ar": "أَحْلَى",
@@ -44059,7 +44676,7 @@ var VOCAB_FILE={
 "ex": "الْحِمَارُ (م).",
 "q": 3.63,
 "t": "natu",
-"r": "ح م ا ر",
+"r": "ح م ر",
 "sk": [
 "ânes"
 ],
@@ -44145,7 +44762,8 @@ var VOCAB_FILE={
 "se baigner",
 "se laver"
 ],
-"exf": "= se laver."
+"exf": "= se laver.",
+"r": "ح م م"
 },
 {
 "ar": "حَمِيمٌ",
@@ -44168,7 +44786,8 @@ var VOCAB_FILE={
 "sk": [
 "beauparent"
 ],
-"exf": "Le père et la mère du mari, et le père et la mère de l'épouse."
+"exf": "Le père et la mère du mari, et le père et la mère de l'épouse.",
+"r": "ح م و"
 },
 {
 "ar": "الْحَوَانِيتُ (ج)",
@@ -44179,7 +44798,8 @@ var VOCAB_FILE={
 "sk": [
 "boutiques"
 ],
-"exf": "Les lieux de vente et d'achat. « Au marché, il y a beaucoup de boutiques. » Hânût (sing.)."
+"exf": "Les lieux de vente et d'achat. « Au marché, il y a beaucoup de boutiques. » Hânût (sing.).",
+"r": "ح ن ت"
 },
 {
 "ar": "حَنَانٌ",
@@ -44190,7 +44810,8 @@ var VOCAB_FILE={
 "sk": [
 "tendresse"
 ],
-"exf": "Miséricorde et bienveillance."
+"exf": "Miséricorde et bienveillance.",
+"r": "ح ن ن"
 },
 {
 "ar": "انْحَنَى / يَنْحَنِي",
@@ -44202,7 +44823,8 @@ var VOCAB_FILE={
 "se pencher",
 "s incliner"
 ],
-"exf": "Il a incliné le dos vers le bas."
+"exf": "Il a incliné le dos vers le bas.",
+"r": "ح ن ي"
 },
 {
 "ar": "مُنْحَنٍ (وصف)",
@@ -44213,7 +44835,8 @@ var VOCAB_FILE={
 "sk": [
 "courbé"
 ],
-"exf": "= penché. Inhanâ (verbe)."
+"exf": "= penché. Inhanâ (verbe).",
+"r": "ح ن ي"
 },
 {
 "ar": "مَا أَحْوَجَهُ",
@@ -44224,7 +44847,8 @@ var VOCAB_FILE={
 "sk": [
 "comme il en a besoin"
 ],
-"exf": "Il en a grand besoin."
+"exf": "Il en a grand besoin.",
+"r": "ح و ج"
 },
 {
 "ar": "حَارَ / يَحَارُ",
@@ -44271,7 +44895,8 @@ var VOCAB_FILE={
 "sk": [
 "sens#perception"
 ],
-"exf": "Les organes par lesquels l'homme perçoit, comme la main et la langue. Hâssa (sing.)."
+"exf": "Les organes par lesquels l'homme perçoit, comme la main et la langue. Hâssa (sing.).",
+"r": "ح س س"
 },
 {
 "ar": "حَاشَ لِلَّهِ",
@@ -44282,7 +44907,8 @@ var VOCAB_FILE={
 "sk": [
 "à dieu ne plaise"
 ],
-"exf": "(Employé pour déclarer Allah exempt d'imperfection.) « À Dieu ne plaise ! Ce n'est pas un être humain. »"
+"exf": "(Employé pour déclarer Allah exempt d'imperfection.) « À Dieu ne plaise ! Ce n'est pas un être humain. »",
+"r": "ح ش ي"
 },
 {
 "ar": "الْحَوْضُ",
@@ -44293,7 +44919,8 @@ var VOCAB_FILE={
 "sk": [
 "bassin alhawd"
 ],
-"exf": "« Le Jour de la Résurrection, les musulmans viendront au Bassin pour boire, après que la soif les aura fortement éprouvés. »"
+"exf": "« Le Jour de la Résurrection, les musulmans viendront au Bassin pour boire, après que la soif les aura fortement éprouvés. »",
+"r": "ح و ض"
 }
 ]
 },
@@ -44361,7 +44988,8 @@ var VOCAB_FILE={
 "sk": [
 "hawliyyât poèmes de zuhayr"
 ],
-"exf": "(= les poèmes de Zuhayr ibn Abî Sulmâ, qui composait chaque poème en une année entière.)"
+"exf": "(= les poèmes de Zuhayr ibn Abî Sulmâ, qui composait chaque poème en une année entière.)",
+"r": "ح و ل"
 },
 {
 "ar": "مُحَاوَلَةٌ (مص)",
@@ -44384,7 +45012,8 @@ var VOCAB_FILE={
 "sk": [
 "noirâtre"
 ],
-"exf": "Tirant sur le noir. « Une terre noirâtre » : qui tire sur le noir."
+"exf": "Tirant sur le noir. « Une terre noirâtre » : qui tire sur le noir.",
+"r": "ح و ي"
 },
 {
 "ar": "احْتَوَى / يَحْتَوِي",
@@ -44483,7 +45112,8 @@ var VOCAB_FILE={
 "sk": [
 "serpent"
 ],
-"exf": "= serpent."
+"exf": "= serpent.",
+"r": "ح ي ي"
 },
 {
 "ar": "حَيَاءٌ",
@@ -44540,7 +45170,8 @@ var VOCAB_FILE={
 "mauvais",
 "vil"
 ],
-"exf": "= laid. ≠ bon."
+"exf": "= laid. ≠ bon.",
+"r": "خ ب ث"
 },
 {
 "ar": "الْإِخْبَارُ (مص)",
@@ -44663,7 +45294,8 @@ var VOCAB_FILE={
 "sk": [
 "clôturé par"
 ],
-"exf": "Il vient à sa fin. « La prière se clôt par le salut » = sa fin est le salut."
+"exf": "Il vient à sa fin. « La prière se clôt par le salut » = sa fin est le salut.",
+"r": "خ ت م"
 },
 {
 "ar": "الْأُخْدُودُ",
@@ -44674,7 +45306,8 @@ var VOCAB_FILE={
 "sk": [
 "tranchée"
 ],
-"exf": "Une fente allongée dans la terre."
+"exf": "Une fente allongée dans la terre.",
+"r": "خ د د"
 },
 {
 "ar": "خَادَعَ / يُخَادِعُ",
@@ -44815,7 +45448,8 @@ var VOCAB_FILE={
 "sk": [
 "murmure de l eau"
 ],
-"exf": "Le bruit de l'eau quand elle descend de haut en bas."
+"exf": "Le bruit de l'eau quand elle descend de haut en bas.",
+"r": "خ ر ر"
 },
 {
 "ar": "اخْتَرَعَ / يَخْتَرِعُ",
@@ -44851,7 +45485,8 @@ var VOCAB_FILE={
 "superstitions",
 "légendes"
 ],
-"exf": "Des histoires qui ne sont pas vraies."
+"exf": "Des histoires qui ne sont pas vraies.",
+"r": "خ ر ف"
 },
 {
 "ar": "خَرْقٌ",
@@ -44924,7 +45559,8 @@ var VOCAB_FILE={
 "sk": [
 "perte"
 ],
-"exf": "= perte."
+"exf": "= perte.",
+"r": "خ س ر"
 },
 {
 "ar": "خِشَاشٌ (بِكَسْرِ الْخَاءِ وَيَجُوزُ فَتْحُهَا)",
@@ -44936,7 +45572,8 @@ var VOCAB_FILE={
 "insectes",
 "bestioles"
 ],
-"exf": "= insectes."
+"exf": "= insectes.",
+"r": "خ ش ش"
 },
 {
 "ar": "خَشَاشَةٌ",
@@ -44947,7 +45584,8 @@ var VOCAB_FILE={
 "sk": [
 "insecte"
 ],
-"exf": "= insecte."
+"exf": "= insecte.",
+"r": "خ ش ش"
 },
 {
 "ar": "خَشَعَ / يَخْشَعُ",
@@ -45020,7 +45658,8 @@ var VOCAB_FILE={
 "sk": [
 "concerner spécialement"
 ],
-"exf": "≠ concerner tout le monde."
+"exf": "≠ concerner tout le monde.",
+"r": "خ ص ص"
 },
 {
 "ar": "أَخِصَّائِيٌّ (كَلِمَةٌ مُوَلَّدَةٌ)",
@@ -45031,7 +45670,8 @@ var VOCAB_FILE={
 "sk": [
 "spécialiste"
 ],
-"exf": "= spécialiste."
+"exf": "= spécialiste.",
+"r": "خ ص ص"
 }
 ]
 },
@@ -45051,7 +45691,8 @@ var VOCAB_FILE={
 "sk": [
 "caractéristiques"
 ],
-"exf": "Des qualités particulières."
+"exf": "Des qualités particulières.",
+"r": "خ ص ص"
 },
 {
 "ar": "اخْتَصَّ / يَخْتَصُّ",
@@ -45062,7 +45703,8 @@ var VOCAB_FILE={
 "sk": [
 "se spécialiser"
 ],
-"exf": "« Il s'est spécialisé dans le travail » : il en est devenu spécialiste."
+"exf": "« Il s'est spécialisé dans le travail » : il en est devenu spécialiste.",
+"r": "خ ص ص"
 },
 {
 "ar": "اخْتِصَاصٌ (مص)",
@@ -45086,7 +45728,8 @@ var VOCAB_FILE={
 "sk": [
 "particulièrement"
 ],
-"exf": "≠ en général."
+"exf": "≠ en général.",
+"r": "خ ص ص"
 },
 {
 "ar": "خَصْمٌ",
@@ -45169,7 +45812,8 @@ var VOCAB_FILE={
 "sk": [
 "ayant vécu deux époques"
 ],
-"exf": "« Un poète mukhadram » : il a vécu à deux époques différentes."
+"exf": "« Un poète mukhadram » : il a vécu à deux époques différentes.",
+"r": "خ ض ر م"
 },
 {
 "ar": "خِضَمٌّ",
@@ -45180,7 +45824,8 @@ var VOCAB_FILE={
 "sk": [
 "immensité"
 ],
-"exf": "Une chose abondante."
+"exf": "Une chose abondante.",
+"r": "خ ض م"
 },
 {
 "ar": "خَطَأٌ",
@@ -45203,7 +45848,8 @@ var VOCAB_FILE={
 "sk": [
 "manquer la cible"
 ],
-"exf": "≠ l'atteindre."
+"exf": "≠ l'atteindre.",
+"r": "خ ط أ"
 },
 {
 "ar": "الْخُطَبُ (ج)",
@@ -45325,7 +45971,8 @@ var VOCAB_FILE={
 "sk": [
 "ligne de chemin de fer"
 ],
-"exf": "(= voie ferrée du train.)"
+"exf": "(= voie ferrée du train.)",
+"r": "خ ط ط"
 },
 {
 "ar": "الْخَطُّ",
@@ -45336,7 +45983,8 @@ var VOCAB_FILE={
 "sk": [
 "calligraphie"
 ],
-"exf": "(= la belle écriture.)"
+"exf": "(= la belle écriture.)",
+"r": "خ ط ط"
 },
 {
 "ar": "خُطَّةٌ",
@@ -45349,7 +45997,8 @@ var VOCAB_FILE={
 "programme",
 "projet"
 ],
-"exf": "Une manière de travailler."
+"exf": "Une manière de travailler.",
+"r": "خ ط ط"
 },
 {
 "ar": "خَطِفَ / يَخْطَفُ",
@@ -45386,7 +46035,8 @@ var VOCAB_FILE={
 "sk": [
 "faire un pas"
 ],
-"exf": "Il a fait un pas."
+"exf": "Il a fait un pas.",
+"r": "خ ط و"
 },
 {
 "ar": "الْخُطَا (ج)",
@@ -45401,7 +46051,8 @@ var VOCAB_FILE={
 "pl": [
 "الْخُطْوَةُ",
 "الْخُطَا"
-]
+],
+"r": "خ ط و"
 },
 {
 "ar": "الْخُطْوَةُ",
@@ -45462,7 +46113,8 @@ var VOCAB_FILE={
 "sk": [
 "basses terres"
 ],
-"exf": "Les terres vers lesquelles l'homme descend. ≠ les hauteurs."
+"exf": "Les terres vers lesquelles l'homme descend. ≠ les hauteurs.",
+"r": "خ ف ض"
 },
 {
 "ar": "خَفَّفَ / يُخَفِّفُ",
@@ -45578,7 +46230,8 @@ var VOCAB_FILE={
 "sk": [
 "résumé"
 ],
-"exf": "« Le résumé du propos » : sa concision."
+"exf": "« Le résumé du propos » : sa concision.",
+"r": "خ ل ص"
 },
 {
 "ar": "تَخْلِيصٌ (مص)",
@@ -45625,7 +46278,8 @@ var VOCAB_FILE={
 "t": "verb",
 "sk": [
 "fait d ôter"
-]
+],
+"r": "خ ل ع"
 },
 {
 "ar": "خِلَافٌ",
@@ -45759,7 +46413,8 @@ var VOCAB_FILE={
 "sk": [
 "vinaigre"
 ],
-"exf": "« Le vin, quand il se gâte, devient du vinaigre. »"
+"exf": "« Le vin, quand il se gâte, devient du vinaigre. »",
+"r": "خ ل ل"
 },
 {
 "ar": "اخْتَلَّ / يَخْتَلُّ",
@@ -45770,7 +46425,8 @@ var VOCAB_FILE={
 "sk": [
 "se dérégler"
 ],
-"exf": "Il est sorti de l'ordre. « Le travail s'est déréglé dans l'entreprise. »"
+"exf": "Il est sorti de l'ordre. « Le travail s'est déréglé dans l'entreprise. »",
+"r": "خ ل ل"
 },
 {
 "ar": "تَخَلَّلَ / يَتَخَلَّلُ",
@@ -45794,7 +46450,8 @@ var VOCAB_FILE={
 "sk": [
 "s isoler"
 ],
-"exf": "« Il s'est isolé » : il s'est assis seul."
+"exf": "« Il s'est isolé » : il s'est assis seul.",
+"r": "خ ل و"
 },
 {
 "ar": "خُلُوٌّ",
@@ -45874,7 +46531,8 @@ var VOCAB_FILE={
 "sk": [
 "porc"
 ],
-"exf": "Un animal dont Allah a interdit de manger la viande."
+"exf": "Un animal dont Allah a interdit de manger la viande.",
+"r": "خ ن ز ر"
 },
 {
 "ar": "خَائِفٌ (وصف)",
@@ -45982,7 +46640,8 @@ var VOCAB_FILE={
 "sk": [
 "consulter allah istikhâra"
 ],
-"exf": "« Il a consulté Allah » : il L'a sollicité au sujet d'une affaire."
+"exf": "« Il a consulté Allah » : il L'a sollicité au sujet d'une affaire.",
+"r": "خ ي ر"
 },
 {
 "ar": "مُخْتَارَاتٌ",
@@ -45993,7 +46652,8 @@ var VOCAB_FILE={
 "sk": [
 "morceaux choisis"
 ],
-"exf": "Des textes que l'on choisit."
+"exf": "Des textes que l'on choisit.",
+"r": "خ ي ر"
 },
 {
 "ar": "مُسْتَخِيرٌ (وصف)",
@@ -46004,7 +46664,8 @@ var VOCAB_FILE={
 "sk": [
 "qui fait l istikhâra"
 ],
-"exf": "Istakhâra (verbe)."
+"exf": "Istakhâra (verbe).",
+"r": "خ ي ر"
 },
 {
 "ar": "خَيِّرٌ",
@@ -46057,7 +46718,8 @@ var VOCAB_FILE={
 "pl": [
 "خَيْمَةٌ",
 "خِيَامٌ"
-]
+],
+"r": "خ ي م"
 }
 ]
 },
@@ -46077,7 +46739,8 @@ var VOCAB_FILE={
 "sk": [
 "ours"
 ],
-"exf": "(Un animal.)"
+"exf": "(Un animal.)",
+"r": "د ب ب"
 },
 {
 "ar": "الدَّابَّةُ",
@@ -46088,7 +46751,8 @@ var VOCAB_FILE={
 "sk": [
 "bête"
 ],
-"exf": "Tout ce qui marche sur la terre."
+"exf": "Tout ce qui marche sur la terre.",
+"r": "د ب ب"
 },
 {
 "ar": "الدَّوَابُّ (ج)",
@@ -46099,7 +46763,8 @@ var VOCAB_FILE={
 "sk": [
 "bêtes"
 ],
-"exf": "= les animaux. Ad-dâbba (sing.)."
+"exf": "= les animaux. Ad-dâbba (sing.).",
+"r": "د ب ب"
 },
 {
 "ar": "الدُّبُرُ",
@@ -46134,7 +46799,8 @@ var VOCAB_FILE={
 "sk": [
 "fait de tourner le dos"
 ],
-"exf": "≠ fait de faire face."
+"exf": "≠ fait de faire face.",
+"r": "د ب ر"
 },
 {
 "ar": "مُدَبِّرٌ",
@@ -46181,7 +46847,8 @@ var VOCAB_FILE={
 "sk": [
 "faire rouler"
 ],
-"exf": "« Il a fait rouler le ballon » : il l'a lancé et l'a fait avancer lentement au sol."
+"exf": "« Il a fait rouler le ballon » : il l'a lancé et l'a fait avancer lentement au sol.",
+"r": "د ح ر ج"
 },
 {
 "ar": "تَدَخَّلَ / يَتَدَخَّلُ",
@@ -46253,7 +46920,8 @@ var VOCAB_FILE={
 "sk": [
 "donner abondamment lait"
 ],
-"exf": "« La vache a donné du lait en abondance » : elle a donné beaucoup de lait."
+"exf": "« La vache a donné du lait en abondance » : elle a donné beaucoup de lait.",
+"r": "د ر ر"
 },
 {
 "ar": "دَرَنٌ",
@@ -46265,7 +46933,8 @@ var VOCAB_FILE={
 "saleté",
 "crasse"
 ],
-"exf": "Des saletés."
+"exf": "Des saletés.",
+"r": "د ر ن"
 },
 {
 "ar": "دِرْهَمٌ",
@@ -46299,7 +46968,8 @@ var VOCAB_FILE={
 "glisser",
 "dissimuler"
 ],
-"exf": "Cacher. « Il a glissé l'argent dans sa poche » : il l'a caché dans sa poche."
+"exf": "Cacher. « Il a glissé l'argent dans sa poche » : il l'a caché dans sa poche.",
+"r": "د س س"
 },
 {
 "ar": "دُعَابَةٌ",
@@ -46347,7 +47017,8 @@ var VOCAB_FILE={
 "sk": [
 "prédicateurs"
 ],
-"exf": "Celui qui appelle (à la religion)."
+"exf": "Celui qui appelle (à la religion).",
+"r": "د ع و"
 }
 ]
 },
@@ -46368,7 +47039,8 @@ var VOCAB_FILE={
 "plus digne",
 "plus propice"
 ],
-"exf": "= plus en droit. « Ce travail mérite davantage qu'on y réfléchisse. »"
+"exf": "= plus en droit. « Ce travail mérite davantage qu'on y réfléchisse. »",
+"r": "د ع و"
 },
 {
 "ar": "أَدْعِيَةٌ (ج)",
@@ -46395,7 +47067,8 @@ var VOCAB_FILE={
 "sk": [
 "prédicateur"
 ],
-"exf": "Celui qui appelle beaucoup les gens à la vérité. « Muhammad ibn ʿAbd al-Wahhâb est un prédicateur du tawhîd authentique. »"
+"exf": "Celui qui appelle beaucoup les gens à la vérité. « Muhammad ibn ʿAbd al-Wahhâb est un prédicateur du tawhîd authentique. »",
+"r": "د ع و"
 },
 {
 "ar": "جُمْلَةٌ دُعَائِيَّةٌ",
@@ -46418,7 +47091,8 @@ var VOCAB_FILE={
 "sk": [
 "assimiler une lettre"
 ],
-"exf": "« Il a assimilé une lettre à l'autre » : il l'a fondue dans l'autre à la prononciation, et les deux lettres sont devenues une lettre avec chadda."
+"exf": "« Il a assimilé une lettre à l'autre » : il l'a fondue dans l'autre à la prononciation, et les deux lettres sont devenues une lettre avec chadda.",
+"r": "د غ م"
 },
 {
 "ar": "الْإِدْغَامُ (مص) (فِي الصَّرْفِ)",
@@ -46429,7 +47103,8 @@ var VOCAB_FILE={
 "sk": [
 "assimilation"
 ],
-"exf": "Adghama (verbe)."
+"exf": "Adghama (verbe).",
+"r": "د غ م"
 },
 {
 "ar": "دِفْءٌ",
@@ -46501,7 +47176,8 @@ var VOCAB_FILE={
 "sk": [
 "motifs"
 ],
-"exf": "= les causes."
+"exf": "= les causes.",
+"r": "د ف ع"
 },
 {
 "ar": "دَافِقٌ",
@@ -46512,7 +47188,8 @@ var VOCAB_FILE={
 "sk": [
 "jaillissant"
 ],
-"exf": "Qui sort vite."
+"exf": "Qui sort vite.",
+"r": "د ف ق"
 },
 {
 "ar": "دَقَّ / يَدُقُّ (= لِلْقَلْبِ)",
@@ -46523,7 +47200,8 @@ var VOCAB_FILE={
 "sk": [
 "battre coeur"
 ],
-"exf": "(Le battement du cœur) : il a émis un son. « Quand l'homme court, son cœur bat vite. »"
+"exf": "(Le battement du cœur) : il a émis un son. « Quand l'homme court, son cœur bat vite. »",
+"r": "د ق ق"
 },
 {
 "ar": "دِقَّةٌ",
@@ -46534,7 +47212,8 @@ var VOCAB_FILE={
 "sk": [
 "précision"
 ],
-"exf": "« La précision dans le travail » : le faire avec soin."
+"exf": "« La précision dans le travail » : le faire avec soin.",
+"r": "د ق ق"
 },
 {
 "ar": "دَقِيقٌ",
@@ -46571,7 +47250,8 @@ var VOCAB_FILE={
 "raser",
 "démolir"
 ],
-"exf": "« Il a rasé le bâtiment » : il l'a démoli."
+"exf": "« Il a rasé le bâtiment » : il l'a démoli.",
+"r": "د ك ك"
 },
 {
 "ar": "دَكٌّ (مص)",
@@ -46582,7 +47262,8 @@ var VOCAB_FILE={
 "sk": [
 "démolition"
 ],
-"exf": "= démolition. Dakka (verbe)."
+"exf": "= démolition. Dakka (verbe).",
+"r": "د ك ك"
 },
 {
 "ar": "الدَّلْكُ",
@@ -46593,7 +47274,8 @@ var VOCAB_FILE={
 "sk": [
 "frottement"
 ],
-"exf": "Le fait d'essuyer fortement."
+"exf": "Le fait d'essuyer fortement.",
+"r": "د ل ك"
 },
 {
 "ar": "دَلْوٌ",
@@ -46640,7 +47322,8 @@ var VOCAB_FILE={
 "sk": [
 "cerveau"
 ],
-"exf": "Ce qui est dans la tête."
+"exf": "Ce qui est dans la tête.",
+"r": "د م غ"
 }
 ]
 },
@@ -46660,7 +47343,8 @@ var VOCAB_FILE={
 "sk": [
 "laideur"
 ],
-"exf": "La laideur. « La laideur du visage. » ≠ la beauté."
+"exf": "La laideur. « La laideur du visage. » ≠ la beauté.",
+"r": "د م م"
 },
 {
 "ar": "دَنَا / يَدْنُو",
@@ -46708,7 +47392,8 @@ var VOCAB_FILE={
 "sk": [
 "ignominie"
 ],
-"exf": "« La mort plutôt que l'ignominie » : la mort vaut mieux que fuir la bataille, qui est un acte vil."
+"exf": "« La mort plutôt que l'ignominie » : la mort vaut mieux que fuir la bataille, qui est un acte vil.",
+"r": "د ن ي"
 },
 {
 "ar": "دَهْرٌ",
@@ -46720,7 +47405,8 @@ var VOCAB_FILE={
 "longue durée",
 "époque"
 ],
-"exf": "Une longue période."
+"exf": "Une longue période.",
+"r": "د ه ر"
 },
 {
 "ar": "مُدْهِشٌ",
@@ -46743,7 +47429,8 @@ var VOCAB_FILE={
 "sk": [
 "appendice"
 ],
-"exf": "« L'appendice vermiforme. »"
+"exf": "« L'appendice vermiforme. »",
+"r": "د و د"
 },
 {
 "ar": "دَارُ النَّدْوَةِ",
@@ -46795,7 +47482,8 @@ var VOCAB_FILE={
 "sk": [
 "toilettes"
 ],
-"exf": "Dawrat al-miyâh (sing.). Les lieux pour uriner et déféquer."
+"exf": "Dawrat al-miyâh (sing.). Les lieux pour uriner et déféquer.",
+"r": "د و ر"
 },
 {
 "ar": "دَائِرَةُ الْإِسْلَامِ",
@@ -46847,7 +47535,8 @@ var VOCAB_FILE={
 "rond",
 "circulaire"
 ],
-"exf": "En forme de cercle."
+"exf": "En forme de cercle.",
+"r": "د و ر"
 },
 {
 "ar": "دَوَامٌ",
@@ -46910,7 +47599,8 @@ var VOCAB_FILE={
 "sk": [
 "coq"
 ],
-"exf": "Dajâja (fém.)."
+"exf": "Dajâja (fém.).",
+"r": "د ي ك"
 },
 {
 "ar": "دُيُونٌ (ج)",
@@ -46958,7 +47648,8 @@ var VOCAB_FILE={
 "sk": [
 "descendance"
 ],
-"exf": "Des enfants."
+"exf": "Des enfants.",
+"r": "ذ ر ر"
 },
 {
 "ar": "الذَّكَرُ",
@@ -47007,7 +47698,8 @@ var VOCAB_FILE={
 "sk": [
 "se souvenir"
 ],
-"exf": "= se souvenir. ≠ oublier."
+"exf": "= se souvenir. ≠ oublier.",
+"r": "ذ ك ر"
 },
 {
 "ar": "تَذَكُّرٌ (مص)",
@@ -47279,7 +47971,8 @@ var VOCAB_FILE={
 "sk": [
 "défenseurs"
 ],
-"exf": "Ceux qui défendent la patrie."
+"exf": "Ceux qui défendent la patrie.",
+"r": "ذ و د"
 },
 {
 "ar": "تَذَوُّقٌ (مص)",
@@ -47386,7 +48079,8 @@ var VOCAB_FILE={
 "sk": [
 "ostentation"
 ],
-"exf": "Une sorte d'hypocrisie. Râ'â (verbe). « Ceux qui font de l'ostentation et refusent l'ustensile. »"
+"exf": "Une sorte d'hypocrisie. Râ'â (verbe). « Ceux qui font de l'ostentation et refusent l'ustensile. »",
+"r": "ر أ ي"
 },
 {
 "ar": "مِرْآةٌ",
@@ -47409,7 +48103,8 @@ var VOCAB_FILE={
 "sk": [
 "visible"
 ],
-"exf": "Celles que l'homme voit."
+"exf": "Celles que l'homme voit.",
+"r": "ر أ ي"
 },
 {
 "ar": "أَرْبَابٌ (ج)",
@@ -47425,7 +48120,8 @@ var VOCAB_FILE={
 "pl": [
 "رَبٌّ",
 "أَرْبَابٌ"
-]
+],
+"r": "ر ب ب"
 },
 {
 "ar": "رَبِحَ / يَرْبَحُ",
@@ -47828,7 +48524,8 @@ var VOCAB_FILE={
 "sk": [
 "nectar"
 ],
-"exf": "« Le nectar des fleurs » : le miel des fleurs."
+"exf": "« Le nectar des fleurs » : le miel des fleurs.",
+"r": "ر ح ق"
 },
 {
 "ar": "رُخْصَةٌ",
@@ -47886,7 +48583,8 @@ var VOCAB_FILE={
 "mauvais",
 "de mauvaise qualité"
 ],
-"exf": "≠ bon."
+"exf": "≠ bon.",
+"r": "ر د أ"
 },
 {
 "ar": "رَدَّدَ / يُرَدِّدُ",
@@ -47921,7 +48619,8 @@ var VOCAB_FILE={
 "sk": [
 "apostat"
 ],
-"exf": "Celui qui a renié l'islam."
+"exf": "Celui qui a renié l'islam.",
+"r": "ر د د"
 },
 {
 "ar": "الرِّدْفُ",
@@ -47956,7 +48655,8 @@ var VOCAB_FILE={
 "sk": [
 "vice"
 ],
-"exf": "≠ la vertu. « Le vice se répand dans les sociétés de mécréance. »"
+"exf": "≠ la vertu. « Le vice se répand dans les sociétés de mécréance. »",
+"r": "ر ذ ل"
 },
 {
 "ar": "الرَّزَانَةُ",
@@ -47967,7 +48667,8 @@ var VOCAB_FILE={
 "sk": [
 "pondération"
 ],
-"exf": "Que l'homme soit posé et digne."
+"exf": "Que l'homme soit posé et digne.",
+"r": "ر ز ن"
 },
 {
 "ar": "رِسَالَةٌ (2)",
@@ -48028,7 +48729,8 @@ var VOCAB_FILE={
 "sk": [
 "aspersion"
 ],
-"exf": "« Il l'a aspergé d'eau » : il lui a versé un peu d'eau."
+"exf": "« Il l'a aspergé d'eau » : il lui a versé un peu d'eau.",
+"r": "ر ش ش"
 },
 {
 "ar": "الْمِرْصَادُ",
@@ -48087,7 +48789,8 @@ var VOCAB_FILE={
 "sk": [
 "ridwân gardien du paradis"
 ],
-"exf": "« Ridwân est le gardien du Paradis. »"
+"exf": "« Ridwân est le gardien du Paradis. »",
+"r": "ر ض ي"
 },
 {
 "ar": "رُطَبٌ",
@@ -48132,7 +48835,8 @@ var VOCAB_FILE={
 "sk": [
 "tonnerre"
 ],
-"exf": "Un bruit violent dans le ciel qui précède l'éclair."
+"exf": "Un bruit violent dans le ciel qui précède l'éclair.",
+"r": "ر ع د"
 },
 {
 "ar": "تَرَعْرَعَ / يَتَرَعْرَعُ",
@@ -48143,7 +48847,8 @@ var VOCAB_FILE={
 "sk": [
 "grandir"
 ],
-"exf": "= grandir et croître peu à peu."
+"exf": "= grandir et croître peu à peu.",
+"r": "ر ع ر ع"
 },
 {
 "ar": "رَعَى / يَرْعَى (الْأَمَانَةَ)",
@@ -48194,7 +48899,8 @@ var VOCAB_FILE={
 "pl": [
 "الرَّاعِي",
 "الرِّعَاءُ"
-]
+],
+"r": "ر ع ي"
 },
 {
 "ar": "الْمَرْعَى",
@@ -48258,7 +48964,8 @@ var VOCAB_FILE={
 "pl": [
 "مُرْتَفَعٌ",
 "مُرْتَفَعَاتٌ"
-]
+],
+"r": "ر ف ع"
 },
 {
 "ar": "الرَّفِيعُ",
@@ -48366,7 +49073,8 @@ var VOCAB_FILE={
 "sk": [
 "esclavage"
 ],
-"exf": "Que l'homme devienne esclave."
+"exf": "Que l'homme devienne esclave.",
+"r": "ر ق ق"
 },
 {
 "ar": "رَقَّ (لَهُ) / يَرِقُّ",
@@ -48377,7 +49085,8 @@ var VOCAB_FILE={
 "sk": [
 "s attendrir"
 ],
-"exf": "Il a ressenti de la compassion pour lui."
+"exf": "Il a ressenti de la compassion pour lui.",
+"r": "ر ق ق"
 }
 ]
 },
@@ -48397,7 +49106,8 @@ var VOCAB_FILE={
 "sk": [
 "délicatesse"
 ],
-"exf": "« La délicatesse du propos » : sa beauté."
+"exf": "« La délicatesse du propos » : sa beauté.",
+"r": "ر ق ق"
 },
 {
 "ar": "رَقَّقَ / يُرَقِّقُ",
@@ -48554,7 +49264,8 @@ var VOCAB_FILE={
 "sk": [
 "veuve"
 ],
-"exf": "La femme dont le mari est mort."
+"exf": "La femme dont le mari est mort.",
+"r": "ر م ل"
 },
 {
 "ar": "الْأَرَامِلُ (ج)",
@@ -48569,7 +49280,8 @@ var VOCAB_FILE={
 "pl": [
 "الْأَرْمَلَةُ",
 "الْأَرَامِلُ"
-]
+],
+"r": "ر م ل"
 },
 {
 "ar": "ارْتَمَى / يَرْتَمِي",
@@ -48628,7 +49340,8 @@ var VOCAB_FILE={
 "sk": [
 "épuisement"
 ],
-"exf": "= fatigue."
+"exf": "= fatigue.",
+"r": "ر ه ق"
 },
 {
 "ar": "الرِّيحُ (فِي الْفِقْهِ)",
@@ -48685,7 +49398,8 @@ var VOCAB_FILE={
 "sk": [
 "comme c est reposant"
 ],
-"exf": "C'est reposant."
+"exf": "C'est reposant.",
+"r": "ر و ح"
 },
 {
 "ar": "الْأَرْوَاحُ (ج)",
@@ -48736,7 +49450,8 @@ var VOCAB_FILE={
 "sk": [
 "doucement"
 ],
-"exf": "≠ rapidement."
+"exf": "≠ rapidement.",
+"r": "ر و د"
 },
 {
 "ar": "رَوْضَةٌ",
@@ -48801,7 +49516,8 @@ var VOCAB_FILE={
 "verser",
 "répandre"
 ],
-"exf": "« Il a versé l'eau » : il l'a répandue sur le sol."
+"exf": "« Il a versé l'eau » : il l'a répandue sur le sol.",
+"r": "ر ي ق"
 },
 {
 "ar": "الرَّايَةُ",
@@ -48812,7 +49528,8 @@ var VOCAB_FILE={
 "sk": [
 "étendard"
 ],
-"exf": "= le drapeau."
+"exf": "= le drapeau.",
+"r": "ر ي ي"
 },
 {
 "ar": "أَرْوَى / يُرْوِي",
@@ -48852,7 +49569,8 @@ var VOCAB_FILE={
 "pl": [
 "الرَّاوِيَةُ",
 "الرُّوَاةُ"
-]
+],
+"r": "ر و ي"
 },
 {
 "ar": "لَا رَيْبَ",
@@ -48875,7 +49593,8 @@ var VOCAB_FILE={
 "sk": [
 "qui doute"
 ],
-"exf": "Qui doute. « Il doute de l'affaire » : il n'en est pas sûr."
+"exf": "Qui doute. « Il doute de l'affaire » : il n'en est pas sûr.",
+"r": "ر ي ب"
 },
 {
 "ar": "رَانَ / يَرِينُ",
@@ -48886,7 +49605,8 @@ var VOCAB_FILE={
 "sk": [
 "recouvrir le coeur"
 ],
-"exf": "= apparaître. « Ce qu'ils faisaient a recouvert leurs cœurs » : cela est apparu sur leurs cœurs."
+"exf": "= apparaître. « Ce qu'ils faisaient a recouvert leurs cœurs » : cela est apparu sur leurs cœurs.",
+"r": "ر ي ن"
 }
 ]
 },
@@ -48906,7 +49626,8 @@ var VOCAB_FILE={
 "sk": [
 "raisins secs"
 ],
-"exf": "Du raisin sec."
+"exf": "Du raisin sec.",
+"r": "ز ب ب"
 },
 {
 "ar": "الزَّبُورُ",
@@ -48917,7 +49638,8 @@ var VOCAB_FILE={
 "sk": [
 "psaumes zabûr"
 ],
-"exf": "Le livre qu'Allah a révélé à David (paix sur lui)."
+"exf": "Le livre qu'Allah a révélé à David (paix sur lui).",
+"r": "ز ب ر"
 },
 {
 "ar": "زُجَاجٌ",
@@ -48964,7 +49686,8 @@ var VOCAB_FILE={
 "sk": [
 "tapis"
 ],
-"exf": "= tapis."
+"exf": "= tapis.",
+"r": "ز ر ب"
 },
 {
 "ar": "أَزْرَارٌ (ج)",
@@ -48979,7 +49702,8 @@ var VOCAB_FILE={
 "pl": [
 "زِرٌّ",
 "أَزْرَارٌ"
-]
+],
+"r": "ز ر ر"
 },
 {
 "ar": "أَزْعَجَ / يُزْعِجُ",
@@ -49015,7 +49739,8 @@ var VOCAB_FILE={
 "sk": [
 "safran"
 ],
-"exf": "Une plante au parfum agréable, de couleur jaune."
+"exf": "Une plante au parfum agréable, de couleur jaune.",
+"r": "ز ع ف ر"
 },
 {
 "ar": "زَعِيمٌ",
@@ -49055,7 +49780,8 @@ var VOCAB_FILE={
 "sk": [
 "celui qui paie la zakât"
 ],
-"exf": "Celui qui a acquitté la zakat de ses biens."
+"exf": "Celui qui a acquitté la zakat de ses biens.",
+"r": "ز ك و"
 }
 ]
 },
@@ -49075,7 +49801,8 @@ var VOCAB_FILE={
 "sk": [
 "glissement"
 ],
-"exf": "« Le glissement d'une chose » : qu'elle tombe vite de sa place car elle n'y est pas stable."
+"exf": "« Le glissement d'une chose » : qu'elle tombe vite de sa place car elle n'y est pas stable.",
+"r": "ز ل ق"
 },
 {
 "ar": "الزَّنْدُ",
@@ -49086,7 +49813,8 @@ var VOCAB_FILE={
 "sk": [
 "poignet"
 ],
-"exf": "L'extrémité du bras qui se rattache à la main."
+"exf": "L'extrémité du bras qui se rattache à la main.",
+"r": "ز ن د"
 },
 {
 "ar": "الزِّنَا",
@@ -49097,7 +49825,8 @@ var VOCAB_FILE={
 "sk": [
 "fornication"
 ],
-"exf": "Le rapport sexuel interdit, c'est-à-dire sans contrat de mariage légal."
+"exf": "Le rapport sexuel interdit, c'est-à-dire sans contrat de mariage légal.",
+"r": "ز ن ي"
 },
 {
 "ar": "زَهِيدٌ",
@@ -49309,7 +50038,8 @@ var VOCAB_FILE={
 "s ennuyer",
 "se lasser"
 ],
-"exf": "Il s'est lassé."
+"exf": "Il s'est lassé.",
+"r": "س أ م"
 },
 {
 "ar": "سَبَأٌ",
@@ -49331,7 +50061,8 @@ var VOCAB_FILE={
 "sk": [
 "insulte"
 ],
-"exf": "Une parole odieuse."
+"exf": "Une parole odieuse.",
+"r": "س ب ب"
 },
 {
 "ar": "التَّسْبِيحُ (مص)",
@@ -49354,7 +50085,8 @@ var VOCAB_FILE={
 "sk": [
 "fait de parfaire les ablutions"
 ],
-"exf": "« Parfaire les ablutions » : laver entièrement chaque membre avec l'eau."
+"exf": "« Parfaire les ablutions » : laver entièrement chaque membre avec l'eau.",
+"r": "س ب غ"
 },
 {
 "ar": "سِبَاقٌ",
@@ -49402,7 +50134,8 @@ var VOCAB_FILE={
 "sk": [
 "deux voies naturelles"
 ],
-"exf": "L'avant et l'arrière (les deux voies naturelles)."
+"exf": "L'avant et l'arrière (les deux voies naturelles).",
+"r": "س ب ل"
 },
 {
 "ar": "سَتَرَ / يَسْتُرُ",
@@ -49439,7 +50172,8 @@ var VOCAB_FILE={
 "sk": [
 "prosternés"
 ],
-"exf": "Prosternés."
+"exf": "Prosternés.",
+"r": "س ج د"
 },
 {
 "ar": "سَجْعٌ",
@@ -49450,7 +50184,8 @@ var VOCAB_FILE={
 "sk": [
 "prose rimée"
 ],
-"exf": "Le fait que deux mots partagent la dernière lettre à la fin de chaque phrase, comme : « Nous t'avons accordé l'Abondance. Prie donc ton Seigneur et sacrifie. »"
+"exf": "Le fait que deux mots partagent la dernière lettre à la fin de chaque phrase, comme : « Nous t'avons accordé l'Abondance. Prie donc ton Seigneur et sacrifie. »",
+"r": "س ج ع"
 },
 {
 "ar": "سَجْلٌ",
@@ -49602,7 +50337,8 @@ var VOCAB_FILE={
 "sk": [
 "combler un besoin"
 ],
-"exf": "« Il a comblé son besoin » : il lui a donné ce dont il avait besoin."
+"exf": "« Il a comblé son besoin » : il lui a donné ce dont il avait besoin.",
+"r": "س د د"
 },
 {
 "ar": "سَدٌّ (مص)",
@@ -49613,7 +50349,8 @@ var VOCAB_FILE={
 "sk": [
 "satisfaction d un besoin"
 ],
-"exf": "« Satisfaire le besoin » : le supprimer. Sadda (hâjatahu) (verbe)."
+"exf": "« Satisfaire le besoin » : le supprimer. Sadda (hâjatahu) (verbe).",
+"r": "س د د"
 },
 {
 "ar": "سَدٌّ (لِلنَّقْصِ)",
@@ -49624,7 +50361,8 @@ var VOCAB_FILE={
 "sk": [
 "comblement d un manque"
 ],
-"exf": "« Combler le manque » = compléter, supprimer le manque."
+"exf": "« Combler le manque » = compléter, supprimer le manque.",
+"r": "س د د"
 },
 {
 "ar": "سَدٌّ (لِلْمَاءِ)",
@@ -49635,7 +50373,8 @@ var VOCAB_FILE={
 "sk": [
 "barrage"
 ],
-"exf": "« Un barrage d'eau » : un réservoir, une construction sur le cours du fleuve pour élever l'eau."
+"exf": "« Un barrage d'eau » : un réservoir, une construction sur le cours du fleuve pour élever l'eau.",
+"r": "س د د"
 },
 {
 "ar": "سِدَادٌ",
@@ -49895,7 +50634,8 @@ var VOCAB_FILE={
 "sk": [
 "briller fortement"
 ],
-"exf": "« La lumière a brillé » : elle s'est renforcée et intensifiée."
+"exf": "« La lumière a brillé » : elle s'est renforcée et intensifiée.",
+"r": "س ط ع"
 },
 {
 "ar": "السَّعِيرُ",
@@ -49918,7 +50658,8 @@ var VOCAB_FILE={
 "sk": [
 "de famine"
 ],
-"exf": "Qui connaît la pauvreté et la faim."
+"exf": "Qui connaît la pauvreté et la faim.",
+"r": "س غ ب"
 },
 {
 "ar": "سِفَارَاتٌ",
@@ -49929,7 +50670,8 @@ var VOCAB_FILE={
 "sk": [
 "ambassades"
 ],
-"exf": "Des délégations vers les autres pays."
+"exf": "Des délégations vers les autres pays.",
+"r": "س ف ر"
 },
 {
 "ar": "سَقَرُ",
@@ -50109,7 +50851,8 @@ var VOCAB_FILE={
 "sk": [
 "eau limpide salsabîl"
 ],
-"exf": "« Une eau de Salsabîl » : une eau douce."
+"exf": "« Une eau de Salsabîl » : une eau douce.",
+"r": "س ل س ب ل"
 },
 {
 "ar": "سَلَاسِلُ (ج)",
@@ -50172,7 +50915,8 @@ var VOCAB_FILE={
 "sk": [
 "grimper"
 ],
-"exf": "« Il a grimpé à l'arbre » : il y est monté."
+"exf": "« Il a grimpé à l'arbre » : il y est monté.",
+"r": "س ل ق"
 },
 {
 "ar": "سُلُوكٌ",
@@ -50280,7 +51024,8 @@ var VOCAB_FILE={
 "sk": [
 "se divertir"
 ],
-"exf": "« Les gens se divertissent avec des histoires drôles » : ils passent ainsi un bon moment."
+"exf": "« Les gens se divertissent avec des histoires drôles » : ils passent ainsi un bon moment.",
+"r": "س ل و"
 },
 {
 "ar": "السَّمَرُ",
@@ -50578,7 +51323,8 @@ var VOCAB_FILE={
 "sk": [
 "tasnîm source du paradis"
 ],
-"exf": "Une source du Paradis dont boivent les rapprochés."
+"exf": "Une source du Paradis dont boivent les rapprochés.",
+"r": "س ن م"
 },
 {
 "ar": "السِّنُّ",
@@ -50589,7 +51335,8 @@ var VOCAB_FILE={
 "sk": [
 "âge"
 ],
-"exf": "(= l'âge.)"
+"exf": "(= l'âge.)",
+"r": "س ن ن"
 }
 ]
 },
@@ -50625,7 +51372,8 @@ var VOCAB_FILE={
 "sk": [
 "plus âgé"
 ],
-"exf": "« Plus âgé que toi » : plus grand que toi en âge."
+"exf": "« Plus âgé que toi » : plus grand que toi en âge.",
+"r": "س ن ن"
 },
 {
 "ar": "سُنَّةٌ مُؤَكَّدَةٌ",
@@ -50636,7 +51384,8 @@ var VOCAB_FILE={
 "sk": [
 "sunna confirmée"
 ],
-"exf": "Ce que le Messager ﷺ a fait avec constance."
+"exf": "Ce que le Messager ﷺ a fait avec constance.",
+"r": "س ن ن"
 },
 {
 "ar": "سِنَةٌ",
@@ -50647,7 +51396,8 @@ var VOCAB_FILE={
 "sk": [
 "somnolence"
 ],
-"exf": "Un sommeil léger."
+"exf": "Un sommeil léger.",
+"r": "و س ن"
 },
 {
 "ar": "السَّهَرُ",
@@ -50670,7 +51420,8 @@ var VOCAB_FILE={
 "sk": [
 "qui veille"
 ],
-"exf": "Il n'a pas dormi au début de la nuit."
+"exf": "Il n'a pas dormi au début de la nuit.",
+"r": "س ه ر"
 },
 {
 "ar": "أَسْهَلُ (وصف)",
@@ -50790,7 +51541,8 @@ var VOCAB_FILE={
 "sk": [
 "malfaisant"
 ],
-"exf": "≠ le bienfaisant."
+"exf": "≠ le bienfaisant.",
+"r": "س و أ"
 },
 {
 "ar": "سَادَ / يَسُودُ",
@@ -50897,7 +51649,8 @@ var VOCAB_FILE={
 "sk": [
 "fouet"
 ],
-"exf": "(On frappe avec.)"
+"exf": "(On frappe avec.)",
+"r": "س و ط"
 },
 {
 "ar": "السَّاعَةُ",
@@ -51160,7 +51913,8 @@ var VOCAB_FILE={
 "sk": [
 "grandir jeunesse"
 ],
-"exf": "Il est devenu jeune homme."
+"exf": "Il est devenu jeune homme.",
+"r": "ش ب ب"
 },
 {
 "ar": "الشُّبَّانُ (ج)",
@@ -51175,7 +51929,8 @@ var VOCAB_FILE={
 "pl": [
 "الشَّابُّ",
 "الشُّبَّانُ"
-]
+],
+"r": "ش ب ب"
 },
 {
 "ar": "أَشْبَعَ / يُشْبِعُ",
@@ -51198,7 +51953,8 @@ var VOCAB_FILE={
 "sk": [
 "entrelacé"
 ],
-"exf": "« Les branches de l'arbre sont entrelacées » : elles s'imbriquent les unes dans les autres."
+"exf": "« Les branches de l'arbre sont entrelacées » : elles s'imbriquent les unes dans les autres.",
+"r": "ش ب ك"
 },
 {
 "ar": "شِبْهُ جَزِيرَةٍ",
@@ -51281,7 +52037,8 @@ var VOCAB_FILE={
 "sk": [
 "insulter"
 ],
-"exf": "« Il l'a insulté » : il l'a qualifié d'un vilain qualificatif."
+"exf": "« Il l'a insulté » : il l'a qualifié d'un vilain qualificatif.",
+"r": "ش ت م"
 },
 {
 "ar": "شَحْمٌ",
@@ -51332,7 +52089,8 @@ var VOCAB_FILE={
 "pl": [
 "الشَّاحِنَةُ",
 "الشَّاحِنَاتُ"
-]
+],
+"r": "ش ح ن"
 },
 {
 "ar": "شَدَّ / يَشُدُّ (2)",
@@ -51344,7 +52102,8 @@ var VOCAB_FILE={
 "attacher",
 "serrer"
 ],
-"exf": "(= attacher.)"
+"exf": "(= attacher.)",
+"r": "ش د د"
 },
 {
 "ar": "أَشَدُّ",
@@ -51355,7 +52114,8 @@ var VOCAB_FILE={
 "sk": [
 "plus fort"
 ],
-"exf": "Plus fort."
+"exf": "Plus fort.",
+"r": "ش د د"
 },
 {
 "ar": "شَدَّدَ / يُشَدِّدُ (2)",
@@ -51615,7 +52375,8 @@ var VOCAB_FILE={
 "légiférer",
 "rendre licite"
 ],
-"exf": "« Allah a légiféré la vente » = Il l'a rendue licite. ≠ Il l'a interdite."
+"exf": "« Allah a légiféré la vente » = Il l'a rendue licite. ≠ Il l'a interdite.",
+"r": "ش ر ع"
 },
 {
 "ar": "الْمَشْرُوعُ",
@@ -51807,7 +52568,8 @@ var VOCAB_FILE={
 "sk": [
 "chauvinisme shuûbiyya"
 ],
-"exf": "Que l'homme aide les gens de son peuple ou de sa race contre les autres, loin de la vérité et de la justice."
+"exf": "Que l'homme aide les gens de son peuple ou de sa race contre les autres, loin de la vérité et de la justice.",
+"r": "ش ع ب"
 },
 {
 "ar": "الشِّعْرُ",
@@ -51854,7 +52616,8 @@ var VOCAB_FILE={
 "sk": [
 "emblème"
 ],
-"exf": "= marque distinctive. « L'emblème de l'État » : une marque qui lui est propre."
+"exf": "= marque distinctive. « L'emblème de l'État » : une marque qui lui est propre.",
+"r": "ش ع ر"
 },
 {
 "ar": "الْأَشْعَارُ (ج)",
@@ -51890,7 +52653,7 @@ var VOCAB_FILE={
 "ex": "نَبَاتٌ لَهُ حُبُوبٌ مِثْلُ حُبُوبِ الْقَمْحِ.",
 "q": 3.57,
 "t": "nour",
-"r": "ش ع ي ر",
+"r": "ش ع ر",
 "sk": [
 "orge"
 ],
@@ -51905,7 +52668,8 @@ var VOCAB_FILE={
 "sk": [
 "rayons"
 ],
-"exf": "La lumière intense."
+"exf": "La lumière intense.",
+"r": "ش ع ع"
 },
 {
 "ar": "شُغْلٌ",
@@ -52033,7 +52797,8 @@ var VOCAB_FILE={
 "sk": [
 "chercher la guérison"
 ],
-"exf": "Il a cherché la guérison."
+"exf": "Il a cherché la guérison.",
+"r": "ش ف ي"
 },
 {
 "ar": "شَقَّ / يَشُقُّ",
@@ -52044,7 +52809,8 @@ var VOCAB_FILE={
 "sk": [
 "fendre"
 ],
-"exf": "(= fendre la terre) = la couper."
+"exf": "(= fendre la terre) = la couper.",
+"r": "ش ق ق"
 },
 {
 "ar": "شَقَّ عَلَيْهِ / يَشُقُّ",
@@ -52055,7 +52821,8 @@ var VOCAB_FILE={
 "sk": [
 "pénible"
 ],
-"exf": "« Le travail a été pénible pour l'homme » = il lui a été difficile. ≠ facile."
+"exf": "« Le travail a été pénible pour l'homme » = il lui a été difficile. ≠ facile.",
+"r": "ش ق ق"
 },
 {
 "ar": "الشَّقُّ",
@@ -52066,7 +52833,8 @@ var VOCAB_FILE={
 "sk": [
 "fente"
 ],
-"exf": "« La fente dans la terre » : l'ouverture dans la terre."
+"exf": "« La fente dans la terre » : l'ouverture dans la terre.",
+"r": "ش ق ق"
 },
 {
 "ar": "انْشَقَّ / يَنْشَقُّ",
@@ -52077,7 +52845,8 @@ var VOCAB_FILE={
 "sk": [
 "se fendre"
 ],
-"exf": "C'est devenu fendu."
+"exf": "C'est devenu fendu.",
+"r": "ش ق ق"
 },
 {
 "ar": "شَكَّ / يَشُكُّ",
@@ -52088,7 +52857,8 @@ var VOCAB_FILE={
 "sk": [
 "douter"
 ],
-"exf": "« Ibrâhîm a douté de l'affaire » : il n'y a pas cru."
+"exf": "« Ibrâhîm a douté de l'affaire » : il n'y a pas cru.",
+"r": "ش ك ك"
 },
 {
 "ar": "مَشَاكِلُ (ج)",
@@ -52127,7 +52897,8 @@ var VOCAB_FILE={
 "sk": [
 "répondre à l éternuement"
 ],
-"exf": "« Le musulman a répondu à l'éternuement de son frère » : il lui a dit « qu'Allah te fasse miséricorde » après qu'il a éternué et loué Allah."
+"exf": "« Le musulman a répondu à l'éternuement de son frère » : il lui a dit « qu'Allah te fasse miséricorde » après qu'il a éternué et loué Allah.",
+"r": "ش م ت"
 },
 {
 "ar": "شَمْعٌ",
@@ -52139,7 +52910,8 @@ var VOCAB_FILE={
 "cire",
 "bougie"
 ],
-"exf": "Une matière grasse utilisée pour l'éclairage."
+"exf": "Une matière grasse utilisée pour l'éclairage.",
+"r": "ش م ع"
 },
 {
 "ar": "شَمَلَ / يَشْمَلُ",
@@ -52237,7 +53009,8 @@ var VOCAB_FILE={
 "sk": [
 "deux attestations"
 ],
-"exf": "Dire : « Il n'y a de divinité qu'Allah, Muhammad est le Messager d'Allah. »"
+"exf": "Dire : « Il n'y a de divinité qu'Allah, Muhammad est le Messager d'Allah. »",
+"r": "ش ه د"
 },
 {
 "ar": "شُهَدَاءُ (ج)",
@@ -52298,7 +53071,8 @@ var VOCAB_FILE={
 "sk": [
 "désir"
 ],
-"exf": "Le sentiment de plaisir de l'homme."
+"exf": "Le sentiment de plaisir de l'homme.",
+"r": "ش ه و"
 },
 {
 "ar": "اشْتَهَى / يَشْتَهِي",
@@ -52309,7 +53083,8 @@ var VOCAB_FILE={
 "sk": [
 "désirer"
 ],
-"exf": "« Le malade a eu envie de nourriture » : il a aimé en manger."
+"exf": "« Le malade a eu envie de nourriture » : il a aimé en manger.",
+"r": "ش ه و"
 },
 {
 "ar": "إِشَارَةُ الْمُرُورِ",
@@ -52344,7 +53119,8 @@ var VOCAB_FILE={
 "sk": [
 "épines"
 ],
-"exf": "(Dans la plante.)"
+"exf": "(Dans la plante.)",
+"r": "ش و ك"
 },
 {
 "ar": "الشَّاءُ (ج)",
@@ -52429,7 +53205,8 @@ var VOCAB_FILE={
 "sk": [
 "se répandre"
 ],
-"exf": "« La nouvelle s'est répandue » : elle s'est diffusée."
+"exf": "« La nouvelle s'est répandue » : elle s'est diffusée.",
+"r": "ش ي ع"
 },
 {
 "ar": "الْإِشَاعَةُ",
@@ -52473,7 +53250,8 @@ var VOCAB_FILE={
 "sk": [
 "se déverser"
 ],
-"exf": "« La pluie s'est déversée » : elle est tombée avec force."
+"exf": "« La pluie s'est déversée » : elle est tombée avec force.",
+"r": "ص ب ب"
 },
 {
 "ar": "انْصِبَابٌ (مص)",
@@ -52484,7 +53262,8 @@ var VOCAB_FILE={
 "sk": [
 "écoulement"
 ],
-"exf": "Insabba (verbe). La descente violente de l'eau."
+"exf": "Insabba (verbe). La descente violente de l'eau.",
+"r": "ص ب ب"
 },
 {
 "ar": "إِصْبَعٌ",
@@ -52622,7 +53401,8 @@ var VOCAB_FILE={
 "sk": [
 "deux sahîh"
 ],
-"exf": "(= le Sahîh d'al-Bukhârî et le Sahîh de Muslim, recueils du noble hadith.)"
+"exf": "(= le Sahîh d'al-Bukhârî et le Sahîh de Muslim, recueils du noble hadith.)",
+"r": "ص ح ح"
 },
 {
 "ar": "صِحَّةٌ (مص)",
@@ -52634,7 +53414,8 @@ var VOCAB_FILE={
 "authenticité",
 "santé"
 ],
-"exf": "« L'authenticité du hadith » : que le hadith soit authentique."
+"exf": "« L'authenticité du hadith » : que le hadith soit authentique.",
+"r": "ص ح ح"
 },
 {
 "ar": "صَحَارَى (ج)",
@@ -52649,7 +53430,8 @@ var VOCAB_FILE={
 "pl": [
 "صَحْرَاءُ",
 "صَحَارَى"
-]
+],
+"r": "ص ح ر"
 },
 {
 "ar": "صُحُفٌ",
@@ -52819,7 +53601,8 @@ var VOCAB_FILE={
 "sk": [
 "masdarien"
 ],
-"exf": "« (An) est une particule masdarienne » : an et ce qui la suit ont le sens d'un nom verbal. « Je veux jeûner » : je veux le jeûne."
+"exf": "« (An) est une particule masdarienne » : an et ce qui la suit ont le sens d'un nom verbal. « Je veux jeûner » : je veux le jeûne.",
+"r": "ص د ر"
 },
 {
 "ar": "الصَّدْعُ",
@@ -52854,7 +53637,8 @@ var VOCAB_FILE={
 "sk": [
 "par hasard"
 ],
-"exf": "« J'ai rencontré mon ami par hasard » : sans rendez-vous préalable, = soudainement."
+"exf": "« J'ai rencontré mon ami par hasard » : sans rendez-vous préalable, = soudainement.",
+"r": "ص د ف"
 },
 {
 "ar": "صَادَقَ / يُصَادِقُ",
@@ -52966,7 +53750,8 @@ var VOCAB_FILE={
 "lutte",
 "combat"
 ],
-"exf": "= combat."
+"exf": "= combat.",
+"r": "ص ر ع"
 },
 {
 "ar": "مَصْرَعٌ",
@@ -53014,7 +53799,8 @@ var VOCAB_FILE={
 "sk": [
 "détourner"
 ],
-"exf": "= il l'a éloigné."
+"exf": "= il l'a éloigné.",
+"r": "ص ر ف"
 },
 {
 "ar": "صَرْفٌ (عِلْمُ الصَّرْفِ)",
@@ -53223,7 +54009,8 @@ var VOCAB_FILE={
 "pl": [
 "صَفٌّ",
 "صُفُوفٌ"
-]
+],
+"r": "ص ف ف"
 },
 {
 "ar": "أَصْفَى (وصف)",
@@ -53258,7 +54045,8 @@ var VOCAB_FILE={
 "sk": [
 "faucon"
 ],
-"exf": "Un oiseau."
+"exf": "Un oiseau.",
+"r": "ص ق ر"
 },
 {
 "ar": "صُلْبٌ (وصف)",
@@ -53331,7 +54119,8 @@ var VOCAB_FILE={
 "sk": [
 "dans l intérêt de"
 ],
-"exf": "= au profit de."
+"exf": "= au profit de.",
+"r": "ص ل ح"
 }
 ]
 },
@@ -53363,7 +54152,8 @@ var VOCAB_FILE={
 "sk": [
 "qui entre en enfer"
 ],
-"exf": "Qui entre dans la Géhenne."
+"exf": "Qui entre dans la Géhenne.",
+"r": "ص ل ي"
 },
 {
 "ar": "صَامِتٌ",
@@ -53570,7 +54360,8 @@ var VOCAB_FILE={
 "s élancer",
 "attaquer"
 ],
-"exf": "Il a fait un mouvement et un bruit violents."
+"exf": "Il a fait un mouvement et un bruit violents.",
+"r": "ص و ل"
 },
 {
 "ar": "صَانَ / يَصُونُ",
@@ -53581,7 +54372,8 @@ var VOCAB_FILE={
 "sk": [
 "préserver"
 ],
-"exf": "« Muhammad a préservé ses vêtements » : il les a protégés du mal."
+"exf": "« Muhammad a préservé ses vêtements » : il les a protégés du mal.",
+"r": "ص و ن"
 },
 {
 "ar": "صَادَ / يَصِيدُ",
@@ -53677,7 +54469,8 @@ var VOCAB_FILE={
 "sk": [
 "drôle"
 ],
-"exf": "Elles font rire l'homme."
+"exf": "Elles font rire l'homme.",
+"r": "ض ح ك"
 },
 {
 "ar": "الضَّخَامَةُ (مص)",
@@ -53700,7 +54493,8 @@ var VOCAB_FILE={
 "sk": [
 "antibiotiques"
 ],
-"exf": "Des sortes de médicaments qui tuent les microbes de la maladie."
+"exf": "Des sortes de médicaments qui tuent les microbes de la maladie.",
+"r": "ض د د"
 },
 {
 "ar": "مُتَضَادَّانِ",
@@ -53711,7 +54505,8 @@ var VOCAB_FILE={
 "sk": [
 "contraires"
 ],
-"exf": "Chacun est le contraire de l'autre. ≠ en accord."
+"exf": "Chacun est le contraire de l'autre. ≠ en accord.",
+"r": "ض د د"
 },
 {
 "ar": "ضَرَبَ / يَضْرِبُ (2)",
@@ -53783,7 +54578,8 @@ var VOCAB_FILE={
 "sk": [
 "nuire"
 ],
-"exf": "Il lui a causé du tort. ≠ il lui a fait du bien."
+"exf": "Il lui a causé du tort. ≠ il lui a fait du bien.",
+"r": "ض ر ر"
 },
 {
 "ar": "الضَّرْعُ",
@@ -53940,7 +54736,8 @@ var VOCAB_FILE={
 "sk": [
 "rancoeur"
 ],
-"exf": "= la haine. ≠ l'amour."
+"exf": "= la haine. ≠ l'amour.",
+"r": "ض غ ن"
 },
 {
 "ar": "ضَلَالَةٌ",
@@ -53987,7 +54784,8 @@ var VOCAB_FILE={
 "sk": [
 "sousentendu"
 ],
-"exf": "« (An) est sous-entendue » : elle n'apparaît pas dans la phrase."
+"exf": "« (An) est sous-entendue » : elle n'apparaît pas dans la phrase.",
+"r": "ض م ر"
 },
 {
 "ar": "الضَّمُّ (فِي الْكِتَابَةِ وَالنُّطْقِ)",
@@ -53998,7 +54796,8 @@ var VOCAB_FILE={
 "sk": [
 "damma"
 ],
-"exf": "Mettre une damma sur la lettre pour qu'elle se prononce avec damma."
+"exf": "Mettre une damma sur la lettre pour qu'elle se prononce avec damma.",
+"r": "ض م م"
 },
 {
 "ar": "اضْطِهَادٌ",
@@ -54045,7 +54844,8 @@ var VOCAB_FILE={
 "sk": [
 "nuire"
 ],
-"exf": "« Il lui a nui » : il lui a causé du tort. ≠ être utile."
+"exf": "« Il lui a nui » : il lui a causé du tort. ≠ être utile.",
+"r": "ض ي ر"
 },
 {
 "ar": "أَضَاعَ / يُضِيعُ",
@@ -54212,7 +55012,8 @@ var VOCAB_FILE={
 "sk": [
 "naturel sciences"
 ],
-"exf": "« Les sciences naturelles » : les sciences qui étudient l'eau, l'air et les plantes."
+"exf": "« Les sciences naturelles » : les sciences qui étudient l'eau, l'air et les plantes.",
+"r": "ط ب ع"
 },
 {
 "ar": "طَبَّقَ / يُطَبِّقُ",
@@ -54235,7 +55036,8 @@ var VOCAB_FILE={
 "sk": [
 "s enthousiasmer"
 ],
-"exf": "= se réjouir."
+"exf": "= se réjouir.",
+"r": "ط ر ب"
 },
 {
 "ar": "طَارَدَ / يُطَارِدُ",
@@ -54258,7 +55060,8 @@ var VOCAB_FILE={
 "sk": [
 "finale hamza"
 ],
-"exf": "« La hamza finale » : la hamza à la fin du mot."
+"exf": "« La hamza finale » : la hamza à la fin du mot.",
+"r": "ط ر ف"
 },
 {
 "ar": "طَرَائِقُ (ج)",
@@ -54362,7 +55165,8 @@ var VOCAB_FILE={
 "sk": [
 "fraudeur sur la mesure"
 ],
-"exf": "Celui qui prend plus que son droit. « Malheur aux fraudeurs. »"
+"exf": "Celui qui prend plus que son droit. « Malheur aux fraudeurs. »",
+"r": "ط ف ف"
 },
 {
 "ar": "طَلَبٌ",
@@ -54404,7 +55208,8 @@ var VOCAB_FILE={
 "mauvais",
 "impie"
 ],
-"exf": "≠ vertueux."
+"exf": "≠ vertueux.",
+"r": "ط ل ح"
 },
 {
 "ar": "طَلَعَ / يَطْلُعُ",
@@ -54595,7 +55400,8 @@ var VOCAB_FILE={
 "sk": [
 "convoitise"
 ],
-"exf": "Que l'homme aime prendre le bien d'autrui sans droit."
+"exf": "Que l'homme aime prendre le bien d'autrui sans droit.",
+"r": "ط م ع"
 },
 {
 "ar": "طَمْأَنَ / يُطَمْئِنُ",
@@ -54747,7 +55553,8 @@ var VOCAB_FILE={
 "sk": [
 "cuisson"
 ],
-"exf": "Cuisson."
+"exf": "Cuisson.",
+"r": "ط ه و"
 },
 {
 "ar": "أَطْوَارٌ",
@@ -54794,7 +55601,8 @@ var VOCAB_FILE={
 "sk": [
 "obéissant"
 ],
-"exf": "≠ désobéissant."
+"exf": "≠ désobéissant.",
+"r": "ط و ع"
 },
 {
 "ar": "طَائِفَةٌ",
@@ -54805,7 +55613,8 @@ var VOCAB_FILE={
 "sk": [
 "groupe"
 ],
-"exf": "= groupe."
+"exf": "= groupe.",
+"r": "ط و ف"
 },
 {
 "ar": "طَالَ / يَطُولُ",
@@ -54816,7 +55625,8 @@ var VOCAB_FILE={
 "sk": [
 "s allonger"
 ],
-"exf": "C'est devenu long."
+"exf": "C'est devenu long.",
+"r": "ط و ل"
 },
 {
 "ar": "طُولٌ",
@@ -55021,7 +55831,8 @@ var VOCAB_FILE={
 "sk": [
 "ombre"
 ],
-"exf": "« L'ombre de l'arbre » : son image sur le sol. « L'ombre de la fille. »"
+"exf": "« L'ombre de l'arbre » : son image sur le sol. « L'ombre de la fille. »",
+"r": "ظ ل ل"
 },
 {
 "ar": "ظَلَّلَ / يُظَلِّلُ",
@@ -55083,7 +55894,8 @@ var VOCAB_FILE={
 "t": "ecol",
 "sk": [
 "supposition"
-]
+],
+"r": "ظ ن ن"
 },
 {
 "ar": "أَظْهَرَ / يُظْهِرُ",
@@ -55106,7 +55918,8 @@ var VOCAB_FILE={
 "sk": [
 "faire triompher"
 ],
-"exf": "Il lui a donné la victoire sur lui."
+"exf": "Il lui a donné la victoire sur lui.",
+"r": "ظ ه ر"
 },
 {
 "ar": "إِظْهَارٌ (مص)",
@@ -55151,7 +55964,8 @@ var VOCAB_FILE={
 "futilité",
 "jeu"
 ],
-"exf": "Distraction et jeu. [Laʿib (nom verbal) : laʿiba / yalʿabu (verbe).]"
+"exf": "Distraction et jeu. [Laʿib (nom verbal) : laʿiba / yalʿabu (verbe).]",
+"r": "ع ب ث"
 },
 {
 "ar": "عُبَّادٌ (ج)",
@@ -55178,7 +55992,8 @@ var VOCAB_FILE={
 "sk": [
 "cultuel"
 ],
-"exf": "« Des actes cultuels » : des actes propres à l'adoration."
+"exf": "« Des actes cultuels » : des actes propres à l'adoration.",
+"r": "ع ب د"
 },
 {
 "ar": "عَبِيدٌ (ج) (2)",
@@ -55607,7 +56422,8 @@ var VOCAB_FILE={
 "sk": [
 "comme est douce"
 ],
-"exf": "« Comme l'eau du fleuve est douce ! » : l'eau du fleuve est très douce !"
+"exf": "« Comme l'eau du fleuve est douce ! » : l'eau du fleuve est très douce !",
+"r": "ع ذ ب"
 },
 {
 "ar": "عُذُوبَةٌ",
@@ -55695,7 +56511,8 @@ var VOCAB_FILE={
 "sk": [
 "blâme"
 ],
-"exf": "= le blâme."
+"exf": "= le blâme.",
+"r": "ع ذ ل"
 },
 {
 "ar": "اسْمٌ مُعْرَبٌ (فِي النَّحْوِ)",
@@ -55730,7 +56547,8 @@ var VOCAB_FILE={
 "sk": [
 "trône"
 ],
-"exf": "« Le trône du roi » : le grand siège sur lequel il s'assoit."
+"exf": "« Le trône du roi » : le grand siège sur lequel il s'assoit.",
+"r": "ع ر ش"
 }
 ]
 },
@@ -55985,7 +56803,8 @@ var VOCAB_FILE={
 "sk": [
 "liens d affection"
 ],
-"exf": "Les causes de l'amour."
+"exf": "Les causes de l'amour.",
+"r": "ع ر و"
 },
 {
 "ar": "الْعَارِي",
@@ -55996,7 +56815,8 @@ var VOCAB_FILE={
 "sk": [
 "nu"
 ],
-"exf": "Celui qui a ôté tous ses vêtements, qui n'a pas de vêtements."
+"exf": "Celui qui a ôté tous ses vêtements, qui n'a pas de vêtements.",
+"r": "ع ر ي"
 },
 {
 "ar": "الْعُرَاةُ (ج)",
@@ -56011,7 +56831,8 @@ var VOCAB_FILE={
 "pl": [
 "الْعَارِي",
 "الْعُرَاةُ"
-]
+],
+"r": "ع ر ي"
 },
 {
 "ar": "عَزَّ / يَعِزُّ",
@@ -56023,7 +56844,8 @@ var VOCAB_FILE={
 "puissant",
 "glorieux"
 ],
-"exf": "Il est devenu puissant. « Allah, ʿazza wa jalla » : Allah le Puissant, le Majestueux."
+"exf": "Il est devenu puissant. « Allah, ʿazza wa jalla » : Allah le Puissant, le Majestueux.",
+"r": "ع ز ز"
 }
 ]
 },
@@ -56043,7 +56865,8 @@ var VOCAB_FILE={
 "sk": [
 "honorer"
 ],
-"exf": "« Qu'Allah t'honore » : qu'Allah te comble."
+"exf": "« Qu'Allah t'honore » : qu'Allah te comble.",
+"r": "ع ز ز"
 },
 {
 "ar": "الْعِزَّةُ",
@@ -56055,7 +56878,8 @@ var VOCAB_FILE={
 "puissance",
 "dignité"
 ],
-"exf": "≠ l'humiliation."
+"exf": "≠ l'humiliation.",
+"r": "ع ز ز"
 },
 {
 "ar": "اعْتَزَّ / يَعْتَزُّ",
@@ -56066,7 +56890,8 @@ var VOCAB_FILE={
 "sk": [
 "fier"
 ],
-"exf": "« L'homme s'est montré fier de lui » : il a montré qu'il était digne."
+"exf": "« L'homme s'est montré fier de lui » : il a montré qu'il était digne.",
+"r": "ع ز ز"
 },
 {
 "ar": "التَّعْزِيزُ",
@@ -56077,7 +56902,8 @@ var VOCAB_FILE={
 "sk": [
 "renforcement"
 ],
-"exf": "= l'augmentation. « Le renforcement de l'armée » : son accroissement."
+"exf": "= l'augmentation. « Le renforcement de l'armée » : son accroissement.",
+"r": "ع ز ز"
 },
 {
 "ar": "اعْتَزَلَ / يَعْتَزِلُ",
@@ -56137,7 +56963,8 @@ var VOCAB_FILE={
 "sk": [
 "miel"
 ],
-"exf": "« Nous tirons le miel des abeilles. »"
+"exf": "« Nous tirons le miel des abeilles. »",
+"r": "ع س ل"
 },
 {
 "ar": "مُعَسْكَرٌ",
@@ -56148,7 +56975,8 @@ var VOCAB_FILE={
 "sk": [
 "camp militaire"
 ],
-"exf": "« Les soldats vivent dans le camp militaire. »"
+"exf": "« Les soldats vivent dans le camp militaire. »",
+"r": "ع س ك ر"
 },
 {
 "ar": "عُشْرٌ",
@@ -56197,7 +57025,8 @@ var VOCAB_FILE={
 "sk": [
 "nid"
 ],
-"exf": "La maison de l'oiseau."
+"exf": "La maison de l'oiseau.",
+"r": "ع ش ش"
 },
 {
 "ar": "عَشِيًّا",
@@ -56208,7 +57037,8 @@ var VOCAB_FILE={
 "sk": [
 "soir"
 ],
-"exf": "La nuit."
+"exf": "La nuit.",
+"r": "ع ش و"
 },
 {
 "ar": "عَصَبِيٌّ",
@@ -56280,7 +57110,8 @@ var VOCAB_FILE={
 "sk": [
 "contemporain de"
 ],
-"exf": "Il a vécu à son époque."
+"exf": "Il a vécu à son époque.",
+"r": "ع ص ر"
 },
 {
 "ar": "عُصَارَةٌ",
@@ -56308,7 +57139,8 @@ var VOCAB_FILE={
 "pl": [
 "الْعَصْرُ",
 "الْعُصُورُ"
-]
+],
+"r": "ع ص ر"
 }
 ]
 },
@@ -56328,7 +57160,8 @@ var VOCAB_FILE={
 "sk": [
 "tempêtes"
 ],
-"exf": "Un vent violent accompagné d'une forte pluie."
+"exf": "Un vent violent accompagné d'une forte pluie.",
+"r": "ع ص ف"
 },
 {
 "ar": "اعْتَصَمَ / يَعْتَصِمُ",
@@ -56392,7 +57225,8 @@ var VOCAB_FILE={
 "sk": [
 "mordre"
 ],
-"exf": "« Il a mordu la chose » : il l'a serrée entre ses dents."
+"exf": "« Il a mordu la chose » : il l'a serrée entre ses dents.",
+"r": "ع ض ض"
 },
 {
 "ar": "أَعْضَاءُ (ج)",
@@ -56415,7 +57249,8 @@ var VOCAB_FILE={
 "sk": [
 "éternuer"
 ],
-"exf": "L'air est sorti de son nez et de sa bouche avec force et bruit."
+"exf": "L'air est sorti de son nez et de sa bouche avec force et bruit.",
+"r": "ع ط س"
 },
 {
 "ar": "عَطْشَانُ (وصف)",
@@ -56623,7 +57458,8 @@ var VOCAB_FILE={
 "chaste",
 "digne"
 ],
-"exf": "« Un homme chaste » : un homme qui ne convoite pas ce que possèdent les gens. « Un poème galant chaste » : un poème qui évoque les beautés du visage et du corps de la femme."
+"exf": "« Un homme chaste » : un homme qui ne convoite pas ce que possèdent les gens. « Un poème galant chaste » : un poème qui évoque les beautés du visage et du corps de la femme.",
+"r": "ع ف ف"
 },
 {
 "ar": "تَعَفُّنٌ (مص)",
@@ -56634,7 +57470,8 @@ var VOCAB_FILE={
 "sk": [
 "pourriture"
 ],
-"exf": "« Le pourrissement de la nourriture » : sa détérioration à cause des microbes."
+"exf": "« Le pourrissement de la nourriture » : sa détérioration à cause des microbes.",
+"r": "ع ف ن"
 },
 {
 "ar": "عَافِيَةٌ",
@@ -56645,7 +57482,8 @@ var VOCAB_FILE={
 "sk": [
 "bonne santé"
 ],
-"exf": "Santé et force."
+"exf": "Santé et force.",
+"r": "ع ف و"
 },
 {
 "ar": "عَقَبَاتٌ",
@@ -56656,7 +57494,8 @@ var VOCAB_FILE={
 "sk": [
 "obstacles"
 ],
-"exf": "Tout ce que l'homme a du mal à surmonter et qui se dresse sur son chemin."
+"exf": "Tout ce que l'homme a du mal à surmonter et qui se dresse sur son chemin.",
+"r": "ع ق ب"
 },
 {
 "ar": "عُقُوبَةٌ",
@@ -56727,7 +57566,8 @@ var VOCAB_FILE={
 "sk": [
 "ingratitude envers les parents"
 ],
-"exf": "« L'ingratitude envers les parents » : ≠ la bonté envers eux."
+"exf": "« L'ingratitude envers les parents » : ≠ la bonté envers eux.",
+"r": "ع ق ق"
 },
 {
 "ar": "الْعَقْلُ الْأَلِكْتُرُونِيُّ",
@@ -56775,7 +57615,8 @@ var VOCAB_FILE={
 "sk": [
 "fourrage"
 ],
-"exf": "Ce que mange le bétail."
+"exf": "Ce que mange le bétail.",
+"r": "ع ل ف"
 },
 {
 "ar": "عَلَّقَ / يُعَلِّقُ",
@@ -56798,7 +57639,8 @@ var VOCAB_FILE={
 "sk": [
 "muallaqa poème suspendu"
 ],
-"exf": "« Une muʿallaqa » : un poème qui fut, dans l'Antiquité, suspendu à la Kaaba. « La muʿallaqa de Zuhayr ibn Abî Sulmâ. »"
+"exf": "« Une muʿallaqa » : un poème qui fut, dans l'Antiquité, suspendu à la Kaaba. « La muʿallaqa de Zuhayr ibn Abî Sulmâ. »",
+"r": "ع ل ق"
 },
 {
 "ar": "الْمُعَلَّقَاتُ",
@@ -56809,7 +57651,8 @@ var VOCAB_FILE={
 "sk": [
 "muallaqât"
 ],
-"exf": "« Les muʿallaqât » (pl.). Al-muʿallaqa (sing.)."
+"exf": "« Les muʿallaqât » (pl.). Al-muʿallaqa (sing.).",
+"r": "ع ل ق"
 },
 {
 "ar": "تَعْلِيقٌ",
@@ -56833,7 +57676,8 @@ var VOCAB_FILE={
 "sk": [
 "faible verbe"
 ],
-"exf": "Le verbe faible est celui dont une des radicales est une lettre faible, comme (daʿâ)."
+"exf": "Le verbe faible est celui dont une des radicales est une lettre faible, comme (daʿâ).",
+"r": "ع ل ل"
 },
 {
 "ar": "تَعْلِيلٌ",
@@ -57023,7 +57867,8 @@ var VOCAB_FILE={
 "sk": [
 "illiyyîn lieu au paradis"
 ],
-"exf": "Un lieu du Paradis."
+"exf": "Un lieu du Paradis.",
+"r": "ع ل و"
 },
 {
 "ar": "عَمْدٌ",
@@ -57207,7 +58052,8 @@ var VOCAB_FILE={
 "sk": [
 "ensemble"
 ],
-"exf": "« L'ensemble des musulmans » = tous."
+"exf": "« L'ensemble des musulmans » = tous.",
+"r": "ع م م"
 },
 {
 "ar": "عِمَامَةٌ",
@@ -57230,7 +58076,8 @@ var VOCAB_FILE={
 "sk": [
 "en général"
 ],
-"exf": "≠ en particulier. Pour tous les gens."
+"exf": "≠ en particulier. Pour tous les gens.",
+"r": "ع م م"
 },
 {
 "ar": "عَمِيمٌ",
@@ -57266,7 +58113,8 @@ var VOCAB_FILE={
 "sk": [
 "aveugle"
 ],
-"exf": "Il ne voit pas ce qui l'entoure et ne le connaît pas. = aveugle."
+"exf": "Il ne voit pas ce qui l'entoure et ne le connaît pas. = aveugle.",
+"r": "ع م ي"
 },
 {
 "ar": "أَعْمَى",
@@ -57313,7 +58161,8 @@ var VOCAB_FILE={
 "sk": [
 "javeline"
 ],
-"exf": "Une lance courte."
+"exf": "Une lance courte.",
+"r": "ع ن ز"
 },
 {
 "ar": "عُنْصُرِيَّةٌ",
@@ -57634,7 +58483,8 @@ var VOCAB_FILE={
 "sk": [
 "famille à charge"
 ],
-"exf": "« La famille de l'homme » : ceux qu'il entretient et qui dépendent de lui pour vivre."
+"exf": "« La famille de l'homme » : ceux qu'il entretient et qui dépendent de lui pour vivre.",
+"r": "ع ي ل"
 },
 {
 "ar": "الْعَالَةُ",
@@ -57776,7 +58626,8 @@ var VOCAB_FILE={
 "sk": [
 "stupide"
 ],
-"exf": "≠ intelligent."
+"exf": "≠ intelligent.",
+"r": "غ ب ي"
 },
 {
 "ar": "غُثَاءٌ",
@@ -57788,7 +58639,8 @@ var VOCAB_FILE={
 "écume",
 "débris"
 ],
-"exf": "Les débris épars et sans valeur que charrie l'eau de pluie sur le sol, comme la paille et la boue."
+"exf": "Les débris épars et sans valeur que charrie l'eau de pluie sur le sol, comme la paille et la boue.",
+"r": "غ ث و"
 },
 {
 "ar": "غُدَدٌ (... لُعَابِيَّةٌ)",
@@ -57799,7 +58651,8 @@ var VOCAB_FILE={
 "sk": [
 "glandes salivaires"
 ],
-"exf": "Des morceaux de chair dans la bouche qui sécrètent la salive."
+"exf": "Des morceaux de chair dans la bouche qui sécrètent la salive.",
+"r": "غ د د"
 },
 {
 "ar": "غُدُوًّا",
@@ -57810,7 +58663,8 @@ var VOCAB_FILE={
 "sk": [
 "matin"
 ],
-"exf": "= le matin."
+"exf": "= le matin.",
+"r": "غ د و"
 },
 {
 "ar": "أَغْذِيَةٌ (ج)",
@@ -57873,7 +58727,8 @@ var VOCAB_FILE={
 "sk": [
 "joyaux"
 ],
-"exf": "(= les choses précieuses.) « Les joyaux de la poésie » : la belle poésie."
+"exf": "(= les choses précieuses.) « Les joyaux de la poésie » : la belle poésie.",
+"r": "غ ر ر"
 },
 {
 "ar": "غَرْسٌ",
@@ -57957,7 +58812,8 @@ var VOCAB_FILE={
 "sk": [
 "abondant"
 ],
-"exf": "= abondant, = fort. « Une pluie abondante » : une forte pluie."
+"exf": "= abondant, = fort. « Une pluie abondante » : une forte pluie.",
+"r": "غ ز ر"
 },
 {
 "ar": "الْغَزَلُ (فِي الشِّعْرِ)",
@@ -58001,7 +58857,7 @@ var VOCAB_FILE={
 "ex": "(حَيَوَانٌ).",
 "q": 3.72,
 "t": "natu",
-"r": "غ ز ا ل",
+"r": "غ ز ل",
 "sk": [
 "gazelle"
 ],
@@ -58013,7 +58869,7 @@ var VOCAB_FILE={
 "ex": "غَزَالٌ (م).",
 "q": 3.51,
 "t": "natu",
-"r": "غ ز ا ل",
+"r": "غ ز ل",
 "sk": [
 "gazelles"
 ],
@@ -58079,7 +58935,8 @@ var VOCAB_FILE={
 "sk": [
 "lavage du mort"
 ],
-"exf": "« La toilette du mort » : laver le corps du mort avant la prière sur lui et sa mise en tombe."
+"exf": "« La toilette du mort » : laver le corps du mort avant la prière sur lui et sa mise en tombe.",
+"r": "غ س ل"
 },
 {
 "ar": "أَغْشَى / يُغْشِي",
@@ -58102,7 +58959,8 @@ var VOCAB_FILE={
 "sk": [
 "évanoui"
 ],
-"exf": "« Le malade est tombé évanoui » : il est tombé sans conscience de ce qui l'entoure."
+"exf": "« Le malade est tombé évanoui » : il est tombé sans conscience de ce qui l'entoure.",
+"r": "غ ش ي"
 },
 {
 "ar": "مُغْتَصَبٌ",
@@ -58150,7 +59008,8 @@ var VOCAB_FILE={
 "sk": [
 "baisser le regard"
 ],
-"exf": "« Baisser le regard » : fermer les yeux ou détourner le regard ailleurs."
+"exf": "« Baisser le regard » : fermer les yeux ou détourner le regard ailleurs.",
+"r": "غ ض ض"
 },
 {
 "ar": "الْغِطَاءُ",
@@ -58234,7 +59093,8 @@ var VOCAB_FILE={
 "sk": [
 "souvent"
 ],
-"exf": "= souvent. ≠ rarement."
+"exf": "= souvent. ≠ rarement.",
+"r": "غ ل ب"
 },
 {
 "ar": "غَلَبَةٌ",
@@ -58283,7 +59143,8 @@ var VOCAB_FILE={
 "enveloppe",
 "couverture"
 ],
-"exf": "Ce dans quoi on met la chose, en papier ou autre. « La couverture du livre. » « L'enveloppe de la lettre. »"
+"exf": "Ce dans quoi on met la chose, en papier ou autre. « La couverture du livre. » « L'enveloppe de la lettre. »",
+"r": "غ ل ف"
 },
 {
 "ar": "أَغْلَالٌ (ج)",
@@ -58295,7 +59156,8 @@ var VOCAB_FILE={
 "chaînes",
 "carcans"
 ],
-"exf": "Ce avec quoi on attache les mains et les pieds du criminel."
+"exf": "Ce avec quoi on attache les mains et les pieds du criminel.",
+"r": "غ ل ل"
 },
 {
 "ar": "اسْتَغَلَّ / يَسْتَغِلُّ",
@@ -58306,7 +59168,8 @@ var VOCAB_FILE={
 "sk": [
 "exploiter"
 ],
-"exf": "« Les gens exploitent l'eau du fleuve et en arrosent leurs cultures » : ils tirent profit de l'eau du fleuve."
+"exf": "« Les gens exploitent l'eau du fleuve et en arrosent leurs cultures » : ils tirent profit de l'eau du fleuve.",
+"r": "غ ل ل"
 },
 {
 "ar": "غَلَا / يَغْلُو",
@@ -58351,7 +59214,8 @@ var VOCAB_FILE={
 "sk": [
 "comme il est cher"
 ],
-"exf": "Il est très cher."
+"exf": "Il est très cher.",
+"r": "غ ل و"
 },
 {
 "ar": "غَمْرٌ",
@@ -58374,7 +59238,8 @@ var VOCAB_FILE={
 "sk": [
 "inculte"
 ],
-"exf": "« Une terre inculte » : sans végétation. ≠ cultivée."
+"exf": "« Une terre inculte » : sans végétation. ≠ cultivée.",
+"r": "غ م ر"
 },
 {
 "ar": "تَغَامَزَ / يَتَغَامَزُ",
@@ -58385,7 +59250,8 @@ var VOCAB_FILE={
 "sk": [
 "se faire des clins d oeil"
 ],
-"exf": "« Certaines personnes assises se sont fait des clins d'œil au sujet de l'homme » : elles l'ont désigné des yeux pour se moquer de lui."
+"exf": "« Certaines personnes assises se sont fait des clins d'œil au sujet de l'homme » : elles l'ont désigné des yeux pour se moquer de lui.",
+"r": "غ م ز"
 },
 {
 "ar": "تَغْمِيضٌ (مص)",
@@ -58482,7 +59348,8 @@ var VOCAB_FILE={
 "selles",
 "lieu d aisance"
 ],
-"exf": "« L'urine et les selles. » « L'homme est revenu du lieu d'aisance » : du lieu où il a fait ses besoins."
+"exf": "« L'urine et les selles. » « L'homme est revenu du lieu d'aisance » : du lieu où il a fait ses besoins.",
+"r": "غ و ط"
 },
 {
 "ar": "الْغَيْبُ",
@@ -58571,7 +59438,8 @@ var VOCAB_FILE={
 "baisser",
 "tarir"
 ],
-"exf": "« L'eau a baissé » : elle a diminué jusqu'à disparaître, elle est descendue dans la terre."
+"exf": "« L'eau a baissé » : elle a diminué jusqu'à disparaître, elle est descendue dans la terre.",
+"r": "غ ي ض"
 },
 {
 "ar": "غَاظَهُ / يَغِيظُهُ",
@@ -58582,7 +59450,8 @@ var VOCAB_FILE={
 "sk": [
 "irriter"
 ],
-"exf": "Il l'a mis en colère."
+"exf": "Il l'a mis en colère.",
+"r": "غ ي ظ"
 },
 {
 "ar": "اغْتَاظَ / يَغْتَاظُ",
@@ -58618,7 +59487,8 @@ var VOCAB_FILE={
 "terme",
 "but"
 ],
-"exf": "« (Hattâ) est une particule de terme » : une particule qui indique la fin. « Le malade est resté à l'hôpital jusqu'à ce qu'Allah le guérisse. »"
+"exf": "« (Hattâ) est une particule de terme » : une particule qui indique la fin. « Le malade est resté à l'hôpital jusqu'à ce qu'Allah le guérisse. »",
+"r": "غ ي ي"
 }
 ]
 },
@@ -58711,7 +59581,8 @@ var VOCAB_FILE={
 "sk": [
 "commencée"
 ],
-"exf": "= commencée."
+"exf": "= commencée.",
+"r": "ف ت ح"
 },
 {
 "ar": "فَتَرَ / يَفْتُرُ",
@@ -58773,7 +59644,8 @@ var VOCAB_FILE={
 "sk": [
 "tordre une corde"
 ],
-"exf": "« Il a tordu la corde » : il l'a tressée pour qu'elle devienne solide."
+"exf": "« Il a tordu la corde » : il l'a tressée pour qu'elle devienne solide.",
+"r": "ف ت ل"
 },
 {
 "ar": "فَتَنَهُ / يَفْتِنُهُ",
@@ -58785,7 +59657,8 @@ var VOCAB_FILE={
 "éprouver",
 "détourner"
 ],
-"exf": "Il l'a éloigné de sa religion."
+"exf": "Il l'a éloigné de sa religion.",
+"r": "ف ت ن"
 },
 {
 "ar": "فِتْنَةٌ",
@@ -58915,7 +59788,8 @@ var VOCAB_FILE={
 "sk": [
 "en terre cuite"
 ],
-"exf": "(Les ustensiles en terre cuite) : récipients faits d'argile puis passés au feu."
+"exf": "(Les ustensiles en terre cuite) : récipients faits d'argile puis passés au feu.",
+"r": "ف خ ر"
 }
 ]
 },
@@ -58948,7 +59822,8 @@ var VOCAB_FILE={
 "sk": [
 "feddan 4200 m²"
 ],
-"exf": "Le feddan de terre fait 4200 mètres carrés."
+"exf": "Le feddan de terre fait 4200 mètres carrés.",
+"r": "ف د ن"
 },
 {
 "ar": "الْفَذُّ (فِي صَلَاتِهِ)",
@@ -58959,7 +59834,8 @@ var VOCAB_FILE={
 "sk": [
 "qui prie seul"
 ],
-"exf": "Celui qui prie seul et non en groupe."
+"exf": "Celui qui prie seul et non en groupe.",
+"r": "ف ذ ذ"
 },
 {
 "ar": "الْفَرْجُ (لِلْمَرْأَةِ)",
@@ -58994,7 +59870,8 @@ var VOCAB_FILE={
 "sk": [
 "oisillon"
 ],
-"exf": "Le petit oiseau."
+"exf": "Le petit oiseau.",
+"r": "ف ر خ"
 },
 {
 "ar": "انْفَرَدَ / يَنْفَرِدُ",
@@ -59029,7 +59906,8 @@ var VOCAB_FILE={
 "sk": [
 "échappatoire"
 ],
-"exf": "Un lieu où l'homme s'enfuit."
+"exf": "Un lieu où l'homme s'enfuit.",
+"r": "ف ر ر"
 },
 {
 "ar": "فَرُورٌ",
@@ -59052,7 +59930,8 @@ var VOCAB_FILE={
 "sk": [
 "fuir"
 ],
-"exf": "Fuir."
+"exf": "Fuir.",
+"r": "ف ر ر"
 },
 {
 "ar": "أَفْرَزَ / يُفْرِزُ",
@@ -59063,7 +59942,8 @@ var VOCAB_FILE={
 "sk": [
 "sécréter"
 ],
-"exf": "= faire sortir, = faire apparaître."
+"exf": "= faire sortir, = faire apparaître.",
+"r": "ف ر ز"
 },
 {
 "ar": "الْفَارِسُ",
@@ -59322,7 +60202,8 @@ var VOCAB_FILE={
 "sk": [
 "discrimination"
 ],
-"exf": "« La discrimination raciale » : préférer une partie du genre humain à une autre, comme le blanc au noir. « Il n'y a pas de discrimination raciale en islam. »"
+"exf": "« La discrimination raciale » : préférer une partie du genre humain à une autre, comme le blanc au noir. « Il n'y a pas de discrimination raciale en islam. »",
+"r": "ف ر ق"
 },
 {
 "ar": "التَّفَرُّقُ",
@@ -59346,7 +60227,8 @@ var VOCAB_FILE={
 "sk": [
 "frotter"
 ],
-"exf": "« Il a frotté le vêtement » : il l'a frictionné avec ses mains."
+"exf": "« Il a frotté le vêtement » : il l'a frictionné avec ses mains.",
+"r": "ف ر ك"
 },
 {
 "ar": "فَسِيحٌ",
@@ -59393,7 +60275,8 @@ var VOCAB_FILE={
 "sk": [
 "ce qui annule le jeûne"
 ],
-"exf": "« Ce qui annule le jeûne » : tout ce qui rend le jeûne invalide."
+"exf": "« Ce qui annule le jeûne » : tout ce qui rend le jeûne invalide.",
+"r": "ف س د"
 },
 {
 "ar": "فَسَّرَ / يُفَسِّرُ",
@@ -59466,7 +60349,8 @@ var VOCAB_FILE={
 "sk": [
 "rejet de palmier"
 ],
-"exf": "Le petit palmier."
+"exf": "Le petit palmier.",
+"r": "ف س ل"
 },
 {
 "ar": "أَفْشَى / يُفْشِي",
@@ -59596,7 +60480,8 @@ var VOCAB_FILE={
 "excréments",
 "déchets"
 ],
-"exf": "« Les excréments de l'homme et de l'animal » : ce qui en sort."
+"exf": "« Les excréments de l'homme et de l'animal » : ce qui en sort.",
+"r": "ف ض ل"
 },
 {
 "ar": "تَفَضُّلٌ (مص)",
@@ -59644,7 +60529,8 @@ var VOCAB_FILE={
 "sk": [
 "ce qui rompt le jeûne"
 ],
-"exf": "Tout ce qui annule le jeûne, comme manger, boire et les rapports conjugaux."
+"exf": "Tout ce qui annule le jeûne, comme manger, boire et les rapports conjugaux.",
+"r": "ف ط ر"
 },
 {
 "ar": "فِعْلٌ",
@@ -59668,7 +60554,8 @@ var VOCAB_FILE={
 "sk": [
 "élatif comparatifsuperlatif"
 ],
-"exf": "« Le mot (ahsan) sert à l'élatif (comparatif / superlatif). »"
+"exf": "« Le mot (ahsan) sert à l'élatif (comparatif / superlatif). »",
+"r": "ف ض ل"
 },
 {
 "ar": "اسْمُ الْفَاعِلِ (فِي الصَّرْفِ)",
@@ -59844,7 +60731,8 @@ var VOCAB_FILE={
 "sk": [
 "affranchissement"
 ],
-"exf": "(= affranchir un esclave.)"
+"exf": "(= affranchir un esclave.)",
+"r": "ف ك ك"
 },
 {
 "ar": "فَكِهٌ",
@@ -59867,7 +60755,8 @@ var VOCAB_FILE={
 "sk": [
 "s échapper"
 ],
-"exf": "Il est sorti vite et s'est enfui. « Le moineau m'a échappé des mains. »"
+"exf": "Il est sorti vite et s'est enfui. « Le moineau m'a échappé des mains. »",
+"r": "ف ل ت"
 },
 {
 "ar": "الْفَلَاحُ",
@@ -59962,7 +60851,8 @@ var VOCAB_FILE={
 "sk": [
 "immédiatement"
 ],
-"exf": "Sur-le-champ, sans retard."
+"exf": "Sur-le-champ, sans retard.",
+"r": "ف و ر"
 },
 {
 "ar": "فَاحَ / يَفُوحُ",
@@ -59973,7 +60863,8 @@ var VOCAB_FILE={
 "sk": [
 "se répandre parfum"
 ],
-"exf": "« Le parfum s'est répandu » : il s'est diffusé."
+"exf": "« Le parfum s'est répandu » : il s'est diffusé.",
+"r": "ف و ح"
 },
 {
 "ar": "الْفَوْزُ",
@@ -60078,7 +60969,8 @@ var VOCAB_FILE={
 "sk": [
 "coupole"
 ],
-"exf": "« La coupole de la mosquée. »"
+"exf": "« La coupole de la mosquée. »",
+"r": "ق ب ب"
 },
 {
 "ar": "قِبَابٌ (ج)",
@@ -60093,7 +60985,8 @@ var VOCAB_FILE={
 "pl": [
 "قُبَّةٌ",
 "قِبَابٌ"
-]
+],
+"r": "ق ب ب"
 },
 {
 "ar": "اقْتِبَاسٌ (مص)",
@@ -60192,7 +61085,8 @@ var VOCAB_FILE={
 "sk": [
 "tribu"
 ],
-"exf": "Un groupe de gens qui ont un même ancêtre."
+"exf": "Un groupe de gens qui ont un même ancêtre.",
+"r": "ق ب ل"
 },
 {
 "ar": "قَبَائِلُ (ج)",
@@ -60207,7 +61101,8 @@ var VOCAB_FILE={
 "pl": [
 "قَبِيلَةٌ",
 "قَبَائِلُ"
-]
+],
+"r": "ق ب ل"
 },
 {
 "ar": "قَاتَلَ / يُقَاتِلُ",
@@ -60267,7 +61162,8 @@ var VOCAB_FILE={
 "sk": [
 "prendre d assaut"
 ],
-"exf": "« L'armée a pris la ville d'assaut » : elle y est entrée par la force."
+"exf": "« L'armée a pris la ville d'assaut » : elle y est entrée par la force.",
+"r": "ق ح م"
 },
 {
 "ar": "قَدَرَ (عَلَيْهِ) / يَقْدِرُ",
@@ -60326,7 +61222,8 @@ var VOCAB_FILE={
 "sk": [
 "décréter"
 ],
-"exf": "« Allah l'a décrété » : Il l'a voulu."
+"exf": "« Allah l'a décrété » : Il l'a voulu.",
+"r": "ق د ر"
 },
 {
 "ar": "الْمَقْدُورُ",
@@ -60394,7 +61291,8 @@ var VOCAB_FILE={
 "sk": [
 "qadariyya"
 ],
-"exf": "Un groupe de gens qui croient que tout ce qui atteint l'homme, en bien ou en mal, est un décret d'Allah."
+"exf": "Un groupe de gens qui croient que tout ce qui atteint l'homme, en bien ou en mal, est un décret d'Allah.",
+"r": "ق د ر"
 },
 {
 "ar": "الْقِدَمُ",
@@ -60455,7 +61353,8 @@ var VOCAB_FILE={
 "avancée",
 "développée"
 ],
-"exf": "« Une nation avancée » : qui a devancé les autres par sa civilisation et son progrès."
+"exf": "« Une nation avancée » : qui a devancé les autres par sa civilisation et son progrès.",
+"r": "ق د م"
 },
 {
 "ar": "مُتَقَدِّمٌ",
@@ -60492,7 +61391,8 @@ var VOCAB_FILE={
 "sk": [
 "modèle"
 ],
-"exf": "Un bel exemple que les gens suivent."
+"exf": "Un bel exemple que les gens suivent.",
+"r": "ق د و"
 },
 {
 "ar": "اقْتِدَاءٌ (مص)",
@@ -60592,7 +61492,8 @@ var VOCAB_FILE={
 "sk": [
 "proche parent"
 ],
-"exf": "« Il est de ma proche parenté » : un membre de ma famille."
+"exf": "« Il est de ma proche parenté » : un membre de ma famille.",
+"r": "ق ر ب"
 },
 {
 "ar": "مُقَرَّبُونَ",
@@ -60603,7 +61504,8 @@ var VOCAB_FILE={
 "sk": [
 "rapprochés d allah"
 ],
-"exf": "Des êtres aimés."
+"exf": "Des êtres aimés.",
+"r": "ق ر ب"
 },
 {
 "ar": "مُتَقَرِّبٌ",
@@ -60659,7 +61561,8 @@ var VOCAB_FILE={
 "sk": [
 "se réjouir"
 ],
-"exf": "= se réjouir."
+"exf": "= se réjouir.",
+"r": "ق ر ر"
 },
 {
 "ar": "قَارَّةٌ",
@@ -60670,7 +61573,8 @@ var VOCAB_FILE={
 "sk": [
 "continent"
 ],
-"exf": "Un continent englobe un grand ensemble de pays, comme le continent asiatique et le continent africain."
+"exf": "Un continent englobe un grand ensemble de pays, comme le continent asiatique et le continent africain.",
+"r": "ق ر ر"
 },
 {
 "ar": "إِقْرَارٌ (مص)",
@@ -60695,7 +61599,8 @@ var VOCAB_FILE={
 "s établir",
 "se stabiliser"
 ],
-"exf": "Il s'est fixé (il n'a pas bougé de sa place)."
+"exf": "Il s'est fixé (il n'a pas bougé de sa place).",
+"r": "ق ر ر"
 },
 {
 "ar": "اسْتِقْرَارٌ",
@@ -60718,7 +61623,8 @@ var VOCAB_FILE={
 "sk": [
 "siège"
 ],
-"exf": "« Le siège du gouvernant » : le lieu de son travail."
+"exf": "« Le siège du gouvernant » : le lieu de son travail.",
+"r": "ق ر ر"
 },
 {
 "ar": "قَرَعَ / يَقْرَعُ",
@@ -60754,7 +61660,8 @@ var VOCAB_FILE={
 "accompagner",
 "comparer"
 ],
-"exf": "= l'accompagner, = aller avec lui."
+"exf": "= l'accompagner, = aller avec lui.",
+"r": "ق ر ن"
 },
 {
 "ar": "أَقْسَاطٌ (ج)",
@@ -60814,7 +61721,8 @@ var VOCAB_FILE={
 "sk": [
 "se dissiper"
 ],
-"exf": "« Les nuages se sont dissipés » : ils se sont dispersés et éloignés."
+"exf": "« Les nuages se sont dissipés » : ils se sont dispersés et éloignés.",
+"r": "ق ش ع"
 },
 {
 "ar": "الْقَصَبَةُ الْهَوَائِيَّةُ",
@@ -60975,7 +61883,8 @@ var VOCAB_FILE={
 "sk": [
 "appliquer le talion"
 ],
-"exf": "Il a puni à la mesure du péché."
+"exf": "Il a puni à la mesure du péché.",
+"r": "ق ص ص"
 },
 {
 "ar": "أَقْصَى / يُقْصِي",
@@ -60987,7 +61896,8 @@ var VOCAB_FILE={
 "éloigner",
 "écarter"
 ],
-"exf": "= éloigner. ≠ rapprocher."
+"exf": "= éloigner. ≠ rapprocher.",
+"r": "ق ص و"
 },
 {
 "ar": "قَضَاءٌ (مص)",
@@ -61098,7 +62008,8 @@ var VOCAB_FILE={
 "sk": [
 "chatte"
 ],
-"exf": "(Un animal.)"
+"exf": "(Un animal.)",
+"r": "ق ط ط"
 },
 {
 "ar": "قَطْعٌ (مص)",
@@ -61353,7 +62264,8 @@ var VOCAB_FILE={
 "sk": [
 "petit nombre"
 ],
-"exf": "≠ abondance."
+"exf": "≠ abondance.",
+"r": "ق ل ل"
 },
 {
 "ar": "قَلَّلَ / يُقَلِّلُ",
@@ -61376,7 +62288,8 @@ var VOCAB_FILE={
 "sk": [
 "indépendant"
 ],
-"exf": "(= qui ne dépend pas d'autrui.)"
+"exf": "(= qui ne dépend pas d'autrui.)",
+"r": "ق ل ل"
 },
 {
 "ar": "أَقَالِيمُ (ج)",
@@ -61471,7 +62384,8 @@ var VOCAB_FILE={
 "canal",
 "chaîne télé"
 ],
-"exf": "« Un canal » : un fleuve étroit."
+"exf": "« Un canal » : un fleuve étroit.",
+"r": "ق ن و"
 },
 {
 "ar": "اقْتِنَاءٌ (مص)",
@@ -61482,7 +62396,8 @@ var VOCAB_FILE={
 "sk": [
 "acquisition"
 ],
-"exf": "« L'acquisition des choses » = leur possession [les posséder : les prendre pour en devenir propriétaire]."
+"exf": "« L'acquisition des choses » = leur possession [les posséder : les prendre pour en devenir propriétaire].",
+"r": "ق ن ي"
 },
 {
 "ar": "قَهْرٌ (مص)",
@@ -61739,7 +62654,8 @@ var VOCAB_FILE={
 "sk": [
 "vomi"
 ],
-"exf": "Ce qui sort de la bouche comme nourriture après être entrée dans l'estomac."
+"exf": "Ce qui sort de la bouche comme nourriture après être entrée dans l'estomac.",
+"r": "ق ي أ"
 },
 {
 "ar": "قَيْحٌ",
@@ -61750,7 +62666,8 @@ var VOCAB_FILE={
 "sk": [
 "pus"
 ],
-"exf": "Un liquide blanc et putride qui sort des plaies."
+"exf": "Un liquide blanc et putride qui sort des plaies.",
+"r": "ق ي ح"
 },
 {
 "ar": "قُيُودٌ (ج)",
@@ -61786,7 +62703,8 @@ var VOCAB_FILE={
 "sk": [
 "restriction"
 ],
-"exf": "Qayyada (verbe). = attacher."
+"exf": "Qayyada (verbe). = attacher.",
+"r": "ق ي د"
 },
 {
 "ar": "مِقْيَاسٌ",
@@ -61981,7 +62899,8 @@ var VOCAB_FILE={
 "sk": [
 "dense"
 ],
-"exf": "Très nombreux dans un petit espace."
+"exf": "Très nombreux dans un petit espace.",
+"r": "ك ث ف"
 },
 {
 "ar": "كَدْحٌ (مص)",
@@ -62107,7 +63026,8 @@ var VOCAB_FILE={
 "sk": [
 "prodiges des saints"
 ],
-"exf": "Des choses merveilleuses qu'Allah manifeste par la main de Ses alliés vertueux parmi Ses serviteurs."
+"exf": "Des choses merveilleuses qu'Allah manifeste par la main de Ses alliés vertueux parmi Ses serviteurs.",
+"r": "ك ر م"
 },
 {
 "ar": "كَرِيمٌ",
@@ -62131,7 +63051,8 @@ var VOCAB_FILE={
 "sk": [
 "bien précieux"
 ],
-"exf": "Parmi les biens précieux, le meilleur des biens."
+"exf": "Parmi les biens précieux, le meilleur des biens.",
+"r": "ك ر م"
 },
 {
 "ar": "أَكْرَهَ / يُكْرِهُ",
@@ -62358,7 +63279,8 @@ var VOCAB_FILE={
 "sk": [
 "lutter"
 ],
-"exf": "Il a fait avec ardeur des travaux difficiles."
+"exf": "Il a fait avec ardeur des travaux difficiles.",
+"r": "ك ف ح"
 },
 {
 "ar": "كَفَّرَهُ / يُكَفِّرُهُ",
@@ -62369,7 +63291,8 @@ var VOCAB_FILE={
 "sk": [
 "taxer de mécréance"
 ],
-"exf": "Il l'a déclaré mécréant, il l'a qualifié de mécréance."
+"exf": "Il l'a déclaré mécréant, il l'a qualifié de mécréance.",
+"r": "ك ف ر"
 },
 {
 "ar": "كَفَّارَةٌ",
@@ -62416,7 +63339,8 @@ var VOCAB_FILE={
 "sk": [
 "cesser"
 ],
-"exf": "= s'arrêter. ≠ continuer."
+"exf": "= s'arrêter. ≠ continuer.",
+"r": "ك ف ف"
 },
 {
 "ar": "التَّكَافُلُ (مص)",
@@ -62573,7 +63497,8 @@ var VOCAB_FILE={
 "sk": [
 "quantité"
 ],
-"exf": "« Une quantité de la chose » : une partie de celle-ci."
+"exf": "« Une quantité de la chose » : une partie de celle-ci.",
+"r": "ك م م"
 },
 {
 "ar": "كَنَّى / يُكَنِّي",
@@ -62584,7 +63509,8 @@ var VOCAB_FILE={
 "sk": [
 "surnommer kunya"
 ],
-"exf": "« J'ai donné à l'homme une kunya » : je l'ai nommé d'un nom commençant par (Abû). As-Siddîq (qu'Allah l'agrée) reçut la kunya d'Abû Bakr."
+"exf": "« J'ai donné à l'homme une kunya » : je l'ai nommé d'un nom commençant par (Abû). As-Siddîq (qu'Allah l'agrée) reçut la kunya d'Abû Bakr.",
+"r": "ك ن ي"
 },
 {
 "ar": "كَهْفٌ",
@@ -62595,7 +63521,8 @@ var VOCAB_FILE={
 "sk": [
 "caverne"
 ],
-"exf": "Une ouverture dans la montagne."
+"exf": "Une ouverture dans la montagne.",
+"r": "ك ه ف"
 }
 ]
 },
@@ -62642,7 +63569,8 @@ var VOCAB_FILE={
 "sk": [
 "poignet"
 ],
-"exf": "L'extrémité du bras, à la jonction du bras et de la paume."
+"exf": "L'extrémité du bras, à la jonction du bras et de la paume.",
+"r": "ك و ع"
 },
 {
 "ar": "كَوَاكِبُ (ج)",
@@ -62670,7 +63598,8 @@ var VOCAB_FILE={
 "sk": [
 "avoir lieu"
 ],
-"exf": "(= exister), (= se produire). « Deux ans passèrent, puis la guerre eut lieu. »"
+"exf": "(= exister), (= se produire). « Deux ans passèrent, puis la guerre eut lieu. »",
+"r": "ك و ن"
 },
 {
 "ar": "الْكَوْنُ",
@@ -62921,7 +63850,8 @@ var VOCAB_FILE={
 "noyau",
 "coeur"
 ],
-"exf": "« Le cerneau de la noix » : ce qu'elle contient."
+"exf": "« Le cerneau de la noix » : ce qu'elle contient.",
+"r": "ل ب ب"
 },
 {
 "ar": "لُبَدٌ",
@@ -62932,7 +63862,8 @@ var VOCAB_FILE={
 "sk": [
 "abondant"
 ],
-"exf": "« Il a amassé une fortune abondante » = beaucoup."
+"exf": "« Il a amassé une fortune abondante » = beaucoup.",
+"r": "ل ب د"
 },
 {
 "ar": "اللُّبْسُ (مص)",
@@ -62967,7 +63898,8 @@ var VOCAB_FILE={
 "sk": [
 "répondre à l appel"
 ],
-"exf": "« Il a répondu à l'invitation » : il l'a acceptée."
+"exf": "« Il a répondu à l'invitation » : il l'a acceptée.",
+"r": "ل ب ي"
 },
 {
 "ar": "الْمُلَثَّمُ",
@@ -62978,7 +63910,8 @@ var VOCAB_FILE={
 "sk": [
 "masqué"
 ],
-"exf": "Celui qui a couvert une partie de son visage pour que personne ne le reconnaisse."
+"exf": "Celui qui a couvert une partie de son visage pour que personne ne le reconnaisse.",
+"r": "ل ث م"
 },
 {
 "ar": "لَجَأَ / يَلْجَأُ",
@@ -63050,7 +63983,8 @@ var VOCAB_FILE={
 "sk": [
 "abîme eau profonde"
 ],
-"exf": "= une eau profonde."
+"exf": "= une eau profonde.",
+"r": "ل ج ج"
 },
 {
 "ar": "أَلَحَّ / يُلِحُّ",
@@ -63061,7 +63995,8 @@ var VOCAB_FILE={
 "sk": [
 "insister"
 ],
-"exf": "= demander avec insistance."
+"exf": "= demander avec insistance.",
+"r": "ل ح ح"
 }
 ]
 },
@@ -63081,7 +64016,8 @@ var VOCAB_FILE={
 "sk": [
 "insistance"
 ],
-"exf": "Alahha (verbe)."
+"exf": "Alahha (verbe).",
+"r": "ل ح ح"
 },
 {
 "ar": "إِلْحَادٌ (مص)",
@@ -63180,7 +64116,8 @@ var VOCAB_FILE={
 "sk": [
 "barbe"
 ],
-"exf": "Les poils du visage."
+"exf": "Les poils du visage.",
+"r": "ل ح ي"
 },
 {
 "ar": "لَخَّصَ / يُلَخِّصُ",
@@ -63191,7 +64128,8 @@ var VOCAB_FILE={
 "sk": [
 "résumer"
 ],
-"exf": "« Il a résumé le livre » : il en a écrit l'essentiel en quelques pages."
+"exf": "« Il a résumé le livre » : il en a écrit l'essentiel en quelques pages.",
+"r": "ل خ ص"
 },
 {
 "ar": "لَذَّةٌ",
@@ -63202,7 +64140,8 @@ var VOCAB_FILE={
 "sk": [
 "plaisir"
 ],
-"exf": "« Quand tu manges une bonne nourriture, tu ressens du plaisir. »"
+"exf": "« Quand tu manges une bonne nourriture, tu ressens du plaisir. »",
+"r": "ل ذ ذ"
 },
 {
 "ar": "تَلَذَّذَ / يَتَلَذَّذُ",
@@ -63225,7 +64164,8 @@ var VOCAB_FILE={
 "sk": [
 "plaisirs"
 ],
-"exf": "= bonnes choses. « Les plaisirs de la vie sont nombreux, dont la bonne nourriture. »"
+"exf": "= bonnes choses. « Les plaisirs de la vie sont nombreux, dont la bonne nourriture. »",
+"r": "ل ذ ذ"
 },
 {
 "ar": "أَلْسِنَةٌ (ج)",
@@ -63276,7 +64216,8 @@ var VOCAB_FILE={
 "sk": [
 "maculé"
 ],
-"exf": "« Maculé de sang » : couvert de beaucoup de sang."
+"exf": "« Maculé de sang » : couvert de beaucoup de sang.",
+"r": "ل ط خ"
 },
 {
 "ar": "لَطَائِفُ (ج)",
@@ -63321,7 +64262,8 @@ var VOCAB_FILE={
 "sk": [
 "maudire"
 ],
-"exf": "« Qu'Allah le maudisse » : qu'Il l'éloigne du bien et l'en prive."
+"exf": "« Qu'Allah le maudisse » : qu'Il l'éloigne du bien et l'en prive.",
+"r": "ل ع ن"
 },
 {
 "ar": "لَاغٍ - لَاغِيَةٌ",
@@ -63333,7 +64275,8 @@ var VOCAB_FILE={
 "futile",
 "vain"
 ],
-"exf": "« Des paroles futiles » : sans sens. = vain. ≠ utile."
+"exf": "« Des paroles futiles » : sans sens. = vain. ≠ utile.",
+"r": "ل غ و"
 },
 {
 "ar": "لَفَتَ / يَلْفِتُ",
@@ -63397,7 +64340,8 @@ var VOCAB_FILE={
 "sk": [
 "se rassembler autour"
 ],
-"exf": "« Les gens se sont rassemblés autour de lui » : ils se sont tenus autour de lui."
+"exf": "« Les gens se sont rassemblés autour de lui » : ils se sont tenus autour de lui.",
+"r": "ل ف ف"
 },
 {
 "ar": "اللَّفِيفُ الْمَفْرُوقُ (فِي الصَّرْفِ)",
@@ -63445,7 +64389,8 @@ var VOCAB_FILE={
 "avaler",
 "happer"
 ],
-"exf": "« Le bâton de Moïse (paix sur lui) a happé les bâtons des magiciens » = il les a avalés, pris très vite."
+"exf": "« Le bâton de Moïse (paix sur lui) a happé les bâtons des magiciens » = il les a avalés, pris très vite.",
+"r": "ل ق ف"
 },
 {
 "ar": "الْتَقَى / يَلْتَقِي",
@@ -63492,7 +64437,8 @@ var VOCAB_FILE={
 "sk": [
 "allongé sur le dos"
 ],
-"exf": "Celui qui dort sur le dos."
+"exf": "Celui qui dort sur le dos.",
+"r": "ل ق ي"
 },
 {
 "ar": "لَمْحٌ (مص)",
@@ -63503,7 +64449,8 @@ var VOCAB_FILE={
 "sk": [
 "coup d oeil"
 ],
-"exf": "« Un coup d'œil » : un regard très rapide."
+"exf": "« Un coup d'œil » : un regard très rapide.",
+"r": "ل م ح"
 },
 {
 "ar": "لَامَسَ / يُلَامِسُ",
@@ -63695,7 +64642,8 @@ var VOCAB_FILE={
 "sk": [
 "convenir"
 ],
-"exf": "= lui convenir."
+"exf": "= lui convenir.",
+"r": "ل ي ق"
 },
 {
 "ar": "أَلْيَقُ (وصف)",
@@ -63706,7 +64654,8 @@ var VOCAB_FILE={
 "sk": [
 "plus convenable"
 ],
-"exf": "Qui lui convient davantage."
+"exf": "Qui lui convient davantage.",
+"r": "ل ي ق"
 },
 {
 "ar": "لَانَ / يَلِينُ",
@@ -63941,7 +64890,8 @@ var VOCAB_FILE={
 "sk": [
 "représenter"
 ],
-"exf": "= le remplacer."
+"exf": "= le remplacer.",
+"r": "م ث ل"
 },
 {
 "ar": "تَمَثَّلَ / يَتَمَثَّلُ",
@@ -64034,7 +64984,8 @@ var VOCAB_FILE={
 "sk": [
 "cerveau"
 ],
-"exf": "= le cerveau. « Le cerveau est dans la tête ; c'est par lui que l'homme pense et ressent. »"
+"exf": "= le cerveau. « Le cerveau est dans la tête ; c'est par lui que l'homme pense et ressent. »",
+"r": "م خ خ"
 },
 {
 "ar": "الْمَدْحُ (مص)",
@@ -64070,7 +65021,8 @@ var VOCAB_FILE={
 "extension",
 "prolongation"
 ],
-"exf": "Madda (verbe)."
+"exf": "Madda (verbe).",
+"r": "م د د"
 },
 {
 "ar": "إِمْدَادٌ (مص)",
@@ -64095,7 +65047,8 @@ var VOCAB_FILE={
 "matière scolaire",
 "article"
 ],
-"exf": "« Le bois est une matière, le fer est une matière, et toute chose est matière. »"
+"exf": "« Le bois est une matière, le fer est une matière, et toute chose est matière. »",
+"r": "م د د"
 },
 {
 "ar": "اسْتَمَدَّ / يَسْتَمِدُّ",
@@ -64106,7 +65059,8 @@ var VOCAB_FILE={
 "sk": [
 "tirer de"
 ],
-"exf": "= prendre. « La lune tire sa lumière du soleil. »"
+"exf": "= prendre. « La lune tire sa lumière du soleil. »",
+"r": "م د د"
 },
 {
 "ar": "مُسْتَمَدٌّ (مِنْ)",
@@ -64117,7 +65071,8 @@ var VOCAB_FILE={
 "sk": [
 "tiré de"
 ],
-"exf": "Pris de."
+"exf": "Pris de.",
+"r": "م د د"
 },
 {
 "ar": "مَيَادِينُ (ج)",
@@ -64168,7 +65123,7 @@ var VOCAB_FILE={
 "ex": "= الْإِنْسَانُ.",
 "q": 4.66,
 "t": "fami",
-"r": "ا م ر أ",
+"r": "م ر أ",
 "sk": [
 "homme",
 "personne"
@@ -64181,7 +65136,7 @@ var VOCAB_FILE={
 "ex": "= إِنْسَانٌ.",
 "q": 3.2,
 "t": "fami",
-"r": "ا م ر أ",
+"r": "م ر أ",
 "sk": [
 "homme"
 ],
@@ -64208,7 +65163,8 @@ var VOCAB_FILE={
 "sk": [
 "oesophage"
 ],
-"exf": "« La nourriture va de la bouche à l'œsophage, et de là elle entre dans l'estomac. »"
+"exf": "« La nourriture va de la bouche à l'œsophage, et de là elle entre dans l'estomac. »",
+"r": "م ر أ"
 },
 {
 "ar": "مَرَحٌ",
@@ -64231,7 +65187,8 @@ var VOCAB_FILE={
 "sk": [
 "pavé de cristal"
 ],
-"exf": "Fait de verre."
+"exf": "Fait de verre.",
+"r": "م ر د"
 },
 {
 "ar": "الْمُرُورُ",
@@ -64335,7 +65292,8 @@ var VOCAB_FILE={
 "sk": [
 "toucher"
 ],
-"exf": "= toucher : poser la main sur une chose."
+"exf": "= toucher : poser la main sur une chose.",
+"r": "م س س"
 },
 {
 "ar": "مَسٌّ (مص)",
@@ -64346,7 +65304,8 @@ var VOCAB_FILE={
 "sk": [
 "contact"
 ],
-"exf": "« Toucher le Mushaf » : le prendre en main."
+"exf": "« Toucher le Mushaf » : le prendre en main.",
+"r": "م س س"
 },
 {
 "ar": "مَاسَّةٌ",
@@ -64358,7 +65317,8 @@ var VOCAB_FILE={
 "pressant",
 "urgent"
 ],
-"exf": "« Un besoin pressant » : un besoin nécessaire."
+"exf": "« Un besoin pressant » : un besoin nécessaire.",
+"r": "م س س"
 },
 {
 "ar": "مِسْكٌ",
@@ -64405,7 +65365,8 @@ var VOCAB_FILE={
 "sk": [
 "peigne"
 ],
-"exf": "(Instrument pour peigner les cheveux.)"
+"exf": "(Instrument pour peigner les cheveux.)",
+"r": "م ش ط"
 },
 {
 "ar": "مَشْيًا (عَلَى الْأَقْدَامِ)",
@@ -64416,7 +65377,8 @@ var VOCAB_FILE={
 "sk": [
 "à pied"
 ],
-"exf": "Il ne monte sur rien."
+"exf": "Il ne monte sur rien.",
+"r": "م ش ي"
 },
 {
 "ar": "الْمُشَاةُ (ج)",
@@ -64443,7 +65405,8 @@ var VOCAB_FILE={
 "sk": [
 "en conformité"
 ],
-"exf": "= en suivant."
+"exf": "= en suivant.",
+"r": "م ش ي"
 },
 {
 "ar": "امْتَصَّ / يَمْتَصُّ",
@@ -64455,7 +65418,8 @@ var VOCAB_FILE={
 "sucer",
 "absorber"
 ],
-"exf": "« Les abeilles ont sucé les fleurs » : elles ont bu leur eau."
+"exf": "« Les abeilles ont sucé les fleurs » : elles ont bu leur eau.",
+"r": "م ص ص"
 },
 {
 "ar": "امْتِصَاصٌ (مص)",
@@ -64466,7 +65430,8 @@ var VOCAB_FILE={
 "sk": [
 "absorption"
 ],
-"exf": "Imtassa (verbe)."
+"exf": "Imtassa (verbe).",
+"r": "م ص ص"
 },
 {
 "ar": "تَمَضْمَضَ / يَتَمَضْمَضُ",
@@ -64501,7 +65466,8 @@ var VOCAB_FILE={
 "sk": [
 "estomac"
 ],
-"exf": "La nourriture entre par la bouche jusqu'à l'estomac."
+"exf": "La nourriture entre par la bouche jusqu'à l'estomac.",
+"r": "م ع د"
 },
 {
 "ar": "الْمَاعِزُ",
@@ -64512,7 +65478,8 @@ var VOCAB_FILE={
 "sk": [
 "chèvre"
 ],
-"exf": "(Un animal.)"
+"exf": "(Un animal.)",
+"r": "م ع ز"
 }
 ]
 },
@@ -64706,7 +65673,8 @@ var VOCAB_FILE={
 "sk": [
 "religion"
 ],
-"exf": "La religion."
+"exf": "La religion.",
+"r": "م ل ل"
 },
 {
 "ar": "مَلِيًّا",
@@ -64717,7 +65685,8 @@ var VOCAB_FILE={
 "sk": [
 "longuement"
 ],
-"exf": "Longtemps."
+"exf": "Longtemps.",
+"r": "م ل و"
 },
 {
 "ar": "مِلْيُونٌ",
@@ -64814,7 +65783,8 @@ var VOCAB_FILE={
 "sk": [
 "habilement"
 ],
-"exf": "D'une bonne manière."
+"exf": "D'une bonne manière.",
+"r": "م ه ر"
 },
 {
 "ar": "عَلَى مَهَلٍ",
@@ -64945,7 +65915,8 @@ var VOCAB_FILE={
 "sk": [
 "enlèvement"
 ],
-"exf": "« Ôter le mal du chemin » = l'écarter."
+"exf": "« Ôter le mal du chemin » = l'écarter.",
+"r": "م ي ط"
 },
 {
 "ar": "مِيكَائِيلُ",
@@ -65001,7 +65972,8 @@ var VOCAB_FILE={
 "sk": [
 "lointain"
 ],
-"exf": "= le lointain. ≠ le proche."
+"exf": "= le lointain. ≠ le proche.",
+"r": "ن أ ي"
 },
 {
 "ar": "نَبَأٌ",
@@ -65132,7 +66104,8 @@ var VOCAB_FILE={
 "sk": [
 "produits"
 ],
-"exf": "Des choses que l'homme fabrique."
+"exf": "Des choses que l'homme fabrique.",
+"r": "ن ت ج"
 },
 {
 "ar": "النَّثْرُ",
@@ -65155,7 +66128,8 @@ var VOCAB_FILE={
 "sk": [
 "expulser l eau du nez"
 ],
-"exf": "Il a expulsé l'eau de son nez."
+"exf": "Il a expulsé l'eau de son nez.",
+"r": "ن ث ر"
 },
 {
 "ar": "النَّجْدَانِ",
@@ -65166,7 +66140,8 @@ var VOCAB_FILE={
 "sk": [
 "deux voies"
 ],
-"exf": "Le chemin du bien et le chemin du mal."
+"exf": "Le chemin du bien et le chemin du mal.",
+"r": "ن ج د"
 },
 {
 "ar": "النَّوَاجِذُ",
@@ -65177,7 +66152,8 @@ var VOCAB_FILE={
 "sk": [
 "molaires"
 ],
-"exf": "= les molaires."
+"exf": "= les molaires.",
+"r": "ن ج ذ"
 },
 {
 "ar": "نَاجَزَ / يُنَاجِزُ",
@@ -65305,7 +66281,8 @@ var VOCAB_FILE={
 "sk": [
 "istinjâ toilette intime"
 ],
-"exf": "Nettoyer l'avant et l'arrière avec de l'eau."
+"exf": "Nettoyer l'avant et l'arrière avec de l'eau.",
+"r": "ن ج و"
 },
 {
 "ar": "اسْتَنْجَى / يَسْتَنْجِي",
@@ -65353,7 +66330,8 @@ var VOCAB_FILE={
 "sk": [
 "ceux qui chuchotent entre eux"
 ],
-"exf": "Ceux qui parlent ensemble en laissant les autres à l'écart."
+"exf": "Ceux qui parlent ensemble en laissant les autres à l'écart.",
+"r": "ن ج و"
 },
 {
 "ar": "نَحْرٌ (مص)",
@@ -65388,7 +66366,8 @@ var VOCAB_FILE={
 "sk": [
 "maigre"
 ],
-"exf": "≠ gros."
+"exf": "≠ gros.",
+"r": "ن ح ف"
 },
 {
 "ar": "النَّحْلُ (2)",
@@ -65425,7 +66404,8 @@ var VOCAB_FILE={
 "creux",
 "rongé"
 ],
-"exf": "« L'arbre est creux » : il n'y a rien à l'intérieur."
+"exf": "« L'arbre est creux » : il n'y a rien à l'intérieur.",
+"r": "ن خ ر"
 },
 {
 "ar": "النَّخْلَةُ",
@@ -65436,7 +66416,8 @@ var VOCAB_FILE={
 "sk": [
 "palmier"
 ],
-"exf": "(Un arbre.)"
+"exf": "(Un arbre.)",
+"r": "ن خ ل"
 },
 {
 "ar": "نِدٌّ",
@@ -65448,7 +66429,8 @@ var VOCAB_FILE={
 "égal",
 "rival"
 ],
-"exf": "« Son égal » : son pareil."
+"exf": "« Son égal » : son pareil.",
+"r": "ن د د"
 },
 {
 "ar": "نَادِرٌ - نَادِرَةٌ",
@@ -65495,7 +66477,8 @@ var VOCAB_FILE={
 "sk": [
 "vocatif"
 ],
-"exf": "Celui à qui tu demandes de venir ou d'écouter ce que tu dis."
+"exf": "Celui à qui tu demandes de venir ou d'écouter ce que tu dis.",
+"r": "ن د و"
 },
 {
 "ar": "مُنَادَاةٌ (مص)",
@@ -65588,7 +66571,8 @@ var VOCAB_FILE={
 "sk": [
 "litiges"
 ],
-"exf": "Que les gens se disputent."
+"exf": "Que les gens se disputent.",
+"r": "ن ز ع"
 },
 {
 "ar": "الْمُنَزَّلُ - الْمُنَزَّلَةُ",
@@ -65684,7 +66668,8 @@ var VOCAB_FILE={
 "sk": [
 "ceux qui se réclament de"
 ],
-"exf": "« Ceux qui se réclament de l'islam » : ceux qui s'y rattachent."
+"exf": "« Ceux qui se réclament de l'islam » : ceux qui s'y rattachent.",
+"r": "ن س ب"
 },
 {
 "ar": "نِسْيَانٌ (مص)",
@@ -65813,7 +66798,8 @@ var VOCAB_FILE={
 "sk": [
 "écouter attentivement"
 ],
-"exf": "= écouter."
+"exf": "= écouter.",
+"r": "ن ص ت"
 },
 {
 "ar": "نُصْحٌ (مص)",
@@ -65852,7 +66838,8 @@ var VOCAB_FILE={
 "sk": [
 "demander conseil"
 ],
-"exf": "Il a demandé conseil."
+"exf": "Il a demandé conseil.",
+"r": "ن ص ح"
 },
 {
 "ar": "مُنَاصَحَةٌ (مص)",
@@ -65863,7 +66850,8 @@ var VOCAB_FILE={
 "sk": [
 "conseil mutuel"
 ],
-"exf": "Donner conseil."
+"exf": "Donner conseil.",
+"r": "ن ص ح"
 },
 {
 "ar": "الْأَنْصَارُ",
@@ -65922,7 +66910,8 @@ var VOCAB_FILE={
 "sk": [
 "stipuler"
 ],
-"exf": "« L'écrivain a stipulé une chose » = il l'a mentionnée."
+"exf": "« L'écrivain a stipulé une chose » = il l'a mentionnée.",
+"r": "ن ص ص"
 },
 {
 "ar": "النُّصُوصُ (ج)",
@@ -65937,7 +66926,8 @@ var VOCAB_FILE={
 "pl": [
 "النَّصُّ",
 "النُّصُوصُ"
-]
+],
+"r": "ن ص ص"
 },
 {
 "ar": "نَضْرَةٌ",
@@ -65949,7 +66939,8 @@ var VOCAB_FILE={
 "éclat",
 "fraîcheur"
 ],
-"exf": "= beauté."
+"exf": "= beauté.",
+"r": "ن ض ر"
 },
 {
 "ar": "مَنَاطِقُ",
@@ -66021,7 +67012,8 @@ var VOCAB_FILE={
 "sk": [
 "qui attend"
 ],
-"exf": "« Cet homme attend la voiture » : il se tient debout jusqu'à ce qu'elle arrive."
+"exf": "« Cet homme attend la voiture » : il se tient debout jusqu'à ce qu'elle arrive.",
+"r": "ن ظ ر"
 },
 {
 "ar": "مُتَنَاظِرَانِ",
@@ -66033,7 +67025,8 @@ var VOCAB_FILE={
 "symétriques",
 "équivalents"
 ],
-"exf": "= égaux. ≠ différents."
+"exf": "= égaux. ≠ différents.",
+"r": "ن ظ ر"
 },
 {
 "ar": "نَظَّفَ / يُنَظِّفُ",
@@ -66202,7 +67195,8 @@ var VOCAB_FILE={
 "sk": [
 "défendre"
 ],
-"exf": "= défendre."
+"exf": "= défendre.",
+"r": "ن ف ح"
 },
 {
 "ar": "تَنْفِيذٌ (مص)",
@@ -66277,7 +67271,8 @@ var VOCAB_FILE={
 "sk": [
 "concurrents"
 ],
-"exf": "Ceux qui sont en compétition. Tanâfasa (verbe)."
+"exf": "Ceux qui sont en compétition. Tanâfasa (verbe).",
+"r": "ن ف س"
 },
 {
 "ar": "نَفِيسٌ - نَفِيسَةٌ",
@@ -66494,7 +67489,8 @@ var VOCAB_FILE={
 "sk": [
 "réduire"
 ],
-"exf": "« Le vendeur a réduit le prix » : il l'a rendu inférieur au prix demandé."
+"exf": "« Le vendeur a réduit le prix » : il l'a rendu inférieur au prix demandé.",
+"r": "ن ق ص"
 },
 {
 "ar": "النَّاقِصُ",
@@ -66541,7 +67537,8 @@ var VOCAB_FILE={
 "sk": [
 "nom à finale î manqûs"
 ],
-"exf": "« Le nom à finale en î » : le nom déclinable terminé par un yâ' précédé d'une kasra, comme (al-qâdî)."
+"exf": "« Le nom à finale en î » : le nom déclinable terminé par un yâ' précédé d'une kasra, comme (al-qâdî).",
+"r": "ن ق ص"
 },
 {
 "ar": "نَقْضٌ",
@@ -66588,7 +67585,8 @@ var VOCAB_FILE={
 "sk": [
 "ce qui annule les ablutions"
 ],
-"exf": "« Ce qui annule les ablutions » : tout ce qui met fin aux ablutions."
+"exf": "« Ce qui annule les ablutions » : tout ce qui met fin aux ablutions.",
+"r": "ن ق ض"
 },
 {
 "ar": "نَقَلَ / يَنْقُلُ",
@@ -66625,7 +67623,8 @@ var VOCAB_FILE={
 "sk": [
 "se venger"
 ],
-"exf": "« L'homme s'est vengé de son ennemi » = il lui a fait du mal."
+"exf": "« L'homme s'est vengé de son ennemi » = il lui a fait du mal.",
+"r": "ن ق م"
 }
 ]
 },
@@ -66777,7 +67776,8 @@ var VOCAB_FILE={
 "sk": [
 "coussin"
 ],
-"exf": "= coussin."
+"exf": "= coussin.",
+"r": "ن م ر ق"
 },
 {
 "ar": "نَمَارِقُ",
@@ -66788,7 +67788,8 @@ var VOCAB_FILE={
 "sk": [
 "coussins"
 ],
-"exf": "= coussins."
+"exf": "= coussins.",
+"r": "ن م ر ق"
 },
 {
 "ar": "النَّمْلُ",
@@ -66812,7 +67813,8 @@ var VOCAB_FILE={
 "médisance",
 "colportage"
 ],
-"exf": "Semer la discorde entre les gens."
+"exf": "Semer la discorde entre les gens.",
+"r": "ن م م"
 },
 {
 "ar": "نَمَّى / يُنَمِّي",
@@ -66835,7 +67837,8 @@ var VOCAB_FILE={
 "sk": [
 "développement"
 ],
-"exf": "« Développer une chose » = l'accroître."
+"exf": "« Développer une chose » = l'accroître.",
+"r": "ن م و"
 },
 {
 "ar": "مَنْهَجٌ",
@@ -66875,7 +67878,8 @@ var VOCAB_FILE={
 "sk": [
 "déchiqueter"
 ],
-"exf": "« Le lion a déchiqueté le mouton » : il a arraché sa chair avec ses dents."
+"exf": "« Le lion a déchiqueté le mouton » : il a arraché sa chair avec ses dents.",
+"r": "ن ه ش"
 },
 {
 "ar": "نَهَضَ / يَنْهَضُ",
@@ -66919,7 +67923,8 @@ var VOCAB_FILE={
 "sk": [
 "voracité"
 ],
-"exf": "Une grande faim."
+"exf": "Une grande faim.",
+"r": "ن ه م"
 },
 {
 "ar": "نَاهِيكَ",
@@ -66931,7 +67936,8 @@ var VOCAB_FILE={
 "sans parler de",
 "il te suffit"
 ],
-"exf": "« Sans parler de la bonne œuvre » : la bonne œuvre te suffit."
+"exf": "« Sans parler de la bonne œuvre » : la bonne œuvre te suffit.",
+"r": "ن ه ي"
 },
 {
 "ar": "مُنْتَهًى",
@@ -67120,7 +68126,8 @@ var VOCAB_FILE={
 "sk": [
 "souffler"
 ],
-"exf": "« Le vent a soufflé » : l'air s'est intensifié."
+"exf": "« Le vent a soufflé » : l'air s'est intensifié.",
+"r": "ه ب ب"
 },
 {
 "ar": "هَتَفَ / يَهْتِفُ",
@@ -67157,7 +68164,8 @@ var VOCAB_FILE={
 "dormir",
 "s apaiser"
 ],
-"exf": "= s'apaiser et se taire."
+"exf": "= s'apaiser et se taire.",
+"r": "ه ج ع"
 },
 {
 "ar": "هَجَا / يَهْجُو",
@@ -67280,7 +68288,8 @@ var VOCAB_FILE={
 "sk": [
 "huppe"
 ],
-"exf": "Un oiseau."
+"exf": "Un oiseau.",
+"r": "ه د ه د"
 },
 {
 "ar": "هَدْيٌ",
@@ -67410,7 +68419,8 @@ var VOCAB_FILE={
 "sk": [
 "chatte"
 ],
-"exf": "= chatte."
+"exf": "= chatte.",
+"r": "ه ر ر"
 },
 {
 "ar": "هَرِمَ / يَهْرَمُ",
@@ -67444,7 +68454,8 @@ var VOCAB_FILE={
 "sk": [
 "pyramides"
 ],
-"exf": "(Une construction.)"
+"exf": "(Une construction.)",
+"r": "ه ر م"
 },
 {
 "ar": "هَرْوَلَ / يُهَرْوِلُ",
@@ -67456,7 +68467,8 @@ var VOCAB_FILE={
 "trottiner",
 "presser le pas"
 ],
-"exf": "Il a pressé le pas."
+"exf": "Il a pressé le pas.",
+"r": "ه ر و ل"
 },
 {
 "ar": "اسْتِهْزَاءٌ (مص)",
@@ -67467,7 +68479,8 @@ var VOCAB_FILE={
 "sk": [
 "moquerie"
 ],
-"exf": "Que l'homme se moque d'autrui."
+"exf": "Que l'homme se moque d'autrui.",
+"r": "ه ز أ"
 },
 {
 "ar": "هَزُلَ / يَهْزُلُ",
@@ -67514,7 +68527,8 @@ var VOCAB_FILE={
 "sk": [
 "plus fragile"
 ],
-"exf": "« Le verre est plus fragile que le bois » : moins solide, il se casse vite."
+"exf": "« Le verre est plus fragile que le bois » : moins solide, il se casse vite.",
+"r": "ه ش ش"
 },
 {
 "ar": "هَضَمَ / يَهْضِمُ",
@@ -67549,7 +68563,8 @@ var VOCAB_FILE={
 "sk": [
 "tomber à verse"
 ],
-"exf": "« La pluie est tombée à verse » : elle est tombée avec force."
+"exf": "« La pluie est tombée à verse » : elle est tombée avec force.",
+"r": "ه ط ل"
 },
 {
 "ar": "هَلَاكٌ",
@@ -67596,7 +68611,8 @@ var VOCAB_FILE={
 "sk": [
 "commencer"
 ],
-"exf": "= commencer."
+"exf": "= commencer.",
+"r": "ه ل ل"
 },
 {
 "ar": "انْهَمَرَ / يَنْهَمِرُ",
@@ -67652,7 +68668,8 @@ var VOCAB_FILE={
 "sk": [
 "verbe hamzé"
 ],
-"exf": "« Le verbe hamzé » : celui dont une radicale est une hamza, comme [qara'a et amara]."
+"exf": "« Le verbe hamzé » : celui dont une radicale est une hamza, comme [qara'a et amara].",
+"r": "ه م ز"
 },
 {
 "ar": "الْإِهْمَالُ (مص)",
@@ -67675,7 +68692,8 @@ var VOCAB_FILE={
 "sk": [
 "s apprêter à"
 ],
-"exf": "« L'homme s'est apprêté à faire le travail » : il a voulu le faire."
+"exf": "« L'homme s'est apprêté à faire le travail » : il a voulu le faire.",
+"r": "ه م م"
 },
 {
 "ar": "هَمٌّ",
@@ -67686,7 +68704,8 @@ var VOCAB_FILE={
 "sk": [
 "souci"
 ],
-"exf": "= tristesse. ≠ joie."
+"exf": "= tristesse. ≠ joie.",
+"r": "ه م م"
 },
 {
 "ar": "هِمَمٌ",
@@ -67709,7 +68728,8 @@ var VOCAB_FILE={
 "sk": [
 "ardeur"
 ],
-"exf": "= entrain."
+"exf": "= entrain.",
+"r": "ه م م"
 },
 {
 "ar": "هُمُومٌ (ج)",
@@ -67724,7 +68744,8 @@ var VOCAB_FILE={
 "pl": [
 "هَمٌّ",
 "هُمُومٌ"
-]
+],
+"r": "ه م م"
 },
 {
 "ar": "التَّهْنِئَةُ (مص)",
@@ -67868,7 +68889,8 @@ var VOCAB_FILE={
 "sk": [
 "agitation"
 ],
-"exf": "≠ calme et sérénité."
+"exf": "≠ calme et sérénité.",
+"r": "ه ي ج"
 },
 {
 "ar": "هَوَامٌّ (ج)",
@@ -67880,7 +68902,8 @@ var VOCAB_FILE={
 "vermine",
 "bestioles"
 ],
-"exf": "« Les bestioles de la terre » : les insectes et les serpents. « Le serpent fait partie des bestioles de la terre. »"
+"exf": "« Les bestioles de la terre » : les insectes et les serpents. « Le serpent fait partie des bestioles de la terre. »",
+"r": "ه م م"
 }
 ]
 },
@@ -67916,7 +68939,8 @@ var VOCAB_FILE={
 "sk": [
 "concorde"
 ],
-"exf": "L'amour."
+"exf": "L'amour.",
+"r": "و أ م"
 },
 {
 "ar": "التَّوْبِيخُ (مص)",
@@ -67927,7 +68951,8 @@ var VOCAB_FILE={
 "sk": [
 "réprimande"
 ],
-"exf": "Blâmer quelqu'un pour ce qu'il a fait."
+"exf": "Blâmer quelqu'un pour ce qu'il a fait.",
+"r": "و ب خ"
 },
 {
 "ar": "الْوَبَرُ",
@@ -67938,7 +68963,8 @@ var VOCAB_FILE={
 "sk": [
 "poil de chameau"
 ],
-"exf": "Le poil des chameaux."
+"exf": "Le poil des chameaux.",
+"r": "و ب ر"
 },
 {
 "ar": "أَوْتَادٌ",
@@ -67949,7 +68975,8 @@ var VOCAB_FILE={
 "sk": [
 "piquets"
 ],
-"exf": "De petits morceaux de bois auxquels on attache l'animal ou la tente."
+"exf": "De petits morceaux de bois auxquels on attache l'animal ou la tente.",
+"r": "و ت د"
 },
 {
 "ar": "الْوِتْرُ",
@@ -68069,7 +69096,8 @@ var VOCAB_FILE={
 "sk": [
 "ce qui rend obligatoire"
 ],
-"exf": "« Ce qui rend obligatoire le grand lavage » : les choses qui imposent le ghusl."
+"exf": "« Ce qui rend obligatoire le grand lavage » : les choses qui imposent le ghusl.",
+"r": "و ج ب"
 },
 {
 "ar": "الْوُجُودُ (مص)",
@@ -68116,7 +69144,8 @@ var VOCAB_FILE={
 "sk": [
 "ressentir de la crainte"
 ],
-"exf": "Il a ressenti la peur."
+"exf": "Il a ressenti la peur.",
+"r": "و ج س"
 },
 {
 "ar": "الْوَجَعُ",
@@ -68151,7 +69180,8 @@ var VOCAB_FILE={
 "sk": [
 "en direction de"
 ],
-"exf": "Vers un côté."
+"exf": "Vers un côté.",
+"r": "و ج ه"
 },
 {
 "ar": "اتِّجَاهٌ",
@@ -68221,7 +69251,8 @@ var VOCAB_FILE={
 "sk": [
 "s unir"
 ],
-"exf": "« Les gens se sont unis » : ils ont eu un même avis."
+"exf": "« Les gens se sont unis » : ils ont eu un même avis.",
+"r": "و ح د"
 },
 {
 "ar": "وَحَّدَ / يُوَحِّدُ",
@@ -68293,7 +69324,8 @@ var VOCAB_FILE={
 "sk": [
 "affection"
 ],
-"exf": "= amour."
+"exf": "= amour.",
+"r": "و د د"
 },
 {
 "ar": "الْوَدُودُ",
@@ -68304,7 +69336,8 @@ var VOCAB_FILE={
 "sk": [
 "trèsaffectueux"
 ],
-"exf": "« Allah est Très-Affectueux » : Il aime Ses serviteurs."
+"exf": "« Allah est Très-Affectueux » : Il aime Ses serviteurs.",
+"r": "و د د"
 },
 {
 "ar": "دَعْ",
@@ -68315,7 +69348,8 @@ var VOCAB_FILE={
 "sk": [
 "laisse"
 ],
-"exf": "= laisse. ≠ prends."
+"exf": "= laisse. ≠ prends.",
+"r": "و د ع"
 },
 {
 "ar": "أَوْدَعَ / يُودِعُ",
@@ -68350,7 +69384,8 @@ var VOCAB_FILE={
 "sk": [
 "laisse"
 ],
-"exf": "= laisse. ≠ fais."
+"exf": "= laisse. ≠ fais.",
+"r": "و ذ ر"
 },
 {
 "ar": "أَوْرَثَ / يُورِثُ",
@@ -68385,7 +69420,8 @@ var VOCAB_FILE={
 "sk": [
 "héritiers"
 ],
-"exf": "Ceux qui ont droit aux biens du défunt."
+"exf": "Ceux qui ont droit aux biens du défunt.",
+"r": "و ر ث"
 },
 {
 "ar": "الْمَوَارِيثُ",
@@ -68421,7 +69457,8 @@ var VOCAB_FILE={
 "derrière",
 "audelà de"
 ],
-"exf": "= derrière."
+"exf": "= derrière.",
+"r": "و ر ي"
 },
 {
 "ar": "تَوْزِيعٌ (مص)",
@@ -68489,7 +69526,8 @@ var VOCAB_FILE={
 "sk": [
 "saletés"
 ],
-"exf": "Les choses qui ôtent la propreté, tout ce qui n'est pas propre."
+"exf": "Les choses qui ôtent la propreté, tout ce qui n'est pas propre.",
+"r": "و س خ"
 },
 {
 "ar": "وِسَادَةٌ",
@@ -68541,7 +69579,8 @@ var VOCAB_FILE={
 "sk": [
 "intermédiaire"
 ],
-"exf": "(Sans intermédiaire) : sans instrument ni rien de semblable."
+"exf": "(Sans intermédiaire) : sans instrument ni rien de semblable.",
+"r": "و س ط"
 },
 {
 "ar": "اتِّسَاعٌ",
@@ -68602,7 +69641,8 @@ var VOCAB_FILE={
 "sk": [
 "consoler"
 ],
-"exf": "« L'homme a consolé son ami de la mort de son père » : il a tenté de lui ôter sa tristesse."
+"exf": "« L'homme a consolé son ami de la mort de son père » : il a tenté de lui ôter sa tristesse.",
+"r": "أ س و"
 },
 {
 "ar": "أَوْشَكَ / يُوشِكُ",
@@ -68805,7 +69845,8 @@ var VOCAB_FILE={
 "sk": [
 "clarté"
 ],
-"exf": "= apparition."
+"exf": "= apparition.",
+"r": "و ض ح"
 },
 {
 "ar": "تَوَاضَعَ / يَتَوَاضَعُ",
@@ -68888,7 +69929,8 @@ var VOCAB_FILE={
 "sk": [
 "assiduité"
 ],
-"exf": "Faire la chose à son heure."
+"exf": "Faire la chose à son heure.",
+"r": "و ظ ب"
 },
 {
 "ar": "وَظِيفَةٌ",
@@ -69214,7 +70256,8 @@ var VOCAB_FILE={
 "sk": [
 "apostilles réponses brèves"
 ],
-"exf": "Une courte phrase que le calife ou le ministre écrit sur une requête qui lui est présentée."
+"exf": "Une courte phrase que le calife ou le ministre écrit sur une requête qui lui est présentée.",
+"r": "و ق ع"
 },
 {
 "ar": "الْوَقْفُ",
@@ -69287,7 +70330,8 @@ var VOCAB_FILE={
 "sk": [
 "agences"
 ],
-"exf": "« Les agences de voyage » : des sociétés de voyage qui agissent pour le compte d'autrui."
+"exf": "« Les agences de voyage » : des sociétés de voyage qui agissent pour le compte d'autrui.",
+"r": "و ك ل"
 },
 {
 "ar": "اتَّكَلَ / يَتَّكِلُ",
@@ -69381,7 +70425,8 @@ var VOCAB_FILE={
 "sk": [
 "passion"
 ],
-"exf": "L'amour intense."
+"exf": "L'amour intense.",
+"r": "و ل ع"
 },
 {
 "ar": "وَلِيَ / يَلِي (2)",
@@ -69496,7 +70541,8 @@ var VOCAB_FILE={
 "sk": [
 "continuité"
 ],
-"exf": "Ranger une chose après une autre sans intervalle de temps entre les deux."
+"exf": "Ranger une chose après une autre sans intervalle de temps entre les deux.",
+"r": "و ل ي"
 },
 {
 "ar": "وَهَبَ / يَهَبُ",
@@ -69519,7 +70565,8 @@ var VOCAB_FILE={
 "sk": [
 "accusation"
 ],
-"exf": "« Accuser l'homme » : lui imputer une faute qu'il n'a pas commise."
+"exf": "« Accuser l'homme » : lui imputer une faute qu'il n'a pas commise.",
+"r": "و ه م"
 },
 {
 "ar": "وَهْنٌ",
@@ -69542,7 +70589,8 @@ var VOCAB_FILE={
 "sk": [
 "malheur à toi"
 ],
-"exf": "Un mot dit pour exprimer la joie ou la tristesse selon la situation."
+"exf": "Un mot dit pour exprimer la joie ou la tristesse selon la situation.",
+"r": "و ي ح"
 }
 ]
 },
@@ -69719,7 +70767,8 @@ var VOCAB_FILE={
 "sk": [
 "aisselle"
 ],
-"exf": "(Une partie du corps.)"
+"exf": "(Une partie du corps.)",
+"r": "أ ب ط"
 },
 {
 "ar": "إِبَاءٌ (مص)",
@@ -69779,7 +70828,8 @@ var VOCAB_FILE={
 "sk": [
 "châtiment du péché"
 ],
-"exf": "= la rétribution du péché. « Et quiconque fait cela encourra une sanction. »"
+"exf": "= la rétribution du péché. « Et quiconque fait cela encourra une sanction. »",
+"r": "أ ث م"
 },
 {
 "ar": "الْأَجَلُّ",
@@ -69843,7 +70893,8 @@ var VOCAB_FILE={
 "pl": [
 "آخِرٌ",
 "أَوَاخِرُ"
-]
+],
+"r": "أ خ ر"
 },
 {
 "ar": "مُتَآخٍ",
@@ -69854,7 +70905,8 @@ var VOCAB_FILE={
 "sk": [
 "fraternel"
 ],
-"exf": "« Muhammad et Ibrâhîm sont unis comme des frères » : deux amis comme deux frères."
+"exf": "« Muhammad et Ibrâhîm sont unis comme des frères » : deux amis comme deux frères.",
+"r": "أ خ و"
 },
 {
 "ar": "الْمُؤَاخَاةُ",
@@ -69865,7 +70917,8 @@ var VOCAB_FILE={
 "sk": [
 "fraternisation"
 ],
-"exf": "= la fraternité. « La fraternisation entre les musulmans » : en faire des frères."
+"exf": "= la fraternité. « La fraternisation entre les musulmans » : en faire des frères.",
+"r": "أ خ و"
 },
 {
 "ar": "تَأَدَّبَ / يَتَأَدَّبُ",
@@ -69888,7 +70941,8 @@ var VOCAB_FILE={
 "sk": [
 "banquet"
 ],
-"exf": "= le banquet (repas des invités)."
+"exf": "= le banquet (repas des invités).",
+"r": "أ د ب"
 },
 {
 "ar": "أَدَمَ / يَأْدِمُ",
@@ -69974,7 +71028,8 @@ var VOCAB_FILE={
 "sk": [
 "pagne izâr"
 ],
-"exf": "Ce qui couvre la partie inférieure de l'homme. « Le pagne du pèlerin » : un morceau de tissu avec lequel il couvre le bas de son corps."
+"exf": "Ce qui couvre la partie inférieure de l'homme. « Le pagne du pèlerin » : un morceau de tissu avec lequel il couvre le bas de son corps.",
+"r": "أ ز ر"
 },
 {
 "ar": "الْمُؤَزَّرُ",
@@ -70060,7 +71115,8 @@ var VOCAB_FILE={
 "sk": [
 "modèle"
 ],
-"exf": "= le modèle."
+"exf": "= le modèle.",
+"r": "أ س و"
 },
 {
 "ar": "تَأْشِيرَةٌ (2)",
@@ -70107,7 +71163,8 @@ var VOCAB_FILE={
 "sk": [
 "interjection d agacement"
 ],
-"exf": "« Il a dit : ouf ! » : il a exprimé l'agacement, la lassitude et la gêne."
+"exf": "« Il a dit : ouf ! » : il a exprimé l'agacement, la lassitude et la gêne.",
+"r": "أ ف ف"
 },
 {
 "ar": "أَفَكَهُ / يَأْفِكُهُ",
@@ -70142,7 +71199,8 @@ var VOCAB_FILE={
 "sk": [
 "blâme renforcé sous forme d éloge"
 ],
-"exf": "Que le locuteur dise un blâme, le fasse suivre d'une particule d'exception, puis ajoute un autre blâme."
+"exf": "Que le locuteur dise un blâme, le fasse suivre d'une particule d'exception, puis ajoute un autre blâme.",
+"r": "أ ك د"
 },
 {
 "ar": "تَأْكِيدُ الْمَدْحِ بِمَا يُشْبِهُ الذَّمَّ",
@@ -70153,7 +71211,8 @@ var VOCAB_FILE={
 "sk": [
 "éloge renforcé sous forme de blâme"
 ],
-"exf": "Que le locuteur dise un éloge, le fasse suivre d'une particule d'exception, puis ajoute un autre éloge."
+"exf": "Que le locuteur dise un éloge, le fasse suivre d'une particule d'exception, puis ajoute un autre éloge.",
+"r": "أ ك د"
 },
 {
 "ar": "أَلِفُ الْإِطْلَاقِ",
@@ -70362,7 +71421,8 @@ var VOCAB_FILE={
 "sk": [
 "gentil nonjuif"
 ],
-"exf": "Celui qui n'est pas juif."
+"exf": "Celui qui n'est pas juif.",
+"r": "أ م م"
 },
 {
 "ar": "أَمَّنَ / يُؤَمِّنُ",
@@ -70479,7 +71539,8 @@ var VOCAB_FILE={
 "sk": [
 "élégant"
 ],
-"exf": "Il a montré sa parure."
+"exf": "Il a montré sa parure.",
+"r": "أ ن ق"
 },
 {
 "ar": "الْأَنَاةُ",
@@ -70526,7 +71587,8 @@ var VOCAB_FILE={
 "sk": [
 "préparation"
 ],
-"exf": "= la préparation."
+"exf": "= la préparation.",
+"r": "أ ه ب"
 },
 {
 "ar": "أَهْلٌ (لِـ)",
@@ -70701,7 +71763,8 @@ var VOCAB_FILE={
 "sk": [
 "diffuser"
 ],
-"exf": "= diffuser, répandre. « Il a répandu le propos parmi les gens. »"
+"exf": "= diffuser, répandre. « Il a répandu le propos parmi les gens. »",
+"r": "ب ث ث"
 },
 {
 "ar": "بَثٌّ (مص)",
@@ -70712,7 +71775,8 @@ var VOCAB_FILE={
 "sk": [
 "diffusion"
 ],
-"exf": "« La diffusion des nouvelles » : leur propagation parmi les gens."
+"exf": "« La diffusion des nouvelles » : leur propagation parmi les gens.",
+"r": "ب ث ث"
 },
 {
 "ar": "انْبَثَقَ / يَنْبَثِقُ",
@@ -70724,7 +71788,8 @@ var VOCAB_FILE={
 "jaillir",
 "émaner"
 ],
-"exf": "= apparaître."
+"exf": "= apparaître.",
+"r": "ب ث ق"
 },
 {
 "ar": "مَبَاحِثُ",
@@ -70775,7 +71840,8 @@ var VOCAB_FILE={
 "sk": [
 "encens"
 ],
-"exf": "Un bois à l'odeur agréable."
+"exf": "Un bois à l'odeur agréable.",
+"r": "ب خ ر"
 },
 {
 "ar": "ابْتَدَأَ / يَبْتَدِئُ",
@@ -70810,7 +71876,8 @@ var VOCAB_FILE={
 "sk": [
 "tyranniser"
 ],
-"exf": "= être injuste, = opprimer."
+"exf": "= être injuste, = opprimer.",
+"r": "ب د د"
 },
 {
 "ar": "تَبْدِيدٌ",
@@ -70821,7 +71888,8 @@ var VOCAB_FILE={
 "sk": [
 "dilapidation"
 ],
-"exf": "« La dilapidation de l'argent » : le gaspiller sans utilité."
+"exf": "« La dilapidation de l'argent » : le gaspiller sans utilité.",
+"r": "ب د د"
 },
 {
 "ar": "تَبَادَرَ / يَتَبَادَرُ",
@@ -71003,7 +72071,8 @@ var VOCAB_FILE={
 "pl": [
 "الْبَرِيءُ",
 "الْأَبْرِيَاءُ"
-]
+],
+"r": "ب ر أ"
 },
 {
 "ar": "اسْتَبْرَأَ / يَسْتَبْرِئُ",
@@ -71051,7 +72120,8 @@ var VOCAB_FILE={
 "pieux",
 "bienfaisant"
 ],
-"exf": "Celui qui fait le bien. ≠ le pervers."
+"exf": "Celui qui fait le bien. ≠ le pervers.",
+"r": "ب ر ر"
 },
 {
 "ar": "الْبُرُّ",
@@ -71062,7 +72132,8 @@ var VOCAB_FILE={
 "sk": [
 "blé"
 ],
-"exf": "= le blé."
+"exf": "= le blé.",
+"r": "ب ر ر"
 },
 {
 "ar": "بَرَرَةٌ (ج)",
@@ -71185,7 +72256,8 @@ var VOCAB_FILE={
 "sk": [
 "voile burqu"
 ],
-"exf": "(Vêtement qui couvre le visage.)"
+"exf": "(Vêtement qui couvre le visage.)",
+"r": "ب ر ق ع"
 },
 {
 "ar": "بَرَكَ / يَبْرُكُ",
@@ -71242,7 +72314,8 @@ var VOCAB_FILE={
 "sk": [
 "instant"
 ],
-"exf": "= un court moment, = un instant."
+"exf": "= un court moment, = un instant.",
+"r": "ب ر ه"
 },
 {
 "ar": "بَرْهَنَ / يُبَرْهِنُ",
@@ -71293,7 +72366,8 @@ var VOCAB_FILE={
 "sk": [
 "copeau de crayon"
 ],
-"exf": "« Le copeau de crayon » : le bois fin qui tombe du crayon."
+"exf": "« Le copeau de crayon » : le bois fin qui tombe du crayon.",
+"r": "ب ر ي"
 },
 {
 "ar": "بَسَاتِينُ (ج)",
@@ -71308,7 +72382,8 @@ var VOCAB_FILE={
 "pl": [
 "بُسْتَانٌ",
 "بَسَاتِينُ"
-]
+],
+"r": "ب س ت ن"
 },
 {
 "ar": "بِسَاطٌ",
@@ -71331,7 +72406,8 @@ var VOCAB_FILE={
 "sk": [
 "bravoure"
 ],
-"exf": "Un courage extraordinaire."
+"exf": "Un courage extraordinaire.",
+"r": "ب س ل"
 },
 {
 "ar": "الْبَسْمَلَةُ (2)",
@@ -71521,7 +72597,8 @@ var VOCAB_FILE={
 "sk": [
 "nullité"
 ],
-"exf": "Batala (verbe). = l'invalidité. « La nullité de l'adoration » : son invalidité."
+"exf": "Batala (verbe). = l'invalidité. « La nullité de l'adoration » : son invalidité.",
+"r": "ب ط ل"
 },
 {
 "ar": "بَاطِنٌ",
@@ -71618,7 +72695,8 @@ var VOCAB_FILE={
 "sk": [
 "soudainement"
 ],
-"exf": "= soudain."
+"exf": "= soudain.",
+"r": "ب غ ت"
 },
 {
 "ar": "بَغَّضَ / يُبَغِّضُ",
@@ -71690,7 +72768,8 @@ var VOCAB_FILE={
 "rebelle",
 "injuste"
 ],
-"exf": "« Le groupe rebelle » : injuste et corrupteur."
+"exf": "« Le groupe rebelle » : injuste et corrupteur.",
+"r": "ب غ ي"
 },
 {
 "ar": "ابْتَغَى / يَبْتَغِي (3)",
@@ -71782,7 +72861,8 @@ var VOCAB_FILE={
 "sk": [
 "innovante"
 ],
-"exf": "Nouvelles dans leur fabrication."
+"exf": "Nouvelles dans leur fabrication.",
+"r": "ب ك ر"
 },
 {
 "ar": "بُكْمٌ (ج)",
@@ -71793,7 +72873,8 @@ var VOCAB_FILE={
 "sk": [
 "muets"
 ],
-"exf": "Ceux qui ne peuvent pas parler. Abkam (sing.)."
+"exf": "Ceux qui ne peuvent pas parler. Abkam (sing.).",
+"r": "ب ك م"
 },
 {
 "ar": "أَبْكَى / يُبْكِي",
@@ -71828,7 +72909,8 @@ var VOCAB_FILE={
 "sk": [
 "localité"
 ],
-"exf": "= pays."
+"exf": "= pays.",
+"r": "ب ل د"
 },
 {
 "ar": "بُلَغَاءُ",
@@ -71876,7 +72958,8 @@ var VOCAB_FILE={
 "sk": [
 "sotte"
 ],
-"exf": "Faible d'esprit et de réflexion."
+"exf": "Faible d'esprit et de réflexion.",
+"r": "ب ل ه"
 },
 {
 "ar": "أَبْلَى / يُبْلِي",
@@ -71912,7 +72995,8 @@ var VOCAB_FILE={
 "souci",
 "intérêt"
 ],
-"exf": "= souci."
+"exf": "= souci.",
+"r": "ب ل و"
 },
 {
 "ar": "ابْنُ آدَمَ",
@@ -71947,7 +73031,8 @@ var VOCAB_FILE={
 "sk": [
 "joie"
 ],
-"exf": "= joie et bonheur."
+"exf": "= joie et bonheur.",
+"r": "ب ه ج"
 },
 {
 "ar": "مَاهِرٌ (2)",
@@ -71970,7 +73055,8 @@ var VOCAB_FILE={
 "sk": [
 "ambiguïté"
 ],
-"exf": "(= l'obscurité de sens.)"
+"exf": "(= l'obscurité de sens.)",
+"r": "ب ه م"
 },
 {
 "ar": "تَبَاهَى / يَتَبَاهَى",
@@ -72005,7 +73091,8 @@ var VOCAB_FILE={
 "sk": [
 "avec ostentation"
 ],
-"exf": "= avec fierté."
+"exf": "= avec fierté.",
+"r": "ب ه و"
 },
 {
 "ar": "بَاءَ / يَبُوءُ",
@@ -72016,7 +73103,8 @@ var VOCAB_FILE={
 "sk": [
 "revenir avec l échec"
 ],
-"exf": "« Il est revenu avec l'échec » : il est revenu sans vaincre ni réussir une affaire."
+"exf": "« Il est revenu avec l'échec » : il est revenu sans vaincre ni réussir une affaire.",
+"r": "ب و أ"
 },
 {
 "ar": "الْبَاءَةُ",
@@ -72027,7 +73115,8 @@ var VOCAB_FILE={
 "sk": [
 "moyens du mariage"
 ],
-"exf": "Les frais du mariage."
+"exf": "Les frais du mariage.",
+"r": "ب و أ"
 }
 ]
 },
@@ -72047,7 +73136,8 @@ var VOCAB_FILE={
 "sk": [
 "occuper une place"
 ],
-"exf": "« Il a occupé le lieu » : il s'est assis à la place la plus haute."
+"exf": "« Il a occupé le lieu » : il s'est assis à la place la plus haute.",
+"r": "ب و أ"
 },
 {
 "ar": "الْإِبَاحَةُ",
@@ -72083,7 +73173,8 @@ var VOCAB_FILE={
 "trompe",
 "clairon"
 ],
-"exf": "(Instrument sonore.)"
+"exf": "(Instrument sonore.)",
+"r": "ب و ق"
 },
 {
 "ar": "بَالٌ",
@@ -72153,7 +73244,8 @@ var VOCAB_FILE={
 "sk": [
 "pondre"
 ],
-"exf": "Il en est sorti des œufs."
+"exf": "Il en est sorti des œufs.",
+"r": "ب ي ض"
 },
 {
 "ar": "بِيضٌ (ج) (وصف)",
@@ -72192,7 +73284,8 @@ var VOCAB_FILE={
 "sk": [
 "ovale"
 ],
-"exf": "Sa forme est comme celle de l'œuf."
+"exf": "Sa forme est comme celle de l'œuf.",
+"r": "ب ي ض"
 },
 {
 "ar": "ابْيَضَّ / يَبْيَضُّ",
@@ -72227,7 +73320,8 @@ var VOCAB_FILE={
 "sk": [
 "église"
 ],
-"exf": "= l'église des chrétiens. Biyaʿ (pl.)."
+"exf": "= l'église des chrétiens. Biyaʿ (pl.).",
+"r": "ب ي ع"
 },
 {
 "ar": "الْبُيُوعُ (ج)",
@@ -72266,7 +73360,8 @@ var VOCAB_FILE={
 "sk": [
 "apparaître"
 ],
-"exf": "= apparaître et devenir clair."
+"exf": "= apparaître et devenir clair.",
+"r": "ب ي ن"
 },
 {
 "ar": "بَيِّنٌ",
@@ -72335,7 +73430,8 @@ var VOCAB_FILE={
 "sk": [
 "selon"
 ],
-"exf": "« L'homme change de travail selon les circonstances » : en fonction de sa situation."
+"exf": "« L'homme change de travail selon les circonstances » : en fonction de sa situation.",
+"r": "ت ب ع"
 },
 {
 "ar": "التَّبِعَةُ",
@@ -72358,7 +73454,8 @@ var VOCAB_FILE={
 "sk": [
 "dépendance"
 ],
-"exf": "= le fait de suivre."
+"exf": "= le fait de suivre.",
+"r": "ت ب ع"
 },
 {
 "ar": "تَابَعَ / يُتَابِعُ",
@@ -72381,7 +73478,8 @@ var VOCAB_FILE={
 "sk": [
 "successeurs tâbiûn"
 ],
-"exf": "La génération qui a suivi celle des Compagnons du Messager d'Allah ﷺ."
+"exf": "La génération qui a suivi celle des Compagnons du Messager d'Allah ﷺ.",
+"r": "ت ب ع"
 },
 {
 "ar": "التَّتَابُعُ",
@@ -72416,7 +73514,8 @@ var VOCAB_FILE={
 "sk": [
 "successives"
 ],
-"exf": "Ordonnées : les unes après les autres."
+"exf": "Ordonnées : les unes après les autres.",
+"r": "ت ب ع"
 },
 {
 "ar": "تُرْبَةٌ (2)",
@@ -72464,7 +73563,8 @@ var VOCAB_FILE={
 "sk": [
 "traduction"
 ],
-"exf": "Transposer les paroles d'une langue à une autre."
+"exf": "Transposer les paroles d'une langue à une autre.",
+"r": "ت ر ج م"
 },
 {
 "ar": "مُتَرْجِمٌ",
@@ -72496,7 +73596,8 @@ var VOCAB_FILE={
 "sk": [
 "limitrophe"
 ],
-"exf": "= voisin, situé à proximité."
+"exf": "= voisin, situé à proximité.",
+"r": "ت خ م"
 },
 {
 "ar": "تَعِبٌ (وصف)",
@@ -72519,7 +73620,8 @@ var VOCAB_FILE={
 "sk": [
 "élèves"
 ],
-"exf": "Les jeunes élèves."
+"exf": "Les jeunes élèves.",
+"r": "ت ل م ذ"
 },
 {
 "ar": "تِلْوَ",
@@ -72554,7 +73656,8 @@ var VOCAB_FILE={
 "sk": [
 "achever"
 ],
-"exf": "= achever."
+"exf": "= achever.",
+"r": "ت م م"
 },
 {
 "ar": "تَمِيمَةٌ",
@@ -72601,7 +73704,8 @@ var VOCAB_FILE={
 "sk": [
 "repentir"
 ],
-"exf": "= repentir."
+"exf": "= repentir.",
+"r": "ت و ب"
 },
 {
 "ar": "تِيجَانٌ (ج)",
@@ -72616,7 +73720,8 @@ var VOCAB_FILE={
 "pl": [
 "تَاجٌ",
 "تِيجَانٌ"
-]
+],
+"r": "ت و ج"
 },
 {
 "ar": "تَارَةً",
@@ -72627,7 +73732,8 @@ var VOCAB_FILE={
 "sk": [
 "tantôt"
 ],
-"exf": "= une fois."
+"exf": "= une fois.",
+"r": "ت و ر"
 },
 {
 "ar": "التِّيهُ",
@@ -72695,7 +73801,8 @@ var VOCAB_FILE={
 "sk": [
 "authenticité de l attribution"
 ],
-"exf": "L'authenticité de son attribution."
+"exf": "L'authenticité de son attribution.",
+"r": "ث ب ت"
 },
 {
 "ar": "ثَجَّاجٌ",
@@ -72706,7 +73813,8 @@ var VOCAB_FILE={
 "sk": [
 "abondant pluie"
 ],
-"exf": "= abondant. « Une eau abondante » : une pluie abondante."
+"exf": "= abondant. « Une eau abondante » : une pluie abondante.",
+"r": "ث ج ج"
 },
 {
 "ar": "ثَدْيٌ",
@@ -72717,7 +73825,8 @@ var VOCAB_FILE={
 "sk": [
 "sein"
 ],
-"exf": "« L'enfant tète le sein de sa mère. »"
+"exf": "« L'enfant tète le sein de sa mère. »",
+"r": "ث د ي"
 },
 {
 "ar": "الثَّرَاءُ",
@@ -72855,7 +73964,8 @@ var VOCAB_FILE={
 "sk": [
 "làbas"
 ],
-"exf": "= là-bas."
+"exf": "= là-bas.",
+"r": "ث م م"
 }
 ]
 },
@@ -72983,7 +74093,8 @@ var VOCAB_FILE={
 "sk": [
 "équivalent à"
 ],
-"exf": "Semblable (à). « Bien faire son travail équivaut à une adoration » : il lui est semblable en récompense."
+"exf": "Semblable (à). « Bien faire son travail équivaut à une adoration » : il lui est semblable en récompense.",
+"r": "ث و ب"
 },
 {
 "ar": "مَثُوبَةٌ",
@@ -73042,7 +74153,8 @@ var VOCAB_FILE={
 "sk": [
 "insurgés"
 ],
-"exf": "« Les insurgés ont encerclé la maison de ʿUthmân ibn ʿAffân » : (ceux qui se sont rebellés contre lui)."
+"exf": "« Les insurgés ont encerclé la maison de ʿUthmân ibn ʿAffân » : (ceux qui se sont rebellés contre lui).",
+"r": "ث و ر"
 },
 {
 "ar": "الثَّوَاءُ",
@@ -73053,7 +74165,8 @@ var VOCAB_FILE={
 "sk": [
 "séjour"
 ],
-"exf": "« Le séjour dans un lieu » : y résider."
+"exf": "« Le séjour dans un lieu » : y résider.",
+"r": "ث و ي"
 },
 {
 "ar": "الثَّيِّبُ",
@@ -73064,7 +74177,8 @@ var VOCAB_FILE={
 "sk": [
 "femme déjà mariée"
 ],
-"exf": "La femme qui a déjà été mariée."
+"exf": "La femme qui a déjà été mariée.",
+"r": "ث ي ب"
 }
 ]
 },
@@ -73172,7 +74286,8 @@ var VOCAB_FILE={
 "sk": [
 "perception d impôts"
 ],
-"exf": "« La perception de l'impôt » : le collecter auprès des gens."
+"exf": "« La perception de l'impôt » : le collecter auprès des gens.",
+"r": "ج ب ي"
 },
 {
 "ar": "جُثَّةٌ",
@@ -73183,7 +74298,8 @@ var VOCAB_FILE={
 "sk": [
 "cadavre"
 ],
-"exf": "Le corps de l'homme après sa mort."
+"exf": "Le corps de l'homme après sa mort.",
+"r": "ج ث ث"
 },
 {
 "ar": "جُحْرٌ",
@@ -73195,7 +74311,8 @@ var VOCAB_FILE={
 "terrier",
 "trou"
 ],
-"exf": "Un trou dans la terre ou le mur."
+"exf": "Un trou dans la terre ou le mur.",
+"r": "ج ح ر"
 },
 {
 "ar": "الْجَحِيمُ",
@@ -73206,7 +74323,8 @@ var VOCAB_FILE={
 "sk": [
 "géhenne"
 ],
-"exf": "(= la Géhenne.)"
+"exf": "(= la Géhenne.)",
+"r": "ج ح م"
 },
 {
 "ar": "الْجَدْبُ",
@@ -73241,7 +74359,8 @@ var VOCAB_FILE={
 "sk": [
 "nouveau"
 ],
-"exf": "(= devenir nouveau.)"
+"exf": "(= devenir nouveau.)",
+"r": "ج د د"
 },
 {
 "ar": "جَدَّ / يَجِدُّ (= اجْتَهَدَ)",
@@ -73253,7 +74372,8 @@ var VOCAB_FILE={
 "sérieux",
 "s appliquer"
 ],
-"exf": "(= s'appliquer.)"
+"exf": "(= s'appliquer.)",
+"r": "ج د د"
 },
 {
 "ar": "التَّجَدُّدُ",
@@ -73276,7 +74396,8 @@ var VOCAB_FILE={
 "sk": [
 "nouveauté"
 ],
-"exf": "≠ ancienneté."
+"exf": "≠ ancienneté.",
+"r": "ج د د"
 },
 {
 "ar": "أَجْدَادٌ (ج)",
@@ -73291,7 +74412,8 @@ var VOCAB_FILE={
 "pl": [
 "جَدٌّ",
 "أَجْدَادٌ"
-]
+],
+"r": "ج د د"
 },
 {
 "ar": "الْجَدِيدَانِ",
@@ -73302,7 +74424,8 @@ var VOCAB_FILE={
 "sk": [
 "nuit et le jour"
 ],
-"exf": "(= la nuit et le jour.)"
+"exf": "(= la nuit et le jour.)",
+"r": "ج د د"
 },
 {
 "ar": "مَا أَجْدَرَ",
@@ -73325,7 +74448,8 @@ var VOCAB_FILE={
 "sk": [
 "il te convient de"
 ],
-"exf": "= il est bien de."
+"exf": "= il est bien de.",
+"r": "ج د ر"
 },
 {
 "ar": "جَدِيرٌ - جَدِيرَةٌ",
@@ -73393,7 +74517,8 @@ var VOCAB_FILE={
 "sk": [
 "tison"
 ],
-"exf": "Un morceau enflammé."
+"exf": "Un morceau enflammé.",
+"r": "ج ذ و"
 },
 {
 "ar": "اجْتَرَأَ / يَجْتَرِئُ",
@@ -73506,7 +74631,8 @@ var VOCAB_FILE={
 "sk": [
 "journal"
 ],
-"exf": "(= un journal d'information.)"
+"exf": "(= un journal d'information.)",
+"r": "ج ر د"
 },
 {
 "ar": "جَرِيدَةٌ (= جَرِيدَةُ النَّخْلِ)",
@@ -73517,7 +74643,8 @@ var VOCAB_FILE={
 "sk": [
 "palme"
 ],
-"exf": "(= palme de palmier.)"
+"exf": "(= palme de palmier.)",
+"r": "ج ر د"
 },
 {
 "ar": "الْجُرْذَانُ (ج)",
@@ -73528,7 +74655,8 @@ var VOCAB_FILE={
 "sk": [
 "rats"
 ],
-"exf": "= les gros rats. Juradh (sing.)."
+"exf": "= les gros rats. Juradh (sing.).",
+"r": "ج ر ذ"
 },
 {
 "ar": "جَرَّ (إِلَى) / يَجُرُّ",
@@ -73539,7 +74667,8 @@ var VOCAB_FILE={
 "sk": [
 "entraîner"
 ],
-"exf": "Causer."
+"exf": "Causer.",
+"r": "ج ر ر"
 },
 {
 "ar": "الْجَرَّةُ",
@@ -73550,7 +74679,8 @@ var VOCAB_FILE={
 "sk": [
 "jarre"
 ],
-"exf": "(Un récipient en terre cuite.)"
+"exf": "(Un récipient en terre cuite.)",
+"r": "ج ر ر"
 },
 {
 "ar": "أَجْرَاسٌ (ج)",
@@ -73577,7 +74707,8 @@ var VOCAB_FILE={
 "sk": [
 "emporté"
 ],
-"exf": "Il a été emporté. « Les cailloux ont été emportés par le torrent » : le torrent les a poussés avec lui."
+"exf": "Il a été emporté. « Les cailloux ont été emportés par le torrent » : le torrent les a poussés avec lui.",
+"r": "ج ر ف"
 },
 {
 "ar": "جَرَائِمُ (ج)",
@@ -73604,7 +74735,8 @@ var VOCAB_FILE={
 "sk": [
 "d usage"
 ],
-"exf": "C'est devenu une habitude. « L'usage veut que les gens se rendent visite pendant la fête. »"
+"exf": "C'est devenu une habitude. « L'usage veut que les gens se rendent visite pendant la fête. »",
+"r": "ج ر ي"
 },
 {
 "ar": "مُجَارَاةٌ",
@@ -73628,7 +74760,8 @@ var VOCAB_FILE={
 "sk": [
 "écoulement"
 ],
-"exf": "Un écoulement rapide."
+"exf": "Un écoulement rapide.",
+"r": "ج ر ي"
 },
 {
 "ar": "أَجْزَأَ / يُجْزِئُ",
@@ -73640,7 +74773,8 @@ var VOCAB_FILE={
 "suffire",
 "valable"
 ],
-"exf": "Il a rempli le devoir et ce qui était demandé."
+"exf": "Il a rempli le devoir et ce qui était demandé.",
+"r": "ج ز أ"
 },
 {
 "ar": "أَجْزَاءٌ (ج)",
@@ -73749,7 +74883,8 @@ var VOCAB_FILE={
 "sk": [
 "espion"
 ],
-"exf": "Celui qui cherche en cachette les secrets et les nouvelles de l'ennemi."
+"exf": "Celui qui cherche en cachette les secrets et les nouvelles de l'ennemi.",
+"r": "ج س س"
 },
 {
 "ar": "جَسَّمَ / يُجَسِّمُ",
@@ -73772,7 +74907,8 @@ var VOCAB_FILE={
 "sk": [
 "avidité"
 ],
-"exf": "= la grande convoitise."
+"exf": "= la grande convoitise.",
+"r": "ج ش ع"
 },
 {
 "ar": "جَفْنٌ (لِلْعَيْنِ)",
@@ -73899,7 +75035,8 @@ var VOCAB_FILE={
 "sk": [
 "expulser"
 ],
-"exf": "« Le héros a expulsé les ennemis du pays » : il les en a fait sortir."
+"exf": "« Le héros a expulsé les ennemis du pays » : il les en a fait sortir.",
+"r": "ج ل و"
 },
 {
 "ar": "جَمَدَ / يَجْمُدُ",
@@ -73932,7 +75069,7 @@ var VOCAB_FILE={
 "ex": "الْجَمْرَةُ الْكُبْرَى فِي مِنًى.",
 "q": 3.05,
 "t": "reli",
-"r": "ج م ا ر",
+"r": "ج م ر",
 "sk": [
 "grande stèle jamrat alaqaba"
 ],
@@ -73944,7 +75081,7 @@ var VOCAB_FILE={
 "ex": "تَقَعُ بَيْنَ الْجَمْرَةِ الْكُبْرَى وَالصُّغْرَى فِي مِنًى.",
 "q": 3.05,
 "t": "reli",
-"r": "ج م ا ر",
+"r": "ج م ر",
 "sk": [
 "stèle médiane"
 ],
@@ -74021,7 +75158,8 @@ var VOCAB_FILE={
 "pl": [
 "جُمْهُورٌ",
 "جَمَاهِيرُ"
-]
+],
+"r": "ج م ه ر"
 },
 {
 "ar": "جَنَابٌ",
@@ -74190,7 +75328,8 @@ var VOCAB_FILE={
 "sk": [
 "injustice"
 ],
-"exf": "Une grande injustice."
+"exf": "Une grande injustice.",
+"r": "ج ن ف"
 },
 {
 "ar": "جَنَّةٌ",
@@ -74201,7 +75340,8 @@ var VOCAB_FILE={
 "sk": [
 "jardin"
 ],
-"exf": "(= jardin.)"
+"exf": "(= jardin.)",
+"r": "ج ن ن"
 },
 {
 "ar": "جِهْبِذٌ",
@@ -74260,7 +75400,8 @@ var VOCAB_FILE={
 "sk": [
 "ignorance"
 ],
-"exf": "= ignorance."
+"exf": "= ignorance.",
+"r": "ج ه ل"
 },
 {
 "ar": "الْجَاهِلِيُّ",
@@ -74332,7 +75473,8 @@ var VOCAB_FILE={
 "sk": [
 "se renfrogner"
 ],
-"exf": "La colère est apparue sur son visage."
+"exf": "La colère est apparue sur son visage.",
+"r": "ج ه م"
 },
 {
 "ar": "جَادَ / يَجُودُ",
@@ -74451,7 +75593,8 @@ var VOCAB_FILE={
 "sk": [
 "protéger"
 ],
-"exf": "« Il l'a protégé » = il l'a défendu et protégé."
+"exf": "« Il l'a protégé » = il l'a défendu et protégé.",
+"r": "ج و ر"
 },
 {
 "ar": "جَاوَرَ (رَبَّهُ) / يُجَاوِرُ",
@@ -74474,7 +75617,8 @@ var VOCAB_FILE={
 "sk": [
 "traverser"
 ],
-"exf": "= passer par, = dépasser."
+"exf": "= passer par, = dépasser.",
+"r": "ج و ز"
 },
 {
 "ar": "أَجَازَ / يُجِيزُ",
@@ -74558,7 +75702,8 @@ var VOCAB_FILE={
 "sk": [
 "charogne"
 ],
-"exf": "Un animal mort depuis longtemps."
+"exf": "Un animal mort depuis longtemps.",
+"r": "ج ي ف"
 },
 {
 "ar": "جَوْهَرٌ",
@@ -74586,7 +75731,8 @@ var VOCAB_FILE={
 "pl": [
 "الْجَوُّ",
 "الْأَجْوَاءُ"
-]
+],
+"r": "ج و و"
 }
 ]
 },
@@ -74606,7 +75752,8 @@ var VOCAB_FILE={
 "sk": [
 "bienaimé"
 ],
-"exf": "= aimé."
+"exf": "= aimé.",
+"r": "ح ب ب"
 },
 {
 "ar": "حَبَّبَ / يُحَبِّبُ",
@@ -74617,7 +75764,8 @@ var VOCAB_FILE={
 "sk": [
 "faire aimer"
 ],
-"exf": "« Allah nous a fait aimer la foi » : Il nous l'a fait aimer. ≠ faire détester."
+"exf": "« Allah nous a fait aimer la foi » : Il nous l'a fait aimer. ≠ faire détester.",
+"r": "ح ب ب"
 },
 {
 "ar": "الْأَحِبَّةُ",
@@ -74628,7 +75776,8 @@ var VOCAB_FILE={
 "sk": [
 "bienaimés"
 ],
-"exf": "Ceux qui s'aiment les uns les autres."
+"exf": "Ceux qui s'aiment les uns les autres.",
+"r": "ح ب ب"
 },
 {
 "ar": "اسْتَحَبَّ / يَسْتَحِبُّ (2)",
@@ -74639,7 +75788,8 @@ var VOCAB_FILE={
 "sk": [
 "recommander"
 ],
-"exf": "« Il est recommandé au pèlerin de faire le grand lavage avant l'ihrâm » : cet acte est une sunna recommandée."
+"exf": "« Il est recommandé au pèlerin de faire le grand lavage avant l'ihrâm » : cet acte est une sunna recommandée.",
+"r": "ح ب ب"
 },
 {
 "ar": "الْمُسْتَحَبُّ",
@@ -74650,7 +75800,8 @@ var VOCAB_FILE={
 "sk": [
 "recommandé"
 ],
-"exf": "La sunna recommandée."
+"exf": "La sunna recommandée.",
+"r": "ح ب ب"
 },
 {
 "ar": "حَبَّذَا (2)",
@@ -74661,7 +75812,8 @@ var VOCAB_FILE={
 "sk": [
 "qu il est bon"
 ],
-"exf": "« Comme le jihad est bon ! » : le jihad est louable et aimé."
+"exf": "« Comme le jihad est bon ! » : le jihad est louable et aimé.",
+"r": "ح ب ب"
 },
 {
 "ar": "الْأَحْبَارُ",
@@ -74673,7 +75825,8 @@ var VOCAB_FILE={
 "rabbins",
 "savants"
 ],
-"exf": "= les savants."
+"exf": "= les savants.",
+"r": "ح ب ر"
 },
 {
 "ar": "حَبْسٌ (مص)",
@@ -74744,7 +75897,8 @@ var VOCAB_FILE={
 "sk": [
 "inévitablement"
 ],
-"exf": "= certainement, = sans aucun doute."
+"exf": "= certainement, = sans aucun doute.",
+"r": "ح ت م"
 },
 {
 "ar": "حَجَبَ / يَحْجُبُ (2)",
@@ -74796,7 +75950,8 @@ var VOCAB_FILE={
 "sk": [
 "argument"
 ],
-"exf": "= la preuve, = l'argument."
+"exf": "= la preuve, = l'argument.",
+"r": "ح ج ج"
 },
 {
 "ar": "احْتَجَّ / يَحْتَجُّ",
@@ -74807,7 +75962,8 @@ var VOCAB_FILE={
 "sk": [
 "protester"
 ],
-"exf": "Il n'a pas été d'accord, il a protesté. ≠ approuver."
+"exf": "Il n'a pas été d'accord, il a protesté. ≠ approuver.",
+"r": "ح ج ج"
 },
 {
 "ar": "الْحِجْرُ",
@@ -74842,7 +75998,8 @@ var VOCAB_FILE={
 "sk": [
 "civière funèbre"
 ],
-"exf": "« Une civière » : une planche sur laquelle on porte le mort."
+"exf": "« Une civière » : une planche sur laquelle on porte le mort.",
+"r": "ح د ب"
 },
 {
 "ar": "حَدَثٌ",
@@ -74930,7 +76087,8 @@ var VOCAB_FILE={
 "sk": [
 "tranchant"
 ],
-"exf": "(Son bord coupant.)"
+"exf": "(Son bord coupant.)",
+"r": "ح د د"
 },
 {
 "ar": "إِلَى حَدٍّ مَا",
@@ -74941,7 +76099,8 @@ var VOCAB_FILE={
 "sk": [
 "dans une certaine mesure"
 ],
-"exf": "Jusqu'à une certaine mesure, pas beaucoup. « Ton travail m'a plu dans une certaine mesure. »"
+"exf": "Jusqu'à une certaine mesure, pas beaucoup. « Ton travail m'a plu dans une certaine mesure. »",
+"r": "ح د د"
 },
 {
 "ar": "حُدُودٌ (ج)",
@@ -74988,7 +76147,8 @@ var VOCAB_FILE={
 "sk": [
 "défier"
 ],
-"exf": "« Il l'a défié » : il a montré sa supériorité sur lui."
+"exf": "« Il l'a défié » : il a montré sa supériorité sur lui.",
+"r": "ح د و"
 },
 {
 "ar": "الْمُتَحَدِّي",
@@ -75155,7 +76315,8 @@ var VOCAB_FILE={
 "sk": [
 "gardes"
 ],
-"exf": "= les gardes. Al-hâris (sing.)."
+"exf": "= les gardes. Al-hâris (sing.).",
+"r": "ح ر س"
 },
 {
 "ar": "الِاحْتِرَاسُ (فِي الْبَلَاغَةِ)",
@@ -75227,7 +76388,8 @@ var VOCAB_FILE={
 "sk": [
 "inciter"
 ],
-"exf": "« Il l'a incité » : il l'a poussé à faire la chose."
+"exf": "« Il l'a incité » : il l'a poussé à faire la chose.",
+"r": "ح ر ض"
 },
 {
 "ar": "حَرَّفَ / يُحَرِّفُ",
@@ -75322,7 +76484,8 @@ var VOCAB_FILE={
 "sk": [
 "plus approprié"
 ],
-"exf": "= le meilleur, = le plus en droit."
+"exf": "= le meilleur, = le plus en droit.",
+"r": "ح ر ي"
 },
 {
 "ar": "مَا أَحْرَى",
@@ -75333,7 +76496,8 @@ var VOCAB_FILE={
 "sk": [
 "comme il serait digne"
 ],
-"exf": "« Comme il le mérite ! » : il y a plus droit. « Comme il convient que le riche donne au pauvre ! » : le riche est plus tenu de donner au pauvre."
+"exf": "« Comme il le mérite ! » : il y a plus droit. « Comme il convient que le riche donne au pauvre ! » : le riche est plus tenu de donner au pauvre.",
+"r": "ح ر ي"
 },
 {
 "ar": "تَحَرَّى / يَتَحَرَّى",
@@ -75344,7 +76508,8 @@ var VOCAB_FILE={
 "sk": [
 "rechercher avec soin"
 ],
-"exf": "Il s'est efforcé d'obtenir ou de réaliser la chose."
+"exf": "Il s'est efforcé d'obtenir ou de réaliser la chose.",
+"r": "ح ر ي"
 },
 {
 "ar": "الْحَزْمُ",
@@ -75431,7 +76596,8 @@ var VOCAB_FILE={
 "sk": [
 "il te suffit"
 ],
-"exf": "= il te suffit."
+"exf": "= il te suffit.",
+"r": "ح س ب"
 },
 {
 "ar": "حُسْبَانٌ",
@@ -75500,7 +76666,8 @@ var VOCAB_FILE={
 "sk": [
 "sensation"
 ],
-"exf": "Le sentiment."
+"exf": "Le sentiment.",
+"r": "ح س س"
 },
 {
 "ar": "الْأَحَاسِيسُ (ج)",
@@ -75515,7 +76682,8 @@ var VOCAB_FILE={
 "pl": [
 "الْإِحْسَاسُ",
 "الْأَحَاسِيسُ"
-]
+],
+"r": "ح س س"
 },
 {
 "ar": "الْحَسَاسِيَّةُ",
@@ -75562,7 +76730,8 @@ var VOCAB_FILE={
 "sk": [
 "ornements rhétoriques"
 ],
-"exf": "Ce qui rend le discours beau, comme la paronomase, l'antithèse, etc."
+"exf": "Ce qui rend le discours beau, comme la paronomase, l'antithèse, etc.",
+"r": "ح س ن"
 },
 {
 "ar": "حَشَدَ / يَحْشُدُ",
@@ -75573,7 +76742,8 @@ var VOCAB_FILE={
 "sk": [
 "rassembler"
 ],
-"exf": "= rassembler. « Il a mobilisé l'armée » : il l'a rassemblée."
+"exf": "= rassembler. « Il a mobilisé l'armée » : il l'a rassemblée.",
+"r": "ح ش د"
 },
 {
 "ar": "حَشْرٌ",
@@ -75596,7 +76766,8 @@ var VOCAB_FILE={
 "sk": [
 "herbes"
 ],
-"exf": "= l'herbe."
+"exf": "= l'herbe.",
+"r": "ح ش ش"
 },
 {
 "ar": "حَشَا / يَحْشُو (لِلْكَلَامِ)",
@@ -75607,7 +76778,8 @@ var VOCAB_FILE={
 "sk": [
 "remplir de superflu"
 ],
-"exf": "Il a mis dans le discours ce qui dépasse le sens."
+"exf": "Il a mis dans le discours ce qui dépasse le sens.",
+"r": "ح ش و"
 },
 {
 "ar": "تَحَاشَى / يَتَحَاشَى",
@@ -75618,7 +76790,8 @@ var VOCAB_FILE={
 "sk": [
 "éviter"
 ],
-"exf": "= éviter, = s'éloigner."
+"exf": "= éviter, = s'éloigner.",
+"r": "ح ش ي"
 },
 {
 "ar": "حَصَدَ / يَحْصُدُ",
@@ -75629,7 +76802,8 @@ var VOCAB_FILE={
 "sk": [
 "moissonner"
 ],
-"exf": "= récolter (couper surtout les légumineuses cultivées)."
+"exf": "= récolter (couper surtout les légumineuses cultivées).",
+"r": "ح ص د"
 },
 {
 "ar": "حَصَرَ / يَحْصُرُ",
@@ -75676,7 +76850,8 @@ var VOCAB_FILE={
 "sk": [
 "résultat"
 ],
-"exf": "= le résultat."
+"exf": "= le résultat.",
+"r": "ح ص ل"
 },
 {
 "ar": "الْحِصْنُ",
@@ -75808,7 +76983,8 @@ var VOCAB_FILE={
 "sk": [
 "exhortation"
 ],
-"exf": "= inciter fortement."
+"exf": "= inciter fortement.",
+"r": "ح ض ض"
 },
 {
 "ar": "الْحَضَانَةُ (دَارُ الْحَضَانَةِ)",
@@ -75845,7 +77021,8 @@ var VOCAB_FILE={
 "sk": [
 "rabaisser"
 ],
-"exf": "« Il a rabaissé sa valeur » : il l'a diminuée."
+"exf": "« Il a rabaissé sa valeur » : il l'a diminuée.",
+"r": "ح ط ط"
 },
 {
 "ar": "حَطَّ / يَحُطُّ (= وَقَفَ)",
@@ -75856,7 +77033,8 @@ var VOCAB_FILE={
 "sk": [
 "se poser"
 ],
-"exf": "« L'abeille s'est posée sur la fleur » : elle s'y est arrêtée."
+"exf": "« L'abeille s'est posée sur la fleur » : elle s'y est arrêtée.",
+"r": "ح ط ط"
 },
 {
 "ar": "أَحَطُّ",
@@ -75867,7 +77045,8 @@ var VOCAB_FILE={
 "sk": [
 "plus vil"
 ],
-"exf": "= plus méprisable. ≠ plus grand."
+"exf": "= plus méprisable. ≠ plus grand.",
+"r": "ح ط ط"
 },
 {
 "ar": "مُنْحَطٌّ - مُنْحَطَّةٌ",
@@ -75878,7 +77057,8 @@ var VOCAB_FILE={
 "sk": [
 "dépravé"
 ],
-"exf": "= vil, aux mauvaises mœurs."
+"exf": "= vil, aux mauvaises mœurs.",
+"r": "ح ط ط"
 },
 {
 "ar": "حَطَمَ / يَحْطِمُ",
@@ -75925,7 +77105,8 @@ var VOCAB_FILE={
 "sk": [
 "interdits"
 ],
-"exf": "Les choses interdites."
+"exf": "Les choses interdites.",
+"r": "ح ظ ر"
 },
 {
 "ar": "حُظْوَةٌ",
@@ -75937,7 +77118,8 @@ var VOCAB_FILE={
 "faveur",
 "considération"
 ],
-"exf": "= rang et position."
+"exf": "= rang et position.",
+"r": "ح ظ و"
 },
 {
 "ar": "حَظِيَ / يَحْظَى (بِالشَّيْءِ)",
@@ -75948,7 +77130,8 @@ var VOCAB_FILE={
 "sk": [
 "obtenir"
 ],
-"exf": "= l'obtenir."
+"exf": "= l'obtenir.",
+"r": "ح ظ و"
 },
 {
 "ar": "حَفَدَةٌ (ج)",
@@ -75963,7 +77146,8 @@ var VOCAB_FILE={
 "pl": [
 "حَفِيدٌ",
 "حَفَدَةٌ"
-]
+],
+"r": "ح ف د"
 },
 {
 "ar": "أَحْفَادٌ",
@@ -75998,7 +77182,8 @@ var VOCAB_FILE={
 "sk": [
 "état premier"
 ],
-"exf": "Hafara (verbe). « Serons-nous ramenés à notre état premier ? » : revenant par le chemin d'où nous sommes venus, c'est-à-dire la vie après la mort."
+"exf": "Hafara (verbe). « Serons-nous ramenés à notre état premier ? » : revenant par le chemin d'où nous sommes venus, c'est-à-dire la vie après la mort.",
+"r": "ح ف ر"
 },
 {
 "ar": "حَفْزٌ (مص)",
@@ -76009,7 +77194,8 @@ var VOCAB_FILE={
 "sk": [
 "stimulation"
 ],
-"exf": "= incitation."
+"exf": "= incitation.",
+"r": "ح ف ز"
 },
 {
 "ar": "الْحُفَّاظُ (ج)",
@@ -76057,7 +77243,8 @@ var VOCAB_FILE={
 "sk": [
 "entourer"
 ],
-"exf": "« Il l'a entouré » : il l'a cerné."
+"exf": "« Il l'a entouré » : il l'a cerné.",
+"r": "ح ف ف"
 },
 {
 "ar": "حِقْبَةٌ",
@@ -76285,7 +77472,8 @@ var VOCAB_FILE={
 "sk": [
 "séjourner"
 ],
-"exf": "= y résider."
+"exf": "= y résider.",
+"r": "ح ل ل"
 },
 {
 "ar": "حُلَّةٌ",
@@ -76296,7 +77484,8 @@ var VOCAB_FILE={
 "sk": [
 "habit deux pièces"
 ],
-"exf": "Un vêtement en deux pièces."
+"exf": "Un vêtement en deux pièces.",
+"r": "ح ل ل"
 },
 {
 "ar": "حَلَّلَ (الْأُسْلُوبَ) / يُحَلِّلُهُ",
@@ -76377,7 +77566,8 @@ var VOCAB_FILE={
 "devenir doux",
 "agréable"
 ],
-"exf": "C'est devenu doux."
+"exf": "C'est devenu doux.",
+"r": "ح ل و"
 },
 {
 "ar": "اسْتَحْلَى / يَسْتَحْلِي",
@@ -76508,7 +77698,8 @@ var VOCAB_FILE={
 "sk": [
 "tomber enceinte"
 ],
-"exf": "Un fœtus s'est formé dans son ventre."
+"exf": "Un fœtus s'est formé dans son ventre.",
+"r": "ح م ل"
 },
 {
 "ar": "حَمَلَهُ (عَلَى رَأْيِهِ) / يَحْمِلُهُ",
@@ -76519,7 +77710,8 @@ var VOCAB_FILE={
 "sk": [
 "amener à"
 ],
-"exf": "Il l'a poussé à suivre son avis."
+"exf": "Il l'a poussé à suivre son avis.",
+"r": "ح م ل"
 },
 {
 "ar": "الْحَمْلَةُ",
@@ -76634,7 +77826,8 @@ var VOCAB_FILE={
 "sk": [
 "violer son serment"
 ],
-"exf": "Il n'a pas fait ce sur quoi il avait juré."
+"exf": "Il n'a pas fait ce sur quoi il avait juré.",
+"r": "ح ن ث"
 },
 {
 "ar": "الْحَنَفِيُّ",
@@ -76656,7 +77849,8 @@ var VOCAB_FILE={
 "sk": [
 "hanîfisme monothéisme pur"
 ],
-"exf": "L'éloignement de l'associationnisme, la religion du tawhîd ; l'islam est la religion du tawhîd."
+"exf": "L'éloignement de l'associationnisme, la religion du tawhîd ; l'islam est la religion du tawhîd.",
+"r": "ح ن ف"
 },
 {
 "ar": "مُحَنَّكٌ",
@@ -76667,7 +77861,8 @@ var VOCAB_FILE={
 "sk": [
 "expérimenté"
 ],
-"exf": "Qui a l'expérience des choses."
+"exf": "Qui a l'expérience des choses.",
+"r": "ح ن ك"
 },
 {
 "ar": "أَحْوَجَ / يُحْوِجُ",
@@ -76690,7 +77885,8 @@ var VOCAB_FILE={
 "sk": [
 "besoins"
 ],
-"exf": "Ce dont l'homme a besoin."
+"exf": "Ce dont l'homme a besoin.",
+"r": "ح و ج"
 },
 {
 "ar": "الْحُورُ (الْعِينُ)",
@@ -76737,7 +77933,8 @@ var VOCAB_FILE={
 "sk": [
 "tramer"
 ],
-"exf": "« Il a tramé des complots » : il les a préparés en secret."
+"exf": "« Il a tramé des complots » : il les a préparés en secret.",
+"r": "ح و ك"
 },
 {
 "ar": "الْحَالُ (فِي النَّحْوِ)",
@@ -76832,7 +78029,8 @@ var VOCAB_FILE={
 "sk": [
 "alors"
 ],
-"exf": "En ce temps-là."
+"exf": "En ce temps-là.",
+"r": "ح ي ن"
 },
 {
 "ar": "حَيِيَ / يَحْيَا",
@@ -76905,7 +78103,8 @@ var VOCAB_FILE={
 "sk": [
 "boulanger"
 ],
-"exf": "Celui qui fait le pain."
+"exf": "Celui qui fait le pain.",
+"r": "خ ب ز"
 },
 {
 "ar": "خَاتِمَةٌ",
@@ -76928,7 +78127,8 @@ var VOCAB_FILE={
 "sk": [
 "timide"
 ],
-"exf": "Très pudique."
+"exf": "Très pudique.",
+"r": "خ ج ل"
 },
 {
 "ar": "مُخَدِّرٌ",
@@ -76939,7 +78139,8 @@ var VOCAB_FILE={
 "sk": [
 "stupéfiant"
 ],
-"exf": "Une substance qui engourdit l'esprit et le corps, interdite par les États."
+"exf": "Une substance qui engourdit l'esprit et le corps, interdite par les États.",
+"r": "خ د ر"
 },
 {
 "ar": "خَدَعَ / يَخْدَعُ",
@@ -77124,7 +78325,8 @@ var VOCAB_FILE={
 "sk": [
 "soie"
 ],
-"exf": "= la soie."
+"exf": "= la soie.",
+"r": "خ ز ز"
 },
 {
 "ar": "اخْتَزَنَ / يَخْتَزِنُ",
@@ -77204,7 +78406,8 @@ var VOCAB_FILE={
 "sk": [
 "infamies"
 ],
-"exf": "Les mauvaises actions dont l'auteur a honte."
+"exf": "Les mauvaises actions dont l'auteur a honte.",
+"r": "خ ز ي"
 },
 {
 "ar": "الْخَسَائِرُ (ج)",
@@ -77231,7 +78434,8 @@ var VOCAB_FILE={
 "sk": [
 "bassesse"
 ],
-"exf": "« L'homme de bassesse » : le méprisable."
+"exf": "« L'homme de bassesse » : le méprisable.",
+"r": "خ س س"
 },
 {
 "ar": "خَسِيسَةٌ",
@@ -77242,7 +78446,8 @@ var VOCAB_FILE={
 "sk": [
 "acte vil"
 ],
-"exf": "= un acte méprisable."
+"exf": "= un acte méprisable.",
+"r": "خ س س"
 },
 {
 "ar": "خَسَفَ / يَخْسِفُ",
@@ -77253,7 +78458,8 @@ var VOCAB_FILE={
 "sk": [
 "engloutir"
 ],
-"exf": "« Allah a englouti la terre » : Il l'a fendue et y a enseveli ce qui était dessus."
+"exf": "« Allah a englouti la terre » : Il l'a fendue et y a enseveli ce qui était dessus.",
+"r": "خ س ف"
 },
 {
 "ar": "خَشِنٌ",
@@ -77313,7 +78519,8 @@ var VOCAB_FILE={
 "sk": [
 "particularité"
 ],
-"exf": "Une qualité particulière."
+"exf": "Une qualité particulière.",
+"r": "خ ص ص"
 },
 {
 "ar": "خَصَّصَ / يُخَصِّصُ",
@@ -77349,7 +78556,8 @@ var VOCAB_FILE={
 "sk": [
 "particularité"
 ],
-"exf": "≠ la généralité."
+"exf": "≠ la généralité.",
+"r": "خ ص ص"
 },
 {
 "ar": "الْمَخْصُوصُ بِالذَّمِّ (فِي النَّحْوِ)",
@@ -77460,7 +78668,8 @@ var VOCAB_FILE={
 "sk": [
 "ceux qui fautent souvent"
 ],
-"exf": "Ceux qui commettent beaucoup d'erreurs."
+"exf": "Ceux qui commettent beaucoup d'erreurs.",
+"r": "خ ط أ"
 }
 ]
 },
@@ -77532,7 +78741,8 @@ var VOCAB_FILE={
 "sk": [
 "prononcer un sermon"
 ],
-"exf": "= prononcer un sermon."
+"exf": "= prononcer un sermon.",
+"r": "خ ط ب"
 },
 {
 "ar": "تَخَاطَبَ / يَتَخَاطَبُ",
@@ -77555,7 +78765,8 @@ var VOCAB_FILE={
 "sk": [
 "fiancée"
 ],
-"exf": "La femme qu'un homme a demandée en mariage."
+"exf": "La femme qu'un homme a demandée en mariage.",
+"r": "خ ط ب"
 },
 {
 "ar": "خَطَرَ / يَخْطُرُ",
@@ -77614,7 +78825,8 @@ var VOCAB_FILE={
 "sk": [
 "équateur"
 ],
-"exf": "Une ligne qui divise le globe terrestre en deux moitiés égales en latitude, nord et sud."
+"exf": "Une ligne qui divise le globe terrestre en deux moitiés égales en latitude, nord et sud.",
+"r": "خ ط ط"
 },
 {
 "ar": "خَطُّ الْعَرْضِ",
@@ -77625,7 +78837,8 @@ var VOCAB_FILE={
 "sk": [
 "parallèle latitude"
 ],
-"exf": "Une des lignes de latitude sur le globe terrestre."
+"exf": "Une des lignes de latitude sur le globe terrestre.",
+"r": "خ ط ط"
 },
 {
 "ar": "خَطْفٌ (مص)",
@@ -77647,7 +78860,8 @@ var VOCAB_FILE={
 "sk": [
 "poste de police"
 ],
-"exf": "Un lieu propre aux hommes de la police."
+"exf": "Un lieu propre aux hommes de la police.",
+"r": "خ ف ر"
 },
 {
 "ar": "خُفَّاشٌ",
@@ -77658,7 +78872,8 @@ var VOCAB_FILE={
 "sk": [
 "chauvesouris"
 ],
-"exf": "(Un animal volant.)"
+"exf": "(Un animal volant.)",
+"r": "خ ف ش"
 },
 {
 "ar": "خَفْضٌ",
@@ -77693,7 +78908,8 @@ var VOCAB_FILE={
 "sk": [
 "légèreté"
 ],
-"exf": "= peu, = intensité."
+"exf": "= peu, = intensité.",
+"r": "خ ف ف"
 },
 {
 "ar": "الْخِفَّةُ (فِي الْعَقْلِ)",
@@ -77704,7 +78920,8 @@ var VOCAB_FILE={
 "sk": [
 "étourderie"
 ],
-"exf": "Le manque de raison."
+"exf": "Le manque de raison.",
+"r": "خ ف ف"
 },
 {
 "ar": "أَخَفُّ",
@@ -77715,7 +78932,8 @@ var VOCAB_FILE={
 "sk": [
 "plus léger"
 ],
-"exf": "Moins lourd que les autres."
+"exf": "Moins lourd que les autres.",
+"r": "خ ف ف"
 },
 {
 "ar": "خَفَّفَ (عَنْهُ) / يُخَفِّفُ",
@@ -77771,7 +78989,8 @@ var VOCAB_FILE={
 "sk": [
 "allégée de la forme lourde an"
 ],
-"exf": "(An) vient à la place de (anna) : elle est alors allégée de la forme lourde, comme dans la parole du Très-Haut : « Il sait qu'il y aura parmi vous des malades. »"
+"exf": "(An) vient à la place de (anna) : elle est alors allégée de la forme lourde, comme dans la parole du Très-Haut : « Il sait qu'il y aura parmi vous des malades. »",
+"r": "خ ف ف"
 },
 {
 "ar": "خَفَقَ / يَخْفِقُ",
@@ -77782,7 +79001,8 @@ var VOCAB_FILE={
 "sk": [
 "battre coeur"
 ],
-"exf": "« Son cœur a battu » = il a palpité et s'est agité."
+"exf": "« Son cœur a battu » = il a palpité et s'est agité.",
+"r": "خ ف ق"
 },
 {
 "ar": "خُفْيَةً",
@@ -77793,7 +79013,8 @@ var VOCAB_FILE={
 "sk": [
 "en cachette"
 ],
-"exf": "En se cachant, sans que personne ne le voie. « Le voleur est entré dans la maison en cachette. »"
+"exf": "En se cachant, sans que personne ne le voie. « Le voleur est entré dans la maison en cachette. »",
+"r": "خ ف ي"
 },
 {
 "ar": "الْإِخْفَاءُ (فِي التَّجْوِيدِ)",
@@ -77864,7 +79085,8 @@ var VOCAB_FILE={
 "sk": [
 "en remplacement"
 ],
-"exf": "À la place d'un autre."
+"exf": "À la place d'un autre.",
+"r": "خ ل ف"
 },
 {
 "ar": "أَخْلَفَ / يُخْلِفُ (2)",
@@ -77924,7 +79146,8 @@ var VOCAB_FILE={
 "sk": [
 "s isoler avec"
 ],
-"exf": "Il l'a rencontré seul."
+"exf": "Il l'a rencontré seul.",
+"r": "خ ل و"
 },
 {
 "ar": "مَا خَلَا",
@@ -77935,7 +79158,8 @@ var VOCAB_FILE={
 "sk": [
 "excepté"
 ],
-"exf": "= sauf."
+"exf": "= sauf.",
+"r": "خ ل و"
 },
 {
 "ar": "خَلِيَّةٌ",
@@ -77970,7 +79194,8 @@ var VOCAB_FILE={
 "sk": [
 "éteindre"
 ],
-"exf": "« Il a éteint le feu. » ≠ allumer."
+"exf": "« Il a éteint le feu. » ≠ allumer.",
+"r": "خ م د"
 },
 {
 "ar": "الْخَمْرُ",
@@ -78018,7 +79243,8 @@ var VOCAB_FILE={
 "sk": [
 "apathique"
 ],
-"exf": "Paresseux. ≠ actif."
+"exf": "Paresseux. ≠ actif.",
+"r": "خ م ل"
 },
 {
 "ar": "الْخَنَازِيرُ (ج)",
@@ -78033,7 +79259,8 @@ var VOCAB_FILE={
 "pl": [
 "الْخِنْزِيرُ",
 "الْخَنَازِيرُ"
-]
+],
+"r": "خ ن ز ر"
 },
 {
 "ar": "الْخُنَّسُ",
@@ -78089,7 +79316,8 @@ var VOCAB_FILE={
 "sk": [
 "bête étouffée"
 ],
-"exf": "L'animal mort étouffé."
+"exf": "L'animal mort étouffé.",
+"r": "خ ن ق"
 },
 {
 "ar": "خَاضَ / يَخُوضُ",
@@ -78100,7 +79328,8 @@ var VOCAB_FILE={
 "sk": [
 "s engager dans"
 ],
-"exf": "« Il s'est engagé dans les affaires » : il s'y est mêlé."
+"exf": "« Il s'est engagé dans les affaires » : il s'y est mêlé.",
+"r": "خ و ض"
 },
 {
 "ar": "خَوَّفَ / يُخَوِّفُ",
@@ -78172,7 +79401,8 @@ var VOCAB_FILE={
 "sk": [
 "vide"
 ],
-"exf": "= vide."
+"exf": "= vide.",
+"r": "خ و ي"
 },
 {
 "ar": "الْخِيَارُ",
@@ -78295,7 +79525,8 @@ var VOCAB_FILE={
 "sk": [
 "chimères"
 ],
-"exf": "Ce que l'homme voit dans son esprit contrairement à la réalité. « Parmi les chimères : que l'homme s'imagine que la voiture est un monstre. »"
+"exf": "Ce que l'homme voit dans son esprit contrairement à la réalité. « Parmi les chimères : que l'homme s'imagine que la voiture est un monstre. »",
+"r": "خ ي ل"
 }
 ]
 },
@@ -78315,7 +79546,8 @@ var VOCAB_FILE={
 "sk": [
 "assidu"
 ],
-"exf": "Celui qui persévère dans son travail."
+"exf": "Celui qui persévère dans son travail.",
+"r": "د أ ب"
 },
 {
 "ar": "دَبَّ / يَدِبُّ",
@@ -78327,7 +79559,8 @@ var VOCAB_FILE={
 "ramper",
 "marcher lentement"
 ],
-"exf": "Il a marché lentement."
+"exf": "Il a marché lentement.",
+"r": "د ب ب"
 },
 {
 "ar": "الدِّيبَاجُ",
@@ -78434,7 +79667,8 @@ var VOCAB_FILE={
 "sk": [
 "réfuter"
 ],
-"exf": "= invalider."
+"exf": "= invalider.",
+"r": "د ح ض"
 },
 {
 "ar": "دَحَا / يَدْحُو",
@@ -78445,7 +79679,8 @@ var VOCAB_FILE={
 "sk": [
 "étendre"
 ],
-"exf": "= étendre."
+"exf": "= étendre.",
+"r": "د ح و"
 },
 {
 "ar": "ادَّخَرَ / يَدَّخِرُ",
@@ -78456,7 +79691,8 @@ var VOCAB_FILE={
 "sk": [
 "épargner"
 ],
-"exf": "« Il a épargné l'argent » : il l'a gardé. ≠ dépenser."
+"exf": "« Il a épargné l'argent » : il l'a gardé. ≠ dépenser.",
+"r": "ذ خ ر"
 },
 {
 "ar": "مُتَدَاخِلٌ",
@@ -78548,7 +79784,8 @@ var VOCAB_FILE={
 "sk": [
 "perle"
 ],
-"exf": "= le joyau précieux."
+"exf": "= le joyau précieux.",
+"r": "د ر ر"
 },
 {
 "ar": "الدِّرْعُ",
@@ -78596,7 +79833,8 @@ var VOCAB_FILE={
 "glisser",
 "dissimuler"
 ],
-"exf": "= cacher."
+"exf": "= cacher.",
+"r": "د س س"
 },
 {
 "ar": "دَسَائِسُ",
@@ -78607,7 +79845,8 @@ var VOCAB_FILE={
 "sk": [
 "intrigues"
 ],
-"exf": "Discorde après discorde dans les affaires politiques."
+"exf": "Discorde après discorde dans les affaires politiques.",
+"r": "د س س"
 },
 {
 "ar": "الدِّعَامَةُ",
@@ -78654,7 +79893,8 @@ var VOCAB_FILE={
 "sk": [
 "sous prétexte de"
 ],
-"exf": "= en prétendant. « L'armée est entrée dans le pays sous prétexte d'établir la justice. »"
+"exf": "= en prétendant. « L'armée est entrée dans le pays sous prétexte d'établir la justice. »",
+"r": "د ع و"
 },
 {
 "ar": "اسْتَدْعَى / يَسْتَدْعِي",
@@ -78691,7 +79931,8 @@ var VOCAB_FILE={
 "sk": [
 "jungle"
 ],
-"exf": "= la forêt."
+"exf": "= la forêt.",
+"r": "د غ ل"
 },
 {
 "ar": "دَفْعٌ (مص)",
@@ -78725,7 +79966,8 @@ var VOCAB_FILE={
 "t": "reli",
 "sk": [
 "enterrement"
-]
+],
+"r": "د ف ن"
 },
 {
 "ar": "دَقَّقَ / يُدَقِّقُ",
@@ -78745,7 +79987,7 @@ var VOCAB_FILE={
 "ex": "دُكَّانٌ (م).",
 "q": 2.83,
 "t": "comm",
-"r": "د ك ا ن",
+"r": "د ك ن",
 "sk": [
 "boutiques"
 ],
@@ -78768,7 +80010,8 @@ var VOCAB_FILE={
 "pl": [
 "الدَّلِيلُ",
 "الْأَدِلَّةُ"
-]
+],
+"r": "د ل ل"
 }
 ]
 },
@@ -78800,7 +80043,8 @@ var VOCAB_FILE={
 "sk": [
 "qui argumente"
 ],
-"exf": "Celui qui a une preuve."
+"exf": "Celui qui a une preuve.",
+"r": "د ل ل"
 },
 {
 "ar": "إِدْلَاءٌ",
@@ -78847,7 +80091,8 @@ var VOCAB_FILE={
 "sk": [
 "larmoyer"
 ],
-"exf": "« L'œil a larmoyé » : son eau a coulé."
+"exf": "« L'œil a larmoyé » : son eau a coulé.",
+"r": "د م ع"
 },
 {
 "ar": "الدَّمْعُ",
@@ -78882,7 +80127,8 @@ var VOCAB_FILE={
 "sk": [
 "vestiges d un campement"
 ],
-"exf": "Les restes de la demeure après le départ de ses habitants."
+"exf": "Les restes de la demeure après le départ de ses habitants.",
+"r": "د م ن"
 },
 {
 "ar": "دَمٌ (2)",
@@ -78921,7 +80167,8 @@ var VOCAB_FILE={
 "sk": [
 "souiller"
 ],
-"exf": "≠ purifier."
+"exf": "≠ purifier.",
+"r": "د ن س"
 },
 {
 "ar": "اسْتَدْنَى / يَسْتَدْنِي",
@@ -78932,7 +80179,8 @@ var VOCAB_FILE={
 "sk": [
 "faire approcher"
 ],
-"exf": "« Le gouvernant a fait approcher l'homme » : il a demandé qu'il soit près de lui."
+"exf": "« Le gouvernant a fait approcher l'homme » : il a demandé qu'il soit près de lui.",
+"r": "د ن و"
 },
 {
 "ar": "دُهُورٌ (ج)",
@@ -78948,7 +80196,8 @@ var VOCAB_FILE={
 "pl": [
 "دَهْرٌ",
 "دُهُورٌ"
-]
+],
+"r": "د ه ر"
 },
 {
 "ar": "دَهْشَةٌ",
@@ -78983,7 +80232,8 @@ var VOCAB_FILE={
 "sk": [
 "débordant"
 ],
-"exf": "= plein."
+"exf": "= plein.",
+"r": "د ه ق"
 },
 {
 "ar": "دَهَى / يَدْهَى",
@@ -79027,7 +80277,8 @@ var VOCAB_FILE={
 "sk": [
 "grands arbres"
 ],
-"exf": "= les grands arbres."
+"exf": "= les grands arbres.",
+"r": "د و ح"
 },
 {
 "ar": "دَوْرٌ",
@@ -79108,7 +80359,8 @@ var VOCAB_FILE={
 "sk": [
 "deux demeures"
 ],
-"exf": "Ce bas monde et l'au-delà."
+"exf": "Ce bas monde et l'au-delà.",
+"r": "د و ر"
 },
 {
 "ar": "دُوَلٌ",
@@ -79168,7 +80420,8 @@ var VOCAB_FILE={
 "sk": [
 "plus durable"
 ],
-"exf": "Plus continu."
+"exf": "Plus continu.",
+"r": "د و م"
 },
 {
 "ar": "دَانَ / يَدِينُ",
@@ -79191,7 +80444,8 @@ var VOCAB_FILE={
 "sk": [
 "consigner"
 ],
-"exf": "= enregistrer, = écrire."
+"exf": "= enregistrer, = écrire.",
+"r": "د و ن"
 },
 {
 "ar": "دَوِيٌّ",
@@ -79214,7 +80468,8 @@ var VOCAB_FILE={
 "sk": [
 "retentissant"
 ],
-"exf": "Le son violent."
+"exf": "Le son violent.",
+"r": "د و ي"
 },
 {
 "ar": "دَاوَى / يُدَاوِي",
@@ -79246,7 +80501,8 @@ var VOCAB_FILE={
 "sk": [
 "mouche"
 ],
-"exf": "(Un insecte.)"
+"exf": "(Un insecte.)",
+"r": "ذ ب ب"
 },
 {
 "ar": "ذَبَّحَ / يُذَبِّحُ",
@@ -79295,7 +80551,8 @@ var VOCAB_FILE={
 "disséminer",
 "créer"
 ],
-"exf": "(Il a caché dans la terre.)"
+"exf": "(Il a caché dans la terre.)",
+"r": "ذ ر أ"
 },
 {
 "ar": "ذُرًا (ج)",
@@ -79334,7 +80591,8 @@ var VOCAB_FILE={
 "sk": [
 "soumission"
 ],
-"exf": "= soumission."
+"exf": "= soumission.",
+"r": "ذ ع ن"
 },
 {
 "ar": "ادَّكَرَ",
@@ -79345,7 +80603,8 @@ var VOCAB_FILE={
 "sk": [
 "se souvenir"
 ],
-"exf": "= se souvenir."
+"exf": "= se souvenir.",
+"r": "ذ ك ر"
 },
 {
 "ar": "تَذَكَّرَ / يَتَذَكَّرُ",
@@ -79408,7 +80667,8 @@ var VOCAB_FILE={
 "sk": [
 "s humilier"
 ],
-"exf": "« Il s'est humilié devant lui » : il s'est soumis à son ordre."
+"exf": "« Il s'est humilié devant lui » : il s'est soumis à son ordre.",
+"r": "ذ ل ل"
 },
 {
 "ar": "الذِّلَّةُ",
@@ -79419,7 +80679,8 @@ var VOCAB_FILE={
 "sk": [
 "humiliation"
 ],
-"exf": "= l'humiliation."
+"exf": "= l'humiliation.",
+"r": "ذ ل ل"
 }
 ]
 },
@@ -79451,7 +80712,8 @@ var VOCAB_FILE={
 "sk": [
 "tadhyîl renforcement"
 ],
-"exf": "Mentionner une phrase qui reprend le sens de la phrase précédente afin de le renforcer."
+"exf": "Mentionner une phrase qui reprend le sens de la phrase précédente afin de le renforcer.",
+"r": "ذ ي ل"
 },
 {
 "ar": "ذَلُولٌ",
@@ -79474,7 +80736,8 @@ var VOCAB_FILE={
 "sk": [
 "blâme"
 ],
-"exf": "≠ éloge."
+"exf": "≠ éloge.",
+"r": "ذ م م"
 },
 {
 "ar": "ذَمَّ / يَذُمُّ",
@@ -79485,7 +80748,8 @@ var VOCAB_FILE={
 "sk": [
 "blâmer"
 ],
-"exf": "≠ faire l'éloge."
+"exf": "≠ faire l'éloge.",
+"r": "ذ م م"
 },
 {
 "ar": "ذِمَّةٌ",
@@ -79497,7 +80761,8 @@ var VOCAB_FILE={
 "pacte",
 "protection"
 ],
-"exf": "= pacte."
+"exf": "= pacte.",
+"r": "ذ م م"
 },
 {
 "ar": "ذَهَبَ (مَثَلًا) / يَذْهَبُ",
@@ -79634,7 +80899,8 @@ var VOCAB_FILE={
 "sk": [
 "présidence"
 ],
-"exf": "Ra'asa (verbe). Que l'homme devienne chef."
+"exf": "Ra'asa (verbe). Que l'homme devienne chef.",
+"r": "ر أ س"
 },
 {
 "ar": "الرَّادَارُ (كَلِمَةٌ لَيْسَتْ عَرَبِيَّةً)",
@@ -79656,7 +80922,8 @@ var VOCAB_FILE={
 "sk": [
 "compassion"
 ],
-"exf": "= miséricorde."
+"exf": "= miséricorde.",
+"r": "ر أ ف"
 },
 {
 "ar": "رُؤْيَةٌ (مص)",
@@ -79680,7 +80947,8 @@ var VOCAB_FILE={
 "sk": [
 "peutêtre"
 ],
-"exf": "Peu ou beaucoup."
+"exf": "Peu ou beaucoup.",
+"r": "ر ب ب"
 },
 {
 "ar": "رَابِطُ (الْجَأْشِ)",
@@ -79829,7 +81097,8 @@ var VOCAB_FILE={
 "nourrice",
 "éducatrice"
 ],
-"exf": "Celle qui élève les enfants."
+"exf": "Celle qui élève les enfants.",
+"r": "ر ب و"
 },
 {
 "ar": "رُتْبَةٌ",
@@ -79877,7 +81146,8 @@ var VOCAB_FILE={
 "sk": [
 "ramener"
 ],
-"exf": "= il l'a ramené."
+"exf": "= il l'a ramené.",
+"r": "ر ج ع"
 }
 ]
 },
@@ -79945,7 +81215,8 @@ var VOCAB_FILE={
 "sk": [
 "à pied"
 ],
-"exf": "(Marchant à pied.)"
+"exf": "(Marchant à pied.)",
+"r": "ر ج ل"
 },
 {
 "ar": "رِجَالَاتٌ",
@@ -79992,7 +81263,8 @@ var VOCAB_FILE={
 "sk": [
 "ajournement"
 ],
-"exf": "= report."
+"exf": "= report.",
+"r": "ر ج أ"
 },
 {
 "ar": "تَرْحَالٌ",
@@ -80079,7 +81351,8 @@ var VOCAB_FILE={
 "sk": [
 "imploration de pitié"
 ],
-"exf": "(Demander la miséricorde.)"
+"exf": "(Demander la miséricorde.)",
+"r": "ر ح م"
 },
 {
 "ar": "رَخَاءٌ",
@@ -80090,7 +81363,8 @@ var VOCAB_FILE={
 "sk": [
 "prospérité"
 ],
-"exf": "Un accroissement de la subsistance."
+"exf": "Un accroissement de la subsistance.",
+"r": "ر خ و"
 },
 {
 "ar": "رَدَاءَةٌ",
@@ -80101,7 +81375,8 @@ var VOCAB_FILE={
 "sk": [
 "mauvaise qualité"
 ],
-"exf": "≠ bonne qualité."
+"exf": "≠ bonne qualité.",
+"r": "ر د أ"
 },
 {
 "ar": "رَدُّ الشَّيْءِ",
@@ -80112,7 +81387,8 @@ var VOCAB_FILE={
 "sk": [
 "rejet"
 ],
-"exf": "= le refuser. ≠ l'accepter."
+"exf": "= le refuser. ≠ l'accepter.",
+"r": "ر د د"
 },
 {
 "ar": "الرِّدَّةُ",
@@ -80123,7 +81399,8 @@ var VOCAB_FILE={
 "sk": [
 "apostasie"
 ],
-"exf": "La mécréance après la foi."
+"exf": "La mécréance après la foi.",
+"r": "ر د د"
 },
 {
 "ar": "ارْتَدَّ / يَرْتَدُّ",
@@ -80135,7 +81412,8 @@ var VOCAB_FILE={
 "revenir",
 "apostasier"
 ],
-"exf": "(= revenir.)"
+"exf": "(= revenir.)",
+"r": "ر د د"
 },
 {
 "ar": "اسْتِرْدَادٌ",
@@ -80179,7 +81457,8 @@ var VOCAB_FILE={
 "sk": [
 "apostat"
 ],
-"exf": "Celui qui revient à la mécréance après la foi."
+"exf": "Celui qui revient à la mécréance après la foi.",
+"r": "ر د د"
 },
 {
 "ar": "رَدَعَ / يَرْدَعُ",
@@ -80190,7 +81469,8 @@ var VOCAB_FILE={
 "sk": [
 "dissuader"
 ],
-"exf": "« Il l'a dissuadé » = il l'a empêché de faire la chose."
+"exf": "« Il l'a dissuadé » = il l'a empêché de faire la chose.",
+"r": "ر د ع"
 },
 {
 "ar": "الرَّادِفَةُ",
@@ -80213,7 +81493,8 @@ var VOCAB_FILE={
 "sk": [
 "manche"
 ],
-"exf": "La manche du vêtement."
+"exf": "La manche du vêtement.",
+"r": "ر د ن"
 },
 {
 "ar": "ارْتَدَى / يَرْتَدِي",
@@ -80236,7 +81517,8 @@ var VOCAB_FILE={
 "sk": [
 "bête morte d une chute"
 ],
-"exf": "L'animal qui tombe et meurt."
+"exf": "L'animal qui tombe et meurt.",
+"r": "ر د ي"
 },
 {
 "ar": "الْأَرْزَاقُ (ج)",
@@ -80288,7 +81570,8 @@ var VOCAB_FILE={
 "sk": [
 "fermeté"
 ],
-"exf": "(La fermeté à sa place.)"
+"exf": "(La fermeté à sa place.)",
+"r": "ر س خ"
 },
 {
 "ar": "تَرْسِيخٌ",
@@ -80311,7 +81594,8 @@ var VOCAB_FILE={
 "sk": [
 "lâcher"
 ],
-"exf": "(= il l'a lâché.) ≠ il l'a retenu."
+"exf": "(= il l'a lâché.) ≠ il l'a retenu.",
+"r": "ر س ل"
 },
 {
 "ar": "الْمُرْسَلُ",
@@ -80347,7 +81631,8 @@ var VOCAB_FILE={
 "ancrer",
 "établir"
 ],
-"exf": "= poser et fixer."
+"exf": "= poser et fixer.",
+"r": "ر س و"
 },
 {
 "ar": "الرُّشْدُ",
@@ -80451,7 +81736,8 @@ var VOCAB_FILE={
 "sk": [
 "paver"
 ],
-"exf": "« Il a pavé la rue » : il l'a aplanie."
+"exf": "« Il a pavé la rue » : il l'a aplanie.",
+"r": "ر ص ف"
 },
 {
 "ar": "الرَّصِينُ",
@@ -80504,7 +81790,8 @@ var VOCAB_FILE={
 "sk": [
 "agrément"
 ],
-"exf": "= satisfaction. « L'agrément d'Allah » : la satisfaction d'Allah."
+"exf": "= satisfaction. « L'agrément d'Allah » : la satisfaction d'Allah.",
+"r": "ر ض ي"
 },
 {
 "ar": "ارْتَضَى / يَرْتَضِي",
@@ -80527,7 +81814,8 @@ var VOCAB_FILE={
 "sk": [
 "heurter"
 ],
-"exf": "= heurter violemment."
+"exf": "= heurter violemment.",
+"r": "ر ط م"
 },
 {
 "ar": "الرُّعْبُ",
@@ -80590,7 +81878,8 @@ var VOCAB_FILE={
 "sk": [
 "qui tient compte de"
 ],
-"exf": "Murâʿât (nom verbal). « Cette lettre tient compte de la situation des destinataires » : elle est adaptée à leur situation."
+"exf": "Murâʿât (nom verbal). « Cette lettre tient compte de la situation des destinataires » : elle est adaptée à leur situation.",
+"r": "ر ع ي"
 },
 {
 "ar": "الرِّغَابُ (ج)",
@@ -80669,7 +81958,8 @@ var VOCAB_FILE={
 "sk": [
 "flotter"
 ],
-"exf": "L'air l'a agitée et elle a bougé."
+"exf": "L'air l'a agitée et elle a bougé.",
+"r": "ر ف ر ف"
 },
 {
 "ar": "الرَّفْضُ (مص)",
@@ -80772,7 +82062,8 @@ var VOCAB_FILE={
 "sk": [
 "jonction de documents"
 ],
-"exf": "« Joindre les papiers » : les rassembler et les mettre avec d'autres."
+"exf": "« Joindre les papiers » : les rassembler et les mettre avec d'autres.",
+"r": "ر ف ق"
 },
 {
 "ar": "الْمَرَافِقُ (الْعَامَّةُ)",
@@ -80831,7 +82122,8 @@ var VOCAB_FILE={
 "sk": [
 "bienêtre"
 ],
-"exf": "Jouir de la vie et de ce qu'elle contient."
+"exf": "Jouir de la vie et de ce qu'elle contient.",
+"r": "ر ف ه"
 },
 {
 "ar": "الرَّفَاهِيَةُ",
@@ -80854,7 +82146,8 @@ var VOCAB_FILE={
 "sk": [
 "perler larme"
 ],
-"exf": "« La larme perle dans son œil » : elle bouge avant de tomber."
+"exf": "« La larme perle dans son œil » : elle bouge avant de tomber.",
+"r": "ر ق ر ق"
 },
 {
 "ar": "رَقَصَ / يَرْقُصُ",
@@ -80893,7 +82186,8 @@ var VOCAB_FILE={
 "pl": [
 "الرُّقْعَةُ",
 "الرِّقَاعُ"
-]
+],
+"r": "ر ق ع"
 },
 {
 "ar": "الرِّقَّةُ",
@@ -80904,7 +82198,8 @@ var VOCAB_FILE={
 "sk": [
 "délicatesse"
 ],
-"exf": "≠ la rudesse."
+"exf": "≠ la rudesse.",
+"r": "ر ق ق"
 },
 {
 "ar": "رَقَّقَ (الْحَرْفَ) / يُرَقِّقُهُ",
@@ -81000,7 +82295,8 @@ var VOCAB_FILE={
 "pl": [
 "رَاكِبٌ",
 "رُكْبَانٌ"
-]
+],
+"r": "ر ك ب"
 },
 {
 "ar": "تَرْكِيبٌ مَزْجِيٌّ (فِي النَّحْوِ)",
@@ -81108,7 +82404,8 @@ var VOCAB_FILE={
 "sk": [
 "cendre"
 ],
-"exf": "Ce qui reste du bois et autres après la combustion."
+"exf": "Ce qui reste du bois et autres après la combustion.",
+"r": "ر م د"
 },
 {
 "ar": "رَمَزَ / يَرْمُزُ",
@@ -81143,7 +82440,8 @@ var VOCAB_FILE={
 "sk": [
 "sol brûlant"
 ],
-"exf": "La terre chaude qui se trouve sous le feu."
+"exf": "La terre chaude qui se trouve sous le feu.",
+"r": "ر م ض"
 },
 {
 "ar": "الرَّمَلُ",
@@ -81194,7 +82492,8 @@ var VOCAB_FILE={
 "sk": [
 "contempler"
 ],
-"exf": "= regarder longuement de loin."
+"exf": "= regarder longuement de loin.",
+"r": "ر ن و"
 },
 {
 "ar": "الْإِرْهَابُ",
@@ -81258,7 +82557,8 @@ var VOCAB_FILE={
 "raffiné",
 "sensible"
 ],
-"exf": "(Très délicat), très fin."
+"exf": "(Très délicat), très fin.",
+"r": "ر ه ف"
 },
 {
 "ar": "رَهِقَهُ / يَرْهَقُهُ",
@@ -81269,7 +82569,8 @@ var VOCAB_FILE={
 "sk": [
 "accabler"
 ],
-"exf": "= il l'a fatigué. « Une poussière noire les couvrira » : l'obscurité et la noirceur couvriront leurs visages."
+"exf": "= il l'a fatigué. « Une poussière noire les couvrira » : l'obscurité et la noirceur couvriront leurs visages.",
+"r": "ر ه ق"
 }
 ]
 },
@@ -81290,7 +82591,8 @@ var VOCAB_FILE={
 "gage",
 "otage"
 ],
-"exf": "« Chacun est l'otage de ce qu'il a fait » : chacun obtient la rétribution de ses œuvres."
+"exf": "« Chacun est l'otage de ce qu'il a fait » : chacun obtient la rétribution de ses œuvres.",
+"r": "ر ه ن"
 },
 {
 "ar": "الرِّيبَةُ",
@@ -81360,7 +82662,8 @@ var VOCAB_FILE={
 "sk": [
 "chercher à séduire"
 ],
-"exf": "« Elle a cherché à le séduire » : elle lui a demandé de commettre la fornication."
+"exf": "« Elle a cherché à le séduire » : elle lui a demandé de commettre la fornication.",
+"r": "ر و د"
 },
 {
 "ar": "الْمُرَادُ",
@@ -81368,7 +82671,7 @@ var VOCAB_FILE={
 "ex": "مَا يُرِيدُهُ الْإِنْسَانُ.",
 "q": 4.15,
 "t": "abst",
-"r": "م ا ر د",
+"r": "ر و د",
 "sk": [
 "but"
 ],
@@ -81444,7 +82747,8 @@ var VOCAB_FILE={
 "sk": [
 "verser"
 ],
-"exf": "= verser."
+"exf": "= verser.",
+"r": "ر ي ق"
 },
 {
 "ar": "ارْتَوَى / يَرْتَوِي",
@@ -81491,7 +82795,8 @@ var VOCAB_FILE={
 "sk": [
 "salive"
 ],
-"exf": "L'eau de la bouche."
+"exf": "L'eau de la bouche.",
+"r": "ر ي ق"
 }
 ]
 },
@@ -81547,7 +82852,8 @@ var VOCAB_FILE={
 "sk": [
 "écarter"
 ],
-"exf": "(Il l'a un peu déplacé.)"
+"exf": "(Il l'a un peu déplacé.)",
+"r": "ز ح ز ح"
 },
 {
 "ar": "زَاحَمَ / يُزَاحِمُ",
@@ -81582,7 +82888,8 @@ var VOCAB_FILE={
 "sk": [
 "regorger"
 ],
-"exf": "= se remplir."
+"exf": "= se remplir.",
+"r": "ز خ ر"
 },
 {
 "ar": "زُخْرُفٌ",
@@ -81621,7 +82928,8 @@ var VOCAB_FILE={
 "sk": [
 "déprécier"
 ],
-"exf": "« Il l'a déprécié » : il a diminué sa valeur."
+"exf": "« Il l'a déprécié » : il a diminué sa valeur.",
+"r": "ز ر ي"
 },
 {
 "ar": "تَزَعْزَعَ / يَتَزَعْزَعُ",
@@ -81632,7 +82940,8 @@ var VOCAB_FILE={
 "sk": [
 "chanceler"
 ],
-"exf": "= devenir faible et vacillant. ≠ se stabiliser."
+"exf": "= devenir faible et vacillant. ≠ se stabiliser.",
+"r": "ز ع ز ع"
 },
 {
 "ar": "زَعَامَةٌ",
@@ -81691,7 +83000,8 @@ var VOCAB_FILE={
 "sk": [
 "flèches divinatoires"
 ],
-"exf": "Des baguettes de bois utilisées dans les jeux de hasard à l'époque préislamique."
+"exf": "Des baguettes de bois utilisées dans les jeux de hasard à l'époque préislamique.",
+"r": "ز ل م"
 },
 {
 "ar": "زَمَّلَ / يُزَمِّلُ",
@@ -81762,7 +83072,8 @@ var VOCAB_FILE={
 "sk": [
 "forniquer"
 ],
-"exf": "Il a eu des rapports avec une femme qui n'est pas son épouse."
+"exf": "Il a eu des rapports avec une femme qui n'est pas son épouse.",
+"r": "ز ن ي"
 },
 {
 "ar": "الزُّهْدُ",
@@ -81870,7 +83181,8 @@ var VOCAB_FILE={
 "sk": [
 "vanité"
 ],
-"exf": "= l'orgueil."
+"exf": "= l'orgueil.",
+"r": "ز ه و"
 },
 {
 "ar": "أَزْوَاجٌ",
@@ -81893,7 +83205,8 @@ var VOCAB_FILE={
 "sk": [
 "demande de plus"
 ],
-"exf": "= demander davantage."
+"exf": "= demander davantage.",
+"r": "ز ي د"
 },
 {
 "ar": "زَوَّدَ / يُزَوِّدُ",
@@ -81988,7 +83301,8 @@ var VOCAB_FILE={
 "sk": [
 "dévier"
 ],
-"exf": "= s'égarer."
+"exf": "= s'égarer.",
+"r": "ز ي غ"
 },
 {
 "ar": "زَيَّنَ / يُزَيِّنُ",
@@ -82048,7 +83362,8 @@ var VOCAB_FILE={
 "avantages",
 "qualités"
 ],
-"exf": "(Des qualités particulières.)"
+"exf": "(Des qualités particulières.)",
+"r": "م ز ي"
 }
 ]
 },
@@ -82080,7 +83395,8 @@ var VOCAB_FILE={
 "sk": [
 "insulter"
 ],
-"exf": "« Il l'a insulté » : il lui a adressé des paroles odieuses."
+"exf": "« Il l'a insulté » : il lui a adressé des paroles odieuses.",
+"r": "س ب ب"
 },
 {
 "ar": "السُّبَاتُ",
@@ -82140,7 +83456,8 @@ var VOCAB_FILE={
 "sk": [
 "prédécesseurs"
 ],
-"exf": "(Ceux qui sont venus avant nous.)"
+"exf": "(Ceux qui sont venus avant nous.)",
+"r": "س ب ق"
 },
 {
 "ar": "السُّبُلُ (ج)",
@@ -82167,7 +83484,8 @@ var VOCAB_FILE={
 "sk": [
 "captivité"
 ],
-"exf": "Sabâ (verbe). « Il l'a capturé » : il l'a fait prisonnier."
+"exf": "Sabâ (verbe). « Il l'a capturé » : il l'a fait prisonnier.",
+"r": "س ب ي"
 },
 {
 "ar": "أَسْجَدَ / يُسْجِدُ",
@@ -82178,7 +83496,8 @@ var VOCAB_FILE={
 "sk": [
 "faire prosterner"
 ],
-"exf": "« Il l'a fait se prosterner » : il lui a ordonné de se prosterner."
+"exf": "« Il l'a fait se prosterner » : il lui a ordonné de se prosterner.",
+"r": "س ج د"
 },
 {
 "ar": "سَجَّرَ / يُسَجِّرُ",
@@ -82190,7 +83509,8 @@ var VOCAB_FILE={
 "embraser",
 "faire déborder"
 ],
-"exf": "(= allumer.) « Et quand les mers seront embrasées » : remplies d'eau au-delà de leur capacité, au point d'exploser."
+"exf": "(= allumer.) « Et quand les mers seront embrasées » : remplies d'eau au-delà de leur capacité, au point d'exploser.",
+"r": "س ج ر"
 },
 {
 "ar": "الِانْسِجَامُ",
@@ -82201,7 +83521,8 @@ var VOCAB_FILE={
 "sk": [
 "harmonie"
 ],
-"exf": "= l'accord."
+"exf": "= l'accord.",
+"r": "س ج م"
 },
 {
 "ar": "السُّجُونُ (ج)",
@@ -82244,7 +83565,8 @@ var VOCAB_FILE={
 "pl": [
 "سَحَابَةٌ",
 "سَحَائِبُ"
-]
+],
+"r": "س ح ب"
 },
 {
 "ar": "الِانْسِحَابُ",
@@ -82319,7 +83641,8 @@ var VOCAB_FILE={
 "sk": [
 "généreux"
 ],
-"exf": "= être généreux, donner avec largesse. ≠ être avare."
+"exf": "= être généreux, donner avec largesse. ≠ être avare.",
+"r": "س خ و"
 },
 {
 "ar": "السَّخَاءُ (مص)",
@@ -82363,7 +83686,8 @@ var VOCAB_FILE={
 "sk": [
 "jujubier lotus"
 ],
-"exf": "Une espèce d'arbre."
+"exf": "Une espèce d'arbre.",
+"r": "س د ر"
 },
 {
 "ar": "السُّدْفَةُ",
@@ -82374,7 +83698,8 @@ var VOCAB_FILE={
 "sk": [
 "obscurité"
 ],
-"exf": "= l'obscurité."
+"exf": "= l'obscurité.",
+"r": "س د ف"
 },
 {
 "ar": "السُّدَفُ (ج)",
@@ -82385,7 +83710,8 @@ var VOCAB_FILE={
 "sk": [
 "ténèbres"
 ],
-"exf": "= des morceaux d'obscurité. As-sudfa (sing.)."
+"exf": "= des morceaux d'obscurité. As-sudfa (sing.).",
+"r": "س د ف"
 },
 {
 "ar": "السَّدَنَةُ",
@@ -82396,7 +83722,8 @@ var VOCAB_FILE={
 "sk": [
 "gardiens du temple"
 ],
-"exf": "(Ceux qui gardent les temples.)"
+"exf": "(Ceux qui gardent les temples.)",
+"r": "س د ن"
 },
 {
 "ar": "السِّرْبُ",
@@ -82456,7 +83783,8 @@ var VOCAB_FILE={
 "sk": [
 "théâtre"
 ],
-"exf": "Le lieu où l'on présente les pièces de théâtre."
+"exf": "Le lieu où l'on présente les pièces de théâtre.",
+"r": "س ر ح"
 },
 {
 "ar": "الْأَسَارِيرُ (ج)",
@@ -82479,7 +83807,8 @@ var VOCAB_FILE={
 "sk": [
 "cancer"
 ],
-"exf": "Une maladie maligne difficile à soigner ; un des traitements consiste à couper la zone atteinte pour qu'elle ne se propage pas."
+"exf": "Une maladie maligne difficile à soigner ; un des traitements consiste à couper la zone atteinte pour qu'elle ne se propage pas.",
+"r": "س ر ط"
 },
 {
 "ar": "سَارَعَ / يُسَارِعُ",
@@ -82562,7 +83891,8 @@ var VOCAB_FILE={
 "sk": [
 "plagiat"
 ],
-"exf": "Que l'écrivain prenne ce qu'un autre a dit et se l'attribue."
+"exf": "Que l'écrivain prenne ce qu'un autre a dit et se l'attribue.",
+"r": "س ر ق"
 },
 {
 "ar": "السَّرِيَّةُ",
@@ -82619,7 +83949,8 @@ var VOCAB_FILE={
 "attaquer",
 "cambrioler"
 ],
-"exf": "Il l'a attaqué et lui a pris ce qu'il avait par la force."
+"exf": "Il l'a attaqué et lui a pris ce qu'il avait par la force.",
+"r": "س ط و"
 },
 {
 "ar": "سَعِدَ / يَسْعَدُ",
@@ -82694,7 +84025,8 @@ var VOCAB_FILE={
 "sk": [
 "toux"
 ],
-"exf": "La sortie de l'air des poumons avec force et un bruit violent."
+"exf": "La sortie de l'air des poumons avec force et un bruit violent.",
+"r": "س ع ل"
 },
 {
 "ar": "السَّاعِي",
@@ -82733,7 +84065,8 @@ var VOCAB_FILE={
 "pl": [
 "السَّفْحُ",
 "السُّفُوحُ"
-]
+],
+"r": "س ف ح"
 },
 {
 "ar": "أَسْفَرَتِ (الْمَعْرَكَةُ) / تُسْفِرُ",
@@ -82744,7 +84077,8 @@ var VOCAB_FILE={
 "sk": [
 "aboutir à"
 ],
-"exf": "Cela a résulté en."
+"exf": "Cela a résulté en.",
+"r": "س ف ر"
 },
 {
 "ar": "مُسْفِرٌ - مُسْفِرَةٌ (لِلْوُجُوهِ)",
@@ -82804,7 +84138,8 @@ var VOCAB_FILE={
 "sk": [
 "avaler une poudre"
 ],
-"exf": "« L'affamé a avalé les miettes de pain » : il a mis les miettes dans sa paume puis dans sa bouche."
+"exf": "« L'affamé a avalé les miettes de pain » : il a mis les miettes dans sa paume puis dans sa bouche.",
+"r": "س ف ف"
 },
 {
 "ar": "سَفَكَ / يَسْفِكُ",
@@ -82920,7 +84255,8 @@ var VOCAB_FILE={
 "sk": [
 "verser"
 ],
-"exf": "« Il a versé l'eau. »"
+"exf": "« Il a versé l'eau. »",
+"r": "س ك ب"
 },
 {
 "ar": "السَّكْرَةُ",
@@ -83154,7 +84490,8 @@ var VOCAB_FILE={
 "sk": [
 "marchandise"
 ],
-"exf": "La sorte de marchandise."
+"exf": "La sorte de marchandise.",
+"r": "س ل ع"
 }
 ]
 },
@@ -83435,7 +84772,8 @@ var VOCAB_FILE={
 "sk": [
 "se présenter occasion"
 ],
-"exf": "« L'occasion s'est présentée » : l'occasion est arrivée après une attente."
+"exf": "« L'occasion s'est présentée » : l'occasion est arrivée après une attente.",
+"r": "س ن ح"
 }
 ]
 },
@@ -83515,7 +84853,8 @@ var VOCAB_FILE={
 "sk": [
 "ménopause"
 ],
-"exf": "Après cinquante ans, quand les règles cessent."
+"exf": "Après cinquante ans, quand les règles cessent.",
+"r": "س ن ن"
 },
 {
 "ar": "سَنَّ / يَسُنُّ",
@@ -83526,7 +84865,8 @@ var VOCAB_FILE={
 "sk": [
 "instituer"
 ],
-"exf": "Il en a fait une sunna."
+"exf": "Il en a fait une sunna.",
+"r": "س ن ن"
 },
 {
 "ar": "السَّنَنُ",
@@ -83549,7 +84889,8 @@ var VOCAB_FILE={
 "sk": [
 "fers de lance"
 ],
-"exf": "(= les pointes des lances.)"
+"exf": "(= les pointes des lances.)",
+"r": "س ن ن"
 },
 {
 "ar": "السِّنَانُ",
@@ -83560,7 +84901,8 @@ var VOCAB_FILE={
 "sk": [
 "fer de lance"
 ],
-"exf": "La pointe de la lance."
+"exf": "La pointe de la lance.",
+"r": "س ن ن"
 },
 {
 "ar": "سَهِرَ / يَسْهَرُ",
@@ -83595,7 +84937,8 @@ var VOCAB_FILE={
 "sk": [
 "surface de la terre"
 ],
-"exf": "(= la face de la terre.)"
+"exf": "(= la face de la terre.)",
+"r": "س ه ر"
 },
 {
 "ar": "الْإِسْهَالُ",
@@ -83658,7 +85001,8 @@ var VOCAB_FILE={
 "sk": [
 "tirer au sort"
 ],
-"exf": "« Ils ont tiré au sort » : ils ont partagé la chose en tirant des flèches."
+"exf": "« Ils ont tiré au sort » : ils ont partagé la chose en tirant des flèches.",
+"r": "س ه م"
 },
 {
 "ar": "السَّهْوُ",
@@ -83669,7 +85013,8 @@ var VOCAB_FILE={
 "sk": [
 "inadvertance"
 ],
-"exf": "= l'oubli. ≠ le souvenir."
+"exf": "= l'oubli. ≠ le souvenir.",
+"r": "س ه و"
 },
 {
 "ar": "سَاءَهُ / يَسُوءُهُ",
@@ -83680,7 +85025,8 @@ var VOCAB_FILE={
 "sk": [
 "affliger"
 ],
-"exf": "= l'attrister."
+"exf": "= l'attrister.",
+"r": "س و أ"
 },
 {
 "ar": "السَّاحَةُ",
@@ -83692,7 +85038,8 @@ var VOCAB_FILE={
 "cour",
 "place"
 ],
-"exf": "= la cour."
+"exf": "= la cour.",
+"r": "س و ح"
 },
 {
 "ar": "السِّيَادَةُ (مص)",
@@ -83703,7 +85050,8 @@ var VOCAB_FILE={
 "sk": [
 "souveraineté"
 ],
-"exf": "= la présidence. Sâda / yasûdu (verbe)."
+"exf": "= la présidence. Sâda / yasûdu (verbe).",
+"r": "س و د"
 }
 ]
 },
@@ -83724,7 +85072,8 @@ var VOCAB_FILE={
 "justification",
 "licéité"
 ],
-"exf": "= permission."
+"exf": "= permission.",
+"r": "س و غ"
 },
 {
 "ar": "سَامَ / يَسُومُ",
@@ -83833,7 +85182,8 @@ var VOCAB_FILE={
 "sk": [
 "tourisme"
 ],
-"exf": "Voyager vers d'autres pays pour se détendre."
+"exf": "Voyager vers d'autres pays pour se détendre.",
+"r": "س ي ح"
 },
 {
 "ar": "السَّائِرُ",
@@ -83921,7 +85271,8 @@ var VOCAB_FILE={
 "sk": [
 "torrents"
 ],
-"exf": "Les pluies abondantes quand elles ruissellent. As-sayl (sing.)."
+"exf": "Les pluies abondantes quand elles ruissellent. As-sayl (sing.).",
+"r": "س ي ل"
 },
 {
 "ar": "سِيمَاهُمْ",
@@ -83932,7 +85283,8 @@ var VOCAB_FILE={
 "sk": [
 "leur marque"
 ],
-"exf": "= leur marque. « Leur marque est sur leurs visages. »"
+"exf": "= leur marque. « Leur marque est sur leurs visages. »",
+"r": "س و م"
 }
 ]
 },
@@ -84025,7 +85377,8 @@ var VOCAB_FILE={
 "sk": [
 "choses douteuses"
 ],
-"exf": "Les choses dont les gens ne connaissent pas la réalité."
+"exf": "Les choses dont les gens ne connaissent pas la réalité.",
+"r": "ش ب ه"
 },
 {
 "ar": "اشْتَبَهَ (عَلَيْهِ) / يَشْتَبِهُ",
@@ -84072,7 +85425,8 @@ var VOCAB_FILE={
 "sk": [
 "choses ambiguës"
 ],
-"exf": "« Des choses ambiguës » : des choses dont le caractère licite ou illicite n'est pas clair pour beaucoup de gens."
+"exf": "« Des choses ambiguës » : des choses dont le caractère licite ou illicite n'est pas clair pour beaucoup de gens.",
+"r": "ش ب ه"
 },
 {
 "ar": "شَبِيهٌ (2)",
@@ -84155,7 +85509,8 @@ var VOCAB_FILE={
 "sk": [
 "pâlir"
 ],
-"exf": "« Son teint a pâli » : il a tiré sur le jaune."
+"exf": "« Son teint a pâli » : il a tiré sur le jaune.",
+"r": "ش ح ب"
 },
 {
 "ar": "الشَّحِيحُ",
@@ -84166,7 +85521,8 @@ var VOCAB_FILE={
 "sk": [
 "avare"
 ],
-"exf": "= l'avare."
+"exf": "= l'avare.",
+"r": "ش ح ح"
 },
 {
 "ar": "شَحَنَ / يَشْحَنُ",
@@ -84210,7 +85566,8 @@ var VOCAB_FILE={
 "sk": [
 "se fortifier"
 ],
-"exf": "Il s'est renforcé. Ichtidâd (nom verbal)."
+"exf": "Il s'est renforcé. Ichtidâd (nom verbal).",
+"r": "ش د د"
 },
 {
 "ar": "الشِّدَادُ (ج)",
@@ -84249,7 +85606,8 @@ var VOCAB_FILE={
 "sk": [
 "forts"
 ],
-"exf": "= les forts."
+"exf": "= les forts.",
+"r": "ش د د"
 },
 {
 "ar": "الشُّذُوذُ (فِي رِوَايَةِ الْحَدِيثِ)",
@@ -84260,7 +85618,8 @@ var VOCAB_FILE={
 "sk": [
 "irrégularité shâdh"
 ],
-"exf": "Qu'un transmetteur digne de confiance contredise un transmetteur plus fiable que lui."
+"exf": "Qu'un transmetteur digne de confiance contredise un transmetteur plus fiable que lui.",
+"r": "ش ذ ذ"
 },
 {
 "ar": "الْأَشْرِبَةُ (ج)",
@@ -84291,7 +85650,8 @@ var VOCAB_FILE={
 "pl": [
 "الشِّرِّيرُ",
 "الْأَشْرَارُ"
-]
+],
+"r": "ش ر ر"
 },
 {
 "ar": "الشَّرْطَةُ",
@@ -84314,7 +85674,8 @@ var VOCAB_FILE={
 "sk": [
 "deux tirets"
 ],
-"exf": "Comme ceci : [ʿUmar – qu'Allah l'agrée – a dit] ; la proposition incise se place entre les deux."
+"exf": "Comme ceci : [ʿUmar – qu'Allah l'agrée – a dit] ; la proposition incise se place entre les deux.",
+"r": "ش ر ط"
 },
 {
 "ar": "الشِّرْعَةُ",
@@ -84414,7 +85775,8 @@ var VOCAB_FILE={
 "sk": [
 "associer"
 ],
-"exf": "Il en a fait son associé."
+"exf": "Il en a fait son associé.",
+"r": "ش ر ك"
 },
 {
 "ar": "شَاسِعٌ - شَاسِعَةٌ",
@@ -84425,7 +85787,8 @@ var VOCAB_FILE={
 "sk": [
 "immense"
 ],
-"exf": "Très vaste. « Une terre immense. »"
+"exf": "Très vaste. « Une terre immense. »",
+"r": "ش س ع"
 },
 {
 "ar": "الشَّوَاطِئُ (ج)",
@@ -84433,7 +85796,7 @@ var VOCAB_FILE={
 "ex": "الشَّاطِئُ (م).",
 "q": 3.92,
 "t": "natu",
-"r": "ش ا ط أ",
+"r": "ش ط أ",
 "sk": [
 "rivages"
 ],
@@ -84464,7 +85827,8 @@ var VOCAB_FILE={
 "sk": [
 "rive"
 ],
-"exf": "= rivage."
+"exf": "= rivage.",
+"r": "ش ط ط"
 }
 ]
 },
@@ -84545,7 +85909,7 @@ var VOCAB_FILE={
 "ex": "حُبُوبٌ مِثْلُ الْقَمْحِ.",
 "q": 2.37,
 "t": "nour",
-"r": "ش ع ي ر",
+"r": "ش ع ر",
 "sk": [
 "orge"
 ],
@@ -84560,7 +85924,8 @@ var VOCAB_FILE={
 "sk": [
 "rayonnement"
 ],
-"exf": "« Un centre de rayonnement » : un lieu d'où émanent savoir et culture. « Médine était le centre du rayonnement islamique. »"
+"exf": "« Un centre de rayonnement » : un lieu d'où émanent savoir et culture. « Médine était le centre du rayonnement islamique. »",
+"r": "ش ع ع"
 },
 {
 "ar": "الشَّعْوَذَةُ",
@@ -84571,7 +85936,8 @@ var VOCAB_FILE={
 "sk": [
 "charlatanerie"
 ],
-"exf": "L'habileté à tromper les gens et à tromper leur vue."
+"exf": "L'habileté à tromper les gens et à tromper leur vue.",
+"r": "ش ع و ذ"
 },
 {
 "ar": "الْمُشَعْوِذُ",
@@ -84582,7 +85948,8 @@ var VOCAB_FILE={
 "sk": [
 "charlatan"
 ],
-"exf": "Celui qui pratique la charlatanerie."
+"exf": "Celui qui pratique la charlatanerie.",
+"r": "ش ع و ذ"
 },
 {
 "ar": "تَشَاغَلَ / يَتَشَاغَلُ",
@@ -84629,7 +85996,8 @@ var VOCAB_FILE={
 "sk": [
 "demande d intercession"
 ],
-"exf": "(Demander l'intercession.)"
+"exf": "(Demander l'intercession.)",
+"r": "ش ف ع"
 },
 {
 "ar": "أَشْفَقَ (عَلَيْهِ) / يُشْفِقُ (2)",
@@ -84652,7 +86020,8 @@ var VOCAB_FILE={
 "sk": [
 "au bord de"
 ],
-"exf": "« Les mécréants sont au bord d'une falaise croulante » : ils sont au bord d'une pente instable qui va les précipiter dans la Géhenne."
+"exf": "« Les mécréants sont au bord d'une falaise croulante » : ils sont au bord d'une pente instable qui va les précipiter dans la Géhenne.",
+"r": "ش ف و"
 },
 {
 "ar": "الشَّقُّ (مص)",
@@ -84663,7 +86032,8 @@ var VOCAB_FILE={
 "sk": [
 "fente"
 ],
-"exf": "Chaqqa (verbe) [chaqqa = couper]."
+"exf": "Chaqqa (verbe) [chaqqa = couper].",
+"r": "ش ق ق"
 },
 {
 "ar": "شَقَّ / يَشُقُّ (2)",
@@ -84674,7 +86044,8 @@ var VOCAB_FILE={
 "sk": [
 "fendre"
 ],
-"exf": "= couper."
+"exf": "= couper.",
+"r": "ش ق ق"
 },
 {
 "ar": "اشْتَقَّ / يَشْتَقُّ",
@@ -84685,7 +86056,8 @@ var VOCAB_FILE={
 "sk": [
 "dériver"
 ],
-"exf": "« Il a dérivé le mot d'un autre mot » : il l'en a tiré."
+"exf": "« Il a dérivé le mot d'un autre mot » : il l'en a tiré.",
+"r": "ش ق ق"
 },
 {
 "ar": "الِاشْتِقَاقُ (مص)",
@@ -84708,7 +86080,8 @@ var VOCAB_FILE={
 "sk": [
 "dérivé"
 ],
-"exf": "« Un nom dérivé » : tiré d'un autre."
+"exf": "« Un nom dérivé » : tiré d'un autre.",
+"r": "ش ق ق"
 },
 {
 "ar": "انْشَقَّ (عَلَيْهِ) / يَنْشَقُّ",
@@ -84719,7 +86092,8 @@ var VOCAB_FILE={
 "sk": [
 "faire sécession"
 ],
-"exf": "Il est sorti de son obéissance."
+"exf": "Il est sorti de son obéissance.",
+"r": "ش ق ق"
 }
 ]
 },
@@ -84847,7 +86221,8 @@ var VOCAB_FILE={
 "sk": [
 "altier"
 ],
-"exf": "= élevé."
+"exf": "= élevé.",
+"r": "ش م خ"
 },
 {
 "ar": "شَمْلٌ (جَمْعُ الشَّمْلِ)",
@@ -84871,7 +86246,8 @@ var VOCAB_FILE={
 "sk": [
 "universalité"
 ],
-"exf": "= la généralité. ≠ la particularité."
+"exf": "= la généralité. ≠ la particularité.",
+"r": "ش م ل"
 },
 {
 "ar": "مُشْتَمِلٌ (عَلَى)",
@@ -84894,7 +86270,8 @@ var VOCAB_FILE={
 "sk": [
 "plus horrible"
 ],
-"exf": "= plus laid."
+"exf": "= plus laid.",
+"r": "ش ن ع"
 },
 {
 "ar": "الشَّهَادَةُ",
@@ -84917,7 +86294,8 @@ var VOCAB_FILE={
 "sk": [
 "diplômes"
 ],
-"exf": "« Les diplômes scolaires » : ce qu'obtient l'étudiant à la fin de chaque cycle pour attester ce qu'il a étudié."
+"exf": "« Les diplômes scolaires » : ce qu'obtient l'étudiant à la fin de chaque cycle pour attester ce qu'il a étudié.",
+"r": "ش ه د"
 },
 {
 "ar": "الشَّوَاهِدُ",
@@ -85010,7 +86388,8 @@ var VOCAB_FILE={
 "sk": [
 "élevé"
 ],
-"exf": "= haut, = élevé."
+"exf": "= haut, = élevé.",
+"r": "ش ه ق"
 },
 {
 "ar": "الشَّهَامَةُ",
@@ -85021,7 +86400,8 @@ var VOCAB_FILE={
 "sk": [
 "noblesse d âme"
 ],
-"exf": "(La générosité et le courage.)"
+"exf": "(La générosité et le courage.)",
+"r": "ش ه م"
 },
 {
 "ar": "الشَّهِيَّةُ",
@@ -85032,7 +86412,8 @@ var VOCAB_FILE={
 "sk": [
 "appétit"
 ],
-"exf": "Le fort désir de nourriture et autre."
+"exf": "Le fort désir de nourriture et autre.",
+"r": "ش ه و"
 },
 {
 "ar": "شَابَهُ / يَشُوبُهُ",
@@ -85152,7 +86533,8 @@ var VOCAB_FILE={
 "sk": [
 "piquer"
 ],
-"exf": "« L'épine l'a piqué » : l'épine est entrée dans son corps."
+"exf": "« L'épine l'a piqué » : l'épine est entrée dans son corps.",
+"r": "ش و ك"
 },
 {
 "ar": "شَوَّهَ / يُشَوِّهُ",
@@ -85163,7 +86545,8 @@ var VOCAB_FILE={
 "sk": [
 "défigurer"
 ],
-"exf": "« Il l'a défiguré » : il l'a rendu laid."
+"exf": "« Il l'a défiguré » : il l'a rendu laid.",
+"r": "ش و ه"
 },
 {
 "ar": "الشَّيْبُ",
@@ -85246,7 +86629,8 @@ var VOCAB_FILE={
 "sk": [
 "trait de caractère"
 ],
-"exf": "Le caractère."
+"exf": "Le caractère.",
+"r": "ش ي م"
 }
 ]
 },
@@ -85266,7 +86650,8 @@ var VOCAB_FILE={
 "sk": [
 "versement"
 ],
-"exf": "Sabba (verbe). « Il a versé l'eau dans le récipient » : il l'y a mise."
+"exf": "Sabba (verbe). « Il a versé l'eau dans le récipient » : il l'y a mise.",
+"r": "ص ب ب"
 },
 {
 "ar": "صَبَّحَ / يُصَبِّحُ",
@@ -85289,7 +86674,8 @@ var VOCAB_FILE={
 "sk": [
 "teintures"
 ],
-"exf": "= couleurs."
+"exf": "= couleurs.",
+"r": "ص ب غ"
 },
 {
 "ar": "صَبَا / يَصْبُو",
@@ -85376,7 +86762,8 @@ var VOCAB_FILE={
 "sk": [
 "plat"
 ],
-"exf": "(= le plat.)"
+"exf": "(= le plat.)",
+"r": "ص ح ن"
 },
 {
 "ar": "الصَّخْرَةُ",
@@ -85415,7 +86802,8 @@ var VOCAB_FILE={
 "sk": [
 "repoussement"
 ],
-"exf": "« Repousser l'attaque » = l'empêcher et la refouler."
+"exf": "« Repousser l'attaque » = l'empêcher et la refouler.",
+"r": "ص د د"
 },
 {
 "ar": "صَدَّ / يَصُدُّ",
@@ -85426,7 +86814,8 @@ var VOCAB_FILE={
 "sk": [
 "repousser"
 ],
-"exf": "« Il a repoussé l'ennemi » = il l'a arrêté et vaincu."
+"exf": "« Il a repoussé l'ennemi » = il l'a arrêté et vaincu.",
+"r": "ص د د"
 },
 {
 "ar": "الْمَصْدَرُ الصِّنَاعِيُّ (فِي الصَّرْفِ)",
@@ -85614,7 +87003,8 @@ var VOCAB_FILE={
 "sk": [
 "crier"
 ],
-"exf": "Il a poussé un cri de peur ou de douleur."
+"exf": "Il a poussé un cri de peur ou de douleur.",
+"r": "ص ر خ"
 },
 {
 "ar": "صَارَعَ / يُصَارِعُ",
@@ -85673,7 +87063,8 @@ var VOCAB_FILE={
 "sk": [
 "abstraction faite de"
 ],
-"exf": "En passant outre certaines choses."
+"exf": "En passant outre certaines choses.",
+"r": "ص ر ف"
 },
 {
 "ar": "صَرَّفَ / يُصَرِّفُ",
@@ -85721,7 +87112,8 @@ var VOCAB_FILE={
 "sk": [
 "strict"
 ],
-"exf": "(= sévère.)"
+"exf": "(= sévère.)",
+"r": "ص ر م"
 },
 {
 "ar": "الصِّعَابُ",
@@ -85825,7 +87217,8 @@ var VOCAB_FILE={
 "sk": [
 "gifler"
 ],
-"exf": "« Il l'a giflé » : il l'a frappé au visage."
+"exf": "« Il l'a giflé » : il l'a frappé au visage.",
+"r": "ص ف ع"
 },
 {
 "ar": "الْمُصْطَفَى",
@@ -85848,7 +87241,8 @@ var VOCAB_FILE={
 "sk": [
 "gel"
 ],
-"exf": "(Le grand froid.)"
+"exf": "(Le grand froid.)",
+"r": "ص ق ع"
 },
 {
 "ar": "الصُّلْبُ (2)",
@@ -85888,7 +87282,8 @@ var VOCAB_FILE={
 "sk": [
 "croisades"
 ],
-"exf": "« Les croisades » : des guerres qui ont eu lieu entre les chrétiens et les musulmans."
+"exf": "« Les croisades » : des guerres qui ont eu lieu entre les chrétiens et les musulmans.",
+"r": "ص ل ب"
 },
 {
 "ar": "الصَّلَاحِيَّاتُ",
@@ -85899,7 +87294,8 @@ var VOCAB_FILE={
 "sk": [
 "prérogatives"
 ],
-"exf": "« Les prérogatives du président » : ce qu'il a le droit de faire ou d'ordonner."
+"exf": "« Les prérogatives du président » : ce qu'il a le droit de faire ou d'ordonner.",
+"r": "ص ل ح"
 },
 {
 "ar": "الِاصْطِلَاحُ",
@@ -85958,7 +87354,8 @@ var VOCAB_FILE={
 "sk": [
 "résistance"
 ],
-"exf": "Samada (verbe). (La fermeté face aux épreuves.)"
+"exf": "Samada (verbe). (La fermeté face aux épreuves.)",
+"r": "ص م د"
 },
 {
 "ar": "الصَّوَامِعُ (ج)",
@@ -85985,7 +87382,8 @@ var VOCAB_FILE={
 "sk": [
 "sourds"
 ],
-"exf": "(Ils n'entendent pas.)"
+"exf": "(Ils n'entendent pas.)",
+"r": "ص م م"
 },
 {
 "ar": "صَمَّمَ / يُصَمِّمُ (عَلَى الْأَمْرِ)",
@@ -86117,7 +87515,8 @@ var VOCAB_FILE={
 "sk": [
 "allié par mariage"
 ],
-"exf": "Le parent par alliance."
+"exf": "Le parent par alliance.",
+"r": "ص ه ر"
 },
 {
 "ar": "الصَّهِيلُ",
@@ -86128,7 +87527,8 @@ var VOCAB_FILE={
 "sk": [
 "hennissement"
 ],
-"exf": "« Le cri du cheval. »"
+"exf": "« Le cri du cheval. »",
+"r": "ص ه ل"
 },
 {
 "ar": "الصَّهْوَةُ",
@@ -86139,7 +87539,8 @@ var VOCAB_FILE={
 "sk": [
 "dos du cheval"
 ],
-"exf": "Le dos du cheval et de la jument, là où monte le cavalier."
+"exf": "Le dos du cheval et de la jument, là où monte le cavalier.",
+"r": "ص ه و"
 },
 {
 "ar": "صَوْبَ",
@@ -86255,7 +87656,8 @@ var VOCAB_FILE={
 "pl": [
 "الْمَصِيرُ",
 "الْمَصَائِرُ"
-]
+],
+"r": "ص ي ر"
 },
 {
 "ar": "الصَّوَائِفُ (ج)",
@@ -86270,7 +87672,8 @@ var VOCAB_FILE={
 "pl": [
 "الصَّائِفَةُ",
 "الصَّوَائِفُ"
-]
+],
+"r": "ص ي ف"
 }
 ]
 },
@@ -86302,7 +87705,8 @@ var VOCAB_FILE={
 "sk": [
 "brouillard"
 ],
-"exf": "Des nuages bas qui couvrent la surface du sol et masquent la vue."
+"exf": "Des nuages bas qui couvrent la surface du sol et masquent la vue.",
+"r": "ض ب ب"
 },
 {
 "ar": "الضَّبْطُ (فِي الْحَدِيثِ)",
@@ -86338,7 +87742,8 @@ var VOCAB_FILE={
 "ennuyé",
 "impatient"
 ],
-"exf": "Il ressent de l'ennui. ≠ patient."
+"exf": "Il ressent de l'ennui. ≠ patient.",
+"r": "ض ج ر"
 },
 {
 "ar": "اضْطَبَعَ / يَضْطَبِعُ",
@@ -86349,7 +87754,8 @@ var VOCAB_FILE={
 "sk": [
 "découvrir l épaule droite idtibâ"
 ],
-"exf": "(Que celui qui fait le tawâf autour de la noble Kaaba place le milieu de son manteau sous son aisselle droite et couvre son épaule gauche.)"
+"exf": "(Que celui qui fait le tawâf autour de la noble Kaaba place le milieu de son manteau sous son aisselle droite et couvre son épaule gauche.)",
+"r": "ض ب ع"
 },
 {
 "ar": "ضَحَالَةٌ",
@@ -86360,7 +87766,8 @@ var VOCAB_FILE={
 "sk": [
 "superficialité"
 ],
-"exf": "= peu. « La superficialité de la pensée » : son manque et sa faiblesse. ≠ profondeur."
+"exf": "= peu. « La superficialité de la pensée » : son manque et sa faiblesse. ≠ profondeur.",
+"r": "ض ح ل"
 },
 {
 "ar": "ضَحَّى / يُضَحِّي",
@@ -86395,7 +87802,8 @@ var VOCAB_FILE={
 "sk": [
 "sacrifice"
 ],
-"exf": "La mort pour ce en quoi l'homme croit ou ce qu'il aime."
+"exf": "La mort pour ce en quoi l'homme croit ou ce qu'il aime.",
+"r": "ض ح ي"
 },
 {
 "ar": "مِضَخَّةٌ",
@@ -86406,7 +87814,8 @@ var VOCAB_FILE={
 "sk": [
 "pompe"
 ],
-"exf": "Une machine qui pousse l'eau dans un tuyau."
+"exf": "Une machine qui pousse l'eau dans un tuyau.",
+"r": "ض خ خ"
 },
 {
 "ar": "التَّضَادُّ",
@@ -86417,7 +87826,8 @@ var VOCAB_FILE={
 "sk": [
 "opposition"
 ],
-"exf": "« L'opposition entre deux choses » : que chacune soit le contraire de l'autre."
+"exf": "« L'opposition entre deux choses » : que chacune soit le contraire de l'autre.",
+"r": "ض د د"
 },
 {
 "ar": "ضَرْبٌ",
@@ -86476,7 +87886,8 @@ var VOCAB_FILE={
 "sk": [
 "mausolées"
 ],
-"exf": "= les tombes."
+"exf": "= les tombes.",
+"r": "ض ر ح"
 }
 ]
 },
@@ -86497,7 +87908,8 @@ var VOCAB_FILE={
 "mal",
 "dommage"
 ],
-"exf": "≠ profit."
+"exf": "≠ profit.",
+"r": "ض ر ر"
 },
 {
 "ar": "ضِرَارٌ",
@@ -86520,7 +87932,8 @@ var VOCAB_FILE={
 "sk": [
 "contraint"
 ],
-"exf": "Il a fait la chose tout en détestant la faire."
+"exf": "Il a fait la chose tout en détestant la faire.",
+"r": "ض ر ر"
 },
 {
 "ar": "مَضَرَّةٌ",
@@ -86531,7 +87944,8 @@ var VOCAB_FILE={
 "sk": [
 "préjudice"
 ],
-"exf": "= tort. ≠ profit."
+"exf": "= tort. ≠ profit.",
+"r": "ض ر ر"
 },
 {
 "ar": "الْمَضَارُّ (ج)",
@@ -86546,7 +87960,8 @@ var VOCAB_FILE={
 "pl": [
 "الْمَضَرَّةُ",
 "الْمَضَارُّ"
-]
+],
+"r": "ض ر ر"
 },
 {
 "ar": "التَّضَرُّعُ",
@@ -86569,7 +87984,8 @@ var VOCAB_FILE={
 "sk": [
 "acharné"
 ],
-"exf": "« Une guerre acharnée » : violente."
+"exf": "« Une guerre acharnée » : violente.",
+"r": "ض ر ي"
 },
 {
 "ar": "ضِعْفٌ",
@@ -86597,7 +88013,8 @@ var VOCAB_FILE={
 "pl": [
 "الضَّعِيفُ",
 "الضَّعَفَةُ"
-]
+],
+"r": "ض ع ف"
 },
 {
 "ar": "ضَاعَفَ / يُضَاعِفُ",
@@ -86645,7 +88062,8 @@ var VOCAB_FILE={
 "sk": [
 "multiplier"
 ],
-"exf": "(= il l'a augmenté.) « Allah a multiplié la récompense de celui qui prie en groupe » : Il l'a augmentée une fois et plus."
+"exf": "(= il l'a augmenté.) « Allah a multiplié la récompense de celui qui prie en groupe » : Il l'a augmentée une fois et plus.",
+"r": "ض ع ف"
 },
 {
 "ar": "ضَعِيفٌ",
@@ -86668,7 +88086,8 @@ var VOCAB_FILE={
 "sk": [
 "grenouille"
 ],
-"exf": "Son féminin : ad-difdaʿa."
+"exf": "Son féminin : ad-difdaʿa.",
+"r": "ض ف د ع"
 },
 {
 "ar": "الضَّفِيرَةُ",
@@ -86679,7 +88098,8 @@ var VOCAB_FILE={
 "sk": [
 "tresse"
 ],
-"exf": "(Des cheveux tressés.)"
+"exf": "(Des cheveux tressés.)",
+"r": "ض ف ر"
 },
 {
 "ar": "ضِفَافٌ",
@@ -86690,7 +88110,8 @@ var VOCAB_FILE={
 "sk": [
 "rives"
 ],
-"exf": "« Les rives du fleuve » : ses bords."
+"exf": "« Les rives du fleuve » : ses bords.",
+"r": "ض ف ف"
 }
 ]
 },
@@ -86710,7 +88131,8 @@ var VOCAB_FILE={
 "sk": [
 "conférer"
 ],
-"exf": "= accorder, ajouter."
+"exf": "= accorder, ajouter.",
+"r": "ض ف و"
 },
 {
 "ar": "ضُلَّالٌ (ج)",
@@ -86786,7 +88208,8 @@ var VOCAB_FILE={
 "sk": [
 "rejoindre"
 ],
-"exf": "« Il les a rejoints » : il est devenu l'un d'eux."
+"exf": "« Il les a rejoints » : il est devenu l'un d'eux.",
+"r": "ض م م"
 },
 {
 "ar": "تَضَمَّنَ / يَتَضَمَّنُ",
@@ -86833,7 +88256,8 @@ var VOCAB_FILE={
 "sk": [
 "avare de"
 ],
-"exf": "« Il a été avare de son argent. »"
+"exf": "« Il a été avare de son argent. »",
+"r": "ض ن ن"
 },
 {
 "ar": "ضَنِينٌ",
@@ -86844,7 +88268,8 @@ var VOCAB_FILE={
 "sk": [
 "avare"
 ],
-"exf": "= avare."
+"exf": "= avare.",
+"r": "ض ن ن"
 },
 {
 "ar": "اضْطَهَدَ / يَضْطَهِدُ",
@@ -86867,7 +88292,8 @@ var VOCAB_FILE={
 "sk": [
 "égaler"
 ],
-"exf": "= ressembler, = égaler."
+"exf": "= ressembler, = égaler.",
+"r": "ض ه ي"
 },
 {
 "ar": "ضَاعَ / يَضِيعُ",
@@ -86878,7 +88304,8 @@ var VOCAB_FILE={
 "sk": [
 "se perdre"
 ],
-"exf": "« L'argent s'est perdu » : son propriétaire l'a perdu."
+"exf": "« L'argent s'est perdu » : son propriétaire l'a perdu.",
+"r": "ض ي ع"
 },
 {
 "ar": "أَضْيَعُ (لِلتَّفْضِيلِ)",
@@ -86889,7 +88316,8 @@ var VOCAB_FILE={
 "sk": [
 "plus délaissé"
 ],
-"exf": "« Ils sont plus délaissés que les orphelins » : ils ont davantage perdu leurs droits."
+"exf": "« Ils sont plus délaissés que les orphelins » : ils ont davantage perdu leurs droits.",
+"r": "ض ي ع"
 },
 {
 "ar": "مَضِيقٌ",
@@ -87043,7 +88471,8 @@ var VOCAB_FILE={
 "sk": [
 "générations de transmetteurs"
 ],
-"exf": "Les groupes de transmetteurs d'un même hadith."
+"exf": "Les groupes de transmetteurs d'un même hadith.",
+"r": "ط ب ق"
 },
 {
 "ar": "الْمُطَابَقَةُ",
@@ -87091,7 +88520,8 @@ var VOCAB_FILE={
 "sk": [
 "survenir"
 ],
-"exf": "C'est arrivé soudain."
+"exf": "C'est arrivé soudain.",
+"r": "ط ر أ"
 },
 {
 "ar": "الطَّرْدُ (مص)",
@@ -87337,7 +88767,8 @@ var VOCAB_FILE={
 "pl": [
 "الطَّاغِي",
 "الطُّغَاةُ"
-]
+],
+"r": "ط غ ي"
 },
 {
 "ar": "الطَّاغِيَةُ",
@@ -87348,7 +88779,8 @@ var VOCAB_FILE={
 "sk": [
 "despote"
 ],
-"exf": "Celui qui dépasse les bornes de l'injustice et y excède."
+"exf": "Celui qui dépasse les bornes de l'injustice et y excède.",
+"r": "ط غ ي"
 },
 {
 "ar": "الْإِطْفَاءُ",
@@ -87383,7 +88815,8 @@ var VOCAB_FILE={
 "sk": [
 "flotter"
 ],
-"exf": "« La chose a flotté » : elle est apparue à la surface de l'eau."
+"exf": "« La chose a flotté » : elle est apparue à la surface de l'eau.",
+"r": "ط ف و"
 },
 {
 "ar": "طَلَبٌ (2)",
@@ -87407,7 +88840,8 @@ var VOCAB_FILE={
 "sk": [
 "énoncé à une emphase"
 ],
-"exf": "« L'énoncé à une emphase » : celui qu'on adresse à celui qui doute, renforcé par un seul mot d'insistance."
+"exf": "« L'énoncé à une emphase » : celui qu'on adresse à celui qui doute, renforcé par un seul mot d'insistance.",
+"r": "ط ل ب"
 },
 {
 "ar": "الْمَطَالِبُ (ج)",
@@ -87458,7 +88892,8 @@ var VOCAB_FILE={
 "sk": [
 "apparaître devant nous"
 ],
-"exf": "= apparaître devant nous."
+"exf": "= apparaître devant nous.",
+"r": "ط ل ع"
 },
 {
 "ar": "تَطَلَّعَ / يَتَطَلَّعُ",
@@ -87559,7 +88994,8 @@ var VOCAB_FILE={
 "pl": [
 "الطَّلَلُ",
 "أَطْلَالٌ"
-]
+],
+"r": "ط ل ل"
 },
 {
 "ar": "الطُّمُوحُ",
@@ -87570,7 +89006,8 @@ var VOCAB_FILE={
 "sk": [
 "ambition"
 ],
-"exf": "Le fort désir de choses lointaines."
+"exf": "Le fort désir de choses lointaines.",
+"r": "ط م ح"
 },
 {
 "ar": "طَمَّ / يَطُمُّ",
@@ -87581,7 +89018,8 @@ var VOCAB_FILE={
 "sk": [
 "submerger"
 ],
-"exf": "« La pluie a submergé les maisons » : elle les a détruites et ensevelies dans la terre."
+"exf": "« La pluie a submergé les maisons » : elle les a détruites et ensevelies dans la terre.",
+"r": "ط م م"
 },
 {
 "ar": "الطَّامَّةُ",
@@ -87592,7 +89030,8 @@ var VOCAB_FILE={
 "sk": [
 "grande catastrophe"
 ],
-"exf": "(= le Jour de la Résurrection.)"
+"exf": "(= le Jour de la Résurrection.)",
+"r": "ط م م"
 },
 {
 "ar": "تَطَامَنَ / يَتَطَامَنُ",
@@ -87604,7 +89043,8 @@ var VOCAB_FILE={
 "s abaisser",
 "humble"
 ],
-"exf": "= être humble."
+"exf": "= être humble.",
+"r": "ط م ن"
 },
 {
 "ar": "الْإِطْنَابُ (فِي الْبَلَاغَةِ)",
@@ -87615,7 +89055,8 @@ var VOCAB_FILE={
 "sk": [
 "prolixité itnâb"
 ],
-"exf": "C'est exprimer un sens réduit en beaucoup de mots, avec un intérêt."
+"exf": "C'est exprimer un sens réduit en beaucoup de mots, avec un intérêt.",
+"r": "ط ن ب"
 },
 {
 "ar": "طُنٌّ",
@@ -87665,7 +89106,8 @@ var VOCAB_FILE={
 "sk": [
 "agréable"
 ],
-"exf": "Ce que l'homme trouve bon."
+"exf": "Ce que l'homme trouve bon.",
+"r": "ط ي ب"
 },
 {
 "ar": "التَّطَوُّرَاتُ",
@@ -87676,7 +89118,8 @@ var VOCAB_FILE={
 "sk": [
 "évolutions"
 ],
-"exf": "(Le changement des situations.)"
+"exf": "(Le changement des situations.)",
+"r": "ط و ر"
 },
 {
 "ar": "طَوَّعَ / يُطَوِّعُ",
@@ -87699,7 +89142,8 @@ var VOCAB_FILE={
 "sk": [
 "faire le tour rituel"
 ],
-"exf": "Il a fait plusieurs fois le tour."
+"exf": "Il a fait plusieurs fois le tour.",
+"r": "ط و ف"
 },
 {
 "ar": "الطَّائِفِيَّةُ",
@@ -87881,7 +89325,8 @@ var VOCAB_FILE={
 "pl": [
 "الظُّلَامَةُ",
 "الظُّلَامَاتُ"
-]
+],
+"r": "ظ ل م"
 },
 {
 "ar": "الظَّلْمَاءُ",
@@ -87904,7 +89349,8 @@ var VOCAB_FILE={
 "sk": [
 "s opprimer mutuellement"
 ],
-"exf": "Ils se sont fait du tort les uns aux autres."
+"exf": "Ils se sont fait du tort les uns aux autres.",
+"r": "ظ ل م"
 },
 {
 "ar": "تَظَلَّمَ / يَتَظَلَّمُ",
@@ -87927,7 +89373,8 @@ var VOCAB_FILE={
 "sk": [
 "tort subi"
 ],
-"exf": "(L'injustice dans une chose.)"
+"exf": "(L'injustice dans une chose.)",
+"r": "ظ ل م"
 },
 {
 "ar": "الْمَظَالِمُ (ج)",
@@ -87942,7 +89389,8 @@ var VOCAB_FILE={
 "pl": [
 "الْمَظْلَمَةُ",
 "الْمَظَالِمُ"
-]
+],
+"r": "ظ ل م"
 },
 {
 "ar": "ظَمْأَى (مث)",
@@ -87965,7 +89413,8 @@ var VOCAB_FILE={
 "sk": [
 "suppositions"
 ],
-"exf": "= les doutes. Az-zann (sing.)."
+"exf": "= les doutes. Az-zann (sing.).",
+"r": "ظ ن ن"
 },
 {
 "ar": "ظَهَرَ (عَلَيْهِ) / يَظْهَرُ",
@@ -88036,7 +89485,8 @@ var VOCAB_FILE={
 "sk": [
 "apprendre par coeur"
 ],
-"exf": "= mémoriser. « J'ai appris le poème par cœur. »"
+"exf": "= mémoriser. « J'ai appris le poème par cœur. »",
+"r": "ظ ه ر"
 }
 ]
 },
@@ -88096,7 +89546,8 @@ var VOCAB_FILE={
 "sk": [
 "flots"
 ],
-"exf": "= de hautes vagues. « Les flots de l'eau. »"
+"exf": "= de hautes vagues. « Les flots de l'eau. »",
+"r": "ع ب ب"
 },
 {
 "ar": "اسْتَعْبَدَهُ / يَسْتَعْبِدُهُ",
@@ -88107,7 +89558,8 @@ var VOCAB_FILE={
 "sk": [
 "asservir"
 ],
-"exf": "= l'humilier."
+"exf": "= l'humilier.",
+"r": "ع ب د"
 },
 {
 "ar": "الْعُبُودِيَّةُ",
@@ -88195,7 +89647,8 @@ var VOCAB_FILE={
 "sk": [
 "compte tenu de"
 ],
-"exf": "= au vu de."
+"exf": "= au vu de.",
+"r": "ع ب ر"
 },
 {
 "ar": "مَعْبَرٌ",
@@ -88230,7 +89683,8 @@ var VOCAB_FILE={
 "sk": [
 "froncer les sourcils"
 ],
-"exf": "La colère est apparue sur son visage."
+"exf": "La colère est apparue sur son visage.",
+"r": "ع ب س"
 },
 {
 "ar": "عُبِّيَّةٌ",
@@ -88252,7 +89706,8 @@ var VOCAB_FILE={
 "sk": [
 "seuils"
 ],
-"exf": "Le bas de l'escalier dans la maison, la mosquée ou autre."
+"exf": "Le bas de l'escalier dans la maison, la mosquée ou autre.",
+"r": "ع ت ب"
 },
 {
 "ar": "عَاتَبَ / يُعَاتِبُ",
@@ -88275,7 +89730,8 @@ var VOCAB_FILE={
 "sk": [
 "équipement"
 ],
-"exf": "« L'équipement de l'armée » : ses armes."
+"exf": "« L'équipement de l'armée » : ses armes.",
+"r": "ع ت د"
 },
 {
 "ar": "الْعَاتِقُ",
@@ -88451,7 +89907,8 @@ var VOCAB_FILE={
 "sk": [
 "accélération"
 ],
-"exf": "≠ le retard. = la hâte."
+"exf": "≠ le retard. = la hâte.",
+"r": "ع ج ل"
 },
 {
 "ar": "أَعْجَمِيٌّ",
@@ -88486,7 +89943,8 @@ var VOCAB_FILE={
 "sk": [
 "pâte"
 ],
-"exf": "La farine mêlée d'eau. « Les enfants sont comme de la pâte entre les mains des éducateurs » : il est facile de les orienter."
+"exf": "La farine mêlée d'eau. « Les enfants sont comme de la pâte entre les mains des éducateurs » : il est facile de les orienter.",
+"r": "ع ج ن"
 },
 {
 "ar": "عَدٌّ",
@@ -88497,7 +89955,8 @@ var VOCAB_FILE={
 "sk": [
 "comptage"
 ],
-"exf": "« Compter une chose » : la calculer et en connaître le nombre."
+"exf": "« Compter une chose » : la calculer et en connaître le nombre.",
+"r": "ع د د"
 },
 {
 "ar": "الْعُدَّةُ",
@@ -88508,7 +89967,8 @@ var VOCAB_FILE={
 "sk": [
 "équipement"
 ],
-"exf": "La préparation et son matériel."
+"exf": "La préparation et son matériel.",
+"r": "ع د د"
 },
 {
 "ar": "الْأَعْدَادُ (ج)",
@@ -88535,7 +89995,8 @@ var VOCAB_FILE={
 "sk": [
 "lentilles"
 ],
-"exf": "De petits grains jaunes que l'on cuit et mange."
+"exf": "De petits grains jaunes que l'on cuit et mange.",
+"r": "ع د س"
 },
 {
 "ar": "عَدَلَهُ / يَعْدِلُهُ",
@@ -88546,7 +90007,8 @@ var VOCAB_FILE={
 "sk": [
 "façonner harmonieusement"
 ],
-"exf": "« Allah a façonné l'homme harmonieusement » : = Il a parfait sa création (l'a créé sous une belle forme)."
+"exf": "« Allah a façonné l'homme harmonieusement » : = Il a parfait sa création (l'a créé sous une belle forme).",
+"r": "ع د ل"
 },
 {
 "ar": "عَدَلَ / يَعْدِلُ",
@@ -88714,7 +90176,8 @@ var VOCAB_FILE={
 "sk": [
 "contaminer"
 ],
-"exf": "= l'affecter."
+"exf": "= l'affecter.",
+"r": "ع د و"
 },
 {
 "ar": "الْمُعْتَدِي (وصف)",
@@ -88749,7 +90212,8 @@ var VOCAB_FILE={
 "sk": [
 "vierge"
 ],
-"exf": "La jeune fille qui ne s'est pas mariée. ≠ celle qui a déjà été mariée."
+"exf": "La jeune fille qui ne s'est pas mariée. ≠ celle qui a déjà été mariée.",
+"r": "ع ذ ر"
 },
 {
 "ar": "عَرْبَدَ / يُعَرْبِدُ",
@@ -88761,7 +90225,8 @@ var VOCAB_FILE={
 "faire du tapage",
 "débaucher"
 ],
-"exf": "Il a commis des péchés."
+"exf": "Il a commis des péchés.",
+"r": "ع ر ب د"
 },
 {
 "ar": "عُرْضُ الْحَائِطِ",
@@ -89013,7 +90478,8 @@ var VOCAB_FILE={
 "sk": [
 "s assombrir"
 ],
-"exf": "« La nuit s'est assombrie » : son obscurité s'est intensifiée."
+"exf": "« La nuit s'est assombrie » : son obscurité s'est intensifiée.",
+"r": "ع س ع س"
 },
 {
 "ar": "عَسْكَرِيٌّ",
@@ -89024,7 +90490,8 @@ var VOCAB_FILE={
 "sk": [
 "militaire"
 ],
-"exf": "« Une conquête militaire » : une victoire par la force de l'armée."
+"exf": "« Une conquête militaire » : une victoire par la force de l'armée.",
+"r": "ع س ك ر"
 },
 {
 "ar": "عَاشَرَ / يُعَاشِرُ",
@@ -89059,7 +90526,8 @@ var VOCAB_FILE={
 "sk": [
 "aimer passionnément"
 ],
-"exf": "(Son amour s'est intensifié.)"
+"exf": "(Son amour s'est intensifié.)",
+"r": "ع ش ق"
 },
 {
 "ar": "عَشِيَّةٌ",
@@ -89178,7 +90646,8 @@ var VOCAB_FILE={
 "sk": [
 "tempêtes"
 ],
-"exf": "Les vents violents qui détruisent tout sur leur passage."
+"exf": "Les vents violents qui détruisent tout sur leur passage.",
+"r": "ع ص ف"
 }
 ]
 },
@@ -89275,7 +90744,8 @@ var VOCAB_FILE={
 "sk": [
 "incurable"
 ],
-"exf": "« Les maladies incurables » : celles qui n'ont pas de traitement."
+"exf": "« Les maladies incurables » : celles qui n'ont pas de traitement.",
+"r": "ع ص ي"
 },
 {
 "ar": "عَضُوضٌ",
@@ -89286,7 +90756,8 @@ var VOCAB_FILE={
 "sk": [
 "tyrannique royaume"
 ],
-"exf": "« Un royaume tyrannique » : un pouvoir qui a duré longtemps par la force."
+"exf": "« Un royaume tyrannique » : un pouvoir qui a duré longtemps par la force.",
+"r": "ع ض ض"
 },
 {
 "ar": "مُتَعَطِّشٌ - مُتَعَطِّشَةٌ (إِلَى)",
@@ -89345,7 +90816,8 @@ var VOCAB_FILE={
 "sk": [
 "coordonné"
 ],
-"exf": "Ce qui suit la conjonction de coordination. « Le médecin et l'infirmier sont arrivés. »"
+"exf": "Ce qui suit la conjonction de coordination. « Le médecin et l'infirmier sont arrivés. »",
+"r": "ع ط ف"
 },
 {
 "ar": "الْمَعْطُوفُ عَلَيْهِ",
@@ -89356,7 +90828,8 @@ var VOCAB_FILE={
 "sk": [
 "terme auquel on coordonne"
 ],
-"exf": "Ce qui précède la conjonction de coordination. « Le médecin et l'infirmier sont arrivés. »"
+"exf": "Ce qui précède la conjonction de coordination. « Le médecin et l'infirmier sont arrivés. »",
+"r": "ع ط ف"
 },
 {
 "ar": "الْعَاطِفِيَّةُ",
@@ -89367,7 +90840,8 @@ var VOCAB_FILE={
 "sk": [
 "affectif"
 ],
-"exf": "(Les choses qui naissent du sentiment.)"
+"exf": "(Les choses qui naissent du sentiment.)",
+"r": "ع ط ف"
 },
 {
 "ar": "عُطْلٌ",
@@ -89418,7 +90892,8 @@ var VOCAB_FILE={
 "pl": [
 "الْأُعْطِيَةُ",
 "الْأُعْطِيَاتُ"
-]
+],
+"r": "ع ط و"
 },
 {
 "ar": "التَّعَاطِي (لِلسِّحْرِ)",
@@ -89453,7 +90928,8 @@ var VOCAB_FILE={
 "sk": [
 "vente tacite"
 ],
-"exf": "« La vente tacite » : la remise et la réception."
+"exf": "« La vente tacite » : la remise et la réception.",
+"r": "ع ط و"
 },
 {
 "ar": "عِظَمٌ",
@@ -89565,7 +91041,8 @@ var VOCAB_FILE={
 "pl": [
 "الْعُقَابُ",
 "الْعِقْبَانُ"
-]
+],
+"r": "ع ق ب"
 },
 {
 "ar": "تَعَاقَبَ / يَتَعَاقَبُ",
@@ -89588,7 +91065,8 @@ var VOCAB_FILE={
 "sk": [
 "successives"
 ],
-"exf": "Les unes viennent immédiatement après les autres."
+"exf": "Les unes viennent immédiatement après les autres.",
+"r": "ع ق ب"
 },
 {
 "ar": "التَّعْقِيبُ",
@@ -89623,7 +91101,8 @@ var VOCAB_FILE={
 "sk": [
 "croyances"
 ],
-"exf": "Ce en quoi l'homme croit et qu'il tient pour vrai. [Muʿtaqad (sing.) = croyance.]"
+"exf": "Ce en quoi l'homme croit et qu'il tient pour vrai. [Muʿtaqad (sing.) = croyance.]",
+"r": "ع ق د"
 },
 {
 "ar": "مُعَقَّدٌ",
@@ -89726,7 +91205,8 @@ var VOCAB_FILE={
 "sk": [
 "scorpions calomniateurs"
 ],
-"exf": "« Les scorpions de la calomnie » : ceux qui colportent la délation causant de graves dommages."
+"exf": "« Les scorpions de la calomnie » : ceux qui colportent la délation causant de graves dommages.",
+"r": "ع ق ر ب"
 },
 {
 "ar": "عَقَّ / يَعُقُّ",
@@ -89737,7 +91217,8 @@ var VOCAB_FILE={
 "sk": [
 "ingrat envers"
 ],
-"exf": "« L'homme a été ingrat envers ses parents » : il n'a pas été bon envers eux. ≠ être bon."
+"exf": "« L'homme a été ingrat envers ses parents » : il n'a pas été bon envers eux. ≠ être bon.",
+"r": "ع ق ق"
 },
 {
 "ar": "عِقَالٌ",
@@ -89830,7 +91311,8 @@ var VOCAB_FILE={
 "sk": [
 "stérilité"
 ],
-"exf": "(Ne pas avoir d'enfants.)"
+"exf": "(Ne pas avoir d'enfants.)",
+"r": "ع ق م"
 },
 {
 "ar": "الْعُكَّازُ",
@@ -89841,7 +91323,8 @@ var VOCAB_FILE={
 "sk": [
 "canne"
 ],
-"exf": "Le bâton avec lequel marche le malade."
+"exf": "Le bâton avec lequel marche le malade.",
+"r": "ع ك ز"
 },
 {
 "ar": "عَكَفَ / يَعْكُفُ",
@@ -89877,7 +91360,8 @@ var VOCAB_FILE={
 "sk": [
 "maladie"
 ],
-"exf": "= maladie."
+"exf": "= maladie.",
+"r": "ع ل ل"
 },
 {
 "ar": "الْعِلَّةُ (فِي الْحَدِيثِ)",
@@ -89888,7 +91372,8 @@ var VOCAB_FILE={
 "sk": [
 "défaut caché hadith"
 ],
-"exf": "Une cause cachée qui diminue l'authenticité du hadith."
+"exf": "Une cause cachée qui diminue l'authenticité du hadith.",
+"r": "ع ل ل"
 },
 {
 "ar": "عَلَّلَ / يُعَلِّلُ",
@@ -90007,7 +91492,8 @@ var VOCAB_FILE={
 "sk": [
 "laïcité"
 ],
-"exf": "La croyance aux lois scientifiques et le fait de les prendre pour arbitre dans les affaires de la vie."
+"exf": "La croyance aux lois scientifiques et le fait de les prendre pour arbitre dans les affaires de la vie.",
+"r": "ع ل م"
 },
 {
 "ar": "عَلَنٌ",
@@ -90075,7 +91561,8 @@ var VOCAB_FILE={
 "sk": [
 "hauteurs"
 ],
-"exf": "Le rang élevé."
+"exf": "Le rang élevé.",
+"r": "ع ل و"
 },
 {
 "ar": "عِمَادَةٌ (فِي الْجَامِعَةِ)",
@@ -90122,7 +91609,8 @@ var VOCAB_FILE={
 "sk": [
 "par ma vie"
 ],
-"exf": "Une forme de serment qu'employaient autrefois les poètes."
+"exf": "Une forme de serment qu'employaient autrefois les poètes.",
+"r": "ع م ر"
 },
 {
 "ar": "إِعْمَارٌ",
@@ -90173,7 +91661,8 @@ var VOCAB_FILE={
 "sk": [
 "architecture"
 ],
-"exf": "Les questions relatives à l'aménagement et à la construction."
+"exf": "Les questions relatives à l'aménagement et à la construction.",
+"r": "ع م ر"
 },
 {
 "ar": "عَمَّرَ / يُعَمِّرُ (2)",
@@ -90249,7 +91738,8 @@ var VOCAB_FILE={
 "sk": [
 "transactions financières"
 ],
-"exf": "« La vente et l'achat font partie des transactions financières. »"
+"exf": "« La vente et l'achat font partie des transactions financières. »",
+"r": "ع م ل"
 },
 {
 "ar": "الْعَمَى",
@@ -90292,7 +91782,8 @@ var VOCAB_FILE={
 "pl": [
 "أَعْمَى",
 "عُمْيَانٌ"
-]
+],
+"r": "ع م ي"
 },
 {
 "ar": "عُمِّيَّةٌ",
@@ -90426,7 +91917,8 @@ var VOCAB_FILE={
 "sk": [
 "captif"
 ],
-"exf": "= le captif."
+"exf": "= le captif.",
+"r": "ع ن و"
 },
 {
 "ar": "عَانَى / يُعَانِي (2)",
@@ -90461,7 +91953,8 @@ var VOCAB_FILE={
 "sk": [
 "ce qu on connaît de"
 ],
-"exf": "= ce qu'il en sait. « Ce que je sais de toi, c'est que tu es appliqué. »"
+"exf": "= ce qu'il en sait. « Ce que je sais de toi, c'est que tu es appliqué. »",
+"r": "ع ه د"
 },
 {
 "ar": "تَعَاهَدَ / يَتَعَاهَدُ",
@@ -90508,7 +92001,8 @@ var VOCAB_FILE={
 "sk": [
 "formules de protection"
 ],
-"exf": "Chercher refuge à plusieurs reprises."
+"exf": "Chercher refuge à plusieurs reprises.",
+"r": "ع و ذ"
 },
 {
 "ar": "عِوَضٌ",
@@ -90583,7 +92077,8 @@ var VOCAB_FILE={
 "sk": [
 "famille"
 ],
-"exf": "« Les proches dont l'homme prend en charge les affaires. »"
+"exf": "« Les proches dont l'homme prend en charge les affaires. »",
+"r": "ع ي ل"
 },
 {
 "ar": "عَاوَنَ / يُعَاوِنُ",
@@ -90606,7 +92101,8 @@ var VOCAB_FILE={
 "sk": [
 "hurler"
 ],
-"exf": "« Le loup a hurlé » : il a élevé la voix. « Le chien a hurlé. »"
+"exf": "« Le loup a hurlé » : il a élevé la voix. « Le chien a hurlé. »",
+"r": "ع و ي"
 },
 {
 "ar": "عَابَ / يَعِيبُ (2)",
@@ -90629,7 +92125,8 @@ var VOCAB_FILE={
 "sk": [
 "compréhension globale"
 ],
-"exf": "« La compréhension globale des choses » : en parler toutes."
+"exf": "« La compréhension globale des choses » : en parler toutes.",
+"r": "و ع ب"
 }
 ]
 },
@@ -90649,7 +92146,8 @@ var VOCAB_FILE={
 "sk": [
 "semer la corruption"
 ],
-"exf": "= corrompre. « Le pécheur a semé la corruption sur la terre. »"
+"exf": "= corrompre. « Le pécheur a semé la corruption sur la terre. »",
+"r": "ع ي ث"
 },
 {
 "ar": "أَعْيَادٌ (ج)",
@@ -90689,7 +92187,8 @@ var VOCAB_FILE={
 "blâmer",
 "reprocher"
 ],
-"exf": "= critiquer."
+"exf": "= critiquer.",
+"r": "ع ي ر"
 },
 {
 "ar": "الِاسْتِعَارَةُ الْأَصْلِيَّةُ (فِي الْبَلَاغَةِ)",
@@ -90785,7 +92284,8 @@ var VOCAB_FILE={
 "sk": [
 "répugner à"
 ],
-"exf": "= détester. « Ismâʿîl a eu de la répugnance pour la nourriture » : il l'a détestée."
+"exf": "= détester. « Ismâʿîl a eu de la répugnance pour la nourriture » : il l'a détestée.",
+"r": "ع ي ف"
 },
 {
 "ar": "عُيُونٌ",
@@ -90808,7 +92308,8 @@ var VOCAB_FILE={
 "sk": [
 "épuiser"
 ],
-"exf": "« Le travail l'a épuisé » : il l'a fatigué."
+"exf": "« Le travail l'a épuisé » : il l'a fatigué.",
+"r": "ع ي ي"
 }
 ]
 },
@@ -90864,7 +92365,8 @@ var VOCAB_FILE={
 "sk": [
 "prodiguer"
 ],
-"exf": "(Il a beaucoup dépensé.)"
+"exf": "(Il a beaucoup dépensé.)",
+"r": "غ د ق"
 },
 {
 "ar": "غَدَا / يَغْدُو (اغْدُ)",
@@ -90875,7 +92377,8 @@ var VOCAB_FILE={
 "sk": [
 "partir le matin"
 ],
-"exf": "Il est parti le matin."
+"exf": "Il est parti le matin.",
+"r": "غ د و"
 },
 {
 "ar": "غَدَا / يَغْدُو (= صَارَ)",
@@ -90886,7 +92389,8 @@ var VOCAB_FILE={
 "sk": [
 "devenir"
 ],
-"exf": "(= devenir.) « Khâlid est devenu médecin. »"
+"exf": "(= devenir.) « Khâlid est devenu médecin. »",
+"r": "غ د و"
 },
 {
 "ar": "الْغَدَاةُ",
@@ -90909,7 +92413,8 @@ var VOCAB_FILE={
 "sk": [
 "corbeau"
 ],
-"exf": "(Un oiseau.)"
+"exf": "(Un oiseau.)",
+"r": "غ ر ب"
 },
 {
 "ar": "لَا غَرَابَةَ",
@@ -90920,7 +92425,8 @@ var VOCAB_FILE={
 "sk": [
 "rien d étonnant"
 ],
-"exf": "Ce n'est pas étrange. « Muhammad a réussi, et ce n'est pas étonnant » : sa réussite n'a rien d'improbable."
+"exf": "Ce n'est pas étrange. « Muhammad a réussi, et ce n'est pas étonnant » : sa réussite n'a rien d'improbable.",
+"r": "غ ر ب"
 },
 {
 "ar": "الْغَرَابَةُ",
@@ -90931,7 +92437,8 @@ var VOCAB_FILE={
 "sk": [
 "étrangeté"
 ],
-"exf": "Qu'une chose soit inconnue auparavant. « Il y a de l'étrangeté dans cette histoire » : nous n'en avions jamais entendu parler."
+"exf": "Qu'une chose soit inconnue auparavant. « Il y a de l'étrangeté dans cette histoire » : nous n'en avions jamais entendu parler.",
+"r": "غ ر ب"
 },
 {
 "ar": "اغْتَرَبَ / يَغْتَرِبُ",
@@ -90995,7 +92502,8 @@ var VOCAB_FILE={
 "tromper",
 "leurrer"
 ],
-"exf": "« Son argent l'a leurré » : il a cru que son argent le préserverait du mal."
+"exf": "« Son argent l'a leurré » : il a cru que son argent le préserverait du mal.",
+"r": "غ ر ر"
 },
 {
 "ar": "الْغُرَّةُ",
@@ -91006,7 +92514,8 @@ var VOCAB_FILE={
 "sk": [
 "liste blanche front du cheval"
 ],
-"exf": "La tache blanche sur le front du cheval."
+"exf": "La tache blanche sur le front du cheval.",
+"r": "غ ر ر"
 },
 {
 "ar": "غَرِيزَةٌ",
@@ -91017,7 +92526,8 @@ var VOCAB_FILE={
 "sk": [
 "instinct"
 ],
-"exf": "Une disposition innée. « L'instinct maternel » : le sentiment d'amour de la mère pour ses enfants."
+"exf": "Une disposition innée. « L'instinct maternel » : le sentiment d'amour de la mère pour ses enfants.",
+"r": "غ ر ز"
 },
 {
 "ar": "غَرْقٌ",
@@ -91040,7 +92550,8 @@ var VOCAB_FILE={
 "sk": [
 "tourment durable"
 ],
-"exf": "(= perdition.) « Le châtiment de la Géhenne est une perdition durable. »"
+"exf": "(= perdition.) « Le châtiment de la Géhenne est une perdition durable. »",
+"r": "غ ر م"
 },
 {
 "ar": "الْمَغَارِمُ",
@@ -91052,7 +92563,8 @@ var VOCAB_FILE={
 "dettes",
 "réparations"
 ],
-"exf": "Tout ce que l'homme paie en réparation de ce qu'il a détérioré."
+"exf": "Tout ce que l'homme paie en réparation de ce qu'il a détérioré.",
+"r": "غ ر م"
 },
 {
 "ar": "أَغْرَى / يُغْرِي",
@@ -91064,7 +92576,8 @@ var VOCAB_FILE={
 "tenter",
 "séduire"
 ],
-"exf": "« Il l'a tenté par la chose » : il la lui a fait aimer."
+"exf": "« Il l'a tenté par la chose » : il la lui a fait aimer.",
+"r": "غ ر ي"
 },
 {
 "ar": "الْغُزَاةُ (ج)",
@@ -91091,7 +92604,8 @@ var VOCAB_FILE={
 "sk": [
 "liquide purulent de l enfer"
 ],
-"exf": "Ce qui coule de la peau des gens du Feu."
+"exf": "Ce qui coule de la peau des gens du Feu.",
+"r": "غ س ق"
 },
 {
 "ar": "غَسَّلَ / يُغَسِّلُ",
@@ -91123,7 +92637,8 @@ var VOCAB_FILE={
 "sk": [
 "fraude"
 ],
-"exf": "Ghachcha (verbe)."
+"exf": "Ghachcha (verbe).",
+"r": "غ ش ش"
 },
 {
 "ar": "اسْتَغْشَى / يَسْتَغْشِي",
@@ -91170,7 +92685,8 @@ var VOCAB_FILE={
 "sk": [
 "plonger"
 ],
-"exf": "« L'homme a plongé dans la mer » : il est descendu sous l'eau."
+"exf": "« L'homme a plongé dans la mer » : il est descendu sous l'eau.",
+"r": "غ ط س"
 },
 {
 "ar": "أَغْطَشَ / يُغْطِشُ",
@@ -91181,7 +92697,8 @@ var VOCAB_FILE={
 "sk": [
 "rendre obscur"
 ],
-"exf": "« Allah a rendu la nuit obscure » : Il l'a rendue très sombre."
+"exf": "« Allah a rendu la nuit obscure » : Il l'a rendue très sombre.",
+"r": "غ ط ش"
 },
 {
 "ar": "غَطَّهُ / يَغُطُّهُ",
@@ -91192,7 +92709,8 @@ var VOCAB_FILE={
 "sk": [
 "étreindre fortement"
 ],
-"exf": "« Gabriel a étreint le Messager d'Allah ﷺ » : il l'a serré fortement contre sa poitrine."
+"exf": "« Gabriel a étreint le Messager d'Allah ﷺ » : il l'a serré fortement contre sa poitrine.",
+"r": "غ ط ط"
 },
 {
 "ar": "أَغْفَلَ / يُغْفِلُ",
@@ -91276,7 +92794,8 @@ var VOCAB_FILE={
 "sk": [
 "erreur"
 ],
-"exf": "= erreur. ≠ ce qui est juste."
+"exf": "= erreur. ≠ ce qui est juste.",
+"r": "غ ل ط"
 },
 {
 "ar": "غَلَا / يَغْلُو (2)",
@@ -91315,7 +92834,8 @@ var VOCAB_FILE={
 "pl": [
 "غِمْدٌ",
 "أَغْمَادٌ"
-]
+],
+"r": "غ م د"
 },
 {
 "ar": "غَمَرَ / يَغْمُرُ",
@@ -91387,7 +92907,8 @@ var VOCAB_FILE={
 "sk": [
 "évanouissement"
 ],
-"exf": "(Que l'homme perde la conscience et le mouvement.)"
+"exf": "(Que l'homme perde la conscience et le mouvement.)",
+"r": "غ م ي"
 },
 {
 "ar": "الْمُغْمَى عَلَيْهِ",
@@ -91398,7 +92919,8 @@ var VOCAB_FILE={
 "sk": [
 "évanoui"
 ],
-"exf": "Celui qui s'est évanoui."
+"exf": "Celui qui s'est évanoui.",
+"r": "غ م ي"
 }
 ]
 },
@@ -91466,7 +92988,8 @@ var VOCAB_FILE={
 "sk": [
 "nasalisation"
 ],
-"exf": "Un son qui sort du nez."
+"exf": "Un son qui sort du nez.",
+"r": "غ ن ن"
 },
 {
 "ar": "الْغِنَاءُ",
@@ -91669,7 +93192,8 @@ var VOCAB_FILE={
 "sk": [
 "assassinat"
 ],
-"exf": "Que l'homme tue son adversaire en le trompant."
+"exf": "Que l'homme tue son adversaire en le trompant.",
+"r": "غ و ل"
 }
 ]
 },
@@ -91690,7 +93214,8 @@ var VOCAB_FILE={
 "catégorie",
 "groupe"
 ],
-"exf": "Un groupe. « Les catégories de la société » : ses différents groupes."
+"exf": "Un groupe. « Les catégories de la société » : ses différents groupes.",
+"r": "ف أ ي"
 },
 {
 "ar": "فَتِئَ / يَفْتَأُ",
@@ -91701,7 +93226,8 @@ var VOCAB_FILE={
 "sk": [
 "ne pas cesser"
 ],
-"exf": "« Khâlid n'a pas cessé de lire » = il a continué à lire."
+"exf": "« Khâlid n'a pas cessé de lire » = il a continué à lire.",
+"r": "ف ت أ"
 },
 {
 "ar": "مُتَفَتِّتٌ",
@@ -91712,7 +93238,8 @@ var VOCAB_FILE={
 "sk": [
 "émietté"
 ],
-"exf": "Il s'est brisé en petits morceaux."
+"exf": "Il s'est brisé en petits morceaux.",
+"r": "ف ت ت"
 },
 {
 "ar": "افْتَتَحَ / يَفْتَتِحُ",
@@ -91736,7 +93263,8 @@ var VOCAB_FILE={
 "sk": [
 "débilitant"
 ],
-"exf": "Le débilitant : toute boisson qui empêche l'homme de bouger facilement."
+"exf": "Le débilitant : toute boisson qui empêche l'homme de bouger facilement.",
+"r": "ف ت ر"
 },
 {
 "ar": "فَتَّشَ / يُفَتِّشُ",
@@ -91803,7 +93331,8 @@ var VOCAB_FILE={
 "sk": [
 "fatwa"
 ],
-"exf": "= l'émission d'avis juridiques."
+"exf": "= l'émission d'avis juridiques.",
+"r": "ف ت ي"
 },
 {
 "ar": "أَفْتَى / يُفْتِي",
@@ -91839,7 +93368,8 @@ var VOCAB_FILE={
 "chemin",
 "défilé"
 ],
-"exf": "= chemin."
+"exf": "= chemin.",
+"r": "ف ج ج"
 },
 {
 "ar": "فَجَرَ / يَفْجُرُ",
@@ -91890,7 +93420,8 @@ var VOCAB_FILE={
 "sk": [
 "brèche"
 ],
-"exf": "Une ouverture entre deux choses."
+"exf": "Une ouverture entre deux choses.",
+"r": "ف ج و"
 },
 {
 "ar": "أَفْحَشَ / يُفْحِشُ",
@@ -91925,7 +93456,8 @@ var VOCAB_FILE={
 "sk": [
 "charbon"
 ],
-"exf": "Le bois des arbres après combustion."
+"exf": "Le bois des arbres après combustion.",
+"r": "ف ح م"
 },
 {
 "ar": "أَفْخَاذٌ (ج)",
@@ -91973,7 +93505,8 @@ var VOCAB_FILE={
 "sk": [
 "somptueuse"
 ],
-"exf": "= la grandiose (pleine de faste)."
+"exf": "= la grandiose (pleine de faste).",
+"r": "ف خ ر"
 },
 {
 "ar": "تَفَاخَرَ / يَتَفَاخَرُ",
@@ -92057,7 +93590,8 @@ var VOCAB_FILE={
 "unique",
 "exceptionnel"
 ],
-"exf": "= le grand homme sans pareil parmi les gens qui l'entourent. Afdhâdh (pl.)."
+"exf": "= le grand homme sans pareil parmi les gens qui l'entourent. Afdhâdh (pl.).",
+"r": "ف ذ ذ"
 },
 {
 "ar": "أَفْذَاذٌ",
@@ -92068,7 +93602,8 @@ var VOCAB_FILE={
 "sk": [
 "personnalités d exception"
 ],
-"exf": "= de grands hommes."
+"exf": "= de grands hommes.",
+"r": "ف ذ ذ"
 },
 {
 "ar": "تَفَرُّجٌ",
@@ -92107,7 +93642,8 @@ var VOCAB_FILE={
 "pl": [
 "فَرْجٌ",
 "فُرُوجٌ"
-]
+],
+"r": "ف ر ج"
 },
 {
 "ar": "الْإِفْرَادُ (فِي الْحَجِّ)",
@@ -92365,7 +93901,8 @@ var VOCAB_FILE={
 "sk": [
 "se disperser"
 ],
-"exf": "Il s'est retiré du lieu."
+"exf": "Il s'est retiré du lieu.",
+"r": "ف ر ق ع"
 },
 {
 "ar": "الِافْتِرَاءُ",
@@ -92376,7 +93913,8 @@ var VOCAB_FILE={
 "sk": [
 "calomnie"
 ],
-"exf": "= le mensonge."
+"exf": "= le mensonge.",
+"r": "ف ر ي"
 },
 {
 "ar": "فَزِعَ / يَفْزَعُ",
@@ -92399,7 +93937,8 @@ var VOCAB_FILE={
 "sk": [
 "annulation"
 ],
-"exf": "= annulation."
+"exf": "= annulation.",
+"r": "ف س خ"
 },
 {
 "ar": "فَسَدَ / يَفْسُدُ",
@@ -92531,7 +94070,8 @@ var VOCAB_FILE={
 "sk": [
 "séparatisme"
 ],
-"exf": "Se séparer des autres. ≠ l'union."
+"exf": "Se séparer des autres. ≠ l'union.",
+"r": "ف ص ل"
 },
 {
 "ar": "فَصَّلَ / يُفَصِّلُ",
@@ -92578,7 +94118,8 @@ var VOCAB_FILE={
 "sk": [
 "se disperser"
 ],
-"exf": "= se retirer."
+"exf": "= se retirer.",
+"r": "ف ض ض"
 },
 {
 "ar": "فَضْلًا عَنْ",
@@ -92589,7 +94130,8 @@ var VOCAB_FILE={
 "sk": [
 "sans compter"
 ],
-"exf": "= en plus de, à côté de cela."
+"exf": "= en plus de, à côté de cela.",
+"r": "ف ض ل"
 },
 {
 "ar": "تَفَاضُلٌ",
@@ -92660,7 +94202,8 @@ var VOCAB_FILE={
 "sk": [
 "créé avec une disposition"
 ],
-"exf": "= créé avec une qualité. « L'homme est naturellement disposé au tawhîd. »"
+"exf": "= créé avec une qualité. « L'homme est naturellement disposé au tawhîd. »",
+"r": "ف ط ر"
 },
 {
 "ar": "انْفَطَرَ / يَنْفَطِرُ",
@@ -92683,7 +94226,8 @@ var VOCAB_FILE={
 "sk": [
 "perspicacité"
 ],
-"exf": "= l'intelligence."
+"exf": "= l'intelligence.",
+"r": "ف ط ن"
 },
 {
 "ar": "الْفَظُّ",
@@ -92695,7 +94239,8 @@ var VOCAB_FILE={
 "rude",
 "grossier"
 ],
-"exf": "Au mauvais caractère."
+"exf": "Au mauvais caractère.",
+"r": "ف ظ ظ"
 },
 {
 "ar": "أَفْظَعُ",
@@ -92706,7 +94251,8 @@ var VOCAB_FILE={
 "sk": [
 "plus atroce"
 ],
-"exf": "Plus douloureux pour l'âme."
+"exf": "Plus douloureux pour l'âme.",
+"r": "ف ظ ع"
 },
 {
 "ar": "الْفِعْلُ التَّامُّ",
@@ -92786,7 +94332,8 @@ var VOCAB_FILE={
 "sk": [
 "vipères"
 ],
-"exf": "= les serpents. Al-afʿâ (sing.)."
+"exf": "= les serpents. Al-afʿâ (sing.).",
+"r": "ف ع ي"
 },
 {
 "ar": "افْتَقَدَ / يَفْتَقِدُ",
@@ -92834,7 +94381,8 @@ var VOCAB_FILE={
 "sk": [
 "liège"
 ],
-"exf": "Une matière légère tirée de l'écorce d'une espèce d'arbre. « Le bouchon de la bouteille est en liège. »"
+"exf": "Une matière légère tirée de l'écorce d'une espèce d'arbre. « Le bouchon de la bouteille est en liège. »",
+"r": "ف ل ن"
 },
 {
 "ar": "الْفَلَاةُ",
@@ -92953,7 +94501,8 @@ var VOCAB_FILE={
 "sk": [
 "succès"
 ],
-"exf": "= réussite."
+"exf": "= réussite.",
+"r": "ف و ز"
 },
 {
 "ar": "فَقْرُ الدَّمِ",
@@ -93093,7 +94642,8 @@ var VOCAB_FILE={
 "sk": [
 "incohérence"
 ],
-"exf": "Que les idées d'un même texte ne soient pas liées entre elles. ≠ la cohérence."
+"exf": "Que les idées d'un même texte ne soient pas liées entre elles. ≠ la cohérence.",
+"r": "ف ك ك"
 },
 {
 "ar": "فُلُوسٌ",
@@ -93164,7 +94714,8 @@ var VOCAB_FILE={
 "sk": [
 "fèves"
 ],
-"exf": "Une sorte de légume sec."
+"exf": "Une sorte de légume sec.",
+"r": "ف و ل"
 },
 {
 "ar": "فَاءَ / يَفِيءُ",
@@ -93361,7 +94912,8 @@ var VOCAB_FILE={
 "sk": [
 "contraster"
 ],
-"exf": "Il a apporté son contraire. Comme : faire mourir et faire vivre."
+"exf": "Il a apporté son contraire. Comme : faire mourir et faire vivre.",
+"r": "ق ب ل"
 },
 {
 "ar": "مُقَابِلٌ",
@@ -93458,7 +95010,8 @@ var VOCAB_FILE={
 "sk": [
 "aride"
 ],
-"exf": "« Une terre aride » : sans eau ni végétation."
+"exf": "« Une terre aride » : sans eau ni végétation.",
+"r": "ق ح ل"
 },
 {
 "ar": "قَحَطَ / يَقْحَطُ",
@@ -93469,7 +95022,8 @@ var VOCAB_FILE={
 "sk": [
 "frappé de sécheresse"
 ],
-"exf": "« La terre a été frappée de sécheresse » : ses cultures sont mortes faute de pluie."
+"exf": "« La terre a été frappée de sécheresse » : ses cultures sont mortes faute de pluie.",
+"r": "ق ح ط"
 },
 {
 "ar": "قَدَحَ (فِي صِحَّتِهِ) / يَقْدَحُ",
@@ -93561,7 +95115,8 @@ var VOCAB_FILE={
 "sk": [
 "qudsî hadith"
 ],
-"exf": "« Le hadith qudsî » : ce que le Prophète ﷺ attribue à son Seigneur, Puissant et Majestueux."
+"exf": "« Le hadith qudsî » : ce que le Prophète ﷺ attribue à son Seigneur, Puissant et Majestueux.",
+"r": "ق د س"
 },
 {
 "ar": "قَدَّسَ / يُقَدِّسُ",
@@ -93942,7 +95497,8 @@ var VOCAB_FILE={
 "sk": [
 "lieu de séjour"
 ],
-"exf": "(= la stabilité) ou (= le lieu de stabilité)."
+"exf": "(= la stabilité) ou (= le lieu de stabilité).",
+"r": "ق ر ر"
 },
 {
 "ar": "قَرِيرُ الْعَيْنِ",
@@ -93965,7 +95521,8 @@ var VOCAB_FILE={
 "sk": [
 "glacial"
 ],
-"exf": "Très froid."
+"exf": "Très froid.",
+"r": "ق ر س"
 },
 {
 "ar": "قُرْصٌ",
@@ -94024,7 +95581,8 @@ var VOCAB_FILE={
 "sk": [
 "boucle d oreille"
 ],
-"exf": "« La femme met la boucle d'oreille à son oreille. »"
+"exf": "« La femme met la boucle d'oreille à son oreille. »",
+"r": "ق ر ط"
 },
 {
 "ar": "قَارِعَةٌ",
@@ -94059,7 +95617,8 @@ var VOCAB_FILE={
 "sk": [
 "indice contextuel"
 ],
-"exf": "Ce qui indique ce que vise le propos."
+"exf": "Ce qui indique ce que vise le propos.",
+"r": "ق ر ن"
 }
 ]
 },
@@ -94095,7 +95654,8 @@ var VOCAB_FILE={
 "sk": [
 "héberger"
 ],
-"exf": "« Il a hébergé l'invité » : il l'a honoré et nourri."
+"exf": "« Il a hébergé l'invité » : il l'a honoré et nourri.",
+"r": "ق ر ي"
 },
 {
 "ar": "الْقِسْطُ",
@@ -94178,7 +95738,8 @@ var VOCAB_FILE={
 "sk": [
 "divisions"
 ],
-"exf": "Des divergences d'opinion."
+"exf": "Des divergences d'opinion.",
+"r": "ق س م"
 },
 {
 "ar": "قَسْوَةٌ",
@@ -94202,7 +95763,8 @@ var VOCAB_FILE={
 "dur",
 "cruel"
 ],
-"exf": "= violent, = dur. ≠ doux."
+"exf": "= violent, = dur. ≠ doux.",
+"r": "ق س و"
 },
 {
 "ar": "قَصْدٌ",
@@ -94238,7 +95800,8 @@ var VOCAB_FILE={
 "sk": [
 "poème"
 ],
-"exf": "« Des vers de poésie sur un thème. »"
+"exf": "« Des vers de poésie sur un thème. »",
+"r": "ق ص د"
 },
 {
 "ar": "قِصَرٌ (لِلْعِبَارَةِ)",
@@ -94407,7 +95970,8 @@ var VOCAB_FILE={
 "sk": [
 "baguettes"
 ],
-"exf": "Une sorte de branches dont on fait des arcs."
+"exf": "Une sorte de branches dont on fait des arcs.",
+"r": "ق ض ب"
 },
 {
 "ar": "قَضِيبٌ",
@@ -94430,7 +95994,8 @@ var VOCAB_FILE={
 "sk": [
 "fondre sur"
 ],
-"exf": "Attaquer rapidement d'en haut."
+"exf": "Attaquer rapidement d'en haut.",
+"r": "ق ض ض"
 },
 {
 "ar": "قَضَاءٌ",
@@ -94591,7 +96156,8 @@ var VOCAB_FILE={
 "pl": [
 "قِطَّةٌ",
 "قِطَطٌ"
-]
+],
+"r": "ق ط ط"
 },
 {
 "ar": "الْقَطْعُ",
@@ -94771,7 +96337,8 @@ var VOCAB_FILE={
 "sk": [
 "fondation"
 ],
-"exf": "Une base."
+"exf": "Une base.",
+"r": "ق ع د"
 },
 {
 "ar": "أَقْعَدَ / يُقْعِدُ",
@@ -94822,7 +96389,8 @@ var VOCAB_FILE={
 "sk": [
 "gant"
 ],
-"exf": "(Un vêtement pour la main.)"
+"exf": "(Un vêtement pour la main.)",
+"r": "ق ف ز"
 },
 {
 "ar": "قُفْلٌ",
@@ -94845,7 +96413,8 @@ var VOCAB_FILE={
 "sk": [
 "devenir désert"
 ],
-"exf": "« Le lieu est devenu désert » : il s'est vidé de ses habitants."
+"exf": "« Le lieu est devenu désert » : il s'est vidé de ses habitants.",
+"r": "ق ف ر"
 },
 {
 "ar": "قَلَبَ / يَقْلِبُ (2)",
@@ -94868,7 +96437,8 @@ var VOCAB_FILE={
 "sk": [
 "iqlâb tajwîd"
 ],
-"exf": "Transformer le nûn quiescent ou le tanwîn en mîm, avec nasalisation."
+"exf": "Transformer le nûn quiescent ou le tanwîn en mîm, avec nasalisation.",
+"r": "ق ل ب"
 },
 {
 "ar": "تَقَالِيدُ",
@@ -94912,7 +96482,8 @@ var VOCAB_FILE={
 "sk": [
 "se rétrécir"
 ],
-"exf": "Son volume a diminué."
+"exf": "Son volume a diminué.",
+"r": "ق ل ص"
 },
 {
 "ar": "قَلْعَةٌ",
@@ -94971,7 +96542,8 @@ var VOCAB_FILE={
 "sk": [
 "qalqala"
 ],
-"exf": "« Les lettres de la qalqala » : le qâf, le tâ', le bâ', le jîm et le dâl."
+"exf": "« Les lettres de la qalqala » : le qâf, le tâ', le bâ', le jîm et le dâl.",
+"r": "ق ل ق ل"
 },
 {
 "ar": "الْقَلَاقِلُ",
@@ -94982,7 +96554,8 @@ var VOCAB_FILE={
 "sk": [
 "troubles"
 ],
-"exf": "Les troubles politiques."
+"exf": "Les troubles politiques.",
+"r": "ق ل ق ل"
 },
 {
 "ar": "أَقَلَّ / يُقِلُّ",
@@ -94993,7 +96566,8 @@ var VOCAB_FILE={
 "sk": [
 "porter"
 ],
-"exf": "= porter."
+"exf": "= porter.",
+"r": "ق ل ل"
 },
 {
 "ar": "الْقَمْعُ",
@@ -95004,7 +96578,8 @@ var VOCAB_FILE={
 "sk": [
 "répression"
 ],
-"exf": "« La répression de la sédition » : y mettre fin."
+"exf": "« La répression de la sédition » : y mettre fin.",
+"r": "ق م ع"
 },
 {
 "ar": "تَقْلِيمٌ",
@@ -95027,7 +96602,8 @@ var VOCAB_FILE={
 "sk": [
 "sommets"
 ],
-"exf": "« Les sommets des montagnes » : leurs cimes."
+"exf": "« Les sommets des montagnes » : leurs cimes.",
+"r": "ق م م"
 },
 {
 "ar": "قِمَّةٌ",
@@ -95038,7 +96614,8 @@ var VOCAB_FILE={
 "sk": [
 "sommet"
 ],
-"exf": "« Le sommet de la montagne » : son point le plus haut."
+"exf": "« Le sommet de la montagne » : son point le plus haut.",
+"r": "ق م م"
 },
 {
 "ar": "قَنْطَرَةٌ",
@@ -95085,7 +96662,8 @@ var VOCAB_FILE={
 "sk": [
 "reculer"
 ],
-"exf": "Il est revenu en arrière."
+"exf": "Il est revenu en arrière.",
+"r": "ق ه ق ر"
 },
 {
 "ar": "أَقْوَاتٌ (ج)",
@@ -95120,7 +96698,8 @@ var VOCAB_FILE={
 "sk": [
 "parenthèses"
 ],
-"exf": "Un signe d'écriture, comme ceci ( )."
+"exf": "Un signe d'écriture, comme ceci ( ).",
+"r": "ق و س"
 },
 {
 "ar": "قَوَّضَ / يُقَوِّضُ",
@@ -95155,7 +96734,8 @@ var VOCAB_FILE={
 "sk": [
 "se relever"
 ],
-"exf": "Il a retrouvé son activité et sa force."
+"exf": "Il a retrouvé son activité et sa force.",
+"r": "ق و م"
 }
 ]
 },
@@ -95267,7 +96847,8 @@ var VOCAB_FILE={
 "sk": [
 "maqâmât"
 ],
-"exf": "Un genre littéraire composé de courtes histoires écrites en prose rimée."
+"exf": "Un genre littéraire composé de courtes histoires écrites en prose rimée.",
+"r": "ق و م"
 },
 {
 "ar": "قَوَّمَ / يُقَوِّمُ (2)",
@@ -95386,7 +96967,8 @@ var VOCAB_FILE={
 "sk": [
 "plaine basse"
 ],
-"exf": "Une terre basse."
+"exf": "Une terre basse.",
+"r": "ق و ع"
 }
 ]
 },
@@ -95486,7 +97068,8 @@ var VOCAB_FILE={
 "sk": [
 "bloc"
 ],
-"exf": "« Un bloc islamique » : une unité, = une union."
+"exf": "« Un bloc islamique » : une unité, = une union.",
+"r": "ك ت ل"
 },
 {
 "ar": "أَكْتَمُ (لِلتَّفْضِيلِ)",
@@ -95497,7 +97080,8 @@ var VOCAB_FILE={
 "sk": [
 "plus discret"
 ],
-"exf": "= qui garde mieux le secret."
+"exf": "= qui garde mieux le secret.",
+"r": "ك ت م"
 },
 {
 "ar": "كَثَبٌ",
@@ -95508,7 +97092,8 @@ var VOCAB_FILE={
 "sk": [
 "de près"
 ],
-"exf": "« De près » : d'un endroit proche."
+"exf": "« De près » : d'un endroit proche.",
+"r": "ك ث ب"
 },
 {
 "ar": "كَدَحَ / يَكْدَحُ",
@@ -95543,7 +97128,8 @@ var VOCAB_FILE={
 "sk": [
 "en démenti"
 ],
-"exf": "= pour démentir."
+"exf": "= pour démentir.",
+"r": "ك ذ ب"
 },
 {
 "ar": "كَوَارِثُ",
@@ -95554,7 +97140,8 @@ var VOCAB_FILE={
 "sk": [
 "catastrophes"
 ],
-"exf": "= malheurs."
+"exf": "= malheurs.",
+"r": "ك ر ث"
 },
 {
 "ar": "كَرَّةٌ",
@@ -95593,7 +97180,8 @@ var VOCAB_FILE={
 "pl": [
 "كُرَّاسَةٌ",
 "كَرَارِيسُ"
-]
+],
+"r": "ك ر س"
 },
 {
 "ar": "كَرَامَةٌ",
@@ -95679,7 +97267,8 @@ var VOCAB_FILE={
 "sk": [
 "écorcher"
 ],
-"exf": "« Il a écorché la peau » : il l'a ôtée de la chair au couteau peu à peu."
+"exf": "« Il a écorché la peau » : il l'a ôtée de la chair au couteau peu à peu.",
+"r": "ك ش ط"
 },
 {
 "ar": "كَشْفٌ",
@@ -95739,7 +97328,8 @@ var VOCAB_FILE={
 "sk": [
 "gâteau"
 ],
-"exf": "Une sorte de pâtisserie."
+"exf": "Une sorte de pâtisserie.",
+"r": "ك ع ك"
 },
 {
 "ar": "أَكْفَأُ (لِلتَّفْضِيلِ)",
@@ -95790,7 +97380,8 @@ var VOCAB_FILE={
 "pl": [
 "كَفٌّ",
 "أَكُفٌّ"
-]
+],
+"r": "ك ف ف"
 },
 {
 "ar": "كَافَّةً",
@@ -95802,7 +97393,8 @@ var VOCAB_FILE={
 "tous",
 "ensemble"
 ],
-"exf": "= en général, = tous ensemble."
+"exf": "= en général, = tous ensemble.",
+"r": "ك ف ف"
 },
 {
 "ar": "كَفَلَ / يَكْفُلُ",
@@ -95826,7 +97418,8 @@ var VOCAB_FILE={
 "élever",
 "prendre en charge"
 ],
-"exf": "= il l'a élevé."
+"exf": "= il l'a élevé.",
+"r": "ك ف ل"
 },
 {
 "ar": "كِفْلٌ",
@@ -95953,7 +97546,8 @@ var VOCAB_FILE={
 "sk": [
 "pâturage"
 ],
-"exf": "= herbe, = herbes."
+"exf": "= herbe, = herbes.",
+"r": "ك ل أ"
 },
 {
 "ar": "الْكِلَابُ (ج)",
@@ -95981,7 +97575,8 @@ var VOCAB_FILE={
 "fardeau",
 "dépendant"
 ],
-"exf": "= le faible, celui qui dépend d'autrui."
+"exf": "= le faible, celui qui dépend d'autrui.",
+"r": "ك ل ل"
 },
 {
 "ar": "كُلِّيٌّ",
@@ -95992,7 +97587,8 @@ var VOCAB_FILE={
 "sk": [
 "global"
 ],
-"exf": "= global. ≠ partiel."
+"exf": "= global. ≠ partiel.",
+"r": "ك ل ل"
 },
 {
 "ar": "إِكْلِيلٌ",
@@ -96040,7 +97636,8 @@ var VOCAB_FILE={
 "sk": [
 "chagrin profond"
 ],
-"exf": "Une grande tristesse."
+"exf": "Une grande tristesse.",
+"r": "ك م د"
 },
 {
 "ar": "كَمُلَ / يَكْمُلُ",
@@ -96087,7 +97684,8 @@ var VOCAB_FILE={
 "sk": [
 "manche"
 ],
-"exf": "La partie du vêtement ou de la chemise qui couvre le bras."
+"exf": "La partie du vêtement ou de la chemise qui couvre le bras.",
+"r": "ك م م"
 },
 {
 "ar": "كَنَزَ / يَكْنِزُ (2)",
@@ -96134,7 +97732,8 @@ var VOCAB_FILE={
 "sk": [
 "église"
 ],
-"exf": "= le lieu de culte des chrétiens."
+"exf": "= le lieu de culte des chrétiens.",
+"r": "ك ن س"
 },
 {
 "ar": "كَنَائِسُ (ج)",
@@ -96149,7 +97748,8 @@ var VOCAB_FILE={
 "pl": [
 "كَنِيسَةٌ",
 "كَنَائِسُ"
-]
+],
+"r": "ك ن س"
 },
 {
 "ar": "الْكِنَايَةُ",
@@ -96160,7 +97760,8 @@ var VOCAB_FILE={
 "sk": [
 "métonymie kinâya"
 ],
-"exf": "Mentionner une chose en visant ce qui en découle. « Le feu de Hâtim ne s'éteint jamais » : dans cet exemple, c'est une métonymie de la générosité."
+"exf": "Mentionner une chose en visant ce qui en découle. « Le feu de Hâtim ne s'éteint jamais » : dans cet exemple, c'est une métonymie de la générosité.",
+"r": "ك ن ي"
 },
 {
 "ar": "كَاهِنٌ",
@@ -96207,7 +97808,8 @@ var VOCAB_FILE={
 "sk": [
 "cruche"
 ],
-"exf": "(Un récipient pour boire.)"
+"exf": "(Un récipient pour boire.)",
+"r": "ك و ز"
 },
 {
 "ar": "كَوْنٌ (مص) (2)",
@@ -96254,7 +97856,8 @@ var VOCAB_FILE={
 "sk": [
 "se brûler"
 ],
-"exf": "Le feu l'a atteint et il a ressenti la douleur."
+"exf": "Le feu l'a atteint et il a ressenti la douleur.",
+"r": "ك و ي"
 },
 {
 "ar": "مَكَائِدُ (ج)",
@@ -96391,7 +97994,8 @@ var VOCAB_FILE={
 "sk": [
 "intelligence"
 ],
-"exf": "(= raison.)"
+"exf": "(= raison.)",
+"r": "ل ب ب"
 },
 {
 "ar": "اللُّبَابُ",
@@ -96426,7 +98030,8 @@ var VOCAB_FILE={
 "sk": [
 "demeurer"
 ],
-"exf": "= rester."
+"exf": "= rester.",
+"r": "ل ب ث"
 },
 {
 "ar": "أَلْبَسَ / يُلْبِسُ",
@@ -96473,7 +98078,8 @@ var VOCAB_FILE={
 "sk": [
 "me voici à ton service"
 ],
-"exf": "Réponse après réponse. « Me voici, ô mon Seigneur ! »"
+"exf": "Réponse après réponse. « Me voici, ô mon Seigneur ! »",
+"r": "ل ب ي"
 },
 {
 "ar": "لَحْدٌ",
@@ -96508,7 +98114,8 @@ var VOCAB_FILE={
 "sk": [
 "successives"
 ],
-"exf": "= successives. Elles viennent les unes après les autres."
+"exf": "= successives. Elles viennent les unes après les autres.",
+"r": "ل ح ق"
 },
 {
 "ar": "اللَّحْنُ (فِي النَّحْوِ)",
@@ -96543,7 +98150,8 @@ var VOCAB_FILE={
 "sk": [
 "délicieux"
 ],
-"exf": "C'est devenu délicieux."
+"exf": "C'est devenu délicieux.",
+"r": "ل ذ ذ"
 },
 {
 "ar": "أَلْزَمَ / يُلْزِمُ",
@@ -96611,7 +98219,8 @@ var VOCAB_FILE={
 "sk": [
 "fournitures nécessaires"
 ],
-"exf": "Des choses nécessaires."
+"exf": "Des choses nécessaires.",
+"r": "ل ز م"
 },
 {
 "ar": "لَسَعَ / يَلْسَعُ",
@@ -96622,7 +98231,8 @@ var VOCAB_FILE={
 "sk": [
 "piquer"
 ],
-"exf": "« L'abeille l'a piqué » : elle l'a atteint de son dard."
+"exf": "« L'abeille l'a piqué » : elle l'a atteint de son dard.",
+"r": "ل س ع"
 },
 {
 "ar": "اللِّسَانُ (2)",
@@ -96645,7 +98255,8 @@ var VOCAB_FILE={
 "sk": [
 "s évanouir"
 ],
-"exf": "= disparaître peu à peu."
+"exf": "= disparaître peu à peu.",
+"r": "ل ش ي"
 },
 {
 "ar": "لُصُوصٌ (ج)",
@@ -96660,7 +98271,8 @@ var VOCAB_FILE={
 "pl": [
 "لِصٌّ",
 "لُصُوصٌ"
-]
+],
+"r": "ل ص ص"
 },
 {
 "ar": "لُطْفٌ",
@@ -96779,7 +98391,8 @@ var VOCAB_FILE={
 "sk": [
 "envelopper"
 ],
-"exf": "Il l'a rassemblé sur lui-même."
+"exf": "Il l'a rassemblé sur lui-même.",
+"r": "ل ف ف"
 },
 {
 "ar": "أَلْفَافًا",
@@ -96790,7 +98403,8 @@ var VOCAB_FILE={
 "sk": [
 "touffus"
 ],
-"exf": "« Des jardins touffus » : aux arbres nombreux qui s'entremêlent."
+"exf": "« Des jardins touffus » : aux arbres nombreux qui s'entremêlent.",
+"r": "ل ف ف"
 },
 {
 "ar": "أَلْفَى / يُلْفِي",
@@ -96801,7 +98415,8 @@ var VOCAB_FILE={
 "sk": [
 "trouver"
 ],
-"exf": "= trouver. « J'ai trouvé l'islam grandiose. »"
+"exf": "= trouver. « J'ai trouvé l'islam grandiose. »",
+"r": "ل ف ي"
 }
 ]
 },
@@ -96838,7 +98453,8 @@ var VOCAB_FILE={
 "sk": [
 "pollen"
 ],
-"exf": "« L'abeille transporte avec ses pattes les grains de pollen » : les grains mâles des fleurs vers les femelles."
+"exf": "« L'abeille transporte avec ses pattes les grains de pollen » : les grains mâles des fleurs vers les femelles.",
+"r": "ل ق ح"
 },
 {
 "ar": "لَقْطٌ (مص)",
@@ -96897,7 +98513,8 @@ var VOCAB_FILE={
 "sk": [
 "aperçus"
 ],
-"exf": "Des regards rapides."
+"exf": "Des regards rapides.",
+"r": "ل م ح"
 },
 {
 "ar": "تَلَمَّسَ / يَتَلَمَّسُ",
@@ -96920,7 +98537,8 @@ var VOCAB_FILE={
 "sk": [
 "fautes vénielles"
 ],
-"exf": "Les petits péchés."
+"exf": "Les petits péchés.",
+"r": "ل م م"
 },
 {
 "ar": "الْتِهَابٌ",
@@ -96968,7 +98586,8 @@ var VOCAB_FILE={
 "sk": [
 "souillés pécheurs"
 ],
-"exf": "Les pécheurs."
+"exf": "Les pécheurs.",
+"r": "ل و ث"
 },
 {
 "ar": "لَاذَ / يَلُوذُ (بِ)",
@@ -96979,7 +98598,8 @@ var VOCAB_FILE={
 "sk": [
 "se réfugier"
 ],
-"exf": "= se réfugier."
+"exf": "= se réfugier.",
+"r": "ل و ذ"
 },
 {
 "ar": "لَوْنٌ",
@@ -97014,7 +98634,8 @@ var VOCAB_FILE={
 "sk": [
 "étendard"
 ],
-"exf": "= le pouvoir, = l'étendard."
+"exf": "= le pouvoir, = l'étendard.",
+"r": "ل و ي"
 },
 {
 "ar": "اللِّيرَةُ",
@@ -97048,7 +98669,8 @@ var VOCAB_FILE={
 "sk": [
 "ménagement"
 ],
-"exf": "Lâyana (verbe)."
+"exf": "Lâyana (verbe).",
+"r": "ل ي ن"
 }
 ]
 },
@@ -97189,7 +98811,8 @@ var VOCAB_FILE={
 "sk": [
 "vessie"
 ],
-"exf": "Le réservoir de l'urine avant sa sortie."
+"exf": "Le réservoir de l'urine avant sa sortie.",
+"r": "م ث ن"
 },
 {
 "ar": "الْمَجْدُ",
@@ -97236,7 +98859,8 @@ var VOCAB_FILE={
 "sk": [
 "rendre mazdéen"
 ],
-"exf": "« Il l'a rendu mazdéen. »"
+"exf": "« Il l'a rendu mazdéen. »",
+"r": "م ج س"
 },
 {
 "ar": "مَجُوسِيٌّ",
@@ -97247,7 +98871,8 @@ var VOCAB_FILE={
 "sk": [
 "mazdéen"
 ],
-"exf": "= adorateur du feu."
+"exf": "= adorateur du feu.",
+"r": "م ج س"
 },
 {
 "ar": "مَحَقَ / يَمْحَقُ",
@@ -97258,7 +98883,8 @@ var VOCAB_FILE={
 "sk": [
 "anéantir"
 ],
-"exf": "« Il l'a anéanti » : il l'a fait disparaître ainsi que ses traces."
+"exf": "« Il l'a anéanti » : il l'a fait disparaître ainsi que ses traces.",
+"r": "م ح ق"
 },
 {
 "ar": "امْتَحَنَ / يَمْتَحِنُ (2)",
@@ -97281,7 +98907,8 @@ var VOCAB_FILE={
 "sk": [
 "fendre les flots"
 ],
-"exf": "« Le navire a fendu les vagues » = il les a traversées et s'est avancé au milieu."
+"exf": "« Le navire a fendu les vagues » = il les a traversées et s'est avancé au milieu.",
+"r": "م خ ر"
 },
 {
 "ar": "الْمُدُّ",
@@ -97292,7 +98919,8 @@ var VOCAB_FILE={
 "sk": [
 "mudd mesure"
 ],
-"exf": "Une mesure de capacité équivalant à environ un demi-kilo."
+"exf": "Une mesure de capacité équivalant à environ un demi-kilo.",
+"r": "م د د"
 },
 {
 "ar": "الْمَدُّ اللَّازِمُ (فِي التَّجْوِيدِ)",
@@ -97303,7 +98931,8 @@ var VOCAB_FILE={
 "sk": [
 "prolongation obligatoire"
 ],
-"exf": "Prolonger la lettre de six temps ; c'est une prolongation obligatoire."
+"exf": "Prolonger la lettre de six temps ; c'est une prolongation obligatoire.",
+"r": "م د د"
 },
 {
 "ar": "الْمَدُّ اللَّازِمُ الْمُثَقَّلُ",
@@ -97314,7 +98943,8 @@ var VOCAB_FILE={
 "sk": [
 "prolongation lourde"
 ],
-"exf": "La prolongation suivie d'une lettre redoublée."
+"exf": "La prolongation suivie d'une lettre redoublée.",
+"r": "م د د"
 },
 {
 "ar": "الْمَدُّ اللَّازِمُ الْمُخَفَّفُ",
@@ -97325,7 +98955,8 @@ var VOCAB_FILE={
 "sk": [
 "prolongation légère"
 ],
-"exf": "La prolongation suivie d'une lettre quiescente."
+"exf": "La prolongation suivie d'une lettre quiescente.",
+"r": "م د د"
 }
 ]
 },
@@ -97345,7 +98976,8 @@ var VOCAB_FILE={
 "sk": [
 "lettres de prolongation"
 ],
-"exf": "Les lettres qui prolongent le son : l'alif, le wâw et le yâ' précédés de voyelles qui leur correspondent."
+"exf": "Les lettres qui prolongent le son : l'alif, le wâw et le yâ' précédés de voyelles qui leur correspondent.",
+"r": "م د د"
 },
 {
 "ar": "مَدِيدٌ - مَدِيدَةٌ",
@@ -97368,7 +99000,8 @@ var VOCAB_FILE={
 "sk": [
 "civil"
 ],
-"exf": "« Les transactions civiles » : les transactions non religieuses."
+"exf": "« Les transactions civiles » : les transactions non religieuses.",
+"r": "م د ن"
 },
 {
 "ar": "الْمِرَاءُ",
@@ -97379,7 +99012,8 @@ var VOCAB_FILE={
 "sk": [
 "polémique stérile"
 ],
-"exf": "La dispute fondée sur le faux."
+"exf": "La dispute fondée sur le faux.",
+"r": "م ر ي"
 },
 {
 "ar": "اسْتَمْرَأَ / يَسْتَمْرِئُ",
@@ -97438,7 +99072,8 @@ var VOCAB_FILE={
 "sk": [
 "amer"
 ],
-"exf": "De goût désagréable. « Ce médicament est amer. »"
+"exf": "De goût désagréable. « Ce médicament est amer. »",
+"r": "م ر ر"
 },
 {
 "ar": "مَرْمَرٌ",
@@ -97449,7 +99084,8 @@ var VOCAB_FILE={
 "sk": [
 "marbre"
 ],
-"exf": "Une sorte de marbre de qualité."
+"exf": "Une sorte de marbre de qualité.",
+"r": "م ر م ر"
 },
 {
 "ar": "مَرِيرٌ - مَرِيرَةٌ",
@@ -97736,7 +99372,8 @@ var VOCAB_FILE={
 "sk": [
 "colique"
 ],
-"exf": "= une douleur au ventre."
+"exf": "= une douleur au ventre.",
+"r": "م غ ص"
 },
 {
 "ar": "الْمَمْقُوتُ",
@@ -97747,7 +99384,8 @@ var VOCAB_FILE={
 "sk": [
 "détesté"
 ],
-"exf": "= le détesté. ≠ l'aimé."
+"exf": "= le détesté. ≠ l'aimé.",
+"r": "م ق ت"
 },
 {
 "ar": "مَكَّنَ / يُمَكِّنُ",
@@ -97822,7 +99460,8 @@ var VOCAB_FILE={
 "pl": [
 "مَمْلَكَةٌ",
 "مَمَالِكُ"
-]
+],
+"r": "م ل ك"
 },
 {
 "ar": "مَلَلٌ",
@@ -97833,7 +99472,8 @@ var VOCAB_FILE={
 "sk": [
 "ennui"
 ],
-"exf": "Le sentiment de fatigue et de lassitude d'un état ou d'un travail. ≠ le désir."
+"exf": "Le sentiment de fatigue et de lassitude d'un état ou d'un travail. ≠ le désir.",
+"r": "م ل ل"
 },
 {
 "ar": "الْمَنِيعَةُ",
@@ -97844,7 +99484,8 @@ var VOCAB_FILE={
 "sk": [
 "imprenable"
 ],
-"exf": "= solides. Qui empêchent l'ennemi d'y entrer. « Ce sont des forteresses imprenables. »"
+"exf": "= solides. Qui empêchent l'ennemi d'y entrer. « Ce sont des forteresses imprenables. »",
+"r": "م ن ع"
 },
 {
 "ar": "تَمَنَّعَ / يَتَمَنَّعُ",
@@ -97867,7 +99508,8 @@ var VOCAB_FILE={
 "sk": [
 "accorder une grâce"
 ],
-"exf": "« Allah nous a accordé une grâce » : Il nous a comblés."
+"exf": "« Allah nous a accordé une grâce » : Il nous a comblés.",
+"r": "م ن ن"
 },
 {
 "ar": "الْمُنَى",
@@ -97928,7 +99570,8 @@ var VOCAB_FILE={
 "âme",
 "coeur"
 ],
-"exf": "Un sang épais dans le cœur ; s'il disparaît, la personne meurt. « Cet enfant est l'âme de mon cœur » : il m'est infiniment cher."
+"exf": "Un sang épais dans le cœur ; s'il disparaît, la personne meurt. « Cet enfant est l'âme de mon cœur » : il m'est infiniment cher.",
+"r": "م ه ج"
 },
 {
 "ar": "الْمِهَادُ",
@@ -97953,7 +99596,8 @@ var VOCAB_FILE={
 "mission",
 "tâche"
 ],
-"exf": "= œuvre."
+"exf": "= œuvre.",
+"r": "ه م م"
 },
 {
 "ar": "الْمِهَنُ (ج)",
@@ -98016,7 +99660,8 @@ var VOCAB_FILE={
 "sk": [
 "vagues"
 ],
-"exf": "L'eau de la mer et du fleuve quand elle s'élève."
+"exf": "L'eau de la mer et du fleuve quand elle s'élève.",
+"r": "م و ج"
 },
 {
 "ar": "مِيزَةٌ",
@@ -98027,7 +99672,8 @@ var VOCAB_FILE={
 "sk": [
 "caractéristique"
 ],
-"exf": "Une marque particulière."
+"exf": "Une marque particulière.",
+"r": "م ي ز"
 },
 {
 "ar": "مَيَّزَ / يُمَيِّزُ",
@@ -98110,7 +99756,8 @@ var VOCAB_FILE={
 "sk": [
 "caractéristiques"
 ],
-"exf": "Les qualités particulières."
+"exf": "Les qualités particulières.",
+"r": "م ي ز"
 },
 {
 "ar": "الْمِيلُ",
@@ -98218,7 +99865,8 @@ var VOCAB_FILE={
 "sk": [
 "accents"
 ],
-"exf": "Les endroits où l'on appuie la prononciation de la lettre."
+"exf": "Les endroits où l'on appuie la prononciation de la lettre.",
+"r": "ن ب ر"
 },
 {
 "ar": "مَنَابِرُ (ج)",
@@ -98269,7 +99917,8 @@ var VOCAB_FILE={
 "sk": [
 "déduit"
 ],
-"exf": "Ce qui est tiré d'autre chose, extrait d'autre chose."
+"exf": "Ce qui est tiré d'autre chose, extrait d'autre chose.",
+"r": "ن ب ط"
 },
 {
 "ar": "نَابِعٌ - نَابِعَةٌ (مِنْ)",
@@ -98444,7 +100093,8 @@ var VOCAB_FILE={
 "sk": [
 "sculpter"
 ],
-"exf": "« Il a sculpté la pierre » : il lui a donné la forme qu'il voulait."
+"exf": "« Il a sculpté la pierre » : il lui a donné la forme qu'il voulait.",
+"r": "ن ح ت"
 },
 {
 "ar": "مُتَنَاحِرَةٌ",
@@ -98455,7 +100105,8 @@ var VOCAB_FILE={
 "sk": [
 "qui s entretuent"
 ],
-"exf": "« Des groupes qui s'entretuent » : ils se combattent les uns les autres."
+"exf": "« Des groupes qui s'entretuent » : ils se combattent les uns les autres.",
+"r": "ن ح ر"
 },
 {
 "ar": "النِّحْلَةُ",
@@ -98489,7 +100140,8 @@ var VOCAB_FILE={
 "direction",
 "aspect"
 ],
-"exf": "= direction, = côté."
+"exf": "= direction, = côté.",
+"r": "ن ح و"
 },
 {
 "ar": "النَّوَاحِي (ج)",
@@ -98512,7 +100164,8 @@ var VOCAB_FILE={
 "sk": [
 "élire"
 ],
-"exf": "Il a choisi."
+"exf": "Il a choisi.",
+"r": "ن خ ب"
 },
 {
 "ar": "نَخِرٌ - نَخِرَةٌ",
@@ -98524,7 +100177,8 @@ var VOCAB_FILE={
 "carié",
 "vermoulu"
 ],
-"exf": "Creux à l'intérieur. « Des os vermoulus » : leur intérieur est décomposé."
+"exf": "Creux à l'intérieur. « Des os vermoulus » : leur intérieur est décomposé.",
+"r": "ن خ ر"
 },
 {
 "ar": "النَّخِيلُ",
@@ -98535,7 +100189,8 @@ var VOCAB_FILE={
 "sk": [
 "palmiers"
 ],
-"exf": "= les palmiers."
+"exf": "= les palmiers.",
+"r": "ن خ ل"
 },
 {
 "ar": "النَّدْبُ",
@@ -98582,7 +100237,8 @@ var VOCAB_FILE={
 "sk": [
 "dénonciation"
 ],
-"exf": "Montrer les défauts."
+"exf": "Montrer les défauts.",
+"r": "ن د د"
 },
 {
 "ar": "نَدَرَ / يَنْدُرُ",
@@ -98633,7 +100289,8 @@ var VOCAB_FILE={
 "sk": [
 "émigrer"
 ],
-"exf": "= émigrer par contrainte."
+"exf": "= émigrer par contrainte.",
+"r": "ن ز ح"
 },
 {
 "ar": "النَّزْعُ",
@@ -98680,7 +100337,8 @@ var VOCAB_FILE={
 "sk": [
 "disputer"
 ],
-"exf": "Il a voulu la lui prendre par la force."
+"exf": "Il a voulu la lui prendre par la force.",
+"r": "ن ز ع"
 },
 {
 "ar": "انْتَزَعَ / يَنْتَزِعُ",
@@ -98727,7 +100385,8 @@ var VOCAB_FILE={
 "sk": [
 "saigner"
 ],
-"exf": "= couler. « Le sang a coulé » : il s'est écoulé abondamment."
+"exf": "= couler. « Le sang a coulé » : il s'est écoulé abondamment.",
+"r": "ن ز ف"
 },
 {
 "ar": "نَازَلَ / يُنَازِلُ",
@@ -98899,7 +100558,8 @@ var VOCAB_FILE={
 "sk": [
 "tissus"
 ],
-"exf": "« Les tissus du corps » : les couches dont se compose le corps au-dessus des os."
+"exf": "« Les tissus du corps » : les couches dont se compose le corps au-dessus des os.",
+"r": "ن س ج"
 },
 {
 "ar": "نَسْخٌ",
@@ -99022,7 +100682,8 @@ var VOCAB_FILE={
 "sk": [
 "formes du pèlerinage"
 ],
-"exf": "« Les formes du hajj » = ses sortes, comme l'ifrâd, le tamattuʿ ou le qirân."
+"exf": "« Les formes du hajj » = ses sortes, comme l'ifrâd, le tamattuʿ ou le qirân.",
+"r": "ن س ك"
 },
 {
 "ar": "نُسَّاكٌ (ج)",
@@ -99045,7 +100706,8 @@ var VOCAB_FILE={
 "sk": [
 "descendance"
 ],
-"exf": "= les enfants."
+"exf": "= les enfants.",
+"r": "ن س ل"
 },
 {
 "ar": "نِسْوَةٌ",
@@ -99056,7 +100718,8 @@ var VOCAB_FILE={
 "sk": [
 "femmes"
 ],
-"exf": "Le groupe des femmes, un groupe de femmes."
+"exf": "Le groupe des femmes, un groupe de femmes.",
+"r": "ن س و"
 },
 {
 "ar": "الْإِنْسَانِيَّةُ",
@@ -99244,7 +100907,8 @@ var VOCAB_FILE={
 "sk": [
 "anges qui retirent doucement"
 ],
-"exf": "Les anges qui retirent les âmes des croyants à la mort."
+"exf": "Les anges qui retirent les âmes des croyants à la mort.",
+"r": "ن ش ط"
 },
 {
 "ar": "النَّصَبُ",
@@ -99363,7 +101027,8 @@ var VOCAB_FILE={
 "sk": [
 "faire cuire"
 ],
-"exf": "« Il a fait cuire la viande » : il l'a cuisinée."
+"exf": "« Il a fait cuire la viande » : il l'a cuisinée.",
+"r": "ن ض ج"
 }
 ]
 },
@@ -99407,7 +101072,8 @@ var VOCAB_FILE={
 "sk": [
 "bête tuée d un coup de corne"
 ],
-"exf": "= celle qui a été tuée d'un coup de corne."
+"exf": "= celle qui a été tuée d'un coup de corne.",
+"r": "ن ط ح"
 },
 {
 "ar": "نُطْفَةٌ",
@@ -99418,7 +101084,8 @@ var VOCAB_FILE={
 "sk": [
 "goutte de sperme"
 ],
-"exf": "Le liquide séminal de l'homme."
+"exf": "Le liquide séminal de l'homme.",
+"r": "ن ط ف"
 },
 {
 "ar": "إِنْظَارٌ",
@@ -99530,7 +101197,8 @@ var VOCAB_FILE={
 "sk": [
 "poème didactique"
 ],
-"exf": "= poème."
+"exf": "= poème.",
+"r": "ن ظ م"
 },
 {
 "ar": "نَعَتَ / يَنْعَتُ",
@@ -99581,7 +101249,8 @@ var VOCAB_FILE={
 "sk": [
 "qualifié"
 ],
-"exf": "= le qualifié."
+"exf": "= le qualifié.",
+"r": "ن ع ت"
 },
 {
 "ar": "النَّعْشُ",
@@ -99592,7 +101261,8 @@ var VOCAB_FILE={
 "sk": [
 "cercueil"
 ],
-"exf": "Une planche sur laquelle on porte le mort."
+"exf": "Une planche sur laquelle on porte le mort.",
+"r": "ن ع ش"
 },
 {
 "ar": "مَنْفَذٌ",
@@ -99615,7 +101285,8 @@ var VOCAB_FILE={
 "sk": [
 "crier corbeau"
 ],
-"exf": "= crier."
+"exf": "= crier.",
+"r": "ن ع ق"
 },
 {
 "ar": "الْأَنْعَامُ",
@@ -99695,7 +101366,8 @@ var VOCAB_FILE={
 "sk": [
 "fontaine"
 ],
-"exf": "Un tuyau d'où l'eau sort et jaillit vers le haut ; on en orne les places publiques."
+"exf": "Un tuyau d'où l'eau sort et jaillit vers le haut ; on en orne les places publiques.",
+"r": "ن ف ر"
 },
 {
 "ar": "النُّفَسَاءُ",
@@ -99746,7 +101418,8 @@ var VOCAB_FILE={
 "sk": [
 "respiratoire"
 ],
-"exf": "« L'appareil respiratoire. »"
+"exf": "« L'appareil respiratoire. »",
+"r": "ن ف س"
 },
 {
 "ar": "النَّفَقَةُ",
@@ -99854,7 +101527,8 @@ var VOCAB_FILE={
 "sk": [
 "cloche"
 ],
-"exf": "= cloche."
+"exf": "= cloche.",
+"r": "ن ق س"
 },
 {
 "ar": "نَقْشٌ (مص)",
@@ -99962,7 +101636,8 @@ var VOCAB_FILE={
 "sk": [
 "scripturaire"
 ],
-"exf": "« La preuve scripturaire » : ce qui est transmis du Coran et de la Sunna."
+"exf": "« La preuve scripturaire » : ce qui est transmis du Coran et de la Sunna.",
+"r": "ن ق ل"
 }
 ]
 },
@@ -99994,7 +101669,8 @@ var VOCAB_FILE={
 "sk": [
 "coasser"
 ],
-"exf": "« La grenouille a coassé » : elle a émis un son."
+"exf": "« La grenouille a coassé » : elle a émis un son.",
+"r": "ن ق ن ق"
 },
 {
 "ar": "نَقَاءٌ (مص)",
@@ -100065,7 +101741,8 @@ var VOCAB_FILE={
 "sk": [
 "de réprobation"
 ],
-"exf": "« L'interrogation de réprobation » : une tournure où la phrase sort de l'interrogation pour exprimer fortement le mécontentement."
+"exf": "« L'interrogation de réprobation » : une tournure où la phrase sort de l'interrogation pour exprimer fortement le mécontentement.",
+"r": "ن ك ر"
 },
 {
 "ar": "مُتَنَكِّرٌ",
@@ -100089,7 +101766,8 @@ var VOCAB_FILE={
 "rechute",
 "revers"
 ],
-"exf": "≠ progrès. = un recul soudain."
+"exf": "≠ progrès. = un recul soudain.",
+"r": "ن ك س"
 },
 {
 "ar": "اسْتِنْكَافٌ",
@@ -100100,7 +101778,8 @@ var VOCAB_FILE={
 "sk": [
 "dédain"
 ],
-"exf": "= orgueil, = refus."
+"exf": "= orgueil, = refus.",
+"r": "ن ك ف"
 },
 {
 "ar": "نَكَالٌ",
@@ -100111,7 +101790,8 @@ var VOCAB_FILE={
 "sk": [
 "châtiment exemplaire"
 ],
-"exf": "= tourment, = châtiment."
+"exf": "= tourment, = châtiment.",
+"r": "ن ك ل"
 },
 {
 "ar": "النِّكَايَةُ",
@@ -100122,7 +101802,8 @@ var VOCAB_FILE={
 "sk": [
 "préjudice"
 ],
-"exf": "= le préjudice et la ruse."
+"exf": "= le préjudice et la ruse.",
+"r": "ن ك ي"
 },
 {
 "ar": "نَمَطٌ",
@@ -100134,7 +101815,8 @@ var VOCAB_FILE={
 "modèle",
 "style"
 ],
-"exf": "= sorte, = manière."
+"exf": "= sorte, = manière.",
+"r": "ن م ط"
 },
 {
 "ar": "الْأُنْمُلَةُ",
@@ -100384,7 +102066,8 @@ var VOCAB_FILE={
 "phare",
 "minaret"
 ],
-"exf": "(Un lieu d'où émane la lumière.)"
+"exf": "(Un lieu d'où émane la lumière.)",
+"r": "ن و ر"
 },
 {
 "ar": "نَوَّرَ / يُنَوِّرُ",
@@ -100407,7 +102090,8 @@ var VOCAB_FILE={
 "sk": [
 "escarmouches"
 ],
-"exf": "Des combats légers de temps à autre."
+"exf": "Des combats légers de temps à autre.",
+"r": "ن و ش"
 },
 {
 "ar": "نَاطَ / يَنُوطُ",
@@ -100418,7 +102102,8 @@ var VOCAB_FILE={
 "sk": [
 "suspendre"
 ],
-"exf": "Il a suspendu son arme à l'arbre."
+"exf": "Il a suspendu son arme à l'arbre.",
+"r": "ن و ط"
 },
 {
 "ar": "النُّوقُ (ج)",
@@ -100457,7 +102142,8 @@ var VOCAB_FILE={
 "sk": [
 "portée"
 ],
-"exf": "« Hors de portée » : difficile à atteindre."
+"exf": "« Hors de portée » : difficile à atteindre.",
+"r": "ن ي ل"
 },
 {
 "ar": "الْمُنَاوَلَةُ",
@@ -100468,7 +102154,8 @@ var VOCAB_FILE={
 "sk": [
 "remise de main en main"
 ],
-"exf": "(Que l'acheteur prenne la chose et donne au vendeur son prix.)"
+"exf": "(Que l'acheteur prenne la chose et donne au vendeur son prix.)",
+"r": "ن و ل"
 },
 {
 "ar": "نَوَاةٌ",
@@ -100495,7 +102182,8 @@ var VOCAB_FILE={
 "pl": [
 "نَارٌ",
 "نِيرَانٌ"
-]
+],
+"r": "ن و ر"
 },
 {
 "ar": "النِّيَّةُ",
@@ -100562,7 +102250,8 @@ var VOCAB_FILE={
 "sk": [
 "dénigrer"
 ],
-"exf": "« Il l'a dénigré » : il l'a qualifié de laid. ≠ il l'a loué."
+"exf": "« Il l'a dénigré » : il l'a qualifié de laid. ≠ il l'a loué.",
+"r": "ه ج ن"
 },
 {
 "ar": "هَدَّ / يَهُدُّ",
@@ -100573,7 +102262,8 @@ var VOCAB_FILE={
 "sk": [
 "démolir"
 ],
-"exf": "= démolir. ≠ édifier."
+"exf": "= démolir. ≠ édifier.",
+"r": "ه د د"
 },
 {
 "ar": "تَهْدِيدٌ",
@@ -100596,7 +102286,8 @@ var VOCAB_FILE={
 "sk": [
 "s effondrer"
 ],
-"exf": "= tomber. « La maison s'est effondrée. »"
+"exf": "= tomber. « La maison s'est effondrée. »",
+"r": "ه د د"
 },
 {
 "ar": "أَهْدَرَ / يُهْدِرُ",
@@ -100607,7 +102298,8 @@ var VOCAB_FILE={
 "sk": [
 "déclarer son sang licite"
 ],
-"exf": "« Il a déclaré son sang licite » : il a permis de le tuer."
+"exf": "« Il a déclaré son sang licite » : il a permis de le tuer.",
+"r": "ه د ر"
 },
 {
 "ar": "اسْتَهْدَفَ / يَسْتَهْدِفُ",
@@ -100678,7 +102370,8 @@ var VOCAB_FILE={
 "sk": [
 "se précipiter"
 ],
-"exf": "= se hâter."
+"exf": "= se hâter.",
+"r": "ه ر ع"
 },
 {
 "ar": "هُرْمُونَاتٌ",
@@ -100700,7 +102393,8 @@ var VOCAB_FILE={
 "sk": [
 "se moquer"
 ],
-"exf": "= se moquer."
+"exf": "= se moquer.",
+"r": "ه ز أ"
 },
 {
 "ar": "اهْتَزَّ / يَهْتَزُّ",
@@ -100711,7 +102405,8 @@ var VOCAB_FILE={
 "sk": [
 "trembler"
 ],
-"exf": "Il a bougé violemment."
+"exf": "Il a bougé violemment.",
+"r": "ه ز ز"
 },
 {
 "ar": "هَزِيمَةٌ",
@@ -100759,7 +102454,8 @@ var VOCAB_FILE={
 "sk": [
 "s épanouir"
 ],
-"exf": "La joie est apparue sur lui."
+"exf": "La joie est apparue sur lui.",
+"r": "ه ش ش"
 },
 {
 "ar": "تَهَشَّمَ / يَتَهَشَّمُ",
@@ -100770,7 +102466,8 @@ var VOCAB_FILE={
 "sk": [
 "se briser"
 ],
-"exf": "= se briser."
+"exf": "= se briser.",
+"r": "ه ش م"
 },
 {
 "ar": "مُهَشَّمَةٌ",
@@ -100781,7 +102478,8 @@ var VOCAB_FILE={
 "sk": [
 "brisée"
 ],
-"exf": "= brisée."
+"exf": "= brisée.",
+"r": "ه ش م"
 },
 {
 "ar": "هِضَابٌ (ج)",
@@ -100792,7 +102490,8 @@ var VOCAB_FILE={
 "sk": [
 "plateaux"
 ],
-"exf": "Des hauteurs. Hadba (sing.). Les lieux élevés de la terre."
+"exf": "Des hauteurs. Hadba (sing.). Les lieux élevés de la terre.",
+"r": "ه ض ب"
 },
 {
 "ar": "هَفَا / يَهْفُو",
@@ -100862,7 +102561,8 @@ var VOCAB_FILE={
 "sk": [
 "radieux"
 ],
-"exf": "« Au visage radieux » : la joie s'y voit."
+"exf": "« Au visage radieux » : la joie s'y voit.",
+"r": "ه ل ل"
 },
 {
 "ar": "هَمَسَ / يَهْمِسُ",
@@ -100873,7 +102573,8 @@ var VOCAB_FILE={
 "sk": [
 "chuchoter"
 ],
-"exf": "Il a parlé à voix basse."
+"exf": "Il a parlé à voix basse.",
+"r": "ه م س"
 },
 {
 "ar": "أَهَمَّهُ / يُهِمُّهُ",
@@ -100884,7 +102585,8 @@ var VOCAB_FILE={
 "sk": [
 "préoccuper"
 ],
-"exf": "= l'attrister."
+"exf": "= l'attrister.",
+"r": "ه م م"
 },
 {
 "ar": "هَنِئَ / يَهْنَأُ",
@@ -100907,7 +102609,8 @@ var VOCAB_FILE={
 "sk": [
 "peccadilles"
 ],
-"exf": "De petites erreurs. = peccadilles."
+"exf": "De petites erreurs. = peccadilles.",
+"r": "ه ن و"
 },
 {
 "ar": "التَّهَانِي (ج)",
@@ -100922,7 +102625,8 @@ var VOCAB_FILE={
 "pl": [
 "التَّهْنِئَةُ",
 "التَّهَانِي"
-]
+],
+"r": "ه ن أ"
 },
 {
 "ar": "هَوَّدَ / يُهَوِّدُ",
@@ -101014,7 +102718,8 @@ var VOCAB_FILE={
 "sk": [
 "humiliation"
 ],
-"exf": "= humiliation. ≠ dignité."
+"exf": "= humiliation. ≠ dignité.",
+"r": "ه و ن"
 },
 {
 "ar": "مَهَانَةٌ",
@@ -101025,7 +102730,8 @@ var VOCAB_FILE={
 "sk": [
 "avilissement"
 ],
-"exf": "= avilissement. ≠ dignité."
+"exf": "= avilissement. ≠ dignité.",
+"r": "ه و ن"
 },
 {
 "ar": "مَهِينٌ",
@@ -101125,7 +102831,8 @@ var VOCAB_FILE={
 "sk": [
 "éperdu d amour"
 ],
-"exf": "= l'amoureux, = très épris."
+"exf": "= l'amoureux, = très épris.",
+"r": "ه ي م"
 },
 {
 "ar": "الْمُهَيْمِنُ",
@@ -101137,7 +102844,8 @@ var VOCAB_FILE={
 "prépondérant",
 "gardien"
 ],
-"exf": "« Le Coran prédomine sur les Écritures qui l'ont précédé » : il englobe leurs règles et les dépasse par chaque nouvelle règle qu'il apporte."
+"exf": "« Le Coran prédomine sur les Écritures qui l'ont précédé » : il englobe leurs règles et les dépasse par chaque nouvelle règle qu'il apporte.",
+"r": "ه ي م ن"
 },
 {
 "ar": "هَيْهَاتَ",
@@ -101168,7 +102876,8 @@ var VOCAB_FILE={
 "sk": [
 "fillette enterrée vivante"
 ],
-"exf": "La petite fille enterrée vivante."
+"exf": "La petite fille enterrée vivante.",
+"r": "و أ د"
 },
 {
 "ar": "الْمُوبِقَاتُ",
@@ -101179,7 +102888,8 @@ var VOCAB_FILE={
 "sk": [
 "péchés destructeurs"
 ],
-"exf": "= les grands péchés. Les actes odieux qui précipitent leur auteur dans la Géhenne."
+"exf": "= les grands péchés. Les actes odieux qui précipitent leur auteur dans la Géhenne.",
+"r": "و ب ق"
 },
 {
 "ar": "التَّوَاتُرُ",
@@ -101214,7 +102924,8 @@ var VOCAB_FILE={
 "sk": [
 "favorable"
 ],
-"exf": "= possible, convenable."
+"exf": "= possible, convenable.",
+"r": "أ ت ي"
 },
 {
 "ar": "وَثَبَ / يَثِبُ",
@@ -101237,7 +102948,8 @@ var VOCAB_FILE={
 "sk": [
 "moelleux"
 ],
-"exf": "« Un lit moelleux » : doux, = souple."
+"exf": "« Un lit moelleux » : doux, = souple.",
+"r": "و ث ر"
 },
 {
 "ar": "أَوْثَقُ (لِلتَّفْضِيلِ)",
@@ -101284,7 +102996,8 @@ var VOCAB_FILE={
 "sk": [
 "idolâtrie"
 ],
-"exf": "= l'adoration des idoles."
+"exf": "= l'adoration des idoles.",
+"r": "و ث ن"
 },
 {
 "ar": "الْأَوْثَانُ (ج)",
@@ -101311,7 +103024,8 @@ var VOCAB_FILE={
 "sk": [
 "protection"
 ],
-"exf": "= protection, ce qui empêche de commettre le mal. « Le jeûne est une protection pour celui qui jeûne. »"
+"exf": "= protection, ce qui empêche de commettre le mal. « Le jeûne est une protection pour celui qui jeûne. »",
+"r": "و ج أ"
 },
 {
 "ar": "جِدَةٌ",
@@ -101322,7 +103036,8 @@ var VOCAB_FILE={
 "sk": [
 "aisance"
 ],
-"exf": "= richesse. Que l'homme ait plus que ce dont il a besoin."
+"exf": "= richesse. Que l'homme ait plus que ce dont il a besoin.",
+"r": "و ج د"
 },
 {
 "ar": "الْإِيجَابُ (فِي الْبَيْعِ)",
@@ -101345,7 +103060,8 @@ var VOCAB_FILE={
 "sk": [
 "affectivité"
 ],
-"exf": "Les choses qui concernent le sentiment et l'émotion."
+"exf": "Les choses qui concernent le sentiment et l'émotion.",
+"r": "و ج د"
 },
 {
 "ar": "وَجِيزٌ - وَجِيزَةٌ",
@@ -101428,7 +103144,8 @@ var VOCAB_FILE={
 "sk": [
 "tremblante"
 ],
-"exf": "= agitée."
+"exf": "= agitée.",
+"r": "و ج ف"
 }
 ]
 },
@@ -101448,7 +103165,8 @@ var VOCAB_FILE={
 "sk": [
 "silence morne"
 ],
-"exf": "Le silence accompagné de tristesse."
+"exf": "Le silence accompagné de tristesse.",
+"r": "و ج م"
 },
 {
 "ar": "الْجَاهُ",
@@ -101459,7 +103177,8 @@ var VOCAB_FILE={
 "sk": [
 "prestige"
 ],
-"exf": "= la grandeur."
+"exf": "= la grandeur.",
+"r": "و ج ه"
 },
 {
 "ar": "وَجْهٌ (2)",
@@ -101482,7 +103201,8 @@ var VOCAB_FILE={
 "sk": [
 "points de vue"
 ],
-"exf": "Les différents avis."
+"exf": "Les différents avis.",
+"r": "و ج ه"
 },
 {
 "ar": "وُجُوهُ (النَّاسِ)",
@@ -101581,7 +103301,8 @@ var VOCAB_FILE={
 "sk": [
 "boue"
 ],
-"exf": "= boue."
+"exf": "= boue.",
+"r": "و ح ل"
 },
 {
 "ar": "وُدٌّ",
@@ -101592,7 +103313,8 @@ var VOCAB_FILE={
 "sk": [
 "affection"
 ],
-"exf": "= amour. ≠ haine."
+"exf": "= amour. ≠ haine.",
+"r": "و د د"
 },
 {
 "ar": "الْوَدَاعُ",
@@ -101631,7 +103353,8 @@ var VOCAB_FILE={
 "pl": [
 "الْوَارِثُ",
 "الْوَرَثَةُ"
-]
+],
+"r": "و ر ث"
 },
 {
 "ar": "وِرَاثِيٌّ",
@@ -101642,7 +103365,8 @@ var VOCAB_FILE={
 "sk": [
 "héréditaire"
 ],
-"exf": "« C'est une maladie héréditaire » : les enfants la tiennent de leurs pères."
+"exf": "« C'est une maladie héréditaire » : les enfants la tiennent de leurs pères.",
+"r": "و ر ث"
 },
 {
 "ar": "تُرَاثٌ",
@@ -101701,7 +103425,8 @@ var VOCAB_FILE={
 "sk": [
 "veine jugulaire"
 ],
-"exf": "(= la veine jugulaire.) Une veine du cou où le sang circule vers le cœur."
+"exf": "(= la veine jugulaire.) Une veine du cou où le sang circule vers le cœur.",
+"r": "و ر د"
 },
 {
 "ar": "إِيرَادٌ",
@@ -101743,7 +103468,7 @@ var VOCAB_FILE={
 "ex": "«مَوَارِدُ الدَّخْلِ» : مَصَادِرُ الْمَالِ.",
 "q": 4.68,
 "t": "comm",
-"r": "م ا ر د",
+"r": "و ر د",
 "sk": [
 "ressources"
 ],
@@ -101818,7 +103543,8 @@ var VOCAB_FILE={
 "sk": [
 "hanche"
 ],
-"exf": "= la cuisse."
+"exf": "= la cuisse.",
+"r": "و ر ك"
 },
 {
 "ar": "الْوَرَى",
@@ -101889,7 +103615,8 @@ var VOCAB_FILE={
 "sk": [
 "oie"
 ],
-"exf": "(Un oiseau.)"
+"exf": "(Un oiseau.)",
+"r": "و ز ز"
 },
 {
 "ar": "وَزَعَ / يَزَعُ",
@@ -101937,7 +103664,8 @@ var VOCAB_FILE={
 "parallèle",
 "égaler"
 ],
-"exf": "(= égaler.)"
+"exf": "(= égaler.)",
+"r": "و ز ي"
 },
 {
 "ar": "الْوَسِيطُ",
@@ -102161,7 +103889,8 @@ var VOCAB_FILE={
 "sk": [
 "marquée"
 ],
-"exf": "= marquée, qui porte un signe."
+"exf": "= marquée, qui porte un signe.",
+"r": "و س م"
 },
 {
 "ar": "الْمُوَاسَاةُ",
@@ -102172,7 +103901,8 @@ var VOCAB_FILE={
 "sk": [
 "consolation"
 ],
-"exf": "Alléger la peine de l'affligé."
+"exf": "Alléger la peine de l'affligé.",
+"r": "أ س و"
 },
 {
 "ar": "وَشِيكٌ",
@@ -102271,7 +104001,8 @@ var VOCAB_FILE={
 "sk": [
 "éclaircissement"
 ],
-"exf": "= manifestation, = exposé."
+"exf": "= manifestation, = exposé.",
+"r": "و ض ح"
 },
 {
 "ar": "الْوَضْعُ",
@@ -102341,7 +104072,8 @@ var VOCAB_FILE={
 "sk": [
 "accoucher"
 ],
-"exf": "(= accoucher.)"
+"exf": "(= accoucher.)",
+"r": "و ض ع"
 },
 {
 "ar": "وَضَعَ (حَدًّا) / يَضَعُ",
@@ -102412,7 +104144,8 @@ var VOCAB_FILE={
 "sk": [
 "consolider"
 ],
-"exf": "= renforcer et affermir."
+"exf": "= renforcer et affermir.",
+"r": "و ط د"
 },
 {
 "ar": "أَوْطَانٌ (ج)",
@@ -102579,7 +104312,8 @@ var VOCAB_FILE={
 "sk": [
 "rancune"
 ],
-"exf": "La haine intense."
+"exf": "La haine intense.",
+"r": "و غ ر"
 }
 ]
 },
@@ -102599,7 +104333,8 @@ var VOCAB_FILE={
 "sk": [
 "pénétrer"
 ],
-"exf": "« L'armée a pénétré dans le pays » : elle est entrée dans ses régions intérieures."
+"exf": "« L'armée a pénétré dans le pays » : elle est entrée dans ses régions intérieures.",
+"r": "و غ ل"
 },
 {
 "ar": "تَوَافَدَ / يَتَوَافَدُ",
@@ -102711,7 +104446,8 @@ var VOCAB_FILE={
 "sk": [
 "bête assommée"
 ],
-"exf": "L'animal frappé d'une grosse pierre et qui en meurt."
+"exf": "L'animal frappé d'une grosse pierre et qui en meurt.",
+"r": "و ق ذ"
 },
 {
 "ar": "مُوَقَّرٌ",
@@ -102925,7 +104661,8 @@ var VOCAB_FILE={
 "sk": [
 "abandonner à"
 ],
-"exf": "« Il l'a abandonné à son œuvre » : il l'a laissé sans l'aider."
+"exf": "« Il l'a abandonné à son œuvre » : il l'a laissé sans l'aider.",
+"r": "و ك ل"
 },
 {
 "ar": "وَكِيلٌ (عَلَيْهِ)",
@@ -103021,7 +104758,8 @@ var VOCAB_FILE={
 "sk": [
 "prendre en charge"
 ],
-"exf": "= le préserver et le soutenir."
+"exf": "= le préserver et le soutenir.",
+"r": "و ل ي"
 },
 {
 "ar": "الِاسْتِيلَاءُ (عَلَى الْمَدِينَةِ)",
@@ -103081,7 +104819,8 @@ var VOCAB_FILE={
 "sk": [
 "éclatant"
 ],
-"exf": "Très lumineux."
+"exf": "Très lumineux.",
+"r": "و ه ج"
 },
 {
 "ar": "وَهْمٌ",
