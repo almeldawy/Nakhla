@@ -468,3 +468,10 @@ details.card>summary{padding-block:12px;margin-block:-12px;cursor:pointer}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .card.auto{background:var(--gd)}}
 [data-theme="dark"] .card.auto{background:var(--gd)}
 .btn small{color:inherit}
+/* saisie au clavier */
+.fbar{bottom:var(--kb,0px)}
+html.kbo .fbar{padding-bottom:8px}
+textarea.ti1{display:block;resize:none;overflow:hidden;height:auto;min-height:52px;line-height:1.4;font-size:1.15rem;text-align:center}
+textarea.ti1:focus{outline:none;border-color:var(--b)}
+html.kbo .exv .q{margin-bottom:4px}
+html.kbo .exv .big{font-size:1.6rem;padding:4px 8px}

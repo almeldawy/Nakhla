@@ -424,7 +424,7 @@ function session(ws,title,pool,mode){
    L=shuffle(cur.ws);R=shuffle(cur.ws);
    body=`<div class="q"><div class="sub">Associez les paires</div></div><div class="mt"><div>${L.map((x,j)=>`<button class="opt ar sm" data-s="l" data-j="${j}">${esc(dA(x.a))}</button>`).join("")}</div><div>${R.map((x,j)=>`<button class="opt sm" data-s="r" data-j="${j}">${esc(x.f)}</button>`).join("")}</div></div>`;
   }else if(t=="type"){
-   body=`<div class="q"><div class="sub">Écrivez la traduction en français</div><div class="big ar">${esc(dA(w.a))}</div><button class="sp" id="sp">${SPK}</button></div><input id="ti" class="in" autocomplete="off" autocapitalize="off">`;
+   body=`<div class="q"><div class="sub">Écrivez la traduction en français</div><div class="big ar">${esc(dA(w.a))}</div><button class="sp" id="sp">${SPK}</button></div><textarea id="ti" class="in ti1" rows="1" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" inputmode="text" aria-label="Votre traduction"></textarea>`;
   }else if(t=="vm"||t=="plu"||t=="ant"||t=="pres"||t=="fem"){
    const P=parts(w);let q,sh;
    if(t=="pres"){sh=strp(P[0]);q="Quel est l’inaccompli (المُضَارِع) de ce verbe ?";o=presOpts(w)}
@@ -464,7 +464,7 @@ function session(ws,title,pool,mode){
   const bs=[...app.querySelectorAll(".opt")];
   if(o)bs.forEach((b,j)=>b.onclick=()=>{const c=o[j]===(cor||w);bs.forEach((x,k)=>{x.disabled=true;if(o[k]===(cor||w))x.classList.add("ok")});if(!c)b.classList.add("ko");grade(c,w)});
   if(t=="flash"){$("#rvl").onclick=()=>{$("#fla").hidden=false;$("#fb").innerHTML='<div class="row flr"><button class="btn red" id="fno">Je ne savais pas</button><button class="btn" id="fyes">Je savais</button></div>';$("#fno").onclick=()=>grade(false,w);$("#fyes").onclick=()=>{grade(true,w);$("#nx").click()}}}
-  if(t=="type"){$("#ti").focus();const vf=()=>{const v=norm($("#ti").value);if(!v)return;$("#ti").disabled=true;{const vv=v.replace(/^(l |la |le |les |un |une |des |se |s |etre )/,"");grade(accepted(w).some(a=>a===v||a===vv),w)}};$("#vf").onclick=vf;$("#ti").onkeydown=e=>{if(e.key=="Enter")vf()};$("#idk").onclick=()=>{$("#ti").disabled=true;grade(false,w)}}
+  if(t=="type"){$("#ti").focus();const vf=()=>{const v=norm($("#ti").value);if(!v)return;$("#ti").disabled=true;{const vv=v.replace(/^(l |la |le |les |un |une |des |se |s |etre )/,"");grade(accepted(w).some(a=>a===v||a===vv),w)}};$("#vf").onclick=vf;$("#ti").onkeydown=e=>{if(e.key=="Enter"){e.preventDefault();vf()}};$("#ti").addEventListener("input",e=>{if(/\n/.test(e.target.value)){e.target.value=e.target.value.replace(/\n/g,"");vf()}});$("#idk").onclick=()=>{$("#ti").disabled=true;grade(false,w)}}
   if(t=="ptrans"){const pl=$("#pl"),sel=[];const draw=()=>{pl.innerHTML=sel.map((b,i)=>`<span data-k="${i}">${esc(b.textContent)}</span>`).join("");pl.querySelectorAll("span").forEach(x=>x.onclick=()=>{const b=sel.splice(+x.dataset.k,1)[0];b.disabled=false;b.classList.remove("ok");draw()})};
    bs.forEach(b=>b.onclick=()=>{if(b.disabled)return;b.disabled=true;b.classList.add("ok");sel.push(b);draw()});
    $("#vf").onclick=()=>{if(!sel.length)return;const got=sel.map(b=>b.textContent).join(" "),c=got===w.tk.join(" ");bs.forEach(b=>b.disabled=true);pl.querySelectorAll("span").forEach(x=>x.onclick=null);pl.classList.add(c?"good":"bad");grade(c,w)};$("#idk").onclick=()=>{bs.forEach(b=>b.disabled=true);pl.querySelectorAll("span").forEach(x=>x.onclick=null);grade(false,w)}}
@@ -507,6 +507,8 @@ async function init(){
 function pickFile(){
  app.className="endv";app.innerHTML=`<div class="end">${nk("sad",120)}<h2>Vocabulaire introuvable</h2><p class="sub">Le fichier data/vocabulaire.json n’a pas pu être chargé (ouverture directe de index.html ?). Sélectionnez-le manuellement, ou hébergez le dossier (GitHub Pages, serveur local).</p><input type="file" id="pf" accept=".json,application/json" class="in"></div>`;
  $("#pf").onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{try{const j=JSON.parse(t);if(!j.lecons)throw 0;try{localStorage.setItem("av-vocab",JSON.stringify(j))}catch(x){}setVocab(j);render()}catch(x){alert("Fichier JSON invalide")}})}}
+/* ===== Clavier mobile : la barre du bas reste au-dessus du clavier ===== */
+if(window.visualViewport){const vv=visualViewport,kb=()=>{const h=Math.max(0,Math.round(innerHeight-vv.height-vv.offsetTop));document.documentElement.style.setProperty("--kb",h+"px");document.documentElement.classList.toggle("kbo",h>80);const t=document.activeElement;if(h>80&&t&&t.id==="ti")setTimeout(()=>t.scrollIntoView({block:"center",behavior:"smooth"}),60)};vv.addEventListener("resize",kb);vv.addEventListener("scroll",kb);kb()}
 /* ===== Web app : hors connexion + installation ===== */
 const PWA={st:"",done:0,total:0,dip:null,refused:false,installed:false};
 const isStandalone=()=>matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
