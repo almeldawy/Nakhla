@@ -452,3 +452,19 @@ header h1 .logo{width:38px;height:38px;flex:none;display:block}
 .bkcode{width:100%;min-height:90px;margin-top:10px;font:.75rem/1.3 ui-monospace,monospace;resize:vertical;direction:ltr}
 .bkmsg{margin-top:10px;min-height:1em}.bkmsg:empty{display:none}.bkmsg.ok{color:var(--g);font-weight:700}
 .bkok{margin-top:10px}.sh.bk .btn .ic{width:18px;height:18px;vertical-align:-3px}
+nav{z-index:40}
+.ov{z-index:50}
+/* très petits écrans (320–360 px) : l'en-tête tient sur une ligne */
+@media (max-width:370px){header{gap:4px}header h1 .brand{display:none}header h1{flex:1 1 auto;min-width:0}.chip{padding:3px 6px;font-size:.72rem;gap:3px}.chip .ic{width:14px;height:14px}#th{min-width:36px;min-height:36px}}
+/* audit : lisibilité et zones de toucher */
+details.card>summary{padding-block:12px;margin-block:-12px;cursor:pointer}
+.dots .dl{color:var(--mut);letter-spacing:0;font-size:.9rem}
+.dots s{color:var(--line2)}
+.ordsel button.on{color:var(--bg)}
+.offst.ok,.instok{color:var(--okt)}
+.qchip.warn,.qchip.warn .ic,.warn1{color:var(--kot)}
+.card.auto small{opacity:1}
+.gx .nk{max-width:100%;height:auto}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .card.auto{background:var(--gd)}}
+[data-theme="dark"] .card.auto{background:var(--gd)}
+.btn small{color:inherit}
