@@ -69,7 +69,8 @@ jobs:
           cp android/app/build/outputs/apk/release/app-release.apk Nakhla.apk
           ls -la Nakhla.apk
           unzip -l Nakhla.apk | grep -E "assets/www/(index.html|js/app.js|data/vocabulaire.js)"
-          "$ANDROID_HOME"/build-tools/*/apksigner verify --print-certs Nakhla.apk | head -3 || true
+          AS=$(ls -d "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
+          "$AS" verify --verbose --print-certs Nakhla.apk | grep -E "Verified|Signer #1 certificate DN|SHA-256" 
 
       - name: Publier dans Releases
         uses: softprops/action-gh-release@v2
