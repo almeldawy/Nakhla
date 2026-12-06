@@ -3,7 +3,7 @@
 À relancer après chaque modification du site :  python3 outils/generer-sw.py"""
 import hashlib, json, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-EXCL_DIR = {"outils", ".git", ".github"}
+EXCL_DIR = {"outils", ".git", ".github", "android"}
 EXCL_FILE = {"sw.js", ".DS_Store", "Thumbs.db"}
 files = []
 for d, dirs, fs in os.walk(ROOT):

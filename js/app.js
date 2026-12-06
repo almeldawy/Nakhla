@@ -175,7 +175,7 @@ function progName(ext){return"nakhla-progression-"+today()+"."+(ext||"json")}
 function markBk(){S.bk=today();save()}
 function closeOv(){document.querySelectorAll(".ov").forEach(o=>o.remove())}
 /* Fenêtre d'export : fichier, partage, ou code à copier */
-function exportProg(){const d=progData(),kb=Math.max(1,Math.round(d.length/1024)),canShare=!!navigator.share;
+function exportProg(){const d=progData(),kb=Math.max(1,Math.round(d.length/1024)),canShare=!!navigator.share||APK;
  let CODE="";progCode().then(c=>CODE=c);const o=document.createElement("div");o.className="ov";
  o.innerHTML=`<div class="sh bk" role="dialog" aria-label="Exporter la progression"><h3>Exporter ma progression</h3><p class="sub" style="margin:4px 0 12px">${Object.keys(S.due).length} mots vus · ${S.xp||0} XP · ${kb} Ko. Choisissez une méthode :</p>
  <button class="btn" id="bxf" style="width:100%">${IC(I.dl)} Enregistrer le fichier</button>
@@ -186,8 +186,8 @@ function exportProg(){const d=progData(),kb=Math.max(1,Math.round(d.length/1024)
  <button class="btn sec" id="bxx" style="width:100%;margin-top:12px">Fermer</button></div>`;
  document.body.appendChild(o);o.onclick=e=>{if(e.target===o)o.remove()};const m=o.querySelector("#bxm"),msg=(t,ok)=>{m.textContent=t;m.classList.toggle("ok",!!ok)};
  o.querySelector("#bxx").onclick=()=>o.remove();
- o.querySelector("#bxf").onclick=()=>{try{const u=URL.createObjectURL(new Blob([d],{type:"application/json"})),a=document.createElement("a");a.href=u;a.download=progName();document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),8000);markBk();msg("✓ Fichier « "+progName()+" » enregistré dans vos Téléchargements. S’il n’apparaît pas, utilisez « Partager » ou « Copier le code ».",1)}catch(e){msg("Le téléchargement n’a pas fonctionné ici : utilisez « Partager » ou « Copier le code ».")}};
- const bs=o.querySelector("#bxs");if(bs)bs.onclick=async()=>{bs.disabled=true;msg("Ouverture du partage…");
+ o.querySelector("#bxf").onclick=()=>{if(APK){window.nakhlaSaved=ok=>{if(ok){markBk();msg("✓ Sauvegarde enregistrée à l’emplacement choisi.",1)}else msg("Enregistrement annulé.")};try{NA.saveFile(progName(),d)}catch(e){msg("L’enregistrement n’a pas fonctionné : utilisez « Copier le code ».")}return}try{const u=URL.createObjectURL(new Blob([d],{type:"application/json"})),a=document.createElement("a");a.href=u;a.download=progName();document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),8000);markBk();msg("✓ Fichier « "+progName()+" » enregistré dans vos Téléchargements. S’il n’apparaît pas, utilisez « Partager » ou « Copier le code ».",1)}catch(e){msg("Le téléchargement n’a pas fonctionné ici : utilisez « Partager » ou « Copier le code ».")}};
+ const bs=o.querySelector("#bxs");if(bs)bs.onclick=async()=>{if(APK){let ok=false;try{ok=NA.shareFile(progName("txt"),d)}catch(e){}if(ok){markBk();msg("Choisissez où envoyer la sauvegarde (WhatsApp, e-mail, Drive…).",1)}else msg("Le partage n’a pas fonctionné : utilisez « Copier le code ».");return}bs.disabled=true;msg("Ouverture du partage…");
   /* essais successifs : fichier .txt (accepté partout), fichier .json, puis texte brut */
   const mk=(ext,type)=>{try{const f=new File([d],progName(ext),{type});return !navigator.canShare||navigator.canShare({files:[f]})?{files:[f],title:"Progression Nakhla"}:null}catch(e){return null}};
   const tries=[mk("txt","text/plain"),mk("json","application/json"),{title:"Progression Nakhla",text:CODE||d}].filter(Boolean);let last=null;
@@ -195,7 +195,7 @@ function exportProg(){const d=progData(),kb=Math.max(1,Math.round(d.length/1024)
   bs.disabled=false;const ta=o.querySelector("#bxt");ta.value=CODE||d;ta.hidden=false;let ok=false;try{await navigator.clipboard.writeText(ta.value);ok=true}catch(e){}
   if(!ok){ta.focus();ta.select();try{ok=document.execCommand("copy")}catch(e){}}
   if(ok)markBk();msg("Votre navigateur a refusé le partage ("+(last&&last.name||"erreur")+"). "+(ok?"Le code de sauvegarde a été copié à la place : collez-le dans une note, un e-mail ou un message.":"Sélectionnez le code ci-dessous et copiez-le."),ok)};
- o.querySelector("#bxc").onclick=async()=>{const t=o.querySelector("#bxt"),code=await progCode();t.value=code;t.hidden=false;let ok=false;try{await navigator.clipboard.writeText(code);ok=true}catch(e){}
+ o.querySelector("#bxc").onclick=async()=>{const t=o.querySelector("#bxt"),code=await progCode();t.value=code;t.hidden=false;let ok=false;if(APK){try{ok=NA.copy(code)}catch(e){}}if(!ok)try{await navigator.clipboard.writeText(code);ok=true}catch(e){}
   if(!ok){t.focus();t.select();try{ok=document.execCommand("copy")}catch(e){}}
   if(ok){markBk();msg("✓ Code copié. Collez-le dans une note, un e-mail ou un message pour le garder ; pour le restaurer : Importer › Coller un code.",1)}else msg("Sélectionnez tout le code ci-dessous et copiez-le.")}}
 /* Fenêtre d'import : fichier ou code collé, avec confirmation dans la page */
@@ -232,7 +232,7 @@ let lastTab=null,FC=0;function render(){
 function vPath(v){
  const dn=ALL.filter(isDue).length;let n=0,found=false;
  const AP=autoPlan(),pd=phDue().length,hd=hardList().length,CN0=curNv(),ORDN=(ORD.find(o=>o[0]==(S.ord||"freq"))||[0,""])[1],pl=(n,a,b)=>n+" "+(n>1?b:a);
- let h=mascotHtml(84)+`<button class="card auto" id="auto"><span class="aui">${IC(I.play)}</span><span class="aut"><b>Continuer</b><small>${esc(AP.d)}</small></span></button><div data-instw="home">${instHtml("home")}</div><p class="offst${PWA.st=="ok"?" ok":""}" data-offst role="status" aria-live="polite">${offHtml()}</p>
+ let h=mascotHtml(84)+`<button class="card auto" id="auto"><span class="aui">${IC(I.play)}</span><span class="aut"><b>Continuer</b><small>${esc(AP.d)}</small></span></button>${PWA.upd?`<button class="card updc" id="upd"><b>Nouvelle version de l’application</b><small>${esc(PWA.upd.v)} — touchez pour la télécharger, puis installez-la par-dessus (votre progression est conservée).</small></button>`:""}<div data-instw="home">${instHtml("home")}</div><p class="offst${PWA.st=="ok"?" ok":""}" data-offst role="status" aria-live="polite">${offHtml()}</p>
  <div class="qrow"><button class="qchip${dn>=GATE1?" warn":""}" id="rv">${IC(I.rev)}${dn?dn+" à réviser":"Entraînement libre"}</button>${pd?`<button class="qchip" id="prv">${IC(I.quote)}${pl(pd,"phrase","phrases")}</button>`:""}${hd?`<button class="qchip" id="hdm">${IC(I.book)}${pl(hd,"difficile","difficiles")}</button>`:""}</div>
  <div class="prow">${NVS().length>1||ordBar()?`<button class="pick" id="pk" aria-haspopup="dialog"><span><small class="sub">Parcours${ORDN?` · ${esc(ORDN)}`:""}</small><b>${THN[THK[CN0-1]][0]}</b></span>${CHEV}</button>`:""}<button class="pick" id="qk" aria-haspopup="dialog"><span><small class="sub">Quêtes du jour</small><b>${dq().cl.length}/3 terminées</b></span>${CHEV}</button></div>`;h=`<div class="pside">${h}</div><div class="pmain">`;
  let pth="";const CN=curNv();LESSONS.forEach((l,li)=>{
@@ -246,7 +246,7 @@ function vPath(v){
   h+=`<div class="sq">${l.xw.length?`<div><button class="ndq xp ${l.xw.every(w=>lvl(w)>=2)?"dn":""}" data-x="${li}" aria-label="Expressions de la leçon">${IC(I.chat)}</button><small class="xl">Expressions</small></div>`:""}<div><button class="ndq tr" data-l="${li}" data-c="-1" aria-label="Révision de la leçon">${IC(I.cup)}</button><small class="xl">Révision</small></div>${(()=>{const a=PHL[li]||[];if(!a.length)return"";const o=a.filter(phOpen),dn=o.length&&o.every(p=>lvl(p)>=2);return`<div><button class="ndq ph ${o.length?(dn?"dn":"on"):""}" data-p="${li}" aria-label="Phrases de la leçon">${IC(I.quote)}</button><small class="xl">Phrases ${o.length}/${a.length}</small></div>`})()}</div></div></div>`;
  });
  v.innerHTML=h+"</div>";if(FC){FC=0;const c=v.querySelector(".nd.cu");if(c)setTimeout(()=>c.scrollIntoView({block:"center"}),30)}if($("#hdm"))$("#hdm").onclick=()=>{tab="rev";render()};
- $("#auto").onclick=autoGo;$("#rv").onclick=()=>session(reviewSet(),"Révision",ALL);if($("#pk"))$("#pk").onclick=pickSheet;$("#qk").onclick=questSheet;if($("#prv"))$("#prv").onclick=()=>session(phDue().slice(0,6),"Révision des phrases",null);
+ $("#auto").onclick=autoGo;if($("#upd"))$("#upd").onclick=()=>{try{NA.openUrl(PWA.upd.url)}catch(e){}};$("#rv").onclick=()=>session(reviewSet(),"Révision",ALL);if($("#pk"))$("#pk").onclick=pickSheet;$("#qk").onclick=questSheet;if($("#prv"))$("#prv").onclick=()=>session(phDue().slice(0,6),"Révision des phrases",null);
 
  v.querySelectorAll("[data-x]").forEach(b=>b.onclick=()=>xsheet(LESSONS[+b.dataset.x]));v.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>phSheet(+b.dataset.p));
  v.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{const l=LESSONS[+b.dataset.l],ci=+b.dataset.c;ci<0?sheet("Révision · "+l.t,famSet(shuffle(l.w)),l.w):gate(()=>sheet("Étape "+(ci+1)+" · "+l.t,chunks(l.w)[ci],l.w),"Étape "+(ci+1)+" · "+l.t,chunks(l.w)[ci])});
@@ -533,12 +533,13 @@ function pickFile(){
 /* ===== Clavier mobile : la barre du bas reste au-dessus du clavier ===== */
 if(window.visualViewport){const vv=visualViewport,kb=()=>{const h=Math.max(0,Math.round(innerHeight-vv.height-vv.offsetTop));document.documentElement.style.setProperty("--kb",h+"px");document.documentElement.classList.toggle("kbo",h>80);const t=document.activeElement;if(h>80&&t&&t.id==="ti")setTimeout(()=>t.scrollIntoView({block:"center",behavior:"smooth"}),60)};vv.addEventListener("resize",kb);vv.addEventListener("scroll",kb);kb()}
 /* ===== Web app : hors connexion + installation ===== */
-const PWA={st:"",done:0,total:0,dip:null,refused:false,installed:false};
+const APK=!!window.NAKHLA_APK,NA=window.NakhlaAndroid;
+const PWA={st:"",done:0,total:0,dip:null,refused:false,installed:false,upd:null};
 const isStandalone=()=>matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
 const isIOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
 const isChromium=!/Firefox|FxiOS/.test(navigator.userAgent)&&!!(navigator.userAgentData&&navigator.userAgentData.brands&&navigator.userAgentData.brands.some(b=>/Chrom|Edge/.test(b.brand)))||(/Chrome|CriOS|Edg\//.test(navigator.userAgent)&&!/Firefox|FxiOS/.test(navigator.userAgent));
-function instMode(){if(isStandalone())return null;if(PWA.installed)return"done";if(PWA.dip)return"prompt";if(isIOS)return"ios";if(isChromium&&!PWA.refused)return null;return"other"}
-function offHtml(){if(PWA.st=="ok")return"✓ Application entière disponible hors connexion"+(PWA.v?" · version "+PWA.v.slice(0,7):"");if(PWA.st=="dl")return"Téléchargement pour l’utilisation hors connexion… "+(PWA.total?Math.floor(100*PWA.done/PWA.total):0)+" %";return""}
+function instMode(){if(APK||isStandalone())return null;if(PWA.installed)return"done";if(PWA.dip)return"prompt";if(isIOS)return"ios";if(isChromium&&!PWA.refused)return null;return"other"}
+function offHtml(){if(APK){let v="";try{v=NA.versionName()}catch(e){}return"✓ Application Android : tout fonctionne hors connexion"+(v?" · version "+v:"")}if(PWA.st=="ok")return"✓ Application entière disponible hors connexion"+(PWA.v?" · version "+PWA.v.slice(0,7):"");if(PWA.st=="dl")return"Téléchargement pour l’utilisation hors connexion… "+(PWA.total?Math.floor(100*PWA.done/PWA.total):0)+" %";return""}
 function instHtml(cls){const m=instMode();if(!m)return"";if(m=="done")return`<p class="instok">✓ Application installée</p>`;return`<button class="instb ${cls||""}" data-inst>${IC(I.dl)}Installer l’application</button>`}
 function pwaRefresh(){document.querySelectorAll("[data-instw]").forEach(w=>{const h=instHtml(w.dataset.instw);if(w.innerHTML!==h)w.innerHTML=h});document.querySelectorAll("[data-offst]").forEach(e=>{e.textContent=offHtml();e.classList.toggle("ok",PWA.st=="ok")})}
 function helpSheet(title,body){const d=document.createElement("div");d.className="ov";d.innerHTML=`<div class="sh" role="dialog" aria-label="${title}"><h3>${title}</h3>${body}<button class="btn sec" style="width:100%;margin-top:14px">J’ai compris</button></div>`;d.onclick=e=>{if(e.target===d)d.remove()};d.querySelector("button").onclick=()=>d.remove();document.body.appendChild(d)}
@@ -549,7 +550,10 @@ function doInstall(){const m=instMode();
  helpSheet("Installer Nakhla",`<ol class="insthelp"><li>Ouvrez le <b>menu du navigateur</b> (⋮ ou ☰, en haut ou en bas de l’écran).</li><li>Choisissez <b>« Installer l’application »</b>, <b>« Ajouter à l’écran d’accueil »</b> ou, sur Mac avec Safari, <b>Fichier › « Ajouter au Dock »</b>.</li><li>Confirmez.</li></ol><p class="sub">Si votre navigateur ne propose pas cette option (Firefox sur ordinateur, par exemple), ouvrez Nakhla avec Chrome, Edge ou Safari.</p>`)}
 addEventListener("beforeinstallprompt",e=>{e.preventDefault();PWA.dip=e;pwaRefresh()});
 addEventListener("appinstalled",()=>{PWA.dip=null;PWA.installed=true;pwaRefresh()});
-if("serviceWorker"in navigator&&/^https?:$/.test(location.protocol)&&typeof VOCAB_INLINE=="undefined"){
+/* APK : prévenir quand une nouvelle version est publiée sur GitHub (si une connexion est disponible) */
+if(APK&&navigator.onLine)setTimeout(()=>{fetch("https://api.github.com/repos/almeldawy/Nakhla/releases/latest",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(!j)return;const n=+((j.tag_name||"").match(/(\d+)$/)||[0,0])[1];let mine=0;try{mine=NA.versionCode()}catch(e){}
+ const a=(j.assets||[]).find(x=>/\.apk$/i.test(x.name));if(n>mine&&a){PWA.upd={v:j.name||j.tag_name,url:a.browser_download_url};if(tab=="path"&&!document.querySelector(".ex,.end"))render()}}).catch(()=>{})},2500);
+if(!APK&&"serviceWorker"in navigator&&/^https?:$/.test(location.protocol)&&typeof VOCAB_INLINE=="undefined"){
  PWA.st="dl";
  try{const bc=new BroadcastChannel("nakhla-sw");bc.onmessage=e=>{const d=e.data||{};if(d.t=="progress"){PWA.done=d.done;PWA.total=d.total;if(PWA.st!="ok")PWA.st=d.done>=d.total?"ok":"dl";pwaRefresh()}}}catch(e){}
  const ask=w=>new Promise(ok=>{const ch=new MessageChannel();ch.port1.onmessage=e=>ok(e.data);w.postMessage("status",[ch.port2]);setTimeout(()=>ok(null),4000)});

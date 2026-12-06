@@ -41,3 +41,12 @@ SAUVEGARDE
   Il refait la liste de tous les fichiers et change la version du cache, ce qui
   déclenche la mise à jour chez les utilisateurs.
 - Le dossier outils/ n'est pas mis en cache et peut rester sur GitHub sans gêne.
+
+== Application Android (APK) ==
+- À chaque modification envoyée sur GitHub, l'APK est reconstruit automatiquement
+  (.github/workflows/apk.yml) et publié dans « Releases ».
+- Lien permanent : https://github.com/almeldawy/Nakhla/releases/latest/download/Nakhla.apk
+- Tous les fichiers de l'application sont inclus dans l'APK : il fonctionne sans connexion.
+- Projet Android : dossier android/ (WebView + voix arabe du téléphone, enregistrement
+  et partage des sauvegardes, bouton Retour). Clé de signature : android/app/nakhla.keystore
+  (ou secrets NAKHLA_KEYSTORE_B64 / NAKHLA_KS_PASS / NAKHLA_KEY_PASS / NAKHLA_KEY_ALIAS).
