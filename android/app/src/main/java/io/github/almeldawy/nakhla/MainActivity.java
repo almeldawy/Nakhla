@@ -166,7 +166,7 @@ public class MainActivity extends Activity {
     @Override
     protected void onPause() {
         // enregistre la progression quand l'appli passe en arrière-plan
-        web.evaluateJavascript("try{save()}catch(e){}", null);
+        web.evaluateJavascript("try{saveNow()}catch(e){try{save()}catch(x){}}", null);
         super.onPause();
     }
 
@@ -286,6 +286,19 @@ public class MainActivity extends Activity {
 
         @JavascriptInterface
         public void openUrl(String url) { runOnUiThread(() -> openExternal(url)); }
+
+        /** Copie de la progression écrite tout de suite sur le téléphone (commit synchrone) */
+        @JavascriptInterface
+        public boolean store(String json) {
+            try { return getSharedPreferences("nakhla", MODE_PRIVATE).edit().putString("S", json).commit(); }
+            catch (Exception e) { return false; }
+        }
+
+        @JavascriptInterface
+        public String load() {
+            try { return getSharedPreferences("nakhla", MODE_PRIVATE).getString("S", ""); }
+            catch (Exception e) { return ""; }
+        }
 
         @JavascriptInterface
         public int versionCode() { return BuildConfig.VERSION_CODE; }

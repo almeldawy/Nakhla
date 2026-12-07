@@ -1,5 +1,5 @@
 /* Service worker de Nakhla — fichier GÉNÉRÉ par outils/generer-sw.py, ne pas modifier à la main. */
-const VERSION = "cd114411641f";
+const VERSION = "03b19a173596";
 const CACHE = "nakhla-" + VERSION;
 const FILES = ["./", "index.html", "LISEZ-MOI.txt", "README.md", "assets/icons/apple-touch-icon.png", "assets/icons/favicon-32.png", "assets/icons/icon-192.png", "assets/icons/icon-512.png", "assets/icons/icon-maskable-192.png", "assets/icons/icon-maskable-512.png", "assets/icons/logo.png", "css/style.css", "data/vocabulaire.js", "data/vocabulaire.json", "favicon.ico", "fonts/LICENSE-Amiri.txt", "fonts/LICENSE-Nunito.txt", "fonts/amiri-arabic-400-normal.woff2", "fonts/amiri-arabic-700-normal.woff2", "fonts/arabe.woff", "fonts/nunito-latin-500-normal.woff2", "fonts/nunito-latin-700-normal.woff2", "fonts/nunito-latin-800-normal.woff2", "fonts/nunito-latin-900-normal.woff2", "js/android.js", "js/app.js", "manifest.webmanifest", "sounds/completed.mp3", "sounds/correct.mp3", "sounds/wrong.mp3"];
 const BC = typeof BroadcastChannel == "function" ? new BroadcastChannel("nakhla-sw") : null;

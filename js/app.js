@@ -7,12 +7,15 @@ let S={xp:0,streak:0,last:"",lv:{},due:{},days:{},custom:[],snd:1,goal:100,gem:0
 /* ---- Stockage de la progression : localStorage (clé propre à Nakhla) + copie de secours dans IndexedDB ---- */
 const ME_OPEN=new Set();const SK="nakhla-progression";let SAVE_KO=0,IDB_READY=false,PENDING=0;
 try{Object.assign(S,JSON.parse(localStorage.getItem(SK)||localStorage.getItem("av2")||localStorage.getItem("av1")||"{}"))}catch(e){}
+/* APK : copie native enregistrée immédiatement sur le téléphone (résiste à la fermeture brutale de l’appli) */
+const NST=window.NakhlaAndroid&&typeof window.NakhlaAndroid.store=="function"?window.NakhlaAndroid:null;
+try{if(NST){const o=JSON.parse(NST.load()||"null");if(o&&(o._t||0)>(S._t||0))Object.assign(S,o)}}catch(e){}
 const TMO=(pr,ms,v)=>Promise.race([pr,new Promise(r=>setTimeout(()=>r(v),ms))]);
 function idb(){return new Promise((ok,ko)=>{setTimeout(()=>ko(new Error("idb-timeout")),2500);try{const r=indexedDB.open("nakhla",1);r.onupgradeneeded=()=>r.result.createObjectStore("kv");r.onsuccess=()=>ok(r.result);r.onerror=()=>ko(r.error)}catch(e){ko(e)}})}
 function idbPut(v){return TMO(idb().then(db=>new Promise((ok,ko)=>{const t=db.transaction("kv","readwrite");t.objectStore("kv").put(v,"S");t.oncomplete=()=>ok(true);t.onerror=t.onabort=()=>ko(t.error)})),3000,false).then(r=>{if(r===false)throw new Error("idb");return r})}
 function idbGet(){return TMO(idb().then(db=>new Promise((ok,ko)=>{const r=db.transaction("kv").objectStore("kv").get("S");r.onsuccess=()=>ok(r.result);r.onerror=()=>ko(r.error)})),3000,undefined)}
 function lsPut(str){try{localStorage.setItem(SK,str);return localStorage.getItem(SK)===str}catch(e){return false}}
-const save=()=>{if(!IDB_READY){PENDING=1;return Promise.resolve(true)}S._t=Date.now();const str=JSON.stringify(S);const ok=lsPut(str);
+const save=()=>{if(!IDB_READY){PENDING=1;return Promise.resolve(true)}S._t=Date.now();const str=JSON.stringify(S);let ok=lsPut(str);if(NST){try{ok=NST.store(str)||ok}catch(e){}}
  if(ok){try{localStorage.removeItem("av2");localStorage.removeItem("av1")}catch(e){}}
  return idbPut(str).then(()=>true,()=>false).then(ok2=>{const fail=!ok&&!ok2;if(fail&&!SAVE_KO)toast("⚠️ Impossible d’enregistrer la progression : la mémoire du navigateur est pleine. Exportez-la dans l’onglet Profil.");SAVE_KO=fail?1:0;return ok||ok2})};
 const parse=d=>d.trim().split("\n").filter(x=>x.includes("|")).map(x=>{const[a,...f]=x.split("|");return{a:a.trim(),f:f.join("|").trim()}});
@@ -234,7 +237,7 @@ const UC=[["#58CC02","#58A700"],["#CE82FF","#A568CC"],["#1CB0F6","#1899D6"],["#F
 const STAR='<svg class="ic st5" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>';
 function chestSvg(op){return`<svg viewBox="0 0 64 64" class="chs" aria-hidden="true"><ellipse cx="32" cy="58" rx="22" ry="3.5" fill="#0002"/>${op?'<path d="M12 30q20-28 40 0z" fill="#FFE36E" opacity=".75"/><path d="M10 30h44v22q0 4-4 4H14q-4 0-4-4z" fill="#C57A2B"/><path d="M10 30h44v5H10z" fill="#8E5317"/><path d="M10 30q0-14 22-14t22 14z" fill="#E59A3C" transform="translate(-4 -12) rotate(-22 10 30)"/><circle cx="25" cy="26" r="3.2" fill="#49C0F8"/><circle cx="37" cy="24" r="3.6" fill="#49C0F8"/><circle cx="31" cy="28" r="2.6" fill="#FFC800"/>':'<path d="M10 30h44v22q0 4-4 4H14q-4 0-4-4z" fill="#C57A2B"/><path d="M10 30q0-14 22-14t22 14z" fill="#E59A3C"/><path d="M10 30h44v5H10z" fill="#8E5317"/><path d="M29 17h6v18h-6z" fill="#FFC800"/><rect x="27" y="32" width="10" height="11" rx="2" fill="#FFC800" stroke="#E5A800" stroke-width="1.5"/><circle cx="32" cy="37" r="1.8" fill="#8E5317"/>'}</svg>`}
 const PMT=["Tu progresses bien !","Encore une étape et on avance !","On continue ensemble ?","Chaque mot compte 🌴","Écoute bien la prononciation !","Je grandis quand tu révises 🌱"];
-function pmTalk(b){const sv=b.querySelector(".nk");if(sv){sv.classList.remove("hop");void sv.getBoundingClientRect();sv.classList.add("hop")}document.querySelectorAll(".pmb").forEach(x=>x.remove());const t=document.createElement("span");t.className="pmb";t.textContent=b.dataset.pm=="sleep"?"Zzz… cette leçon arrive bientôt !":b.dataset.pm=="done"?"Leçon terminée, bravo !":PMT[Math.random()*PMT.length|0];b.appendChild(t);setTimeout(()=>t.remove(),2600)}
+function pmTalk(b){const sv=b.querySelector(".nk");if(sv){sv.classList.remove("hop");void sv.getBoundingClientRect();sv.classList.add("hop")}document.querySelectorAll(".pmb").forEach(x=>x.remove());const t=document.createElement("span");t.className="pmb";t.textContent=b.dataset.pm=="sleep"?"Zzz… cette leçon arrive bientôt !":b.dataset.pm=="done"?"Leçon terminée, bravo !":PMT[Math.random()*PMT.length|0];b.appendChild(t);const r=t.getBoundingClientRect(),W=document.documentElement.clientWidth,m=10;let dx=0;if(r.left<m)dx=m-r.left;else if(r.right>W-m)dx=W-m-r.right;if(dx)t.style.setProperty("--dx",dx+"px");setTimeout(()=>t.remove(),2600)}
 function guideSheet(l){
  const d=document.createElement("div");d.className="ov";const LV=["Nouveau","Débuté","En cours","Acquis","Solide","Maîtrisé"];
  d.innerHTML=`<div class="sh gsh" role="dialog" aria-label="Guide de la leçon"><h3>Guide · ${esc(l.t.replace(/^Leçon \d+( · )?/,"")||"Vocabulaire")}</h3><div class="sub" style="margin-bottom:8px">${l.w.length} mots dans cette leçon. Touchez le haut-parleur pour écouter.</div>${l.w.map(w=>`<div class="r"><button class="sp" data-a="${esc(w.a)}" aria-label="Écouter">${SPK}</button><span>${esc(w.f)}<small class="sub gl">${S.due[w.id]===undefined?"Pas encore vu":LV[Math.min(5,lvl(w))]}</small></span><span class="ar">${esc(dA(w.a))}</span></div>`).join("")}<div class="row" style="gap:10px;margin-top:14px"><button class="btn sec" id="gx" style="flex:1">Fermer</button><button class="btn" id="ggo" style="flex:2">Réviser la leçon</button></div></div>`;
@@ -463,12 +466,12 @@ function session(ws,title,pool,mode){
   if(w&&!e.retry&&!w.x)srs(w,c,gd);else if(w&&!e.retry&&!(w.ph&&c&&gd.has(w.id))){if(w.ph)gd.add(w.id);const l=lvl(w),nl=c?Math.min(5,l+1):Math.max(0,l-1);S.lv[w.id]=nl;S.due[w.id]=Date.now()+IV[nl]*864e5}
   if(w&&!w.x&&!w.ph){if(!c&&!e.retry)FL.add(w.id);else if(c&&e.retry&&FL.has(w.id)){FL.delete(w.id);S.due[w.id]=Date.now()+864e5*(.9+Math.random()*.2)}}
   if(c){ok++;combo++;xp+=e.t=="flash"?5:(e.retry?5:10)+(combo>=5?2:0);sGood(combo);if(combo==3||combo==5||combo%10==0)comboPop(combo)}else{combo=0;miss++;sBad()}
-  save();const fb=$("#fb");fb.className="fbar "+(c?"ok":"ko");
+  S.ps={xp,d:today()};save();const fb=$("#fb");fb.className="fbar "+(c?"ok":"ko");
   fb.innerHTML=`<div class="fm"><span class="fi">${IC(c?I.check:I.x)}</span><b>${c?PR[Math.random()*4|0]+(combo>=3?" 🔥×"+combo:""):"Réponse correcte"}</b>${w?(w.ph?`<div class="phfb"><span class="ar">${esc(w.a)}</span><div>${esc(w.f)}</div></div>`:`<div><span class="ar">${esc(dA(w.a))}</span> — ${esc(w.f)}</div>${e&&e.p?`<div class="phfb"><span class="ar">${esc(e.p.a)}</span><div>${esc(e.p.f)}</div></div>`:moreHtml(w,1)+cxHtml(w)}`):""}</div><button class="btn ${c?"":"red"}" id="nx">Continuer</button>`;
   $("#nx").onclick=()=>{if(c||e.t=="match")done++;else{const r=(e.retry||0)+1,ne={...e,retry:r};if((r>=2||ne.t=="flash")&&ne.w)ne.t=ne.w.ph?"pmean":"a2f";q.splice(Math.min(2,q.length),0,ne)}step()};
  };
  const opts=(w,k)=>{const o=[w];for(const x of [...shuffle(pool),...shuffle(ALL)]){if(o.length>=4)break;if(!o.some(y=>y[k]===x[k]||sameMean(x,y)))o.push(x)}return shuffle(o)};
- const quit=()=>{if(xp>0){const m=[];bumpStreak(m);addXP(xp,m);xp=0;save()}FC=1;render()};
+ const quit=()=>{S.ps=null;if(xp>0){const m=[];bumpStreak(m);addXP(xp,m);xp=0}save();FC=1;render()};
  const step=()=>{
   if(!q.length)return fin();
   scrollTo(0,0);cur=q.shift();const{w,t}=cur;let body="",o,L,R,cor;
@@ -541,7 +544,7 @@ function session(ws,title,pool,mode){
   QS.forEach(([n,f,g,r],i)=>{if(f(qq)>=g&&!qq.cl.includes(i)){qq.cl.push(i);gm+=r;msgs.push(`🎯 Quête : ${n} (+💎${r})`)}});
   checkBd().forEach(b=>{gm+=5;nbs.push(b);msgs.push(`🏅 Badge « ${b[2]} » (+💎5)`)});
   const em=up?"proud":nbs.length?"love":miss?"cheer":"wow";uk(em);S.ex.filter(x=>!ex0.includes(x)).forEach(x=>msgs.push("🎭 Nouvelle expression : "+EXN[x]));
-  S.gem+=gm;gm+=gg;save();
+  S.gem+=gm;gm+=gg;S.ps=null;save();
   document.querySelectorAll(".cpop").forEach(x=>x.remove());
   scrollTo(0,0);app.className="endv";const acc=Math.round(ok/tot*100)||0;
   app.innerHTML=`<div class="end"><div class="enk">${nk(em,170)}</div><h2 class="eh">${!miss?"Sans faute !":acc>=80?"Séance terminée !":"Bien joué, continue !"}</h2><div class="sub" style="margin-top:-6px">${esc(title)}</div><div class="est"><div class="es y"><small>Total XP</small><div>${IC(I.star)}<b data-cu="${xp}" data-pre="+">+${xp}</b></div></div><div class="es g"><small>Précision</small><div>${IC(I.check)}<b data-cu="${acc}" data-suf="%">${acc}%</b></div></div><div class="es b"><small>Gemmes</small><div>${IC(I.gem)}<b data-cu="${gm}" data-pre="+">+${gm}</b></div></div></div><div class="card"><div class="sub">Objectif du jour · ${S.days[t]}/${S.goal} XP</div><div class="bar" style="margin-top:8px"><i style="width:${Math.min(100,S.days[t]/S.goal*100)}%"></i></div></div>${nbs.map(b=>`<div class="nb">${bsv(b[0])}<b>${b[2]}</b></div>`).join("")}${msgs.map(m=>`<p>${m}</p>`).join("")}</div><div class="fbar"><div class="row" style="gap:10px"><button class="btn sec" id="c" style="flex:1">Retour</button><button class="btn" id="cn" style="flex:2">Séance suivante</button></div></div>`;
@@ -594,8 +597,12 @@ if(!APK&&"serviceWorker"in navigator&&/^https?:$/.test(location.protocol)&&typeo
  const hadCtl=!!navigator.serviceWorker.controller;let reloaded=false;
  navigator.serviceWorker.register("sw.js").then(r=>{check();r.update&&r.update().catch(()=>{});navigator.serviceWorker.addEventListener("controllerchange",()=>{/* nouvelle version installée : on recharge tout de suite si rien n’est en cours */if(hadCtl&&!reloaded&&!document.querySelector(".ex,.end,.ov")){reloaded=true;location.reload()}else check()})}).catch(()=>{PWA.st="";pwaRefresh()});
 }
-init();
+/* Séance interrompue (appli fermée en plein exercice) : l’XP gagnée est récupérée au prochain lancement */
+function recoverPs(){const p=S.ps;S.ps=null;if(!p||!(p.xp>0))return;const m=[];bumpStreak(m);addXP(p.xp,m);save();setTimeout(()=>toast(`Séance interrompue : +${p.xp} XP enregistrés`),800);if(!document.querySelector(".ex,.end,.ov"))render()}
+const saveNow=()=>{if(IDB_READY)save();else if(NST){try{S._t=Date.now();NST.store(JSON.stringify(S))}catch(e){}}};
+addEventListener("visibilitychange",()=>{if(document.visibilityState=="hidden")saveNow()});addEventListener("pagehide",saveNow);
+init();recoverPs();
 setTimeout(()=>{if(!IDB_READY){IDB_READY=true;if(PENDING)save()}},3500);
-idbGet().then(str=>{if(IDB_READY&&!str)return;IDB_READY=true;const o=str?JSON.parse(str):null;if(o&&(o._t||0)>(S._t||0)){Object.assign(S,o);setVocab(J0);if(!document.querySelector(".ex,.end"))render();if(PENDING)save()}else if(!o||PENDING||(S._t||0)>(o._t||0))save()},()=>{IDB_READY=true;if(PENDING)save()});
+idbGet().then(str=>{if(IDB_READY&&!str)return;IDB_READY=true;const o=str?JSON.parse(str):null;if(o&&(o._t||0)>(S._t||0)){Object.assign(S,o);recoverPs();setVocab(J0);if(!document.querySelector(".ex,.end"))render();if(PENDING)save()}else if(!o||PENDING||(S._t||0)>(o._t||0))save()},()=>{IDB_READY=true;if(PENDING)save()});
 try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
 addEventListener("storage",e=>{if(e.key!==SK||!e.newValue)return;try{const o=JSON.parse(e.newValue);if((o._t||0)>(S._t||0)){Object.assign(S,o);if(!document.querySelector(".ex,.end,.ov"))render()}}catch(x){}});

@@ -654,3 +654,7 @@ nav button.on{color:var(--b);background:var(--bl);border-color:var(--blb)}
 .gl2 i{background:var(--g)}.bl2 i{background:#1CB0F6}
 .sdc>small{display:block;margin-top:8px}
 .qc{width:40px;height:40px;flex:none}.qc .chs{width:40px;height:40px}.qc:not(.dn) .chs{filter:grayscale(.2)}
+
+/* bulle de la mascotte : toujours dans l’écran */
+.pmb{max-width:min(190px,calc(100vw - 20px));white-space:normal;text-align:center;line-height:1.3;transform:translateX(calc(-50% + var(--dx,0px)));animation:du-in2 .25s ease-out;z-index:8}
+@keyframes du-in2{from{opacity:0;transform:translate(calc(-50% + var(--dx,0px)),6px)}}
