@@ -3,7 +3,7 @@ let LESSONS=[];
 const $=s=>document.querySelector(s),app=$("#app");
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const norm=s=>s.toLowerCase().replace(/œ/g,"oe").replace(/æ/g,"ae").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[’']/g," ").replace(/[^a-z0-9 ]/g,"").replace(/\s+/g," ").trim();
-let S={xp:0,streak:0,last:"",lv:{},due:{},days:{},custom:[],snd:1,goal:100,gem:0,fz:0,q:{},bd:{},ses:0,perf:0,own:[],on:"",az:1,hc:0,rm:0,ex:["happy"],err:{},ok:{},k:{},pin:[],hd:{},nt:{},cf:{},hv:0,ord:"freq",bk:"",x2:0,ls:null,ck:{}},ALL=[],tab="path",AC;
+let S={xp:0,streak:0,last:"",lv:{},due:{},days:{},custom:[],snd:1,goal:100,gem:0,fz:0,q:{},bd:{},ses:0,perf:0,own:[],on:"",az:1,hc:0,rm:0,ex:["happy"],err:{},ok:{},k:{},pin:[],hd:{},nt:{},cf:{},hv:0,gr:{},pv:"voc",ord:"freq",bk:"",x2:0,ls:null,ck:{}},ALL=[],tab="path",AC;
 /* ---- Stockage de la progression : localStorage (clé propre à Nakhla) + copie de secours dans IndexedDB ---- */
 const ME_OPEN=new Set();const SK="nakhla-progression";let SAVE_KO=0,IDB_READY=false,PENDING=0;
 try{Object.assign(S,JSON.parse(localStorage.getItem(SK)||localStorage.getItem("av2")||localStorage.getItem("av1")||"{}"))}catch(e){}
@@ -257,7 +257,7 @@ function importProg(f){const o=document.createElement("div");o.className="ov";
   const x=d&&(d.S||d);if(!x||typeof x.lv!=="object"||typeof x.due!=="object")return msg("Ce fichier ou ce code n’est pas une sauvegarde Nakhla valide.");
   const dt=d.date?new Date(d.date).toLocaleDateString("fr-FR"):"date inconnue";msg("");
   c.innerHTML=`<div class="card bkok"><b>Sauvegarde du ${dt}</b><div class="sub">${Object.keys(x.due).length} mots vus · ${x.xp||0} XP · série de ${x.streak||0} jour${(x.streak||0)>1?"s":""}</div><p class="sub" style="margin-top:6px">Elle remplacera votre progression actuelle (${Object.keys(S.due).length} mots vus, ${S.xp||0} XP).</p><button class="btn" id="bigo" style="width:100%;margin-top:10px">Remplacer ma progression</button></div>`;
-  c.querySelector("#bigo").onclick=async()=>{Object.assign(S,{err:{},ok:{},k:{},pin:[],hd:{},nt:{},cf:{},hv:0},JSON.parse(JSON.stringify(x)));migrate();IDB_READY=true;const b=c.querySelector("#bigo");b.disabled=true;b.textContent="Enregistrement…";const ok=await TMO(save(),5000,false);setVocab(J0);
+  c.querySelector("#bigo").onclick=async()=>{Object.assign(S,{err:{},ok:{},k:{},pin:[],hd:{},nt:{},cf:{},hv:0,gr:{}},JSON.parse(JSON.stringify(x)));migrate();IDB_READY=true;const b=c.querySelector("#bigo");b.disabled=true;b.textContent="Enregistrement…";const ok=await TMO(save(),5000,false);setVocab(J0);
    let back=null;try{back=JSON.parse(localStorage.getItem(SK)||"null")}catch(e){}if(!back||Object.keys(back.due||{}).length!==Object.keys(S.due).length){try{back=JSON.parse(await idbGet()||"null")}catch(e){back=null}}
    closeOv();render();
    if(ok&&back&&Object.keys(back.due||{}).length===Object.keys(S.due).length)toast("✓ Progression restaurée et enregistrée : "+Object.keys(S.due).length+" mots vus");
@@ -272,7 +272,7 @@ let lastTab=null,FC=0;function render(){
  if(lastTab!==tab){lastTab=tab;scrollTo(0,0)}
  app.innerHTML=`<header><h1><button class="hnk" aria-label="Nakhla, la mascotte">${nk("happy",40)}</button><span class="brand">Nakhla</span></h1><span class="chip c-fire">${IC(I.fire)}${curStreak()}</span><span class="chip c-gem">${IC(I.gem)}${S.gem}</span><span class="chip c-star">${IC(I.star)}${S.days[today()]||0}/${S.goal}</span><button class="chip c-th" id="th" aria-label="Changer de thème (jour / nuit)">${IC(isDark()?I.sun:I.moon)}</button></header><main id="v"></main><nav><span class="navlogo" aria-hidden="true"><span class="hnk">${nk("happy",50)}</span><b>Nakhla</b></span>${[["path",I.map,"Parcours"],["rev",I.rev,"Révision"],["words",I.book,"Mots"],["me",I.user,"Profil"],["info",I.info,"À propos"]].map(([k,i,n])=>`<button data-t="${k}" class="${tab==k?"on":""}">${IC(i)}${n}</button>`).join("")}</nav>`;
  $("#th").onclick=()=>{theme();render()};app.querySelectorAll(".hnk").forEach(b=>b.onclick=()=>{const v=b.querySelector(".nk");if(v){v.classList.remove("hop");void v.getBoundingClientRect();v.classList.add("hop")}});app.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{tab=b.dataset.t;render()});
- app.className="main";$("#v").className="v-"+tab;({path:vPath,rev:vRev,words:vWords,me:vMe,info:vInfo})[tab]($("#v"));
+ app.className="main";$("#v").className="v-"+tab;({path:vPathOrGram,rev:vRev,words:vWords,me:vMe,info:vInfo})[tab]($("#v"));
 }
 /* ===== Style « vivant » : couleurs d’unité, étoiles, coffres, mascotte du parcours ===== */
 const UC=[["#58CC02","#58A700"],["#CE82FF","#A568CC"],["#1CB0F6","#1899D6"],["#FF9600","#CC7900"],["#00CD9C","#00A47D"],["#FF86D0","#CC6BA6"],["#FF4B4B","#EA2B2B"],["#2B70C9","#1F5A9E"]],OFS=[0,44,70,44,0,-44,-70,-44];
@@ -450,7 +450,7 @@ function vMe(v){
  $("#ia").onclick=()=>{const d=$("#id").value,n=parse(d).length;if(!n){$("#im").textContent="Aucune ligne valide (arabe|français).";return}
   const c={t:$("#it").value.trim()||"Leçon "+(LESSONS.length+1),d};S.custom.push(c);LESSONS.push(c);build();buildPh();save();$("#im").textContent=n+" mots ajoutés au parcours ✔"};
  v.querySelectorAll(":scope>.card").forEach(c=>{const t=c.querySelector("b");if(!t||t.textContent.startsWith("Rang"))return;const d=document.createElement("details"),tt=t.textContent;d.className="card";if(ME_OPEN.has(tt)||(!ME_OPEN.has("#"+tt)&&(tt.startsWith("Badges")||tt.includes("Sauvegarde"))))d.open=true;d.addEventListener("toggle",()=>{ME_OPEN.delete(tt);ME_OPEN.delete("#"+tt);ME_OPEN.add(d.open?tt:"#"+tt)});const s=document.createElement("summary");s.append(t);d.append(s,...c.childNodes);c.replaceWith(d)});
- let ok=0;$("#rs").onclick=function(){if(!ok){ok=1;this.textContent="Toucher encore pour confirmer";return}Object.assign(S,{xp:0,streak:0,last:"",lv:{},due:{},days:{},err:{},ok:{},k:{},pin:[],hd:{},nt:{},cf:{},hv:0,gem:0,fz:0,q:{},bd:{},ses:0,perf:0,own:[],on:"",ex:["happy"],bk:"",x2:0,ls:null,ck:{}});save();render()};
+ let ok=0;$("#rs").onclick=function(){if(!ok){ok=1;this.textContent="Toucher encore pour confirmer";return}Object.assign(S,{xp:0,streak:0,last:"",lv:{},due:{},days:{},err:{},ok:{},k:{},pin:[],hd:{},nt:{},cf:{},hv:0,gr:{},gem:0,fz:0,q:{},bd:{},ses:0,perf:0,own:[],on:"",ex:["happy"],bk:"",x2:0,ls:null,ck:{}});save();render()};
 }
 
 const lvlOK=w=>lvl(w)>=1;
@@ -597,7 +597,7 @@ function session(ws,title,pool,mode){
  };
  step();
 }
-function migrate(){S.hd=S.hd||{};S.nt=S.nt||{};S.cf=S.cf||{};if(S.pin&&S.pin.length){S.pin.forEach(id=>{if(!S.hd[id])S.hd[id]={t:Date.now(),m:1,n:0,l:""}});S.pin=[]}if(!S.hdm){S.hdm=1;for(const id of Object.keys(S.err||{}))if(S.err[id]>=2&&(S.ok[id]||0)<3&&!S.hd[id])S.hd[id]={t:Date.now(),m:0,n:0,l:""}}if(S.goal<100){S.goal=S.goal>=100?S.goal:100}try{localStorage.removeItem("av-vocab")}catch(e){}for(const k of["lv","due"])for(const x of Object.keys(S[k])){if(!/^\d+:/.test(x))continue;const n=x.replace(/^\d+:/,""),v=S[k][x];S[k][n]=S[k][n]===undefined?v:k=="lv"?Math.max(S[k][n],v):Math.min(S[k][n],v);delete S[k][x]}}
+function migrate(){S.gr=S.gr||{};S.hd=S.hd||{};S.nt=S.nt||{};S.cf=S.cf||{};if(S.pin&&S.pin.length){S.pin.forEach(id=>{if(!S.hd[id])S.hd[id]={t:Date.now(),m:1,n:0,l:""}});S.pin=[]}if(!S.hdm){S.hdm=1;for(const id of Object.keys(S.err||{}))if(S.err[id]>=2&&(S.ok[id]||0)<3&&!S.hd[id])S.hd[id]={t:Date.now(),m:0,n:0,l:""}}if(S.goal<100){S.goal=S.goal>=100?S.goal:100}try{localStorage.removeItem("av-vocab")}catch(e){}for(const k of["lv","due"])for(const x of Object.keys(S[k])){if(!/^\d+:/.test(x))continue;const n=x.replace(/^\d+:/,""),v=S[k][x];S[k][n]=S[k][n]===undefined?v:k=="lv"?Math.max(S[k][n],v):Math.min(S[k][n],v);delete S[k][x]}}
 function applyA(){const r=document.documentElement;r.style.setProperty("--az",S.az||1);r.classList.toggle("hc",!!S.hc);r.classList.toggle("rm",!!S.rm)}
 function setVocab(j){J0=j;NOSYN=new Set((j.non_synonymes||[]).map(p=>pairK(baseA(p[0]),baseA(p[1]))));PROCHE=new Set((j.proches||[]).map(p=>pairK(baseA(p[0]),baseA(p[1]))));THEMES=j.themes||{};LESSONS=reorg(j).map(l=>({nv:l.niveau||1,dic:!!l.dictionnaire,t:l.titre,ta:l.titre_ar,x:l.expressions||[],mt:Object.fromEntries(l.mots.map(m=>[m.ar,{r:m.r,q:m.q,t:m.t,pl:m.pl,sk:m.sk}])),cx:Object.fromEntries(l.mots.filter(m=>m.ex).map(m=>[m.ar,[m.ex,m.exw||"",m.exf||""]])),d:l.mots.map(m=>m.ar+"|"+m.fr).join("\n")}));(S.custom||[]).forEach(c=>LESSONS.push(c));migrate();build();buildPh();save()}
 async function init(){
