@@ -774,3 +774,4 @@ header{min-width:0}header h1{min-width:0;flex:1 1 auto}header .brand{overflow:hi
 :root[data-theme="dark"]{--firet:#FF9600;--gemt:#49C0F8;--goldt:#FFC800}
 .c-fire{color:var(--firet)}.c-gem{color:var(--gemt)}.c-star{color:var(--goldt)}
 .c-fire .ic{color:var(--fire)}.c-gem .ic{color:var(--gemc)}.c-star .ic{color:var(--gold)}
+.glv{align-items:center}.glv button{min-width:52px}.glvl{font-weight:800;color:var(--mut);margin-right:4px}

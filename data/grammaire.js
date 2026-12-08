@@ -3,6 +3,7 @@
 // t : type d’un mot (i = اسم, f = فعل, h = حرف)
 var GRAMMAIRE = {
  livres: [
+  { id: "n1", ar: "التَّرَاكِيبُ", fr: "Structures", niveau: 1, struct: true },
   { id: "n2", ar: "النَّحْوُ", fr: "Naḥw", niveau: 2 },
   { id: "s2", ar: "الصَّرْفُ", fr: "Ṣarf", niveau: 2 },
   { id: "n3", ar: "النَّحْوُ", fr: "Naḥw", niveau: 3 },
