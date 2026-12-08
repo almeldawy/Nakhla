@@ -3,7 +3,7 @@ let LESSONS=[];
 const $=s=>document.querySelector(s),app=$("#app");
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const norm=s=>s.toLowerCase().replace(/œ/g,"oe").replace(/æ/g,"ae").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[’']/g," ").replace(/[^a-z0-9 ]/g,"").replace(/\s+/g," ").trim();
-let S={xp:0,streak:0,last:"",lv:{},due:{},days:{},custom:[],snd:1,goal:100,gem:0,fz:0,q:{},bd:{},ses:0,perf:0,own:[],on:"",az:1,hc:0,rm:0,ex:["happy"],err:{},ok:{},k:{},pin:[],ord:"freq",bk:"",x2:0,ls:null,ck:{}},ALL=[],tab="path",AC;
+let S={xp:0,streak:0,last:"",lv:{},due:{},days:{},custom:[],snd:1,goal:100,gem:0,fz:0,q:{},bd:{},ses:0,perf:0,own:[],on:"",az:1,hc:0,rm:0,ex:["happy"],err:{},ok:{},k:{},pin:[],hd:{},nt:{},cf:{},hv:0,ord:"freq",bk:"",x2:0,ls:null,ck:{}},ALL=[],tab="path",AC;
 /* ---- Stockage de la progression : localStorage (clé propre à Nakhla) + copie de secours dans IndexedDB ---- */
 const ME_OPEN=new Set();const SK="nakhla-progression";let SAVE_KO=0,IDB_READY=false,PENDING=0;
 try{Object.assign(S,JSON.parse(localStorage.getItem(SK)||localStorage.getItem("av2")||localStorage.getItem("av1")||"{}"))}catch(e){}
@@ -45,7 +45,7 @@ let _cn=null;const cnv=()=>_cn===null?(_cn=curNv()):_cn;
 const inSc=w=>S.rvLow!==false||w.li===undefined||nvOf(w.li)>=cnv();
 const lvl=w=>S.lv[w.id]||0,isDueRaw=w=>S.due[w.id]!==undefined&&S.due[w.id]<=Date.now(),isDue=w=>isDueRaw(w)&&inSc(w);
 const IC=(d,c="")=>`<svg class="ic ${c}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
-const I={dl:'<path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/>',plus:'<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/>',play:'<path d="M8 5l11 7-11 7z"/>',fire:'<path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-4 3-7 1 2 2 3 2 4 1-3 1-5 1-8z"/>',gem:'<path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M12 21 8 9l4-6 4 6z"/>',star:'<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>',moon:'<path d="M20 15A8 8 0 1 1 9 4a6.5 6.5 0 0 0 11 11z"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',map:'<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/>',rev:'<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/>',book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>',spk:'<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/>',check:'<path d="m5 12 5 5 9-10"/>',cup:'<path d="M7 4h10v4a5 5 0 0 1-10 0zM5 5H3v2a3 3 0 0 0 4 2M19 5h2v2a3 3 0 0 1-4 2M12 13v4M8 20h8"/>',info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>',chat:'<path d="M4 5h16v10H9l-5 4z"/>',quote:'<path d="M5 7h5v5c0 3-2 5-5 6M14 7h5v5c0 3-2 5-5 6"/>',x:'<path d="M6 6l12 12M18 6 6 18"/>'};
+const I={share:'<circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="m8.3 10.8 7.4-4.4M8.3 13.2l7.4 4.4"/>',dl:'<path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/>',plus:'<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/>',play:'<path d="M8 5l11 7-11 7z"/>',fire:'<path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-4 3-7 1 2 2 3 2 4 1-3 1-5 1-8z"/>',gem:'<path d="M6 3h12l4 6-10 12L2 9z"/><path d="M2 9h20M12 21 8 9l4-6 4 6z"/>',star:'<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>',moon:'<path d="M20 15A8 8 0 1 1 9 4a6.5 6.5 0 0 0 11 11z"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',map:'<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/>',rev:'<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/>',book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>',spk:'<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/>',check:'<path d="m5 12 5 5 9-10"/>',cup:'<path d="M7 4h10v4a5 5 0 0 1-10 0zM5 5H3v2a3 3 0 0 0 4 2M19 5h2v2a3 3 0 0 1-4 2M12 13v4M8 20h8"/>',info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>',chat:'<path d="M4 5h16v10H9l-5 4z"/>',quote:'<path d="M5 7h5v5c0 3-2 5-5 6M14 7h5v5c0 3-2 5-5 6"/>',x:'<path d="M6 6l12 12M18 6 6 18"/>'};
 const SPK=IC(I.spk);
 const THK=["cr","si","pr","so"];
 const THN={cr:["Niveau 1","المُسْتَوَى الأَوَّلُ"],si:["Niveau 2","المُسْتَوَى الثَّانِي"],pr:["Niveau 3","المُسْتَوَى الثَّالِثُ"],so:["Niveau 4","المُسْتَوَى الرَّابِعُ"]};
@@ -130,17 +130,52 @@ const lev=x=>{const n=Math.floor(Math.sqrt(x/150))+1;return[n,LV[Math.min(n-1,LV
 /* ---- Répétition espacée ---- */
 const IV=[0,1,3,7,16,35];
 function srs(w,c,gd){const id=w.id,first=!gd.has(id);gd.add(id);const l=lvl(w);
- if(c){S.ok[id]=(S.ok[id]||0)+1;if(!first)return;if(S.due[id]!==undefined&&S.due[id]>Date.now()+36e5)return;/* révision en avance : pas de montée */let nl=Math.min(5,l+1),d;
+ if(c){S.ok[id]=(S.ok[id]||0)+1;if(!first)return;
+  /* carnet : une réussite compte au plus une fois par jour (réapprentissage espacé) ; 3 jours différents = mot vaincu */
+  const H=S.hd&&S.hd[id];if(H&&H.l!==today()){H.n=(H.n||0)+1;H.l=today();if(H.n>=HGOAL){delete S.hd[id];S.err[id]=0;S.hv=(S.hv||0)+1;HWON.push(w)}}
+  if(S.due[id]!==undefined&&S.due[id]>Date.now()+36e5)return;/* révision en avance : pas de montée */let nl=Math.min(5,l+1),d;
   if(l>=5){S.k[id]=(S.k[id]||0)+1;d=Math.min(365,35*2*S.k[id])}else d=IV[nl];
+  if(S.hd&&S.hd[id])d=Math.min(d,HIV[S.hd[id].n]||1);/* mot difficile : il revient vite (1 puis 2 jours) */
   S.lv[id]=nl;S.due[id]=Date.now()+d*864e5*(.9+Math.random()*.2)}
- else{S.ok[id]=0;S.err[id]=(S.err[id]||0)+1;S.k[id]=0;const nl=Math.max(0,l-1);S.lv[id]=nl;S.due[id]=Date.now()}}/* un seul niveau perdu ; le mot revient dans la séance, et une fois réussi il est programmé pour demain */
+ else{S.ok[id]=0;S.err[id]=(S.err[id]||0)+1;S.k[id]=0;const nl=Math.max(0,l-1);S.lv[id]=nl;S.due[id]=Date.now();
+  if(S.hd[id])S.hd[id].n=0;else if(S.err[id]>=2)S.hd[id]={t:Date.now(),m:0,n:0,l:""}}}/* un seul niveau perdu ; le mot revient dans la séance, et une fois réussi il est programmé pour demain */
 const ivl=w=>lvl(w)>=5?Math.min(365,35*Math.max(1,2*(S.k[w.id]||0))):IV[lvl(w)];
-const dueSorted=()=>{const n=Date.now();return ALL.filter(isDue).sort((a,b)=>(n-S.due[b.id])/(ivl(b)+.3)-(n-S.due[a.id])/(ivl(a)+.3))};
+const dueSorted=()=>{const n=Date.now();return ALL.filter(isDue).sort((a,b)=>(isHard(b)-isHard(a))||((n-S.due[b.id])/(ivl(b)+.3)-(n-S.due[a.id])/(ivl(a)+.3)))};
 const freshW=k=>ALL.filter(w=>S.due[w.id]===undefined).sort((a,b)=>(b.q||0)-(a.q||0)).slice(0,k);
 /* ---- Carnet des mots difficiles ---- */
-const isHard=w=>S.pin.includes(w.id)||((S.err[w.id]||0)>=2&&(S.ok[w.id]||0)<3);
-const hardList=()=>ALL.filter(isHard).sort((a,b)=>(S.err[b.id]||0)-(S.err[a.id]||0));
-const togglePin=w=>{if(isHard(w)){S.pin=S.pin.filter(x=>x!==w.id);if((S.err[w.id]||0)>=2)S.ok[w.id]=3}else S.pin.push(w.id);save()};
+/* ---- Mots difficiles ----
+   Entrée : double toucher sur un mot (ou ☆ dans sa fiche), ou automatiquement après 2 erreurs.
+   Pendant son séjour : révisions rapprochées (1 puis 2 jours), priorité dans les révisions, exercices de production (écrire, retrouver l’arabe).
+   Sortie : 3 bonnes réponses données 3 jours différents (réapprentissage espacé, Rawson & Dunlosky). */
+const HGOAL=3,HIV=[1,1,2];let HWON=[];
+const isHard=w=>!!(S.hd&&S.hd[w.id]);
+const hardList=()=>ALL.filter(isHard).sort((a,b)=>(S.hd[b.id].t||0)-(S.hd[a.id].t||0));
+const togglePin=w=>{if(isHard(w)){delete S.hd[w.id];S.err[w.id]=0}else{S.hd[w.id]={t:Date.now(),m:1,n:0,l:""};if(S.due[w.id]!==undefined)S.due[w.id]=Math.min(S.due[w.id],Date.now()+864e5)}save()};
+const noteConf=(w,x)=>{const a=(S.cf[w.id]||[]).filter(i=>i!==x.id);a.unshift(x.id);S.cf[w.id]=a.slice(0,3)};
+const starBtn=w=>`<button class="hdt${isHard(w)?" on":""}" aria-pressed="${isHard(w)}" aria-label="${isHard(w)?"Retirer des mots difficiles":"Ajouter aux mots difficiles"}">${HSTAR}</button>`;
+const HSTAR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.4L12 17.4l-5.7 3 1.1-6.4-4.6-4.5 6.4-.9z"/></svg>';
+function dblTap(el,fn){if(!el)return;let t0=0,x0=0,y0=0;el.addEventListener("pointerup",e=>{if(e.target.closest("button:not(.hdt),textarea,input"))return;const n=Date.now();if(n-t0<380&&Math.abs(e.clientX-x0)<40&&Math.abs(e.clientY-y0)<40){t0=0;e.preventDefault();fn(e)}else{t0=n;x0=e.clientX;y0=e.clientY}});el.addEventListener("dblclick",e=>e.preventDefault())}
+function hardTap(w,btn,ev){togglePin(w);const on=isHard(w);if(btn){btn.classList.toggle("on",on);btn.setAttribute("aria-pressed",on);btn.setAttribute("aria-label",on?"Retirer des mots difficiles":"Ajouter aux mots difficiles")}
+ const r=ev?{x:ev.clientX,y:ev.clientY}:btn?(b=>({x:b.left+b.width/2,y:b.top+b.height/2}))(btn.getBoundingClientRect()):{x:innerWidth/2,y:innerHeight/3};
+ if(on){const p=document.createElement("div");p.className="hpop";p.style.cssText=`left:${r.x}px;top:${r.y}px`;p.innerHTML=HSTAR;document.body.appendChild(p);setTimeout(()=>p.remove(),900);try{navigator.vibrate&&navigator.vibrate(18)}catch(e){}}
+ toast(on?"Ajouté à vos mots difficiles : il reviendra plus souvent":"Retiré de vos mots difficiles")}
+const noteHtml=w=>`<details class="note"${S.nt[w.id]?" open":""}><summary>💡 Mon astuce pour retenir ce mot</summary><textarea class="in nta" rows="2" maxlength="300" placeholder="Une image, un mot qui sonne pareil… ex. : قَلْب (qalb) → « le cal du cœur »">${esc(S.nt[w.id]||"")}</textarea><small class="sub">Enregistrée automatiquement. Elle s’affichera quand ce mot reviendra.</small></details>`;
+function noteWire(d,w){const t=d.querySelector(".nta");if(!t)return;let tm;t.oninput=()=>{clearTimeout(tm);tm=setTimeout(()=>{const v=t.value.trim();if(v)S.nt[w.id]=v;else delete S.nt[w.id];save()},400)};t.onblur=()=>{const v=t.value.trim();if(v)S.nt[w.id]=v;else delete S.nt[w.id];save()}}
+const hdDots=w=>{const n=(S.hd[w.id]&&S.hd[w.id].n)||0;return`<span class="hdots" title="${n} réussite${n>1?"s":""} sur ${HGOAL}, un jour différent à chaque fois">${[0,1,2].map(i=>`<i class="${i<n?"on":""}"></i>`).join("")}</span>`};
+function carnetHtml(){const HL=hardList(),dueH=HL.filter(isDue).length;
+ return`<details class="card hd"${HL.length?" open":""} id="carnet"><summary><b>${IC(I.book)} Mes mots difficiles</b> <span class="sub">· ${HL.length} mot${HL.length>1?"s":""}${S.hv?` · ${S.hv} vaincu${S.hv>1?"s":""} 🏆`:""}</span></summary>
+ <div class="sub hdx">Touchez <b>deux fois</b> un mot pendant un exercice (ou ☆ dans sa fiche) pour l’ajouter. Un mot raté 2 fois y entre aussi tout seul. Ici, il revient plus souvent, en exercices où il faut le <b>retrouver</b> vous-même, et il sort du carnet après <b>3 bonnes réponses données 3 jours différents</b>.</div>
+ ${HL.length?`<div class="row hdb"><button class="btn" id="hdo" style="flex:2">S’entraîner${dueH?` (${Math.min(10,dueH)})`:""}</button><button class="btn sec" id="hds" style="flex:1">${IC(I.share)}Partager</button></div>`+HL.slice(0,300).map(w=>{const H=S.hd[w.id],cf=(S.cf[w.id]||[]).map(i=>ALL.find(x=>x.id===i)).filter(Boolean)[0];return`<div class="wr hdr" data-a="${esc(w.a)}"><span class="wf">${esc(w.f)}<br><small class="tg ${isDue(w)?"du":""}">${S.due[w.id]===undefined?"pas encore étudié":dueTxt(w)}</small> ${hdDots(w)} <small class="sub">${H.m?"ajouté par vous":"raté "+(S.err[w.id]||2)+" fois"}</small>${cf?`<br><small class="sub">Confondu avec <span class="ar">${esc(dA(cf.a))}</span> (${esc(cf.f)})</small>`:""}${S.nt[w.id]?`<br><small class="ntl">💡 ${esc(S.nt[w.id])}</small>`:""}</span><span class="ar wa">${arHtml(w.a)}</span></div>`}).join(""):`<div class="sub" style="margin-top:6px">Aucun mot difficile pour l’instant.${S.hv?` Vous en avez déjà vaincu ${S.hv} 🏆`:""}</div>`}</details>`}
+function carnetWire(v){const HL=hardList();
+ const go=$("#hdo");if(go)go.onclick=()=>{const d=HL.filter(isDue),r=shuffle(HL.filter(w=>!isDue(w)));session([...shuffle(d),...r].slice(0,10),"Mes mots difficiles",ALL)};
+ const sh=$("#hds");if(sh)sh.onclick=()=>shareHard(HL)}
+function hardText(HL){return`📕 Mes mots difficiles — Nakhla (${HL.length} mot${HL.length>1?"s":""})\n\n`+HL.map((w,i)=>`${i+1}. ${dA(w.a)} — ${w.f}${S.nt[w.id]?`\n   💡 ${S.nt[w.id]}`:""}`).join("\n")+`\n\nApprendre l’arabe avec Nakhla : https://almeldawy.github.io/Nakhla/`}
+async function shareHard(HL){const t=hardText(HL);
+ if(APK&&NA&&typeof NA.shareText=="function"){try{if(NA.shareText("Mes mots difficiles",t))return}catch(e){}}
+ if(navigator.share){try{await navigator.share({title:"Mes mots difficiles — Nakhla",text:t});return}catch(e){if(e&&e.name=="AbortError")return}}
+ let ok=false;try{if(APK&&NA&&NA.copy)ok=NA.copy(t)}catch(e){}if(!ok)try{await navigator.clipboard.writeText(t);ok=true}catch(e){}
+ if(ok)return toast("Liste copiée : collez-la où vous voulez (message, e-mail…)");
+ const d=document.createElement("div");d.className="ov";d.innerHTML=`<div class="sh"><h3>Mes mots difficiles</h3><div class="sub" style="margin-bottom:8px">Sélectionnez le texte puis copiez-le.</div><textarea class="in" rows="12" readonly style="width:100%;box-sizing:border-box">${esc(t)}</textarea><button class="btn" style="width:100%;margin-top:10px">Fermer</button></div>`;d.onclick=e=>{if(e.target===d||e.target.tagName=="BUTTON")d.remove()};document.body.appendChild(d);d.querySelector("textarea").select()}
 /* ---- Ordre du parcours ---- */
 let J0=null,THEMES={};
 const ORD=[["freq","Fréquence"],["theme","Thèmes"],["rac","Racines"],["dico","Dictionnaire"]];
@@ -222,7 +257,7 @@ function importProg(f){const o=document.createElement("div");o.className="ov";
   const x=d&&(d.S||d);if(!x||typeof x.lv!=="object"||typeof x.due!=="object")return msg("Ce fichier ou ce code n’est pas une sauvegarde Nakhla valide.");
   const dt=d.date?new Date(d.date).toLocaleDateString("fr-FR"):"date inconnue";msg("");
   c.innerHTML=`<div class="card bkok"><b>Sauvegarde du ${dt}</b><div class="sub">${Object.keys(x.due).length} mots vus · ${x.xp||0} XP · série de ${x.streak||0} jour${(x.streak||0)>1?"s":""}</div><p class="sub" style="margin-top:6px">Elle remplacera votre progression actuelle (${Object.keys(S.due).length} mots vus, ${S.xp||0} XP).</p><button class="btn" id="bigo" style="width:100%;margin-top:10px">Remplacer ma progression</button></div>`;
-  c.querySelector("#bigo").onclick=async()=>{Object.assign(S,{err:{},ok:{},k:{},pin:[]},JSON.parse(JSON.stringify(x)));migrate();IDB_READY=true;const b=c.querySelector("#bigo");b.disabled=true;b.textContent="Enregistrement…";const ok=await TMO(save(),5000,false);setVocab(J0);
+  c.querySelector("#bigo").onclick=async()=>{Object.assign(S,{err:{},ok:{},k:{},pin:[],hd:{},nt:{},cf:{},hv:0},JSON.parse(JSON.stringify(x)));migrate();IDB_READY=true;const b=c.querySelector("#bigo");b.disabled=true;b.textContent="Enregistrement…";const ok=await TMO(save(),5000,false);setVocab(J0);
    let back=null;try{back=JSON.parse(localStorage.getItem(SK)||"null")}catch(e){}if(!back||Object.keys(back.due||{}).length!==Object.keys(S.due).length){try{back=JSON.parse(await idbGet()||"null")}catch(e){back=null}}
    closeOv();render();
    if(ok&&back&&Object.keys(back.due||{}).length===Object.keys(S.due).length)toast("✓ Progression restaurée et enregistrée : "+Object.keys(S.due).length+" mots vus");
@@ -363,14 +398,13 @@ function vRev(v){
  const G=STR.map(([k,n,f])=>[k,n,seenW.filter(f).sort((a,b)=>lvl(a)-lvl(b)||(S.due[a.id]-S.due[b.id]))]);
  const fc=[...Array(7)].map((_,i)=>{const e=new Date();e.setHours(23,59,59,999);const end=e.getTime()+i*864e5,st=i?end-864e5:-Infinity;return seenW.filter(w=>inSc(w)&&S.due[w.id]>st&&S.due[w.id]<=end).length}),mx=Math.max(1,...fc);
  const nxt=seenW.filter(w=>inSc(w)&&!isDue(w)).sort((a,b)=>S.due[a.id]-S.due[b.id])[0];
- let h=`<div class="card"><b>🧠 Aujourd’hui</b><div style="font-size:1.6rem;font-weight:800;margin:6px 0">${due.length} mot${due.length>1?"s":""} à revoir</div>${due.length?`<button class="btn" id="rdo" style="width:100%">Réviser maintenant (${Math.min(10,due.length)})</button>`:`<div class="sub">Rien à revoir pour l’instant${nxt?" · prochaine révision : "+dueTxt(nxt):""}. Continuez le parcours pour découvrir de nouveaux mots.</div>`}</div>`+lvlRevHtml();
- const HL=hardList();h+=`<details class="card hd"${HL.length?" open":""}><summary><b>📕 Carnet des mots difficiles</b> <span class="sub">· ${HL.length} mot${HL.length>1?"s":""}</span></summary><div class="sub" style="margin:6px 0 8px">Un mot raté 2 fois y entre automatiquement et en sort après 3 bonnes réponses d’affilée. Vous pouvez aussi en ajouter depuis la fiche d’un mot (☆).</div>${HL.length?`<button class="btn" id="hdo" style="width:100%;margin-bottom:8px">S’entraîner sur le carnet (${Math.min(10,HL.length)})</button>`+HL.slice(0,300).map(w=>`<div class="wr" data-a="${esc(w.a)}"><span class="wf">${esc(w.f)}<br><small class="tg du">${S.pin.includes(w.id)?"ajouté par vous":"raté "+(S.err[w.id]||0)+" fois"}</small> <small class="sub">${S.ok[w.id]?S.ok[w.id]+"/3 réussites":""}</small></span><span class="ar wa">${arHtml(w.a)}</span></div>`).join(""):`<div class="sub">Aucun mot difficile pour l’instant.</div>`}</details>`;
+ let h=`<div class="card"><b>🧠 Aujourd’hui</b><div style="font-size:1.6rem;font-weight:800;margin:6px 0">${due.length} mot${due.length>1?"s":""} à revoir</div>${due.length?`<button class="btn" id="rdo" style="width:100%">Réviser maintenant (${Math.min(10,due.length)})</button>`:`<div class="sub">Rien à revoir pour l’instant${nxt?" · prochaine révision : "+dueTxt(nxt):""}. Continuez le parcours pour découvrir de nouveaux mots.</div>`}</div>`;h+=carnetHtml()+lvlRevHtml();
  h+=`<div class="card"><b>Force de vos mots</b><div class="seg">${G.map(([k,n,ws])=>ws.length?`<i class="${k}" style="flex:${ws.length}"></i>`:"").join("")}${nw?`<i class="nv" style="flex:${nw}"></i>`:""}</div><div class="lg">${G.map(([k,n,ws])=>`<span><i class="${k}"></i>${n} ${ws.length}</span>`).join("")}<span><i class="nv"></i>Pas encore vus ${nw}</span></div></div>`;
  h+=`<div class="card"><b>Révisions des 7 prochains jours</b><div class="wk">${fc.map((x,i)=>`<div><b class="sub" style="font-size:.7rem">${x||""}</b><i style="height:${x/mx*70}px"></i><small>${i?"DLMMJVS"[new Date(Date.now()+i*864e5).getDay()]:"Auj."}</small></div>`).join("")}</div></div>`;
  h+=G.map(([k,n,ws])=>`<details class="card gr"${k=="fb"&&ws.length?" open":""}><summary><b><i class="dt ${k}"></i>${n}</b> <span class="sub">· ${ws.length} mot${ws.length>1?"s":""}</span></summary>${ws.length?`<button class="btn sec" data-tr="${k}" style="width:100%;margin:8px 0">S’entraîner sur ces mots</button>`+(ws.length>150?`<div class="sub" style="margin-bottom:6px">Les 150 premiers sont affichés ; retrouvez les autres dans l’onglet Mots.</div>`:"")+ws.slice(0,150).map(w=>`<div class="wr" data-a="${esc(w.a)}"><span class="wf">${esc(w.f)}<br><small class="tg ${isDue(w)?"du":""}">${dueTxt(w)}</small> <small class="sub">${THN[thOf(w.li)][0]} · Leçon ${lnum(w.li)}</small></span><span class="ar wa">${arHtml(w.a)}</span></div>`).join(""):`<div class="sub" style="margin-top:6px">Aucun mot dans cette catégorie.</div>`}</details>`).join("");
  h+=`<div class="sub" style="text-align:center;margin:6px 0 14px">Faible : niveau 0–1 · Moyen : 2 · Maîtrisé : 3 à 5 (c’est ce chiffre qui compte dans « mots maîtrisés »). Chaque bonne réponse espace la prochaine révision (1, 3, 7, 16 puis 35 jours, et jusqu’à 1 an pour les mots bien sus). Une erreur fait redescendre le mot et il revient vite.</div>`;
  v.innerHTML=h;
- if($("#hdo"))$("#hdo").onclick=()=>session(shuffle(HL.slice(0,10)),"Carnet des mots difficiles",ALL);
+ carnetWire(v);
  if($("#rdo"))$("#rdo").onclick=()=>session(dueSorted().slice(0,10),"Révision",ALL);
  lvlRevWire(v);
  v.querySelectorAll("[data-tr]").forEach(b=>b.onclick=()=>{const ws=G.find(g=>g[0]==b.dataset.tr)[2];const pr=[...ws.filter(isDue),...ws.filter(w=>!isDue(w))];session(pr.slice(0,10),"Révision · "+STR.find(x=>x[0]==b.dataset.tr)[1],ALL)});
@@ -378,9 +412,9 @@ function vRev(v){
 }
 function fiche(w){
  const P=isPl(w)?w.pl:isFem(w)?dA(w.a).match(FEM).slice(1,3):parts(w),L=isPl(w)?["Singulier","Pluriel"]:isFem(w)?["Masculin","Féminin"]:isPres(w)?["Accompli (passé)","Inaccompli (présent)"]:isV3(w)?["Passé","Présent","Nom verbal"]:isV2(w)?["Passé","Nom verbal"]:isPl(w)?["Singulier","Pluriel"]:null,d=document.createElement("div");d.className="ov";
- d.innerHTML=`<div class="sh"><div class="ar" style="font-size:2.2rem;text-align:center;line-height:1.8">${esc(dA(w.a))}</div><h3 style="text-align:center">${esc(w.f)}</h3>${L?L.map((n,i)=>`<div class="r"><span class="sub">${n}</span><span class="ar">${esc(P[i].replace(/\s*\(ـ\)/,""))}</span></div>`).join(""):""}${moreHtml(w)}${cxHtml(w)}<div class="dots" style="text-align:center;margin:10px">${"●".repeat(lvl(w))}<s>${"●".repeat(5-lvl(w))}</s> <span class="dl">niveau ${lvl(w)}/5${S.due[w.id]!==undefined?" · révision "+dueTxt(w):""}</span></div><div class="row" style="gap:8px"><button class="btn lis" style="flex:1">${SPK} Écouter</button><button class="btn sec" id="pin" style="flex:1">${isHard(w)?"★ Retirer du carnet":"☆ Mot difficile"}</button></div>${famHtml(w)}</div>`;
+ d.innerHTML=`<div class="sh"><div class="ar" style="font-size:2.2rem;text-align:center;line-height:1.8">${esc(dA(w.a))}</div><h3 style="text-align:center">${esc(w.f)}</h3>${L?L.map((n,i)=>`<div class="r"><span class="sub">${n}</span><span class="ar">${esc(P[i].replace(/\s*\(ـ\)/,""))}</span></div>`).join(""):""}${moreHtml(w)}${cxHtml(w)}<div class="dots" style="text-align:center;margin:10px">${"●".repeat(lvl(w))}<s>${"●".repeat(5-lvl(w))}</s> <span class="dl">niveau ${lvl(w)}/5${S.due[w.id]!==undefined?" · révision "+dueTxt(w):""}</span></div><div class="row" style="gap:8px"><button class="btn lis" style="flex:1">${SPK} Écouter</button><button class="btn sec" id="pin" style="flex:1">${isHard(w)?"★ Retirer des difficiles":"☆ Mot difficile"}</button></div>${noteHtml(w)}${famHtml(w)}</div>`;
  d.onclick=e=>{if(e.target===d)d.remove()};d.querySelector(".lis").onclick=()=>speak(w.a);
- d.querySelector("#pin").onclick=()=>{togglePin(w);d.remove();fiche(w);if(tab=="rev"||tab=="path")render()};
+ d.querySelector("#pin").onclick=()=>{togglePin(w);d.remove();fiche(w);if(tab=="rev"||tab=="path")render()};noteWire(d,w);dblTap(d.querySelector(".sh>.ar"),ev=>{hardTap(w,null,ev);const b=d.querySelector("#pin");if(b)b.textContent=isHard(w)?"★ Retirer des difficiles":"☆ Mot difficile";if(tab=="rev"||tab=="path")render()});
  d.querySelectorAll("[data-fa]").forEach(b=>b.onclick=()=>{const x=ALL.find(y=>y.a===b.dataset.fa);if(x&&x!==w){d.remove();fiche(x)}});
  const ft=d.querySelector("#ftr");if(ft)ft.onclick=()=>{const f=famOf(w);d.remove();session(famSet(f),"Famille "+w.r.replace(/ /g,""),f)};document.body.appendChild(d)}
 function vWords(v){
@@ -416,12 +450,12 @@ function vMe(v){
  $("#ia").onclick=()=>{const d=$("#id").value,n=parse(d).length;if(!n){$("#im").textContent="Aucune ligne valide (arabe|français).";return}
   const c={t:$("#it").value.trim()||"Leçon "+(LESSONS.length+1),d};S.custom.push(c);LESSONS.push(c);build();buildPh();save();$("#im").textContent=n+" mots ajoutés au parcours ✔"};
  v.querySelectorAll(":scope>.card").forEach(c=>{const t=c.querySelector("b");if(!t||t.textContent.startsWith("Rang"))return;const d=document.createElement("details"),tt=t.textContent;d.className="card";if(ME_OPEN.has(tt)||(!ME_OPEN.has("#"+tt)&&(tt.startsWith("Badges")||tt.includes("Sauvegarde"))))d.open=true;d.addEventListener("toggle",()=>{ME_OPEN.delete(tt);ME_OPEN.delete("#"+tt);ME_OPEN.add(d.open?tt:"#"+tt)});const s=document.createElement("summary");s.append(t);d.append(s,...c.childNodes);c.replaceWith(d)});
- let ok=0;$("#rs").onclick=function(){if(!ok){ok=1;this.textContent="Toucher encore pour confirmer";return}Object.assign(S,{xp:0,streak:0,last:"",lv:{},due:{},days:{},err:{},ok:{},k:{},pin:[],gem:0,fz:0,q:{},bd:{},ses:0,perf:0,own:[],on:"",ex:["happy"],bk:"",x2:0,ls:null,ck:{}});save();render()};
+ let ok=0;$("#rs").onclick=function(){if(!ok){ok=1;this.textContent="Toucher encore pour confirmer";return}Object.assign(S,{xp:0,streak:0,last:"",lv:{},due:{},days:{},err:{},ok:{},k:{},pin:[],hd:{},nt:{},cf:{},hv:0,gem:0,fz:0,q:{},bd:{},ses:0,perf:0,own:[],on:"",ex:["happy"],bk:"",x2:0,ls:null,ck:{}});save();render()};
 }
 
 const lvlOK=w=>lvl(w)>=1;
 const typ=w=>!/[≠=]/.test(w.f)&&!/\((?!s\))/.test(w.f);
-function pick(w,p){if(w.x){const o=["a2f","f2a"].concat(hasSp&&p?["listen"]:[]);return lvlOK(w)?o[Math.random()*o.length|0]:"a2f"}const l=lvl(w),sp=isPres(w)?"pres":isPl(w)?"plu":isFem(w)?"fem":null;if(sp&&(p?Math.random()<.6:(l>=1&&Math.random()<.4)))return sp;let o=p?(l<1?["f2a"]:["listen","type","f2a"]):(l<1?["a2f"]:["f2a","listen","type","a2f"]);o=o.filter(t=>(t!="type"||typ(w))&&(t!="listen"||hasSp));return o.length?o[Math.random()*o.length|0]:"a2f"}
+function pick(w,p){if(w.x){const o=["a2f","f2a"].concat(hasSp&&p?["listen"]:[]);return lvlOK(w)?o[Math.random()*o.length|0]:"a2f"}const l=lvl(w),sp=isPres(w)?"pres":isPl(w)?"plu":isFem(w)?"fem":null;if(sp&&(p?Math.random()<.6:(l>=1&&Math.random()<.4)))return sp;let o=p?(l<1?["f2a"]:["listen","type","f2a"]):(l<1?["a2f"]:isHard(w)?["f2a","type","type","listen"]:["f2a","listen","type","a2f"]);o=o.filter(t=>(t!="type"||typ(w))&&(t!="listen"||hasSp));return o.length?o[Math.random()*o.length|0]:"a2f"}
 let DP;document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("[data-inst]"))doInstall()});
 addEventListener("beforeinstallprompt",e=>{e.preventDefault();DP=e;if(tab=="me")render()});
 const parts=w=>w.a.split(" / ").map(s=>s.trim()),masdar=w=>parts(w).at(-1);
@@ -466,7 +500,7 @@ function countUp(root){const R=matchMedia("(prefers-reduced-motion: reduce)").ma
 
 function session(ws,title,pool,mode){
  if(!ws.length)return;pool=pool||ws;if(mode!="ex"&&ws.length<SES&&!ws[0].x){const ids=new Set(ws.map(w=>w.id)),ex=shuffle(pool.filter(w=>!ids.has(w.id)&&!w.x));const pr=[...ex.filter(isDue),...ex.filter(w=>S.due[w.id]!==undefined&&!isDue(w)).sort((a,b)=>lvl(a)-lvl(b)),...ex.filter(w=>S.due[w.id]===undefined)];ws=[...ws,...pr.slice(0,SES-ws.length)]}
- const ex0=[...S.ex],gd=new Set(),FL=new Set();let combo=0,xp=0,ok=0,tot=0,done=0,cur,miss=0;const q=mode=="ex"?ws.map(w=>({w,t:"flash"})):plan(ws),n0=q.length;
+ HWON=[];const ex0=[...S.ex],gd=new Set(),FL=new Set();let pk=null;let combo=0,xp=0,ok=0,tot=0,done=0,cur,miss=0;const q=mode=="ex"?ws.map(w=>({w,t:"flash"})):plan(ws),n0=q.length;
  const top=()=>`<div class="top"><button class="x" id="x" aria-label="Quitter">${IC(I.x)}</button><div class="bar"><i style="width:${done/n0*100}%"></i></div><b>${combo>=3?"🔥 "+combo:""}</b><span class="tm">${nk("happy",52)}</span></div>`;
  const grade=(c,w)=>{
   tot++;const e=cur;const mo=c?(combo+1>=5?"cool":combo+1>=3?"wink":"cheer"):"sad",tm=$(".tm");uk(mo);if(tm){tm.innerHTML=nk(mo,52);const sv=tm.firstChild;if(sv)sv.classList.add(c?"hop":"shk")}
@@ -474,8 +508,8 @@ function session(ws,title,pool,mode){
   if(w&&!w.x&&!w.ph){if(!c&&!e.retry)FL.add(w.id);else if(c&&e.retry&&FL.has(w.id)){FL.delete(w.id);S.due[w.id]=Date.now()+864e5*(.9+Math.random()*.2)}}
   if(c){ok++;combo++;xp+=e.t=="flash"?5:(e.retry?5:10)+(combo>=5?2:0);sGood(combo);if(combo==3||combo==5||combo%10==0)comboPop(combo)}else{combo=0;miss++;sBad()}
   S.ps={xp,d:today()};save();const fb=$("#fb");fb.className="fbar "+(c?"ok":"ko");
-  fb.innerHTML=`<div class="fm"><span class="fi">${IC(c?I.check:I.x)}</span><b>${c?PR[Math.random()*4|0]+(combo>=3?" 🔥×"+combo:""):"Réponse correcte"}</b>${w?(w.ph?`<div class="phfb"><span class="ar">${esc(w.a)}</span><div>${esc(w.f)}</div></div>`:`<div><span class="ar">${esc(dA(w.a))}</span> — ${esc(w.f)}</div>${e&&e.p?`<div class="phfb"><span class="ar">${esc(e.p.a)}</span><div>${esc(e.p.f)}</div></div>`:moreHtml(w,1)+cxHtml(w)}`):""}</div><button class="btn ${c?"":"red"}" id="nx">Continuer</button>`;
-  $("#nx").onclick=()=>{if(c||e.t=="match")done++;else{const r=(e.retry||0)+1,ne={...e,retry:r};if((r>=2||ne.t=="flash")&&ne.w)ne.t=ne.w.ph?"pmean":"a2f";q.splice(Math.min(2,q.length),0,ne)}step()};
+  fb.innerHTML=`<div class="fm"><span class="fi">${IC(c?I.check:I.x)}</span><b>${c?PR[Math.random()*4|0]+(combo>=3?" 🔥×"+combo:""):"Réponse correcte"}</b>${w?(w.ph?`<div class="phfb"><span class="ar">${esc(w.a)}</span><div>${esc(w.f)}</div></div>`:`<div><span class="ar">${esc(dA(w.a))}</span> — ${esc(w.f)}</div>${e&&e.p?`<div class="phfb"><span class="ar">${esc(e.p.a)}</span><div>${esc(e.p.f)}</div></div>`:(pk?`<div class="cfx">Vous avez choisi <span class="ar">${esc(dA(pk.a))}</span> = ${esc(pk.f)}</div>`:"")+(S.nt[w.id]?`<div class="ntx">💡 ${esc(S.nt[w.id])}</div>`:"")+moreHtml(w,1)+cxHtml(w)}`):""}</div><button class="btn ${c?"":"red"}" id="nx">Continuer</button>`;
+  pk=null;$("#nx").onclick=()=>{if(c||e.t=="match")done++;else{const r=(e.retry||0)+1,ne={...e,retry:r};if((r>=2||ne.t=="flash")&&ne.w)ne.t=ne.w.ph?"pmean":"a2f";q.splice(Math.min(2,q.length),0,ne)}step()};
  };
  const opts=(w,k)=>{const o=[w];for(const x of [...shuffle(pool),...shuffle(ALL)]){if(o.length>=4)break;if(!o.some(y=>y[k]===x[k]||sameMean(x,y)))o.push(x)}return shuffle(o)};
  const quit=()=>{S.ps=null;if(xp>0){const m=[];bumpStreak(m);addXP(xp,m);xp=0}save();FC=1;render()};
@@ -521,10 +555,11 @@ function session(ws,title,pool,mode){
   }
   app.className="exv";app.innerHTML=top()+`<div class="ex">${body}</div><div class="fbar" id="fb">${t=="type"||t=="ptrans"?'<div class="row flr"><button class="btn sec" id="idk">Je ne sais pas</button><button class="btn" id="vf">Vérifier</button></div>':t=="flash"?'<button class="btn" id="rvl" style="width:100%">Voir la réponse</button>':""}</div>`;
   $("#x").onclick=quit;
+  {const qc=app.querySelector(".ex .q"),hw=w&&!w.ph&&t!="match"&&t!="ptrans"&&t!="porder"?w:null;if(qc&&hw){qc.insertAdjacentHTML("afterbegin",starBtn(hw));const sb=qc.querySelector(".hdt");sb.onclick=e=>{e.stopPropagation();hardTap(hw,sb)};dblTap(qc,ev=>hardTap(hw,sb,ev));if(!S.tdt){S.tdt=1;save();setTimeout(()=>toast("Astuce : touchez deux fois un mot pour le ranger dans vos mots difficiles"),700)}}}
   const sp=$("#sp");if(sp)sp.onclick=()=>speak(w.a);
   if(t=="listen")setTimeout(()=>speak(w.a),300);
   const bs=[...app.querySelectorAll(".opt")];
-  if(o)bs.forEach((b,j)=>b.onclick=()=>{const c=o[j]===(cor||w);bs.forEach((x,k)=>{x.disabled=true;if(o[k]===(cor||w))x.classList.add("ok")});if(!c)b.classList.add("ko");grade(c,w)});
+  if(o)bs.forEach((b,j)=>b.onclick=()=>{const c=o[j]===(cor||w);pk=!c&&o[j]&&o[j].id!==undefined&&o[j].a&&w&&!w.ph?o[j]:null;if(pk)noteConf(w,pk);bs.forEach((x,k)=>{x.disabled=true;if(o[k]===(cor||w))x.classList.add("ok")});if(!c)b.classList.add("ko");grade(c,w)});
   if(t=="flash"){$("#rvl").onclick=()=>{$("#fla").hidden=false;$("#fb").innerHTML='<div class="row flr"><button class="btn red" id="fno">Je ne savais pas</button><button class="btn" id="fyes">Je savais</button></div>';$("#fno").onclick=()=>grade(false,w);$("#fyes").onclick=()=>{grade(true,w);$("#nx").click()}}}
   if(t=="type"){$("#ti").focus();const vf=()=>{const v=norm($("#ti").value);if(!v)return;$("#ti").disabled=true;{const vv=v.replace(/^(l |la |le |les |un |une |des |se |s |etre )/,"");grade(accepted(w).some(a=>a===v||a===vv),w)}};$("#vf").onclick=vf;$("#ti").onkeydown=e=>{if(e.key=="Enter"){e.preventDefault();vf()}};$("#ti").addEventListener("input",e=>{if(/\n/.test(e.target.value)){e.target.value=e.target.value.replace(/\n/g,"");vf()}});$("#idk").onclick=()=>{$("#ti").disabled=true;grade(false,w)}}
   if(t=="ptrans"){const pl=$("#pl"),sel=[];const draw=()=>{pl.innerHTML=sel.map((b,i)=>`<span data-k="${i}">${esc(b.textContent)}</span>`).join("");pl.querySelectorAll("span").forEach(x=>x.onclick=()=>{const b=sel.splice(+x.dataset.k,1)[0];b.disabled=false;b.classList.remove("ok");draw()})};
@@ -550,6 +585,7 @@ function session(ws,title,pool,mode){
   const qq=dq();qq.ses++;if(!miss)qq.perf++;
   QS.forEach(([n,f,g,r],i)=>{if(f(qq)>=g&&!qq.cl.includes(i)){qq.cl.push(i);gm+=r;msgs.push(`🎯 Quête : ${n} (+💎${r})`)}});
   checkBd().forEach(b=>{gm+=5;nbs.push(b);msgs.push(`🏅 Badge « ${b[2]} » (+💎5)`)});
+  HWON.forEach(x=>msgs.push(`🏆 Mot vaincu : <span class="ar">${esc(dA(x.a))}</span> ${esc(x.f)} — sorti de vos mots difficiles`));if(HWON.length)up=up||0;
   const em=up?"proud":nbs.length?"love":miss?"cheer":"wow";uk(em);S.ex.filter(x=>!ex0.includes(x)).forEach(x=>msgs.push("🎭 Nouvelle expression : "+EXN[x]));
   S.gem+=gm;gm+=gg;S.ps=null;save();
   document.querySelectorAll(".cpop").forEach(x=>x.remove());
@@ -561,7 +597,7 @@ function session(ws,title,pool,mode){
  };
  step();
 }
-function migrate(){if(S.goal<100){S.goal=S.goal>=100?S.goal:100}try{localStorage.removeItem("av-vocab")}catch(e){}for(const k of["lv","due"])for(const x of Object.keys(S[k])){if(!/^\d+:/.test(x))continue;const n=x.replace(/^\d+:/,""),v=S[k][x];S[k][n]=S[k][n]===undefined?v:k=="lv"?Math.max(S[k][n],v):Math.min(S[k][n],v);delete S[k][x]}}
+function migrate(){S.hd=S.hd||{};S.nt=S.nt||{};S.cf=S.cf||{};if(S.pin&&S.pin.length){S.pin.forEach(id=>{if(!S.hd[id])S.hd[id]={t:Date.now(),m:1,n:0,l:""}});S.pin=[]}if(!S.hdm){S.hdm=1;for(const id of Object.keys(S.err||{}))if(S.err[id]>=2&&(S.ok[id]||0)<3&&!S.hd[id])S.hd[id]={t:Date.now(),m:0,n:0,l:""}}if(S.goal<100){S.goal=S.goal>=100?S.goal:100}try{localStorage.removeItem("av-vocab")}catch(e){}for(const k of["lv","due"])for(const x of Object.keys(S[k])){if(!/^\d+:/.test(x))continue;const n=x.replace(/^\d+:/,""),v=S[k][x];S[k][n]=S[k][n]===undefined?v:k=="lv"?Math.max(S[k][n],v):Math.min(S[k][n],v);delete S[k][x]}}
 function applyA(){const r=document.documentElement;r.style.setProperty("--az",S.az||1);r.classList.toggle("hc",!!S.hc);r.classList.toggle("rm",!!S.rm)}
 function setVocab(j){J0=j;NOSYN=new Set((j.non_synonymes||[]).map(p=>pairK(baseA(p[0]),baseA(p[1]))));PROCHE=new Set((j.proches||[]).map(p=>pairK(baseA(p[0]),baseA(p[1]))));THEMES=j.themes||{};LESSONS=reorg(j).map(l=>({nv:l.niveau||1,dic:!!l.dictionnaire,t:l.titre,ta:l.titre_ar,x:l.expressions||[],mt:Object.fromEntries(l.mots.map(m=>[m.ar,{r:m.r,q:m.q,t:m.t,pl:m.pl,sk:m.sk}])),cx:Object.fromEntries(l.mots.filter(m=>m.ex).map(m=>[m.ar,[m.ex,m.exw||"",m.exf||""]])),d:l.mots.map(m=>m.ar+"|"+m.fr).join("\n")}));(S.custom||[]).forEach(c=>LESSONS.push(c));migrate();build();buildPh();save()}
 async function init(){

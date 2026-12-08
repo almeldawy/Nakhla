@@ -669,3 +669,23 @@ header h1 .hnk .nk{width:40px;height:auto;overflow:visible}
  .navlogo .hnk .nk{width:46px;height:auto}
  #app.main>header h1 .hnk{display:none}}
 @media (min-width:1024px) and (max-width:1279px){.navlogo{left:0;right:0;justify-content:center}.navlogo b{display:none}}
+
+/* ===== Mots difficiles ===== */
+.ex .q{position:relative}
+.hdt{position:absolute;top:6px;right:6px;z-index:2;width:40px;height:40px;border-radius:12px;border:0;background:none;display:grid;place-items:center;color:var(--line2);cursor:pointer;padding:0}
+.hdt svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;transition:transform .2s}
+.hdt.on{color:var(--gold)}.hdt.on svg{fill:currentColor;animation:du-bump .5s cubic-bezier(.3,1.6,.5,1)}
+.hdt:focus-visible{outline:3px solid var(--b)}
+.ex .q .big{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}
+.hpop{position:fixed;z-index:80;width:84px;height:84px;margin:-42px 0 0 -42px;pointer-events:none;color:var(--gold);animation:hpop .85s cubic-bezier(.3,1.4,.5,1) forwards}
+.hpop svg{width:100%;height:100%;fill:currentColor;filter:drop-shadow(0 4px 0 #E5A80066)}
+@keyframes hpop{0%{transform:scale(.2);opacity:0}30%{transform:scale(1.15);opacity:1}60%{transform:scale(1)}100%{transform:translateY(-40px) scale(.8);opacity:0}}
+.hdots{display:inline-flex;gap:3px;vertical-align:middle;margin:0 4px}.hdots i{width:9px;height:9px;border-radius:50%;background:var(--line)}.hdots i.on{background:var(--g)}
+.hdx{margin:6px 0 10px;line-height:1.45}
+.hdb{gap:8px;margin-bottom:8px}.hdb .btn .ic{width:18px;height:18px;margin-right:6px;vertical-align:-3px}
+.ntl{color:var(--fg);font-style:italic}
+.cfx{margin-top:6px;font-size:.92rem;opacity:.9}.cfx .ar{font-size:1.1rem}
+.ntx{margin-top:6px;padding:8px 10px;border-radius:12px;background:var(--glow);color:var(--fg);font-size:.92rem}
+.note{margin:10px 0 4px;border:2px solid var(--line);border-radius:14px;padding:8px 12px}.note summary{font-weight:800;cursor:pointer}
+.nta{width:100%;box-sizing:border-box;margin:8px 0 4px;resize:vertical;font:inherit}
+.hdb .btn{display:flex;align-items:center;justify-content:center;gap:6px}.hdb .btn .ic{margin:0}

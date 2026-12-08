@@ -274,6 +274,19 @@ public class MainActivity extends Activity {
         }
 
         @JavascriptInterface
+        public boolean shareText(String title, String text) {
+            try {
+                Intent i = new Intent(Intent.ACTION_SEND);
+                i.setType("text/plain");
+                i.putExtra(Intent.EXTRA_SUBJECT, title);
+                i.putExtra(Intent.EXTRA_TEXT, text);
+                Intent c = Intent.createChooser(i, title);
+                runOnUiThread(() -> startActivity(c));
+                return true;
+            } catch (Exception e) { return false; }
+        }
+
+        @JavascriptInterface
         public boolean copy(String text) {
             try {
                 ClipboardManager cm = (ClipboardManager) getSystemService(CLIPBOARD_SERVICE);
