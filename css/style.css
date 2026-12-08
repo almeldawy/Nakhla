@@ -742,3 +742,35 @@ header h1 .hnk .nk{width:40px;height:auto;overflow:visible}
 @media (min-width:1024px){.v-path .gram{grid-column:1/-1}}
 .fbar:has(.gfx){flex-wrap:wrap}.fbar:has(.gfx) .fm{flex-basis:100%;max-height:52vh;overflow:auto}.fbar:has(.gfx)>.btn{width:100%}
 .cpop{top:calc(70px + env(safe-area-inset-top,0px));font-size:1.1rem;padding:8px 16px}
+/* ===== Grammaire : 6 livres (niveaux 2-4, naḥw + ṣarf) ===== */
+.glv{display:flex;gap:6px;justify-content:center;margin:10px 0 8px;flex-wrap:wrap}
+.glv button{border:2px solid var(--line);border-bottom-width:4px;background:var(--card);color:var(--mut);border-radius:14px;padding:7px 14px;font:800 .95rem/1 inherit;cursor:pointer}
+.glv button.on{border-color:var(--b);color:var(--b);background:var(--bl)}
+.gbk{margin:4px 0 0}.gbk button{flex-direction:column;gap:2px}.gbk button small{font-weight:700;font-size:.75rem;color:var(--mut)}
+.gpb{height:12px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:8px}.gpb i{display:block;height:100%;background:var(--g);border-radius:99px}
+.glist{display:grid;gap:8px}
+.gun{font-weight:900;color:var(--mut);font-size:.85rem;margin:8px 4px 0}
+.glr{display:flex;gap:12px;align-items:center;text-align:left;width:100%;background:var(--card);border:2px solid var(--line);border-bottom-width:4px;border-radius:16px;padding:10px 12px;color:var(--fg);font:inherit;cursor:pointer}
+.glr:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.glr .glt{display:flex;flex-direction:column;gap:2px}.glr .glt .ar{font-size:1.3rem;line-height:1.5;text-align:right}.glr .glt b{font-size:.92rem}
+.glr .gn{background:var(--line);border-color:var(--line2);color:var(--mut)}
+.glr.ok .gn{background:var(--g);border-color:var(--gd);color:#fff}
+.glr.du{border-color:var(--y)}.glr.du .gn{background:var(--fire);border-color:#d97f00;color:#fff}
+.glr.nx{border-color:var(--b)}.glr.nx .gn{background:var(--b);border-color:#1899D6;color:#fff;animation:du-br 2s ease-in-out infinite}
+.gnx{color:var(--b);font-weight:800}
+.gdue .gdl{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.gdue .chip .ar{font-size:1rem}
+.gtk.good{background:var(--gfl);border-color:var(--g)}
+.gfrq{font-size:1.15rem;font-weight:700;line-height:1.5}
+.opts.col{grid-template-columns:1fr!important}
+.gex{border-top:2px solid var(--line);padding-top:6px;margin-top:6px}.gex:first-of-type{border-top:0}
+.gex .sp.sm{width:34px;height:34px;font-size:1rem;margin-left:8px;vertical-align:middle}
+.gex .sp.sm svg,.gex .sp.sm .ic{width:18px;height:18px}
+@media (prefers-reduced-motion:reduce){.glr.nx .gn{animation:none}}
+/* en-tête : ne jamais déborder, même avec de grands nombres */
+header{min-width:0}header h1{min-width:0;flex:1 1 auto}header .brand{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}header .chip{flex:none;white-space:nowrap}
+/* lisibilité des chiffres de l’en-tête (contraste suffisant sur fond clair, icônes aux couleurs vives) */
+:root{--firet:#B35C00;--gemt:#0A7BB3;--goldt:#8F6900}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--firet:#FF9600;--gemt:#49C0F8;--goldt:#FFC800}}
+:root[data-theme="dark"]{--firet:#FF9600;--gemt:#49C0F8;--goldt:#FFC800}
+.c-fire{color:var(--firet)}.c-gem{color:var(--gemt)}.c-star{color:var(--goldt)}
+.c-fire .ic{color:var(--fire)}.c-gem .ic{color:var(--gemc)}.c-star .ic{color:var(--gold)}

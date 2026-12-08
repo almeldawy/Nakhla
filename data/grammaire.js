@@ -3,7 +3,12 @@
 // t : type d’un mot (i = اسم, f = فعل, h = حرف)
 var GRAMMAIRE = {
  livres: [
-  { id: "n2", ar: "النَّحْوُ", fr: "Grammaire (naḥw)", niveau: 2, total: "Leçons du livre de naḥw du niveau 2" }
+  { id: "n2", ar: "النَّحْوُ", fr: "Naḥw", niveau: 2 },
+  { id: "s2", ar: "الصَّرْفُ", fr: "Ṣarf", niveau: 2 },
+  { id: "n3", ar: "النَّحْوُ", fr: "Naḥw", niveau: 3 },
+  { id: "s3", ar: "الصَّرْفُ", fr: "Ṣarf", niveau: 3 },
+  { id: "n4", ar: "النَّحْوُ", fr: "Naḥw", niveau: 4 },
+  { id: "s4", ar: "الصَّرْفُ", fr: "Ṣarf", niveau: 4 }
  ],
  lecons: [
   {
@@ -97,11 +102,11 @@ var GRAMMAIRE = {
    ]
   }
  ],
- // Leçons suivantes du livre (règles relevées dans le livre ; contenu à venir)
- aVenir: [
-  { livre: "n2", ar: "الْفِعْلُ ثَلَاثَةُ أَنْوَاعٍ", fr: "Les trois sortes de verbes : accompli, inaccompli, impératif" },
-  { livre: "n2", ar: "الْحَرْفُ ثَلَاثَةُ أَنْوَاعٍ", fr: "Les trois sortes de particules" },
-  { livre: "n2", ar: "الْجُمْلَةُ نَوْعَانِ", fr: "Phrase nominale et phrase verbale" },
-  { livre: "n2", ar: "الِاسْمُ نَوْعَانِ: مُذَكَّرٌ وَمُؤَنَّثٌ", fr: "Le masculin et le féminin" }
- ]
 };
+/* Aides pour les fichiers de leçons (data/gram/*.js).
+   GQ : question à choix — o[0] est la bonne réponse (l’ordre est mélangé à l’affichage).
+        Dans q : [[mot]] = mot mis en couleur, ___ = mot à trouver.
+   GT : toucher les mots — a = positions (à partir de 0) des mots à toucher. */
+function GQ(h,q,o,fr,w){return{k:"q",h:h,q:q,o:o,fr:fr,w:w}}
+function GT(h,p,a,fr,w){return{k:"t",h:h,p:p,a:a,fr:fr,w:w}}
+function GL(l){l.regles=l.regles||(l.r||[]).map(function(x){return{ar:x[0],fr:x[1]}});GRAMMAIRE.lecons.push(l)}

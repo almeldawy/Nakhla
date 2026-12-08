@@ -15,32 +15,49 @@ const gBadge=t=>`<span class="gb t-${t}"><span class="ar">${GTY[t][0]}</span> ${
 function gSeg(){return`<div class="gseg" role="tablist"><button role="tab" data-pv="voc" aria-selected="${S.pv!=="gram"}" class="${S.pv!=="gram"?"on":""}">${IC(I.book)}Vocabulaire</button><button role="tab" data-pv="gram" aria-selected="${S.pv==="gram"}" class="${S.pv==="gram"?"on":""}"><span class="ar">النَّحْو</span> Grammaire${gDueCount()?`<i class="gdot">${gDueCount()}</i>`:""}</button></div>`}
 function gSegWire(v){v.querySelectorAll("[data-pv]").forEach(b=>b.onclick=()=>{S.pv=b.dataset.pv;save();render()})}
 function vPathOrGram(v){(S.pv==="gram"?vGram:vPath)(v);v.insertAdjacentHTML("afterbegin",gSeg());gSegWire(v)}
+const gB=()=>(GRAMMAIRE.livres||[]);
+const gOf=id=>gL().filter(l=>l.livre===id);
+const gRg=l=>l.regles||(l.r||[]).map(([ar,fr])=>({ar,fr}));
+/* mise en forme d’une phrase d’exercice : [[mot]] = mot en couleur, ___ = blanc */
+const gFmt=(s,fill)=>esc(s).replace(/\[\[(.+?)\]\]/g,'<span class="gw hl">$1</span>').replace("___",fill!==undefined?`<span class="gblank f">${esc(fill)}</span>`:'<span class="gblank">…</span>');
+const gPlain=s=>s.replace(/\[\[|\]\]/g,"").replace("___","…");
+const isAr=s=>/[؀-ۿ]/.test(s);
 function vGram(v){
- const L=gL(),B=(GRAMMAIRE.livres||[])[0]||{};
- let h=`<div class="gram"><div class="card gbook"><div class="sub">سِلْسِلَةُ تَعْلِيمِ اللُّغَةِ الْعَرَبِيَّةِ · Niveau ${B.niveau||2}</div><div class="ar gbt">${esc(B.ar||"")}</div><p class="sub">Les leçons suivent votre livre de grammaire : le texte, la règle du livre (en arabe, avec sa traduction), puis des exercices. Chaque règle revient ensuite en révision pour ne pas l’oublier.</p></div>`;
- L.forEach((l,i)=>{const g=gS(l.id),du=gDue(l.id),lv=g?g.lv:0;
-  h+=`<div class="card glc${du?" du":""}"><div class="glh"><span class="gn">${i+1}</span><div class="glt"><div class="ar">${esc(l.ar)}</div><b>${esc(l.fr)}</b><div class="sub">${esc(l.resume)}</div></div></div>
-  <div class="glm">${g?`<span class="gdots">${GIV.map((_,k)=>`<i class="${k<lv?"on":""}"></i>`).join("")}</span><small class="sub">${du?"Règle à revoir aujourd’hui":"Prochaine révision "+(Math.round((g.due-Date.now())/864e5)<=1?"demain":"dans "+Math.round((g.due-Date.now())/864e5)+" jours")} · meilleur score ${g.best}%</small>`:`<small class="sub">Pas encore étudiée</small>`}</div>
-  <div class="row glb">${g?`<button class="btn sec" data-gl="${i}">Revoir la leçon</button><button class="btn" data-gr="${i}">${du?"Réviser la règle":"S’exercer"}</button>`:`<button class="btn" data-gl="${i}" style="flex:1">Commencer la leçon</button>`}</div></div>`});
- (GRAMMAIRE.aVenir||[]).forEach((l,i)=>{h+=`<div class="card glc soon"><div class="glh"><span class="gn">${L.length+i+1}</span><div class="glt"><div class="ar">${esc(l.ar)}</div><b>${esc(l.fr)}</b><div class="sub">Bientôt</div></div></div></div>`});
- v.innerHTML=h+`</div>`;
- v.querySelectorAll("[data-gl]").forEach(b=>b.onclick=()=>gLesson(L[+b.dataset.gl]));
- v.querySelectorAll("[data-gr]").forEach(b=>b.onclick=()=>gRun(L[+b.dataset.gr],true));
+ const BK=gB();let cur=BK.find(b=>b.id===S.gb)||BK[0];
+ const lv=[...new Set(BK.map(b=>b.niveau))];
+ const due=gL().filter(l=>gDue(l.id));
+ let h=`<div class="gram"><div class="card gbook"><div class="sub">سِلْسِلَةُ تَعْلِيمِ اللُّغَةِ الْعَرَبِيَّةِ</div>
+ <div class="glv" role="tablist" aria-label="Niveau">${lv.map(n=>`<button role="tab" data-lv="${n}" class="${cur.niveau===n?"on":""}" aria-selected="${cur.niveau===n}">Niveau ${n}</button>`).join("")}</div>
+ <div class="gseg gbk" role="tablist">${BK.filter(b=>b.niveau===cur.niveau).map(b=>{const L=gOf(b.id),d=L.filter(l=>gS(l.id)).length;return`<button role="tab" data-bk="${b.id}" class="${b.id===cur.id?"on":""}" aria-selected="${b.id===cur.id}"><span class="ar">${esc(b.ar)}</span><small>${esc(b.fr)} · ${d}/${L.length}</small></button>`}).join("")}</div></div>`;
+ if(due.length)h+=`<div class="card glc du gdue"><b>📏 ${due.length} règle${due.length>1?"s":""} à revoir aujourd’hui</b><div class="gdl">${due.slice(0,4).map(l=>`<button class="chip" data-gd="${l.id}"><span class="ar">${esc(l.ar)}</span></button>`).join("")}${due.length>4?`<small class="sub">+${due.length-4}</small>`:""}</div><button class="btn" data-gd="${due[0].id}" style="width:100%;margin-top:8px">Réviser « ${esc(due[0].fr)} »</button></div>`;
+ const L=gOf(cur.id),nx=L.find(l=>!gS(l.id));const dn=L.filter(l=>gS(l.id)).length;
+ h+=`<div class="card"><div class="row" style="justify-content:space-between;align-items:center"><b>${esc(cur.fr)} · Niveau ${cur.niveau}</b><small class="sub">${dn} / ${L.length} leçons</small></div><div class="gpb"><i style="width:${L.length?dn/L.length*100:0}%"></i></div><p class="sub" style="margin:8px 0 0">Les leçons suivent l’ordre de votre livre : la règle du livre (arabe, puis traduction), des exemples, puis des exercices. Chaque règle revient ensuite en révision espacée.</p></div><div class="glist">`;
+ let u=null;L.forEach(l=>{const g=gS(l.id),du=gDue(l.id),st=g?(du?"du":"ok"):(l===nx?"nx":"");
+  if(l.unite!==undefined&&l.unite!==u){u=l.unite;h+=`<div class="gun">Unité ${u}</div>`}
+  h+=`<button class="glr ${st}" data-gid="${l.id}"><span class="gn">${g?(du?"!":"✓"):l.num}</span><span class="glt"><span class="ar">${esc(l.ar)}</span><b>${esc(l.fr)}</b>${g?`<span class="gdots">${GIV.map((_,k)=>`<i class="${k<g.lv?"on":""}"></i>`).join("")}</span>`:l===nx?`<small class="gnx">À suivre</small>`:""}</span></button>`});
+ v.innerHTML=h+`</div></div>`;
+ v.querySelectorAll("[data-lv]").forEach(b=>b.onclick=()=>{const n=+b.dataset.lv,f=BK.find(x=>x.niveau===n&&x.id[0]===cur.id[0])||BK.find(x=>x.niveau===n);S.gb=f.id;save();render()});
+ v.querySelectorAll("[data-bk]").forEach(b=>b.onclick=()=>{S.gb=b.dataset.bk;save();render()});
+ v.querySelectorAll("[data-gd]").forEach(b=>b.onclick=()=>gRun(gL().find(l=>l.id===b.dataset.gd),true));
+ v.querySelectorAll("[data-gid]").forEach(b=>b.onclick=()=>gLesson(gL().find(l=>l.id===b.dataset.gid)));
 }
 function gLesson(l){
  scrollTo(0,0);app.className="gv";
- const T=l.texte;
- app.innerHTML=`<div class="gtop"><button class="x" id="x" aria-label="Fermer">${IC(I.x)}</button><b>Leçon ${l.num} · ${esc(l.fr)}</b></div><div class="glesson">
- <h2 class="ar gh">${esc(l.ar)}</h2>
- <section class="card"><h3>📖 Le texte <button class="sp" id="gsp" aria-label="Écouter le texte">${SPK}</button></h3><div class="ar gblk">${esc(T.titre)}</div><p class="ar gblk gtx">${esc(T.ar)}</p><p class="gfr">${esc(T.fr)}</p>${T.note?`<small class="sub">${esc(T.note)}</small>`:""}</section>
- <section class="card"><h3>🔍 Analyse</h3>${l.analyse.map(a=>`<div class="gan"><div class="gan1"><span class="ar gw t-${a.t}">${esc(a.mot)}</span>${gBadge(a.t)}</div><p class="ar gblk">${esc(a.ar)}</p><p class="gfr">${esc(a.fr)}</p></div>`).join("")}</section>
- <section class="card"><h3>📏 La règle</h3>${l.regles.map((r,i)=>`<div class="grl"><span class="gn">${i+1}</span><div><p class="ar gblk">${esc(r.ar)}</p><p class="gfr">${esc(r.fr)}</p></div></div>`).join("")}<div class="gkey">${["i","f","h"].map(gBadge).join("")}</div><small class="sub">Ces trois couleurs reviennent dans tous les exercices.</small></section>
- ${l.pieges&&l.pieges.length?`<section class="card gpg"><h3>⚠️ Pour les francophones</h3>${l.pieges.map(p=>`<p>${esc(p)}</p>`).join("")}<small class="sub">Remarques ajoutées par Nakhla, en plus du livre.</small></section>`:""}
- </div><div class="fbar"><button class="btn" id="ggo" style="width:100%">Commencer les exercices</button></div>`;
- $("#x").onclick=()=>{FC=1;render()};$("#gsp").onclick=()=>speak(T.ar);$("#ggo").onclick=()=>gRun(l,false);
+ const T=l.texte,R=gRg(l),g=gS(l.id),B=gB().find(b=>b.id===l.livre)||{};
+ app.innerHTML=`<div class="gtop"><button class="x" id="x" aria-label="Fermer">${IC(I.x)}</button><b>${esc(B.fr||"")} ${B.niveau||""} · Leçon ${l.num}</b></div><div class="glesson">
+ <h2 class="ar gh">${esc(l.ar)}</h2><p class="gfr" style="text-align:center;margin-top:-6px"><b>${esc(l.fr)}</b></p>
+ ${T?`<section class="card"><h3>📖 Le texte <button class="sp" id="gsp" aria-label="Écouter le texte">${SPK}</button></h3><div class="ar gblk">${esc(T.titre)}</div><p class="ar gblk gtx">${esc(T.ar)}</p><p class="gfr">${esc(T.fr)}</p>${T.note?`<small class="sub">${esc(T.note)}</small>`:""}</section>`:""}
+ ${l.analyse?`<section class="card"><h3>🔍 Analyse</h3>${l.analyse.map(a=>`<div class="gan"><div class="gan1"><span class="ar gw t-${a.t}">${esc(a.mot)}</span>${gBadge(a.t)}</div><p class="ar gblk">${esc(a.ar)}</p><p class="gfr">${esc(a.fr)}</p></div>`).join("")}</section>`:""}
+ <section class="card"><h3>📏 La règle du livre</h3>${R.map((r,i)=>`<div class="grl"><span class="gn">${i+1}</span><div><p class="ar gblk">${esc(r.ar)}</p><p class="gfr">${esc(r.fr)}</p></div></div>`).join("")}${l.analyse?`<div class="gkey">${["i","f","h"].map(gBadge).join("")}</div><small class="sub">Ces trois couleurs reviennent dans tous les exercices.</small>`:""}</section>
+ ${l.x&&l.x.length?`<section class="card"><h3>💬 Exemples</h3>${l.x.map(([ar,fr])=>`<div class="gex"><p class="ar gblk"><button class="sp sm" data-say="${esc(gPlain(ar))}" aria-label="Écouter">${SPK}</button>${gFmt(ar)}</p><p class="gfr">${esc(fr)}</p></div>`).join("")}</section>`:""}
+ ${(l.pieges||l.p)&&(l.pieges||l.p).length?`<section class="card gpg"><h3>⚠️ Pour les francophones</h3>${(l.pieges||l.p).map(p=>`<p>${esc(p)}</p>`).join("")}<small class="sub">Remarques ajoutées par Nakhla, en plus du livre.</small></section>`:""}
+ </div><div class="fbar"><button class="btn" id="ggo" style="width:100%">${g?"S’exercer encore":"Commencer les exercices"}</button></div>`;
+ $("#x").onclick=()=>{FC=1;render()};if(T)$("#gsp").onclick=()=>speak(T.ar);$("#ggo").onclick=()=>gRun(l,false);
+ app.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>speak(b.dataset.say));
  app.querySelectorAll(".gan1 .gw").forEach(x=>{x.style.cursor="pointer";x.onclick=()=>speak(x.textContent)});
 }
 function gItems(l,rev){
+ if(l.ex){const e=shuffle([...l.ex]);return rev?e.slice(0,6):e.slice(0,10)}
  const sh=a=>shuffle([...a]),N=rev?{c:4,t:1,f:3,d:1}:{c:5,t:2,f:6,d:2};
  const it=[...sh(l.classer).slice(0,N.c).map(x=>({...x,idx:x.k,k:"cls"})),...sh(l.toucher).slice(0,N.t).map(x=>({k:"tap",...x,want:["f","h","i"][Math.random()*3|0]})),
   ...(()=>{const f=sh(l.completer);const o=[];["f","i","h"].forEach(t=>{const a=f.filter(x=>x.t==t);o.push(...a.slice(0,Math.ceil(N.f/3)))});return o.slice(0,N.f)})().map(x=>({k:"fill",...x})),...sh(l.definir).slice(0,N.d).map(x=>({k:"def",...x}))];
@@ -49,14 +66,16 @@ function gRun(l,rev){
  const q=gItems(l,rev),n0=q.length;let done=0,ok=0,tot=0,miss=0,xp=0,combo=0;
  const top=()=>`<div class="top"><button class="x" id="x" aria-label="Quitter">${IC(I.x)}</button><div class="bar"><i style="width:${done/n0*100}%"></i></div><b>${combo>=3?"🔥 "+combo:""}</b><span class="tm">${nk("happy",52)}</span></div>`;
  const quit=()=>{S.ps=null;if(xp>0){const m=[];bumpStreak(m);addXP(xp,m)}save();FC=1;render()};
- const step=()=>{if(!q.length)return fin();const e=q.shift();scrollTo(0,0);app.className="exv";let body="",ans=null;
+ const step=()=>{if(!q.length)return fin();const e=q.shift();window.gCur=e;scrollTo(0,0);app.className="exv";let body="",ans=null;
   const opts3=()=>`<div class="opts">${["i","f","h"].map(t=>`<button class="opt gopt" data-t="${t}"><span class="ar">${GTY[t][0]}</span><small>${GTY[t][1]}</small></button>`).join("")}</div>`;
   if(e.k=="cls")body=`<div class="h">Quelle est la nature du mot en couleur ?</div><div class="q gq"><button class="sp" id="sp" aria-label="Écouter">${SPK}</button><div class="ar gsent">${gJoin(gTok(e.p),e.idx)}</div></div>`+opts3();
   if(e.k=="def")body=`<div class="h">Quel type de mot cette définition décrit-elle ?</div><div class="q gq"><div class="ar gdef">${esc(e.q)}</div><div class="gfr">${esc(e.fr)}</div></div>`+opts3();
   if(e.k=="fill")body=`<div class="h">Choisissez le mot qui complète la phrase</div><div class="q gq"><div class="ar gsent">${esc(e.q).replace("___",'<span class="gblank">…</span>')}</div></div><div class="opts">${e.o.map((o,i)=>`<button class="opt ar" data-i="${i}">${esc(o)}</button>`).join("")}</div>`;
   if(e.k=="tap")body=`<div class="h">Touchez ${GPL[e.want][1]} (<span class="ar">${GPL[e.want][0]}</span>)</div><div class="q gq"><button class="sp" id="sp" aria-label="Écouter">${SPK}</button><div class="ar gsent gtap">${e.p.map((w,i)=>`<button class="gtk" data-i="${i}" aria-pressed="false">${esc(w)}</button>`).join("")}</div></div>`;
-  app.innerHTML=top()+`<div class="ex">${body}</div><div class="fbar" id="fb">${e.k=="tap"?'<button class="btn" id="vf" style="width:100%">Vérifier</button>':""}</div>`;
-  $("#x").onclick=quit;const sp=$("#sp");if(sp)sp.onclick=()=>speak(e.k=="tap"?e.p.join(" "):e.p);
+  let oo=null;if(e.k=="q"){oo=shuffle(e.o.map((o,i)=>({o,ok:i===0})));body=`<div class="h">${esc(e.h)}</div>${e.q?`<div class="q gq"><button class="sp" id="sp" aria-label="Écouter">${SPK}</button><div class="${isAr(e.q)?"ar gsent":"gfrq"}">${gFmt(e.q)}</div></div>`:""}<div class="opts${oo.length>3||oo.some(x=>x.o.length>18)?" col":""}">${oo.map((x,i)=>`<button class="opt${isAr(x.o)?" ar":""}" data-i="${i}">${esc(x.o)}</button>`).join("")}</div>`}
+  if(e.k=="t")body=`<div class="h">${esc(e.h)}</div><div class="q gq"><button class="sp" id="sp" aria-label="Écouter">${SPK}</button><div class="ar gsent gtap">${gTok(e.p).map((w,i)=>`<button class="gtk" data-i="${i}" aria-pressed="false">${esc(w)}</button>`).join("")}</div></div>`;
+  app.innerHTML=top()+`<div class="ex">${body}</div><div class="fbar" id="fb">${e.k=="tap"||e.k=="t"?'<button class="btn" id="vf" style="width:100%">Vérifier</button>':""}</div>`;
+  $("#x").onclick=quit;const sp=$("#sp");if(sp)sp.onclick=()=>speak(e.k=="tap"?e.p.join(" "):e.k=="q"?gPlain(e.q):e.p);
   const grade=(c,extra)=>{tot++;const mo=c?(combo+1>=5?"cool":combo+1>=3?"wink":"cheer"):"sad",tm=$(".tm");if(tm){tm.innerHTML=nk(mo,52);const sv=tm.firstChild;if(sv)sv.classList.add(c?"hop":"shk")}
    if(c){ok++;combo++;xp+=e.retry?5:10;sGood(combo);if(combo==3||combo==5)comboPop(combo)}else{combo=0;miss++;sBad()}
    S.ps={xp,d:today()};save();const fb=$("#fb");fb.className="fbar "+(c?"ok":"ko");
@@ -68,6 +87,13 @@ function gRun(l,rev){
   if(e.k=="fill"){const bs=[...app.querySelectorAll(".opt")];bs.forEach(b=>b.onclick=()=>{const c=+b.dataset.i===e.c;bs.forEach(x=>{x.disabled=true;if(+x.dataset.i===e.c)x.classList.add("ok")});if(!c)b.classList.add("ko");
    const full=e.q.replace("___",e.o[e.c].replace(/ـ$/,""));grade(c,`<div class="ar gsent sm">${esc(full)}</div><div>${esc(e.fr)}</div><div class="gwhy">${gBadge(e.t)} <span>Le mot manquant est ${e.t=="i"?"un nom":e.t=="f"?"un verbe":"une particule"}.</span></div>${e.why?`<div class="gnote">${esc(e.why)}</div>`:""}`);
    const ss=app.querySelector(".gsent");if(ss)ss.innerHTML=esc(e.q).replace("___",`<span class="gblank f">${esc(e.o[e.c])}</span>`)})}
+  if(e.k=="q"){const bs=[...app.querySelectorAll(".opt")];bs.forEach(b=>b.onclick=()=>{const x=oo[+b.dataset.i],c=x.ok;bs.forEach(y=>{y.disabled=true;if(oo[+y.dataset.i].ok)y.classList.add("ok")});if(!c)b.classList.add("ko");
+   const hasB=e.q.includes("___"),ss=app.querySelector(".gq .gsent,.gq .gfrq");if(hasB&&ss)ss.innerHTML=gFmt(e.q,e.o[0]);
+   grade(c,`${hasB&&isAr(e.q)?`<div class="ar gsent sm">${gFmt(e.q,e.o[0])}</div>`:""}${e.fr?`<div>${esc(e.fr)}</div>`:""}${e.w?`<div class="gnote">${esc(e.w)}</div>`:""}`)})}
+  if(e.k=="t"){const bs=[...app.querySelectorAll(".gtk")];bs.forEach(b=>b.onclick=()=>{if(b.disabled)return;const on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",on);b.classList.toggle("on",on)});
+   $("#vf").onclick=()=>{const sel=bs.map(b=>b.getAttribute("aria-pressed")==="true"),want=bs.map((_,i)=>e.a.includes(i));if(!sel.some(Boolean))return toast("Touchez au moins un mot");const c=sel.every((s,i)=>s===want[i]);
+    bs.forEach((b,i)=>{b.disabled=true;b.classList.remove("on");if(want[i])b.classList.add("good");if(sel[i]&&!want[i])b.classList.add("bad");if(!sel[i]&&want[i])b.classList.add("miss")});
+    grade(c,`${e.fr?`<div>${esc(e.fr)}</div>`:""}${e.w?`<div class="gnote">${esc(e.w)}</div>`:""}`)}}
   if(e.k=="tap"){const bs=[...app.querySelectorAll(".gtk")];bs.forEach(b=>b.onclick=()=>{if(b.disabled)return;const on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",on);b.classList.toggle("on",on)});
    $("#vf").onclick=()=>{const sel=bs.map(b=>b.getAttribute("aria-pressed")==="true"),want=e.t.map(t=>t===e.want);if(!sel.some(Boolean))return toast("Touchez au moins un mot");const c=sel.every((s,i)=>s===want[i]);
     bs.forEach((b,i)=>{b.disabled=true;b.classList.remove("on");b.classList.add("t-"+e.t[i]);if(sel[i]&&!want[i])b.classList.add("bad");if(!sel[i]&&want[i])b.classList.add("miss")});
