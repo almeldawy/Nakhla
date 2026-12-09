@@ -430,8 +430,8 @@ function vWords(v){
 function vInfo(v){const URL_APK="https://github.com/almeldawy/Nakhla/releases/latest/download/Nakhla.apk";
  v.innerHTML=`<div data-instw="menu">${instHtml("menu")}</div><p class="offst${PWA.st=="ok"?" ok":""}" data-offst>${offHtml()}</p>
 <div class="card about"><b>🌴 Nakhla, le palmier</b><p>Le nom de l’application, en arabe :</p><div class="ar abar" dir="rtl" lang="ar">النَّخْلَةُ</div>
-<p>Nakhla veut dire « le palmier ». Dans le Ṣaḥîḥ d’al-Bukhârî, le Prophète ﷺ compare le musulman au palmier, un arbre dont les feuilles ne tombent pas. Comme lui, le vocabulaire s’enracine peu à peu, mot après mot.</p></div>
-<div class="card about src"><b>📖 D’où vient ce vocabulaire ?</b><p>Les ${ALL.length.toLocaleString("fr-FR")} mots de Nakhla proviennent des dictionnaires de la série suivante, niveaux 1 à 4 :</p><div class="ar abar" dir="rtl" lang="ar">سِلْسِلَةُ تَعْلِيمِ اللُّغَةِ الْعَرَبِيَّةِ</div>
+<p>Nakhla veut dire « le palmier ». Dans le Ṣaḥîḥ d’al-Bukhârî, le Prophète <span class="saw">ﷺ</span> compare le musulman au palmier, un arbre dont les feuilles ne tombent pas. Comme lui, le vocabulaire s’enracine peu à peu, mot après mot.</p></div>
+<div class="card about"><b>📖 D’où vient ce vocabulaire ?</b><p>Les ${ALL.length.toLocaleString("fr-FR")} mots de Nakhla proviennent des dictionnaires de la série suivante, niveaux 1 à 4 :</p><div class="ar abar" dir="rtl" lang="ar">سِلْسِلَةُ تَعْلِيمِ اللُّغَةِ الْعَرَبِيَّةِ</div>
 <p>Elle a été conçue par l’Institut d’enseignement de la langue arabe de l’Université islamique Imam Muhammad ibn Saoud de Riyad :</p><div class="ar abar" dir="rtl" lang="ar">مَعْهَدُ تَعْلِيمِ اللُّغَةِ الْعَرَبِيَّةِ</div>
 <p>Depuis des décennies, des étudiants du monde entier apprennent l’arabe avec ces manuels. Chaque mot a été choisi pour vous faire progresser pas à pas, des premières phrases jusqu’à la lecture de vrais textes.</p>
 <p>Les explications arabes et leurs exemples sont ceux de ces dictionnaires ; les traductions françaises ont été ajoutées pour l’application. Les leçons de grammaire ont été rédigées pour Nakhla et classées par niveau.</p></div>

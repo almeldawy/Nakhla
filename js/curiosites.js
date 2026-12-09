@@ -17,7 +17,7 @@ function cuBody(c,full){
  let h="";if(c.k=="q"&&full)h+=`<p class="cuq">${esc(c.s)}</p>`;
  if(c.k=="h")h+=`<p class="cut"><b>${esc(c.t)}</b></p>`;
  if(c.ar)h+=`<div class="ar cuar">${esc(c.ar)}</div>`;
- h+=(c.p||[]).map(t=>`<p>${esc(t)}</p>`).join("");
+ h+=(c.p||[]).map(t=>`<p>${esc(t).replace(/ﷺ/g,"<span class=\"saw\">ﷺ</span>")}</p>`).join("");
  if(c.c)h+=`<div class="cuc"><div class="ar">${esc(c.c.ar)}</div><p>${esc(c.c.fr)} <small>(${esc(c.c.ref)})</small></p></div>`;
  if(c.w&&c.w.length)h+=`<div class="cuw"><div class="cuwh">🔤 Les mots arabes</div><div class="cuwl">${c.w.map(x=>`<button type="button" class="cuwi" data-cusp="${esc(x.ar)}"><span class="ar">${esc(x.ar)}</span><small>${esc(x.fr)}</small></button>`).join("")}</div></div>`;
  return h}
