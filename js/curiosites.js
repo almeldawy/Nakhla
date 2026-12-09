@@ -3,8 +3,8 @@ const CUR_D=/[ً-ْٰـ]/g;
 const cuBase=a=>String(a).replace(/\s*\(.*?\)/g,"").split(/\s*[\/=≠–-]\s*/)[0].replace(CUR_D,"").trim();
 let CU_W=null;
 function cuIndex(){if(CU_W)return CU_W;CU_W={};if(typeof CURIO=="undefined"||!ALL.length)return CU_W;
- const by={};CURIO.forEach(c=>(c.a||[]).forEach(a=>by[a]=c));
- ALL.forEach(w=>{if(w.ph||w.x)return;const c=by[cuBase(w.a)];if(c&&!CU_W[w.id])CU_W[w.id]=c});return CU_W}
+ const by={};CURIO.forEach(c=>(c.a||[]).forEach(a=>(by[a]=by[a]||[]).push(c)));
+ ALL.forEach(w=>{if(w.ph||w.x||CU_W[w.id])return;const c=(by[cuBase(w.a)]||[]).find(c=>!c.fx||new RegExp(c.fx).test(String(w.f)));if(c)CU_W[w.id]=c});return CU_W}
 const cuOf=w=>w&&cuIndex()[w.id]||null;
 const cuAll=()=>typeof CURIO=="undefined"?[]:CURIO;
 const cuGot=id=>!!(S.cu&&S.cu[id]);
@@ -75,8 +75,36 @@ function famTag(x,r){if(!r)return"";const R=r.split(" ").map(s=>s.replace(CUR_D,
  if(R.length!=3||R.some(s=>s.length!=1))return"";const [f,a,l]=R,m=s=>b===s;
  if(m(f+"ا"+a+l))return"celui qui fait";if(m("م"+f+a+"و"+l))return"participe passif";
  if(m("م"+f+a+"ا"+l)&&x.a.includes("مِ"))return"instrument";if(m("م"+f+a+l)||m("م"+f+a+l+"ة"))return x.a.startsWith("مِ")?"instrument":"lieu, objet";
- if(m(f+a+"ي"+l))return"qualité";return""}
+ return""}
 /* curiosité du jour (accueil) */
 function cuDay(){const t=today();if(!S.cuday||S.cuday.d!==t){const L=cuAll().filter(c=>c.k!="h"),n=cuNext()||L[Math.random()*L.length|0];S.cuday={d:t,id:n?n.id:null,r:0}}return cuAll().find(c=>c.id==S.cuday.id)||null}
 const cuDayChip=()=>{const c=cuDay();return c&&!S.cuday.r?`<button class="qchip cudc" id="cud">🧐 Curiosité du jour</button>`:""};
 function cuDayOpen(){const c=cuDay();if(!c)return;S.cuday.r=1;cuUnlock(c);save();FC=1;render();cuOpen(c)}
+/* Astuce de la famille : toujours liée au mot affiché (son propre schème), jamais à un autre mot de la famille. */
+function famTip(w,f){if(!w||!w.r)return"";const R=w.r.split(" ").map(s=>s.replace(CUR_D,""));if(R.length!=3||R.some(s=>s.length!=1))return"";
+ const [F,A,L]=R,v0=arSplit(w.a)[0].replace(/\s*\(.*?\)/g,"").trim(),v=v0.split("/")[0].trim();if(/\s/.test(v))return"";
+ const b=v.replace(CUR_D,"").replace(/^ال/,"").replace(/[ةٌ]$/,""),m=s=>b===s;
+ const vform=x=>arSplit(x.a)[0].replace(/\s*\(.*?\)/g,"").split("/")[0].trim();
+ const verb=(pre,dbl)=>{const x=(f||[]).find(x=>{if(x===w)return false;const vf=vform(x);return /َ$/.test(vf)&&(pre?vf.startsWith(pre=="أ"?"أَ":pre):/^.َ/.test(vf))&&vf.replace(CUR_D,"")==pre+F+A+L&&vf.includes("ّ")==dbl});return x?{a:vform(x),f:x.f}:null};
+ const isVerb=/َ$/.test(v)||/\/\s*ي/.test(w.a);
+ let t="",vb=null;
+ if(isVerb){
+  if(b==F+"ا"+A+L){t="Le alif après la 1re lettre forme un verbe de forme III, qui exprime souvent une action faite avec quelqu’un.";vb=verb("",false)}
+  else if(b==F+A+L&&v.includes("ّ")){t="La chadda sur la 2e lettre forme un verbe de forme II, qui exprime souvent l’intensité ou le fait de faire faire.";vb=verb("",false)}
+  else if(b=="است"+F+A+L){t="Les lettres alif, sîn et tâʾ au début forment un verbe de forme X, qui exprime souvent l’idée de demander.";vb=verb("",false)}
+  else if(b=="ت"+F+"ا"+A+L){t="Le tâʾ au début et le alif après la 1re lettre forment un verbe de forme VI, qui exprime souvent une action réciproque.";vb=verb("",false)}
+ }else if(m(F+"ا"+A+L)){t="Ce mot suit le schème fâʿil, celui du participe actif : il désigne celui ou ce qui fait l’action, ou qui est dans cet état.";vb=verb("",false)}
+ else if(m("م"+F+A+"و"+L)||(L=="ي"&&/يّ[ٌُ]?$/.test(v)&&m("م"+F+A+L))){t="Ce mot suit le schème mafʿûl : il désigne ce qui subit l’action.";vb=verb("",false)}
+ else if(v.replace(/^ال/,"").startsWith("مِ")&&(m("م"+F+A+L)||m("م"+F+A+"ا"+L)||m("م"+F+A+L+"ة"))){t="Le mîm au début, avec une kasra, annonce souvent un instrument : l’outil qui sert à l’action.";vb=verb("",false)}
+ else if(v.replace(/^ال/,"").startsWith("مَ")&&(m("م"+F+A+L)||m("م"+F+A+L+"ة"))){t="Le mîm au début, avec une fatḥa, annonce souvent le lieu de l’action, ou ce qui en résulte.";vb=verb("",false)}
+ else if(v.replace(/^ال/,"").startsWith("مُ")&&m("م"+F+A+L)&&v.includes("ّ")){const act=/ِّ|ِ[^\u064B-\u0652]*$/.test(v.replace(/[ٌُةً]+$/,"").slice(-3))||v.includes("ّ"+"ِ")||v.includes("ِ"+"ّ");
+  t=act?"Le mîm au début, avec une ḍamma, et la chadda sur la 2e lettre : celui qui fait l’action d’un verbe de forme II.":"Le mîm au début, avec une ḍamma, et la chadda sur la 2e lettre suivie d’une fatḥa : ce qui subit l’action d’un verbe de forme II.";vb=verb("",true)}
+ else if(m("ت"+F+A+"ي"+L)){t="Le schème tafʿîl est le maṣdar des verbes de forme II : il nomme l’action elle-même.";vb=verb("",true)}
+ else if(m("إ"+F+A+"ا"+L)){t="Le schème ifʿâl est le maṣdar des verbes de forme IV : il nomme l’action elle-même.";vb=verb("أ",false)}
+ else if(m("است"+F+A+"ا"+L)){t="Le schème istifʿâl est le maṣdar des verbes de forme X, qui expriment souvent l’idée de demander.";vb=verb("است",false)}
+ else if(m("ت"+F+"ا"+A+L)){t="Le schème tafâʿul est le maṣdar des verbes de forme VI, qui expriment souvent une action réciproque.";vb=verb("ت",false)}
+ else if(m(F+A+"ي"+L)){t="Ce mot suit le schème faʿîl, très fréquent pour les adjectifs qui décrivent une qualité (comme « grand » ou « beau »).";vb=verb("",false)}
+ else if(/يّ[ٌُ]?$/.test(v)&&L!="ي"&&b.endsWith(L+"ي")&&b.length>=4){t="La terminaison -iyy forme un adjectif de relation (nisba) : « qui se rapporte à… »."}
+ if(!t)return"";if(vb&&vb.a==v)vb=null;
+ if(vb)t+=` Même racine que le verbe « ${vb.f} ».`;
+ return`<div class="anec fhint"><h4>🧩 L’astuce</h4><div class="ar fhw" dir="rtl">${vb?esc(vb.a)+" ← ":""}${esc(v)}</div><p>${esc(t)}</p></div>`}
