@@ -107,4 +107,10 @@ function famTip(w,f){if(!w||!w.r)return"";const R=w.r.split(" ").map(s=>s.replac
  else if(/يّ[ٌُ]?$/.test(v)&&L!="ي"&&b.endsWith(L+"ي")&&b.length>=4){t="La terminaison -iyy forme un adjectif de relation (nisba) : « qui se rapporte à… »."}
  if(!t)return"";if(vb&&vb.a==v)vb=null;
  if(vb)t+=` Même racine que le verbe « ${vb.f} ».`;
- return`<div class="anec fhint"><h4>🧩 L’astuce</h4><div class="ar fhw" dir="rtl">${vb?esc(vb.a)+" ← ":""}${esc(v)}</div><p>${esc(t)}</p></div>`}
+ return`<div class="anec fhint"><h4>🧩 Le schème de ce mot</h4><div class="ar fhw" dir="rtl">${vb?esc(vb.a)+" ← ":""}${esc(v)}</div><p>${esc(t)}</p></div>`}
+/* Astuces mnémotechniques propres à chaque mot (data/astuces.js) */
+let AST_I=null;
+function astOf(w){if(!w||w.ph||w.x||typeof ASTUCES=="undefined")return null;if(!AST_I){AST_I={};ASTUCES.forEach(x=>(AST_I[x.k]=AST_I[x.k]||[]).push(x))}
+ const k=cuBase(w.a).replace(/^ال/,"");return (AST_I[k]||[]).find(x=>!x.fx||new RegExp(x.fx).test(String(w.f)))||null}
+function astHtml(w,compact){const x=astOf(w);if(!x)return"";
+ return`<div class="ast"><h4>💡 Astuce pour retenir</h4>${compact?"":`<div class="ar astw" dir="rtl">${esc(dA(w.a))}</div>`}<div class="asts">Se prononce à peu près : « ${esc(x.s)} »</div><p>${esc(x.t)}</p></div>`}
