@@ -775,3 +775,13 @@ header{min-width:0}header h1{min-width:0;flex:1 1 auto}header .brand{overflow:hi
 .c-fire{color:var(--firet)}.c-gem{color:var(--gemt)}.c-star{color:var(--goldt)}
 .c-fire .ic{color:var(--fire)}.c-gem .ic{color:var(--gemc)}.c-star .ic{color:var(--gold)}
 .glv{align-items:center}.glv button{min-width:52px}.glvl{font-weight:800;color:var(--mut);margin-right:4px}
+/* correction des exercices « touchez les mots » : chaque mot prend la couleur de sa nature, les mots demandés sont mis en avant */
+.gtk.t-i{color:var(--gi);background:var(--gil);border-color:var(--gi)}
+.gtk.t-f{color:var(--gf);background:var(--gfl);border-color:var(--gf)}
+.gtk.t-h{color:var(--gh);background:var(--ghl);border-color:var(--gh)}
+.gtk.want{border-width:3px;border-bottom-width:5px;font-weight:700}
+.gtk.good{color:var(--gd);border-width:3px;border-bottom-width:5px}
+.gtk.bad{background:var(--rl);color:var(--r);border-color:var(--r);text-decoration:line-through}
+.gtk.miss{box-shadow:0 0 0 3px var(--y)}
+.gtk:disabled{opacity:1}
+.gleg{font-size:.85rem;font-weight:700;opacity:.85;margin-bottom:2px}

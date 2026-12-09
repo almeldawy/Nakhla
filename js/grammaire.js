@@ -93,11 +93,11 @@ function gRun(l,rev){
   if(e.k=="t"){const bs=[...app.querySelectorAll(".gtk")];bs.forEach(b=>b.onclick=()=>{if(b.disabled)return;const on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",on);b.classList.toggle("on",on)});
    $("#vf").onclick=()=>{const sel=bs.map(b=>b.getAttribute("aria-pressed")==="true"),want=bs.map((_,i)=>e.a.includes(i));if(!sel.some(Boolean))return toast("Touchez au moins un mot");const c=sel.every((s,i)=>s===want[i]);
     bs.forEach((b,i)=>{b.disabled=true;b.classList.remove("on");if(want[i])b.classList.add("good");if(sel[i]&&!want[i])b.classList.add("bad");if(!sel[i]&&want[i])b.classList.add("miss")});
-    grade(c,`${e.fr?`<div>${esc(e.fr)}</div>`:""}${e.w?`<div class="gnote">${esc(e.w)}</div>`:""}`)}}
+    grade(c,`${c?"":`<div class="gleg">Entouré de jaune : mot oublié ; barré : mot en trop.</div>`}${e.fr?`<div>${esc(e.fr)}</div>`:""}${e.w?`<div class="gnote">${esc(e.w)}</div>`:""}`)}}
   if(e.k=="tap"){const bs=[...app.querySelectorAll(".gtk")];bs.forEach(b=>b.onclick=()=>{if(b.disabled)return;const on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",on);b.classList.toggle("on",on)});
    $("#vf").onclick=()=>{const sel=bs.map(b=>b.getAttribute("aria-pressed")==="true"),want=e.t.map(t=>t===e.want);if(!sel.some(Boolean))return toast("Touchez au moins un mot");const c=sel.every((s,i)=>s===want[i]);
-    bs.forEach((b,i)=>{b.disabled=true;b.classList.remove("on");b.classList.add("t-"+e.t[i]);if(sel[i]&&!want[i])b.classList.add("bad");if(!sel[i]&&want[i])b.classList.add("miss")});
-    grade(c,`<div>${esc(e.fr)}</div><div class="gkey">${[...new Set(e.t)].map(gBadge).join("")}</div>`)}}
+    bs.forEach((b,i)=>{b.disabled=true;b.classList.remove("on");b.classList.add("t-"+e.t[i]);if(want[i])b.classList.add("want");if(sel[i]&&!want[i])b.classList.add("bad");if(!sel[i]&&want[i])b.classList.add("miss")});
+    grade(c,`${c?"":`<div class="gleg">Entouré de jaune : mot oublié ; barré : mot en trop.</div>`}<div>${esc(e.fr)}</div><div class="gkey">${[...new Set(e.t)].map(gBadge).join("")}</div>`)}}
  };
  const fin=()=>{const t=today(),msgs=[];if(!miss)xp+=10;const acc=Math.round(ok/tot*100)||0;
   const g=S.gr[l.id]||{n:0,lv:0,best:0,due:0};g.n++;g.best=Math.max(g.best||0,acc);
