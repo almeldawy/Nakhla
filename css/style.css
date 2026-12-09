@@ -850,3 +850,9 @@ header{min-width:0}header h1{min-width:0;flex:1 1 auto}header .brand{overflow:hi
 .ast .asts{font-size:.8rem;opacity:.75;font-style:italic;margin-bottom:2px}
 .ast p{margin:4px 0 0}
 .fbar .ast{grid-column:1/-1;text-align:left}
+/* À propos */
+.about h4{margin:14px 0 4px;font-size:1rem}
+.about p,.about li{line-height:1.5;margin:4px 0}
+.about ul{padding-left:20px;margin:4px 0}
+.about .abar{font-size:1.5rem;text-align:center;line-height:1.8;margin:4px 0}
+.about .aburl{font-size:.8rem;word-break:break-all;user-select:all;color:var(--b,#1cb0f6)}
