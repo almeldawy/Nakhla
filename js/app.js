@@ -664,3 +664,9 @@ addEventListener("storage",e=>{if(e.key!==SK||!e.newValue)return;try{const o=JSO
  const b=document.createElement("button");b.type="button";b.className="fcl";b.setAttribute("aria-label","Réduire le retour");b.textContent="▾";
  b.onclick=()=>{const m=fb.classList.toggle("fred");b.textContent=m?"▴":"▾";b.setAttribute("aria-label",m?"Afficher le retour":"Réduire le retour")};fb.prepend(b)};
  new MutationObserver(()=>add(document.getElementById("fb"))).observe(document.getElementById("app")||document.body,{childList:true,subtree:true,attributes:true,attributeFilter:["class"]})})();
+/* Croix en haut à droite de chaque fenêtre (.ov > .sh) + touche Échap */
+(()=>{const add=ov=>{const sh=ov.querySelector(":scope>.sh");if(!sh||sh.querySelector(":scope>.shx"))return;
+ const b=document.createElement("button");b.type="button";b.className="shx";b.setAttribute("aria-label","Fermer");b.textContent="✕";
+ b.onclick=e=>{e.stopPropagation();ov.dispatchEvent(new MouseEvent("click",{bubbles:true}));if(ov.isConnected)ov.remove()};sh.prepend(b)};
+ new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType==1&&n.classList.contains("ov"))add(n);else if(n.nodeType==1&&n.closest&&n.closest(".ov"))add(n.closest(".ov"))}))).observe(document.body,{childList:true,subtree:true});
+ document.addEventListener("keydown",e=>{if(e.key=="Escape"){const o=[...document.querySelectorAll(".ov")].pop();if(o){o.dispatchEvent(new MouseEvent("click",{bubbles:true}));if(o.isConnected)o.remove()}}})})();
