@@ -1,5 +1,5 @@
 /* Service worker de Nakhla — fichier GÉNÉRÉ par outils/generer-sw.py, ne pas modifier à la main. */
-const VERSION = "c6d7b7fac169";
+const VERSION = "c8e3ec855f8e";
 const CACHE = "nakhla-" + VERSION;
 const FILES = ["./", "index.html", "LISEZ-MOI.txt", "README.md", "assets/icons/apple-touch-icon.png", "assets/icons/favicon-32.png", "assets/icons/icon-192.png", "assets/icons/icon-512.png", "assets/icons/icon-maskable-192.png", "assets/icons/icon-maskable-512.png", "assets/icons/logo.png", "css/style.css", "data/curiosites.js", "data/gram/n1.js", "data/gram/n2.js", "data/gram/n3.js", "data/gram/n4.js", "data/gram/s2.js", "data/gram/s3.js", "data/gram/s4.js", "data/grammaire.js", "data/vocabulaire.js", "data/vocabulaire.json", "favicon.ico", "fonts/LICENSE-Amiri.txt", "fonts/LICENSE-Nunito.txt", "fonts/amiri-arabic-400-normal.woff2", "fonts/amiri-arabic-700-normal.woff2", "fonts/arabe.woff", "fonts/nunito-latin-500-normal.woff2", "fonts/nunito-latin-700-normal.woff2", "fonts/nunito-latin-800-normal.woff2", "fonts/nunito-latin-900-normal.woff2", "js/android.js", "js/app.js", "js/curiosites.js", "js/grammaire.js", "manifest.webmanifest", "sounds/completed.mp3", "sounds/correct.mp3", "sounds/wrong.mp3"];
 const BC = typeof BroadcastChannel == "function" ? new BroadcastChannel("nakhla-sw") : null;

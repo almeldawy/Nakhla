@@ -825,3 +825,5 @@ header{min-width:0}header h1{min-width:0;flex:1 1 auto}header .brand{overflow:hi
 .cuwl{display:flex;flex-wrap:wrap;gap:6px;direction:rtl}
 .cuwi{direction:ltr;display:flex;flex-direction:column;align-items:center;gap:1px;border:2px solid var(--line);border-bottom-width:3px;border-radius:12px;background:var(--card);padding:4px 10px;color:var(--fg);cursor:pointer;font:inherit;max-width:100%}
 .cuwi .ar{font-size:1.25rem;line-height:1.6}.cuwi small{font-size:.72rem;color:var(--mut);font-weight:700;text-align:center}
+/* le guillemet décoratif des exemples était coupé et ressemblait à deux carrés : retiré */
+.cx::before{content:none!important;display:none!important}
