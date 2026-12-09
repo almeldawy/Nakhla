@@ -46,13 +46,14 @@ function gLesson(l){
  const T=l.texte,R=gRg(l),g=gS(l.id),B=gB().find(b=>b.id===l.livre)||{};
  app.innerHTML=`<div class="gtop"><button class="x" id="x" aria-label="Fermer">${IC(I.x)}</button><b>${esc(B.fr||"")} ${B.niveau||""} · Leçon ${l.num}</b></div><div class="glesson">
  <h2 class="ar gh">${esc(l.ar)}</h2><p class="gfr" style="text-align:center;margin-top:-6px"><b>${esc(l.fr)}</b></p>
+ ${cuHist(l.id)?`<section class="card cuh">${cuCard(cuHist(l.id))}</section>`:""}
  ${T?`<section class="card"><h3>📖 Le texte <button class="sp" id="gsp" aria-label="Écouter le texte">${SPK}</button></h3><div class="ar gblk">${esc(T.titre)}</div><p class="ar gblk gtx">${esc(T.ar)}</p><p class="gfr">${esc(T.fr)}</p>${T.note?`<small class="sub">${esc(T.note)}</small>`:""}</section>`:""}
  ${l.analyse?`<section class="card"><h3>🔍 Analyse</h3>${l.analyse.map(a=>`<div class="gan"><div class="gan1"><span class="ar gw t-${a.t}">${esc(a.mot)}</span>${gBadge(a.t)}</div><p class="ar gblk">${esc(a.ar)}</p><p class="gfr">${esc(a.fr)}</p></div>`).join("")}</section>`:""}
  <section class="card"><h3>📏 ${B.struct?"La structure":"La règle du livre"}</h3>${R.map((r,i)=>`<div class="grl"><span class="gn">${i+1}</span><div><p class="ar gblk">${esc(r.ar)}</p><p class="gfr">${esc(r.fr)}</p></div></div>`).join("")}${B.struct?`<small class="sub">Structures et exemples tirés du livre d’expression ; explication rédigée par Nakhla.</small>`:""}${l.analyse?`<div class="gkey">${["i","f","h"].map(gBadge).join("")}</div><small class="sub">Ces trois couleurs reviennent dans tous les exercices.</small>`:""}</section>
  ${l.x&&l.x.length?`<section class="card"><h3>💬 Exemples</h3>${l.x.map(([ar,fr])=>`<div class="gex"><p class="ar gblk"><button class="sp sm" data-say="${esc(gPlain(ar))}" aria-label="Écouter">${SPK}</button>${gFmt(ar)}</p><p class="gfr">${esc(fr)}</p></div>`).join("")}</section>`:""}
  ${(l.pieges||l.p)&&(l.pieges||l.p).length?`<section class="card gpg"><h3>⚠️ Pour les francophones</h3>${(l.pieges||l.p).map(p=>`<p>${esc(p)}</p>`).join("")}<small class="sub">Remarques ajoutées par Nakhla, en plus du livre.</small></section>`:""}
  </div><div class="fbar"><button class="btn" id="ggo" style="width:100%">${g?"S’exercer encore":"Commencer les exercices"}</button></div>`;
- $("#x").onclick=()=>{FC=1;render()};if(T)$("#gsp").onclick=()=>speak(T.ar);$("#ggo").onclick=()=>gRun(l,false);
+ {const h=cuHist(l.id);if(h){if(cuUnlock(h))save();cuWire(app)}}$("#x").onclick=()=>{FC=1;render()};if(T)$("#gsp").onclick=()=>speak(T.ar);$("#ggo").onclick=()=>gRun(l,false);
  app.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>speak(b.dataset.say));
  app.querySelectorAll(".gan1 .gw").forEach(x=>{x.style.cursor="pointer";x.onclick=()=>speak(x.textContent)});
 }
