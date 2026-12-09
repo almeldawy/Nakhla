@@ -126,7 +126,7 @@ ex:[GQ("Quel est l’adjectif assimilé de ce verbe ?","كَرُمَ",["كَرِ
 GQ("Quel est l’adjectif assimilé de ce verbe ?","شَجُعَ",["شُجَاعٌ","شَاجِعٌ","مَشْجُوعٌ"],""),
 GQ("Quel est l’adjectif assimilé de ce verbe ?","صَعُبَ",["صَعْبٌ","صَاعِبٌ","صَعِيبٌ"],""),
 GQ("Quel est l’adjectif assimilé de ce verbe ?","حَسُنَ",["حَسَنٌ","حَاسِنٌ","مَحْسُونٌ"],""),
-GQ("Pourquoi cette expression est-il un adjectif assimilé ?","طَاهِرُ الْقَلْبِ",["il exprime une qualité stable","il vient d’un verbe transitif","il est au pluriel"],"Au cœur pur."),
+GQ("Pourquoi cette expression est-elle un adjectif assimilé ?","طَاهِرُ الْقَلْبِ",["il exprime une qualité stable","il vient d’un verbe transitif","il est au pluriel"],"Au cœur pur."),
 GQ(CH,"الطَّرِيقُ ___.",["سَهْلٌ","سَاهِلٌ","مَسْهُولٌ"],"Le chemin est facile.")]});
 
 L({id:"s4-12",num:12,ar:"اسْمُ الزَّمَانِ وَاسْمُ الْمَكَانِ",fr:"Les noms de temps et de lieu",res:"mafʿal / mafʿil ; forme du participe passif au-delà.",

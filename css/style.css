@@ -827,3 +827,4 @@ header{min-width:0}header h1{min-width:0;flex:1 1 auto}header .brand{overflow:hi
 .cuwi .ar{font-size:1.25rem;line-height:1.6}.cuwi small{font-size:.72rem;color:var(--mut);font-weight:700;text-align:center}
 /* le guillemet décoratif des exemples était coupé et ressemblait à deux carrés : retiré */
 .cx::before{content:none!important;display:none!important}
+.gans{margin:2px 0 4px}.gans small{font-weight:800;opacity:.85}.gans .ar{font-size:1.6rem;line-height:1.6}.gans .gansf{font-size:1.1rem;font-weight:800}

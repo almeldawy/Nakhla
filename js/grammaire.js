@@ -4,6 +4,16 @@
 const GTY={i:["اسْمٌ","Nom","ism"],f:["فِعْلٌ","Verbe","fiʿl"],h:["حَرْفٌ","Particule","ḥarf"]};
 const GPL={i:["الْأَسْمَاءَ","tous les noms"],f:["الْأَفْعَالَ","tous les verbes"],h:["الْحُرُوفَ","toutes les particules"]};
 const GIV=[1,3,7,16,35];
+/* Explication par défaut des questions portant sur le mot lui-même (lettre, schème, racine…) :
+   la traduction seule n’explique pas la réponse. */
+const GWHY=[[/ʿayn al-fiʿl de ce/,"La ʿayn al-fiʿl est la 2e lettre de la racine : celle qui prend la place du ʿayn dans le modèle faʿala."],
+ [/fâʾ al-fiʿl de ce/,"La fâʾ al-fiʿl est la 1re lettre de la racine : celle qui prend la place du fâʾ dans le modèle faʿala."],
+ [/lâm al-fiʿl de ce/,"La lâm al-fiʿl est la 3e lettre de la racine : celle qui prend la place du lâm dans le modèle faʿala."],
+ [/schème/,"On remplace les lettres de la racine par fâʾ, ʿayn et lâm, en gardant les voyelles et les lettres ajoutées."],
+ [/racine de ce/,"On enlève les lettres ajoutées et on rétablit la lettre faible tombée ou transformée."],
+ [/lettres ont été ajoutées/,"On compare avec le verbe nu de trois lettres : tout le reste est ajouté."],
+ [/Combien de lettres a l’accompli/,"On compte les lettres de l’accompli (3e personne du masculin singulier), sans les voyelles."]];
+(typeof GRAMMAIRE!="undefined"?GRAMMAIRE.lecons:[]).forEach(l=>(l.ex||[]).forEach(e=>{if(e&&e.k=="q"&&!e.w){const m=GWHY.find(([r])=>r.test(e.h));if(m)e.w=m[1]}}));
 const gL=()=>(typeof GRAMMAIRE!="undefined"?GRAMMAIRE.lecons:[]);
 const gS=id=>{S.gr=S.gr||{};return S.gr[id]};
 const gDue=id=>{const g=gS(id);return !!g&&g.due<=Date.now()};
@@ -80,7 +90,7 @@ function gRun(l,rev){
   const grade=(c,extra)=>{tot++;const mo=c?(combo+1>=5?"cool":combo+1>=3?"wink":"cheer"):"sad",tm=$(".tm");if(tm){tm.innerHTML=nk(mo,52);const sv=tm.firstChild;if(sv)sv.classList.add(c?"hop":"shk")}
    if(c){ok++;combo++;xp+=e.retry?5:10;sGood(combo);if(combo==3||combo==5)comboPop(combo)}else{combo=0;miss++;sBad()}
    S.ps={xp,d:today()};save();const fb=$("#fb");fb.className="fbar "+(c?"ok":"ko");
-   fb.innerHTML=`<div class="fm gfx"><span class="fi">${IC(c?I.check:I.x)}</span><b>${c?PR[Math.random()*4|0]+(combo>=3?" 🔥×"+combo:""):"Réponse correcte"}</b>${extra||""}</div><button class="btn ${c?"":"red"}" id="nx">Continuer</button>`;
+   fb.innerHTML=`<div class="fm gfx"><span class="fi">${IC(c?I.check:I.x)}</span><b>${c?PR[Math.random()*4|0]+(combo>=3?" 🔥×"+combo:""):"Pas tout à fait…"}</b>${extra||""}</div><button class="btn ${c?"":"red"}" id="nx">Continuer</button>`;
    $("#nx").onclick=()=>{if(c)done++;else q.splice(Math.min(2,q.length),0,{...e,retry:(e.retry||0)+1});step()}};
   const why=t=>`<div class="gwhy">${gBadge(t)} <span>${esc(t=="i"?"Il nomme une personne ou une chose.":t=="f"?"Il indique une action (passée, présente ou future).":"Son sens n’apparaît qu’avec d’autres mots.")}</span></div>`;
   if(e.k=="cls"||e.k=="def"){const bs=[...app.querySelectorAll(".gopt")];bs.forEach(b=>b.onclick=()=>{const c=b.dataset.t===e.t;bs.forEach(x=>{x.disabled=true;if(x.dataset.t===e.t)x.classList.add("ok")});if(!c)b.classList.add("ko");
@@ -90,7 +100,7 @@ function gRun(l,rev){
    const ss=app.querySelector(".gsent");if(ss)ss.innerHTML=esc(e.q).replace("___",`<span class="gblank f">${esc(e.o[e.c])}</span>`)})}
   if(e.k=="q"){const bs=[...app.querySelectorAll(".opt")];bs.forEach(b=>b.onclick=()=>{const x=oo[+b.dataset.i],c=x.ok;bs.forEach(y=>{y.disabled=true;if(oo[+y.dataset.i].ok)y.classList.add("ok")});if(!c)b.classList.add("ko");
    const hasB=e.q.includes("___"),ss=app.querySelector(".gq .gsent,.gq .gfrq");if(hasB&&ss)ss.innerHTML=gFmt(e.q,e.o[0]);
-   grade(c,`${hasB&&isAr(e.q)?`<div class="ar gsent sm">${gFmt(e.q,e.o[0])}</div>`:""}${e.fr?`<div>${esc(e.fr)}</div>`:""}${e.w?`<div class="gnote">${esc(e.w)}</div>`:""}`)})}
+   grade(c,`${c?"":`<div class="gans"><small>La bonne réponse :</small><div class="${isAr(e.o[0])?"ar":"gansf"}">${esc(e.o[0])}</div></div>`}${hasB&&isAr(e.q)?`<div class="ar gsent sm">${gFmt(e.q,e.o[0])}</div>`:""}${e.fr?`<div>${!hasB&&e.q.trim()&&!/\s/.test(e.q.replace(/\[\[|\]\]/g,"").trim())?"<small class=\"sub\">Sens du mot : </small>":""}${esc(e.fr)}</div>`:""}${e.w?`<div class="gnote">${esc(e.w)}</div>`:""}`)})}
   if(e.k=="t"){const bs=[...app.querySelectorAll(".gtk")];bs.forEach(b=>b.onclick=()=>{if(b.disabled)return;const on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",on);b.classList.toggle("on",on)});
    $("#vf").onclick=()=>{const sel=bs.map(b=>b.getAttribute("aria-pressed")==="true"),want=bs.map((_,i)=>e.a.includes(i));if(!sel.some(Boolean))return toast("Touchez au moins un mot");const c=sel.every((s,i)=>s===want[i]);
     bs.forEach((b,i)=>{b.disabled=true;b.classList.remove("on");if(want[i])b.classList.add("good");if(sel[i]&&!want[i])b.classList.add("bad");if(!sel[i]&&want[i])b.classList.add("miss")});

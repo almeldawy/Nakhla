@@ -185,7 +185,7 @@ ex:[GQ(CH,"أَنَا ___ فِي الْمَسْجِدِ.",["صَلَّيْتُ",
 GQ(CH,"نَحْنُ ___ الظُّهْرَ جَمَاعَةً.",["صَلَّيْنَا","صَلَّانَا","صَلَّوْا"],"Nous avons prié le ẓuhr en groupe."),
 GQ(CH,"أَنَا ___ اللهَ.",["دَعَوْتُ","دَعَاتُ","دَعَيْتُ"],"J’ai invoqué Allah."),
 GQ(CH,"هُوَ ___ فِي الْمَسْجِدِ.",["صَلَّى","صَلَّيْتُ","صَلَّيْنَا"],"Il a prié à la mosquée."),
-GQ("Que signifie « lâ tatakallam » ?","لَا تَتَكَلَّمْ فِي الصَّلَاةِ.",["ne parle pas !","il ne parle pas","tu n’as pas parlé"],"Ne parle pas pendant la prière.")]});
+GQ("Que signifient les mots en couleur ?","[[لَا تَتَكَلَّمْ]] فِي الصَّلَاةِ.",["ne parle pas !","il ne parle pas","tu n’as pas parlé"],"Ne parle pas pendant la prière.")]});
 
 L({id:"n1-17",unite:8,num:17,ar:"الصَّائِمُونَ يَتَنَاوَلُونَ الْإِفْطَارَ",fr:"Le pluriel en -ûna et son verbe",res:"Un sujet au pluriel, un verbe au pluriel.",
 r:[["بَعْضُ أَسْمَاءِ الْمُذَكَّرِ تُجْمَعُ بِزِيَادَةِ «ونَ»، مِثْلُ: صَائِمٌ ← صَائِمُونَ. وَإِذَا تَقَدَّمَ الِاسْمُ الْجَمْعُ عَلَى الْفِعْلِ جَاءَ الْفِعْلُ بِوَاوِ الْجَمَاعَةِ، مِثْلُ: الصَّائِمُونَ يَتَنَاوَلُونَ الْإِفْطَارَ.","Certains noms masculins forment leur pluriel en ajoutant -ûna : « jeûneur → jeûneurs ». Quand ce nom au pluriel est placé avant le verbe, le verbe prend la marque du pluriel : « Les jeûneurs prennent le repas de rupture »."]],
