@@ -4,12 +4,16 @@
 var GRAMMAIRE = {
  livres: [
   { id: "n1", ar: "التَّرَاكِيبُ", fr: "Structures", niveau: 1, struct: true },
+  { id: "c1", ar: "تَكْمِلَةٌ", fr: "Compléments", niveau: 1 },
   { id: "n2", ar: "النَّحْوُ", fr: "Naḥw", niveau: 2 },
   { id: "s2", ar: "الصَّرْفُ", fr: "Ṣarf", niveau: 2 },
+  { id: "c2", ar: "تَكْمِلَةٌ", fr: "Compléments", niveau: 2 },
   { id: "n3", ar: "النَّحْوُ", fr: "Naḥw", niveau: 3 },
   { id: "s3", ar: "الصَّرْفُ", fr: "Ṣarf", niveau: 3 },
+  { id: "c3", ar: "تَكْمِلَةٌ", fr: "Compléments", niveau: 3 },
   { id: "n4", ar: "النَّحْوُ", fr: "Naḥw", niveau: 4 },
-  { id: "s4", ar: "الصَّرْفُ", fr: "Ṣarf", niveau: 4 }
+  { id: "s4", ar: "الصَّرْفُ", fr: "Ṣarf", niveau: 4 },
+  { id: "c4", ar: "تَكْمِلَةٌ", fr: "Compléments", niveau: 4 }
  ],
  lecons: [
   {
