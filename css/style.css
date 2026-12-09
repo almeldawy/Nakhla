@@ -828,3 +828,14 @@ header{min-width:0}header h1{min-width:0;flex:1 1 auto}header .brand{overflow:hi
 /* le guillemet décoratif des exemples était coupé et ressemblait à deux carrés : retiré */
 .cx::before{content:none!important;display:none!important}
 .gans{margin:2px 0 4px}.gans small{font-weight:800;opacity:.85}.gans .ar{font-size:1.6rem;line-height:1.6}.gans .gansf{font-size:1.1rem;font-weight:800}
+/* Retour (bas d'écran) : le bouton Continuer reste toujours visible, seul le contenu défile ; bouton pour réduire */
+.fbar.ok,.fbar.ko{flex-direction:column!important;align-items:stretch!important;flex-wrap:nowrap!important;max-height:80vh!important;overflow:visible!important}
+.fbar.ok .fm,.fbar.ko .fm{flex:1 1 auto!important;min-height:0;max-height:none!important;overflow:auto!important;overscroll-behavior:contain;padding-right:28px}
+.fbar.ok>.btn,.fbar.ko>.btn,.fbar.ok>.row,.fbar.ko>.row{flex:none;width:100%}
+.fcl{position:absolute;top:8px;right:max(12px,env(safe-area-inset-right,0px));width:34px;height:34px;border-radius:50%;border:0;background:rgba(0,0,0,.08);color:inherit;font:900 1.1rem/1 system-ui;display:grid;place-items:center;cursor:pointer;z-index:2}
+.fcl:focus-visible{outline:3px solid var(--b,#1cb0f6);outline-offset:2px}
+.fbar.fred .fm>*:not(.fi):not(b){display:none!important}
+.fbar.fred .fm{flex:none!important;height:auto!important}
+.fbar.ok .fm,.fbar.ko .fm{grid-auto-rows:max-content;align-content:start}
+.fbar.fred .fm{display:flex!important;align-items:center;gap:12px;overflow:hidden!important}.fbar.fred .fm>.fi{flex:none}
+.fbar.ok,.fbar.ko{max-width:100vw}.fbar.fred .fm{min-width:0;flex-wrap:nowrap}

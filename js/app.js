@@ -659,3 +659,8 @@ setTimeout(()=>{if(!IDB_READY){IDB_READY=true;if(PENDING)save()}},3500);
 idbGet().then(str=>{if(IDB_READY&&!str)return;IDB_READY=true;const o=str?JSON.parse(str):null;if(o&&(o._t||0)>(S._t||0)){Object.assign(S,o);recoverPs();setVocab(J0);if(!document.querySelector(".ex,.end"))render();if(PENDING)save()}else if(!o||PENDING||(S._t||0)>(o._t||0))save()},()=>{IDB_READY=true;if(PENDING)save()});
 try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
 addEventListener("storage",e=>{if(e.key!==SK||!e.newValue)return;try{const o=JSON.parse(e.newValue);if((o._t||0)>(S._t||0)){Object.assign(S,o);if(!document.querySelector(".ex,.end,.ov"))render()}}catch(x){}});
+/* Bouton « réduire » sur le retour : permet de revoir l'exercice, Continuer reste accessible */
+(()=>{const add=fb=>{if(!fb||!/\b(ok|ko)\b/.test(fb.className)||fb.querySelector(".fcl")||!fb.querySelector(".fm"))return;fb.classList.remove("fred");
+ const b=document.createElement("button");b.type="button";b.className="fcl";b.setAttribute("aria-label","Réduire le retour");b.textContent="▾";
+ b.onclick=()=>{const m=fb.classList.toggle("fred");b.textContent=m?"▴":"▾";b.setAttribute("aria-label",m?"Afficher le retour":"Réduire le retour")};fb.prepend(b)};
+ new MutationObserver(()=>add(document.getElementById("fb"))).observe(document.getElementById("app")||document.body,{childList:true,subtree:true,attributes:true,attributeFilter:["class"]})})();
