@@ -23,7 +23,7 @@ r:[["الْفِعْلُ الْمُجَرَّدُ: مَا كَانَتْ حُرُ
 ["الْمَزِيدُ بِحَرْفَيْنِ: انْفَعَلَ (انْكَسَرَ)، افْتَعَلَ (اجْتَمَعَ)، افْعَلَّ (احْمَرَّ)، تَفَعَّلَ (تَقَدَّمَ)، تَفَاعَلَ (تَقَاتَلَ).","Augmenté de deux lettres : infaʿala (« se briser »), iftaʿala (« se réunir »), ifʿalla (« rougir »), tafaʿʿala (« avancer »), tafâʿala (« se combattre l’un l’autre »)."],
 ["الْمَزِيدُ بِثَلَاثَةِ أَحْرُفٍ: اسْتَفْعَلَ (اسْتَغْفَرَ).","Augmenté de trois lettres : istafʿala (« demander pardon »)."]],
 x:[["[[تَقَاتَلَ]] الْجَيْشَانِ فِي بَدْرٍ.","Les deux armées se sont combattues à Badr. (tafâʿala)"]],
-p:["Chaque schème ajoute souvent une nuance : faʿʿala (faire faire, intensif), tafâʿala (réciprocité), istafʿala (demander)."],
+p:[{t:"Chaque schème ajoute souvent une nuance : faʿʿala (faire faire, intensif), tafâʿala (réciprocité), istafʿala (demander).",x:[["عَلَّمَ", "enseigner, faire savoir (faʿʿala)"], ["تَقَاتَلَ", "se combattre l’un l’autre (tafâʿala)"], ["اسْتَغْفَرَ", "demander pardon (istafʿala)"]]}],
 ex:[GQ("Combien de lettres ont été ajoutées à ce verbe ?","[[أَكْرَمَ]]",["une","deux","trois"],"Il a honoré."),
 GQ("Combien de lettres ont été ajoutées à ce verbe ?","[[اسْتَغْفَرَ]]",["trois","deux","une"],"Il a demandé pardon."),
 GQ("Combien de lettres ont été ajoutées à ce verbe ?","[[انْتَصَرَ]]",["deux","une","trois"],"Il a vaincu."),
@@ -89,7 +89,7 @@ ex:[GQ("Quel est l’inaccompli de ce verbe ?","وَعَدَ",["يَعِدُ","�
 GQ("Quel est l’impératif de ce verbe ?","وَصَلَ",["صِلْ","اُوصُلْ","وَصِّلْ"],"Joindre."),
 GQ("Quel est l’inaccompli de ce verbe (avoir peur) ?","وَجِلَ",["يَوْجَلُ","يَجِلُ","يَجَلُ"],"","Porte faʿila yafʿalu : le wâw reste."),
 GQ("Quel est l’inaccompli de ce verbe (peser) ?","وَزَنَ",["يَزِنُ","يَوْزِنُ","يَزُنُ"],""),
-GQ("Quel est l’impératif de ce verbe (trouver) ?","وَجَدَ يَجِدُ",["جِدْ","اُوجُدْ","اِوْجِدْ"],"","Le wâw tombe : « il trouve → trouve ! »."),
+GQ("Quel est l’impératif de ce verbe (trouver) ?","وَجَدَ يَجِدُ",["جِدْ","اُوجُدْ","اِوْجِدْ"],"",["Le wâw tombe : « il trouve → trouve ! ».", ["يَجِدُ ← جِدْ", "il trouve → trouve !"]]),
 GQ(TY,"[[وَقَفَ]]",["mithâl","ajwaf","nâqiṣ"],"Il s’est arrêté.")]});
 
 L({id:"s3-8",unite:8,num:8,ar:"تَصْرِيفُ الْفِعْلِ الْأَجْوَفِ الثُّلَاثِيِّ",fr:"Conjuguer le verbe creux (ajwaf)",res:"qâla, qultu, yaqûlu, lam yaqul, qul.",

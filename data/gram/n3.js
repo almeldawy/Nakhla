@@ -78,7 +78,7 @@ L({id:"n3-7",unite:5,num:7,ar:"جَزْمُ الْفِعْلِ الْمُضَا�
 r:[["يُجْزَمُ الْفِعْلُ الْمُضَارِعُ إِذَا سَبَقَتْهُ أَدَاةٌ مِنْ أَدَوَاتِ الْجَزْمِ، وَمِنْهَا: «لَمْ» حَرْفُ نَفْيٍ وَجَزْمٍ وَقَلْبٍ، وَ«لَا» النَّاهِيَةُ، وَ«لَامُ» الْأَمْرِ.","L’inaccompli se met à l’apocopé (majzûm) quand il est précédé d’une particule de jazm, dont : lam (négation qui renvoie au passé), le lâ d’interdiction et le lâm de l’ordre."],
 ["عَلَامَةُ جَزْمِ الْفِعْلِ الصَّحِيحِ الْآخِرِ السُّكُونُ، مِثْلُ: لَمْ يَسْتَطِعْ. وَعَلَامَةُ جَزْمِ الْفِعْلِ الْمُعْتَلِّ الْآخِرِ حَذْفُ حَرْفِ الْعِلَّةِ، مِثْلُ: لَمْ يَجْرِ، لِتَبْقَ فِي الْبِئْرِ، لَا تَرْجُ الْمُسَاعَدَةَ مِنْ غَيْرِ اللهِ.","La marque du jazm d’un verbe à finale saine est le sukûn : « il n’a pas pu ». Celle d’un verbe à finale faible est la chute de la lettre faible : « il n’a pas couru », « reste dans le puits ! », « n’espère l’aide de nul autre qu’Allah »."]],
 x:[["[[لَمْ يَسْتَطِعْ]] أَنْ يَخْرُجَ.","Il n’a pas pu sortir. (sukûn)"],["[[لَا تَرْجُ]] الْمُسَاعَدَةَ مِنْ غَيْرِ اللهِ.","N’espère l’aide de personne d’autre qu’Allah. (chute du wâw)"]],
-p:["« lam + inaccompli » se traduit par un passé : « il n’est pas allé »."],
+p:[{t:"« lam + inaccompli » se traduit par un passé : « il n’est pas allé ».",x:[["لَمْ يَذْهَبْ.", "Il n’est pas allé."]]}],
 ex:[GQ(CH,"لَمْ ___ الْغَزَالُ أَنْ يَخْرُجَ.",["يَسْتَطِعْ","يَسْتَطِيعُ","يَسْتَطِيعَ"],"La gazelle n’a pas pu sortir."),
 GQ(CH,"لَمْ ___ الْمَاءُ فِي النَّهْرِ.",["يَجْرِ","يَجْرِي","يَجْرِيَ"],"L’eau n’a pas coulé dans la rivière.","Finale faible : la lettre faible tombe."),
 GQ(CH,"لَا ___ الْمُسَاعَدَةَ مِنْ غَيْرِ اللهِ.",["تَرْجُ","تَرْجُو","تَرْجُوَ"],"N’espère l’aide de personne d’autre qu’Allah."),
@@ -115,7 +115,7 @@ L({id:"n3-10",unite:7,num:10,ar:"الْأَفْعَالُ الْخَمْسَةُ
 r:[["كُلُّ فِعْلٍ مُضَارِعٍ تَتَّصِلُ بِهِ أَلِفُ الِاثْنَيْنِ أَوْ وَاوُ الْجَمَاعَةِ أَوْ يَاءُ الْمُخَاطَبَةِ يَكُونُ مِنَ الْأَفْعَالِ الْخَمْسَةِ، وَهِيَ: يَشْكُرَانِ، تَشْكُرَانِ، يَشْكُرُونَ، تَشْكُرُونَ، تَشْكُرِينَ.","Tout inaccompli auquel s’attache l’alif du duel, le wâw du pluriel ou le yâʾ de la femme à qui l’on parle fait partie des « cinq verbes » : « eux deux remercient, vous deux remerciez, ils remercient, vous remerciez, tu remercies (au féminin) »."],
 ["وَهَذِهِ الْأَفْعَالُ تَكُونُ مَرْفُوعَةً بِثُبُوتِ النُّونِ، وَتَكُونُ مَنْصُوبَةً وَمَجْزُومَةً بِحَذْفِ النُّونِ، مِثْلُ: لَمْ يَأْكُلُوا، حَتَّى يَشْبَعُوا.","Ces verbes sont au rafʿ par la présence du nûn, et au naṣb et au jazm par la chute du nûn : « ils n’ont pas mangé », « jusqu’à ce qu’ils soient rassasiés »."]],
 x:[["الْأَوْلَادُ [[يَأْكُلُونَ]].","Les enfants mangent. (le nûn est présent : rafʿ)"],["[[لَمْ يَأْكُلُوا]] شَيْئًا.","Ils n’ont rien mangé. (chute du nûn : jazm)"],["انْتَظَرُوا [[حَتَّى يَشْبَعُوا]].","Ils ont attendu d’être rassasiés. (chute du nûn : naṣb)"]],
-p:["L’alif écrit après le wâw du pluriel ne se prononce pas ; il signale seulement le pluriel."],
+p:[{t:"L’alif écrit après le wâw du pluriel ne se prononce pas ; il signale seulement le pluriel.",x:[["ذَهَبُوا", "ils sont allés"]]}],
 ex:[GQ(CH,"الطُّلَّابُ ___ الدَّرْسَ.",["يَكْتُبُونَ","يَكْتُبُوا","يَكْتُبُ"],"Les étudiants écrivent la leçon."),
 GQ(CH,"الطُّلَّابُ لَمْ ___ الدَّرْسَ.",["يَكْتُبُوا","يَكْتُبُونَ","يَكْتُبْنَ"],"Les étudiants n’ont pas écrit la leçon."),
 GQ(CH,"يَا فَاطِمَةُ، لَنْ ___ إِلَّا الْحَقَّ.",["تَقُولِي","تَقُولِينَ","تَقُولُ"],"Fâṭima, tu ne diras que la vérité."),
@@ -240,7 +240,7 @@ r:[["إِذَا بُنِيَ الْفِعْلُ الْمَاضِي لِلْمَ�
 ["إِذَا بُنِيَ الْفِعْلُ الْمُضَارِعُ لِلْمَجْهُولِ يُضَمُّ أَوَّلُهُ وَيُفْتَحُ مَا قَبْلَ آخِرِهِ، مِثْلُ: لَا يُعْلَمُ. وَإِذَا كَانَ مَا قَبْلَ آخِرِهِ وَاوًا أَوْ يَاءً قُلِبَتْ أَلِفًا، مِثْلُ: يَقُولُ ← يُقَالُ، يَبِيعُ ← يُبَاعُ.","Au passif, l’inaccompli prend une damma sur la 1re lettre et une fatha sur l’avant-dernière : « on ne sait pas ». Si l’avant-dernière est un wâw ou un yâʾ, il devient alif : « il dit → on dit », « il vend → c’est vendu »."],
 ["يُؤَنَّثُ الْفِعْلُ الْمَبْنِيُّ لِلْمَجْهُولِ مَعَ نَائِبِ الْفَاعِلِ الْمُؤَنَّثِ، مِثْلُ: تُسُلِّمَتِ الرِّسَالَةُ.","Le verbe passif se met au féminin avec un nâʾib al-fâʿil féminin : « la lettre a été reçue »."]],
 x:[["[[نُسِيَ]] قَائِلُوهَا.","Ceux qui l’ont dite ont été oubliés."],["[[تُقَالُ]] عَلَى لِسَانِهِ.","On la dit en le citant."]],
-p:["L’arabe forme le passif en changeant les voyelles du verbe, sans auxiliaire : « il a écrit » et « il a été écrit » sont un seul mot qui ne diffère que par ses voyelles."],
+p:[{t:"L’arabe forme le passif en changeant les voyelles du verbe, sans auxiliaire : « il a écrit » et « il a été écrit » sont un seul mot qui ne diffère que par ses voyelles.",x:[["كَتَبَ", "il a écrit"], ["كُتِبَ", "il a été écrit"]]}],
 ex:[GQ("Quel est le passif de ce verbe ?","كَتَبَ",["كُتِبَ","كَتَبَ","كُتَبَ"],""),
 GQ("Quel est le passif de ce verbe ?","يَكْتُبُ",["يُكْتَبُ","يَكْتُبُ","يُكْتِبُ"],""),
 GQ("Quel est le passif de ce verbe ?","قَالَ",["قِيلَ","قُولَ","قَالَ"],""),
@@ -269,7 +269,7 @@ GQ("De quelle sorte est le pronom dans le mot en couleur ?","مَا [[قُلْت
 GQ("Où est le fâʿil de ce verbe ?","[[اُعْبُدِ]] اللهَ.",["un pronom sous-entendu (anta)","le alif du début","Allah"],"Adore Allah !"),
 GQ("Quelle place occupe le pronom « hu » ?","أَكْرَمْتُ[[هُ]].",["place de naṣb (complément d’objet)","place de rafʿ (sujet)","place de jarr"],"Je l’ai honoré."),
 GQ("Quelle place occupe le pronom « ka » ?","السَّلَامُ عَلَيْ[[كَ]].",["place de jarr","place de naṣb","place de rafʿ"],"Que la paix soit sur toi."),
-GQ("Quel pronom est isolé et au naṣb ?","",["إِيَّاكَ","أَنْتَ","ـكَ","هُوَ"],"","Dans « C’est Toi que nous adorons » (al-Fâtiḥa, 1:5), le pronom isolé est au naṣb.")]});
+GQ("Quel pronom est isolé et au naṣb ?","",["إِيَّاكَ","أَنْتَ","ـكَ","هُوَ"],"",["Dans « C’est Toi que nous adorons » (al-Fâtiḥa, 1:5), le pronom isolé est au naṣb.", ["إِيَّاكَ نَعْبُدُ", "C’est Toi [Seul] que nous adorons. (al-Fâtiḥa, 1:5)"]])]});
 
 L({id:"n3-23",unite:15,num:23,ar:"أَنْوَاعُ خَبَرِ الْمُبْتَدَأِ",fr:"Les sortes de khabar",res:"Mot simple, phrase, ou groupe prépositionnel / adverbial.",
 r:[["خَبَرُ الْمُبْتَدَأِ ثَلَاثَةُ أَنْوَاعٍ: خَبَرٌ مُفْرَدٌ، وَهُوَ مَا لَيْسَ جُمْلَةً وَلَا شِبْهَ جُمْلَةٍ، مِثْلُ: الرَّجُلُ نَحِيفٌ.","Le khabar est de trois sortes : le khabar simple (mufrad), qui n’est ni une phrase ni une quasi-phrase : « l’homme est maigre »."],
@@ -281,14 +281,14 @@ GQ("Quelle sorte de khabar est en couleur ?","الرَّجُلُ [[يَأْكُ�
 GQ("Quelle sorte de khabar est en couleur ?","الرَّجُلُ [[جِسْمُهُ نَحِيفٌ]].",["phrase nominale","phrase verbale","simple"],"L’homme a un corps maigre."),
 GQ("Quelle sorte de khabar est en couleur ?","الْكِتَابُ [[عَلَى الْمَكْتَبِ]].",["quasi-phrase (préposition + nom)","quasi-phrase (ẓarf)","simple"],"Le livre est sur le bureau."),
 GQ("Quelle sorte de khabar est en couleur ?","الطَّالِبُ [[أَمَامَ الْفَصْلِ]].",["quasi-phrase (ẓarf)","simple","phrase verbale"],"L’étudiant est devant la classe."),
-GQ("Un khabar « mufrad » est…","",["un mot qui n’est ni phrase ni quasi-phrase","un khabar au singulier seulement","un verbe"],"","Mufrad s’oppose ici à « phrase » : dans « les deux étudiants ont réussi », le khabar est mufrad, même au duel.")]});
+GQ("Un khabar « mufrad » est…","",["un mot qui n’est ni phrase ni quasi-phrase","un khabar au singulier seulement","un verbe"],"",["Mufrad s’oppose ici à « phrase » : dans « les deux étudiants ont réussi », le khabar est mufrad, même au duel.", ["الطَّالِبَانِ نَاجِحَانِ.", "Les deux étudiants ont réussi."]])]});
 
 L({id:"n3-24",unite:15,num:24,ar:"تَقْدِيمُ الْخَبَرِ عَلَى الْمُبْتَدَأِ",fr:"Le khabar placé avant le mubtadaʾ",res:"Obligatoire quand le mubtadaʾ est indéfini et le khabar une quasi-phrase.",
 r:[["يَجِبُ تَقْدِيمُ الْخَبَرِ عَلَى الْمُبْتَدَأِ إِذَا كَانَ الْمُبْتَدَأُ نَكِرَةً وَالْخَبَرُ شِبْهَ جُمْلَةٍ، مِثْلُ: فِي الْبَيْتِ رَجُلٌ، عِنْدِي كِتَابٌ.","Le khabar doit être placé avant le mubtadaʾ quand le mubtadaʾ est indéfini et que le khabar est une quasi-phrase : « dans la maison il y a un homme », « j’ai un livre »."],
 ["وَيَجِبُ تَقْدِيمُهُ إِذَا كَانَ مِنَ الْأَسْمَاءِ الَّتِي لَهَا الصَّدَارَةُ، مِثْلُ أَسْمَاءِ الِاسْتِفْهَامِ: أَيْنَ الرَّجُلُ؟ كَيْفَ حَالُكَ؟","Il doit aussi être placé en tête quand c’est un mot qui exige la première place, comme les interrogatifs : « Où est l’homme ? », « Comment vas-tu ? »"],
 ["وَيُسَمَّى حِينَئِذٍ خَبَرًا مُقَدَّمًا، وَالْمُبْتَدَأُ مُبْتَدَأً مُؤَخَّرًا.","On l’appelle alors « khabar avancé » et le mubtadaʾ « mubtadaʾ retardé »."]],
 x:[["[[فِي الْبَيْتِ]] رَجُلٌ.","Dans la maison il y a un homme. (khabar avancé)"],["[[كَيْفَ]] حَالُكَ؟","Comment vas-tu ? (khabar avancé)"]],
-p:["C’est l’équivalent de « il y a » : « dans la classe des étudiants » = « il y a des étudiants dans la classe »."],
+p:[{t:"C’est l’équivalent de « il y a » : « dans la classe des étudiants » = « il y a des étudiants dans la classe ».",x:[["فِي الْفَصْلِ طُلَّابٌ.", "Il y a des étudiants dans la classe."]]}],
 ex:[GQ("Quelle phrase est correcte ?","",["فِي الْفَصْلِ طَالِبٌ","طَالِبٌ فِي الْفَصْلِ"],"Il y a un étudiant dans la classe.","Mubtadaʾ indéfini + khabar quasi-phrase : le khabar passe devant."),
 GQ("Quel est le rôle du mot en couleur ?","عِنْدِي [[كِتَابٌ]].",["mubtadaʾ retardé","khabar avancé","complément d’objet"],"J’ai un livre."),
 GQ("Quel est le rôle du mot en couleur ?","[[أَيْنَ]] الْمَسْجِدُ؟",["khabar avancé","mubtadaʾ","ẓarf sans fonction"],"Où est la mosquée ?"),
