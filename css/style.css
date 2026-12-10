@@ -860,3 +860,4 @@ header{min-width:0}header h1{min-width:0;flex:1 1 auto}header .brand{overflow:hi
 .about blockquote{margin:8px 0;padding:6px 12px;border-left:3px solid var(--g,#58CC02);font-style:italic}
 .saw{font-family:"AmiriL","Amiri",serif;font-size:1.35em;line-height:1;vertical-align:-.1em}
 .gpi{margin:6px 0 14px}.gpi .gex{border-top:1px dashed var(--line);margin-top:4px;padding-top:4px}.gpi .gex:first-of-type{border-top:0}.gpi .ar.gblk{font-size:1.25rem}
+.sp.spl{width:104px;height:72px;padding:0;border-radius:36px}.sp.spl .ic,.sp.spl svg{width:34px;height:34px}
