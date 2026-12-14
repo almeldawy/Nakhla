@@ -14,7 +14,9 @@ const GWHY=[[/ʿayn al-fiʿl de ce/,"La ʿayn al-fiʿl est la 2e lettre de la ra
  [/racine de ce/,"On enlève les lettres ajoutées et on rétablit la lettre faible tombée ou transformée."],
  [/lettres ont été ajoutées/,"On compare avec le verbe nu de trois lettres : tout le reste est ajouté."],
  [/Combien de lettres a l’accompli/,"On compte les lettres de l’accompli (3e personne du masculin singulier), sans les voyelles."]];
-(typeof GRAMMAIRE!="undefined"?GRAMMAIRE.lecons:[]).forEach(l=>(l.ex||[]).forEach(e=>{if(e&&e.k=="q"&&!e.w){const m=GWHY.find(([r])=>r.test(e.h));if(m)e.w=m[1]}}));
+(typeof GRAMMAIRE!="undefined"&&typeof GRAM_CP!="undefined"?GRAMMAIRE.lecons:[]).forEach(l=>{if(!l.cp&&GRAM_CP[l.id])l.cp=GRAM_CP[l.id]});
+(typeof GRAMMAIRE!="undefined"&&typeof GRAM_EX2!="undefined"?GRAMMAIRE.lecons:[]).forEach(l=>{if(GRAM_EX2[l.id]&&l.ex&&!l._ex2){l.ex=l.ex.concat(GRAM_EX2[l.id]);l._ex2=1}});
+(typeof GRAMMAIRE!="undefined"?GRAMMAIRE.lecons:[]).forEach(l=>(l.ex||[]).forEach((e,i)=>{if(e&&!e.w&&typeof GRAM_W!="undefined"&&GRAM_W[l.id+"#"+i])e.w=GRAM_W[l.id+"#"+i];if(e&&e.k=="q"&&!e.w){const m=GWHY.find(([r])=>r.test(e.h));if(m)e.w=m[1]}}));
 const gL=()=>(typeof GRAMMAIRE!="undefined"?GRAMMAIRE.lecons:[]);
 const gS=id=>{S.gr=S.gr||{};return S.gr[id]};
 const gDue=id=>{const g=gS(id);return !!g&&g.due<=Date.now()};
@@ -52,6 +54,8 @@ function vGram(v){
  v.querySelectorAll("[data-gd]").forEach(b=>b.onclick=()=>gRun(gL().find(l=>l.id===b.dataset.gd),true));
  v.querySelectorAll("[data-gid]").forEach(b=>b.onclick=()=>gLesson(gL().find(l=>l.id===b.dataset.gid)));
 }
+function gCell(c){c=String(c);return isAr(c)?`<td class="ar">${gFmt(c)}</td>`:`<td>${esc(c)}</td>`}
+function gCp(cp){if(!cp||!cp.length)return"";return`<section class="card gcp"><h3>🧭 Comprendre</h3>${cp.map(it=>{if(typeof it=="string")return`<p class="gcpp">${esc(it)}</p>`;if(Array.isArray(it))return`<div class="gex"><p class="ar gblk"><button class="sp sm" data-say="${esc(gPlain(it[0]))}" aria-label="Écouter">${SPK}</button>${gFmt(it[0])}</p><p class="gfr">${esc(it[1])}</p></div>`;return`<div class="gtb">${it.t?`<h4>${esc(it.t)}</h4>`:""}<div class="gtbw"><table>${it.h?`<thead><tr>${it.h.map(h=>`<th${isAr(h)?' class="ar"':""}>${isAr(h)?gFmt(h):esc(h)}</th>`).join("")}</tr></thead>`:""}<tbody>${it.r.map(r=>`<tr>${r.map(gCell).join("")}</tr>`).join("")}</tbody></table></div>${it.n?`<p class="gtbn">${esc(it.n)}</p>`:""}</div>`}).join("")}</section>`}
 function gLesson(l){
  scrollTo(0,0);app.className="gv";
  const T=l.texte,R=gRg(l),g=gS(l.id),B=gB().find(b=>b.id===l.livre)||{};
@@ -61,7 +65,8 @@ function gLesson(l){
  ${T?`<section class="card"><h3>📖 Le texte <button class="sp" id="gsp" aria-label="Écouter le texte">${SPK}</button></h3><div class="ar gblk">${esc(T.titre)}</div><p class="ar gblk gtx">${esc(T.ar)}</p><p class="gfr">${esc(T.fr)}</p>${T.note?`<small class="sub">${esc(T.note)}</small>`:""}</section>`:""}
  ${l.analyse?`<section class="card"><h3>🔍 Analyse</h3>${l.analyse.map(a=>`<div class="gan"><div class="gan1"><span class="ar gw t-${a.t}">${esc(a.mot)}</span>${gBadge(a.t)}</div><p class="ar gblk">${esc(a.ar)}</p><p class="gfr">${esc(a.fr)}</p></div>`).join("")}</section>`:""}
  <section class="card"><h3>📏 ${B.struct?"La structure":B.id&&B.id[0]=="c"?"La règle":"La règle du livre"}</h3>${R.map((r,i)=>`<div class="grl"><span class="gn">${i+1}</span><div><p class="ar gblk">${esc(r.ar)}</p><p class="gfr">${esc(r.fr)}</p></div></div>`).join("")}${B.struct?`<small class="sub">Structures et exemples tirés du livre d’expression ; explication rédigée par Nakhla.</small>`:B.id&&B.id[0]=="c"?`<small class="sub">Leçon rédigée pour Nakhla (règle, exemples et exercices).</small>`:""}${l.analyse?`<div class="gkey">${["i","f","h"].map(gBadge).join("")}</div><small class="sub">Ces trois couleurs reviennent dans tous les exercices.</small>`:""}</section>
- ${l.x&&l.x.length?`<section class="card"><h3>💬 Exemples</h3>${l.x.map(([ar,fr])=>`<div class="gex"><p class="ar gblk"><button class="sp sm" data-say="${esc(gPlain(ar))}" aria-label="Écouter">${SPK}</button>${gFmt(ar)}</p><p class="gfr">${esc(fr)}</p></div>`).join("")}</section>`:""}
+ ${gCp(l.cp)}
+${l.x&&l.x.length?`<section class="card"><h3>💬 Exemples</h3>${l.x.map(([ar,fr])=>`<div class="gex"><p class="ar gblk"><button class="sp sm" data-say="${esc(gPlain(ar))}" aria-label="Écouter">${SPK}</button>${gFmt(ar)}</p><p class="gfr">${esc(fr)}</p></div>`).join("")}</section>`:""}
  ${(l.pieges||l.p)&&(l.pieges||l.p).length?`<section class="card gpg"><h3>⚠️ Pour les francophones</h3>${(l.pieges||l.p).map(p=>typeof p=="string"?`<p>${esc(p)}</p>`:`<div class="gpi"><p>${esc(p.t)}</p>${(p.x||[]).map(([ar,fr])=>`<div class="gex"><p class="ar gblk"><button class="sp sm" data-say="${esc(gPlain(ar))}" aria-label="Écouter">${SPK}</button>${gFmt(ar)}</p><p class="gfr">${esc(fr)}</p></div>`).join("")}</div>`).join("")}<small class="sub">Remarques ajoutées par Nakhla, en plus du livre.</small></section>`:""}
  </div><div class="fbar"><button class="btn" id="ggo" style="width:100%">${g?"S’exercer encore":"Commencer les exercices"}</button></div>`;
  {const h=cuHist(l.id);if(h){if(cuUnlock(h))save();cuWire(app)}}$("#x").onclick=()=>{FC=1;render()};if(T)$("#gsp").onclick=()=>speak(T.ar);$("#ggo").onclick=()=>gRun(l,false);

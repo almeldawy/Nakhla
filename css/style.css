@@ -862,3 +862,14 @@ header{min-width:0}header h1{min-width:0;flex:1 1 auto}header .brand{overflow:hi
 .gpi{margin:6px 0 14px}.gpi .gex{border-top:1px dashed var(--line);margin-top:4px;padding-top:4px}.gpi .gex:first-of-type{border-top:0}.gpi .ar.gblk{font-size:1.25rem}
 .sp.spl{width:104px;height:72px;padding:0;border-radius:36px}.sp.spl .ic,.sp.spl svg{width:34px;height:34px}
 .phx blockquote .sp{display:inline-grid;vertical-align:middle;margin-inline-end:8px}
+/* Grammaire : « Comprendre » (explications, tableaux) */
+.gcp .gcpp{margin:6px 0 10px;line-height:1.55}
+.gtb{margin:10px 0 14px}.gtb h4{margin:0 0 6px;font-size:1rem;color:var(--g)}
+.gtbw{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;max-width:100%;background:linear-gradient(to right,var(--card) 30%,transparent) left/40px 100% no-repeat local,linear-gradient(to left,var(--card) 30%,transparent) right/40px 100% no-repeat local,radial-gradient(farthest-side at 0 50%,rgba(0,0,0,.22),transparent) left/12px 100% no-repeat scroll,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.22),transparent) right/12px 100% no-repeat scroll,var(--card)}
+.gtb table{border-collapse:collapse;width:100%;min-width:max-content;color:var(--fg)}
+.gtb th,.gtb td{padding:6px 10px;border-bottom:1px solid var(--line);text-align:center;vertical-align:middle;font-size:.92rem}
+.gtb th{background:var(--bg2);font-weight:800;font-size:.85rem}
+.gtb td.ar,.gtb th.ar{font-size:1.25rem;line-height:1.7;direction:rtl}
+.gtb tbody tr:last-child td{border-bottom:0}
+.gtbn{margin:6px 2px 0;font-size:.85rem;color:var(--mut)}
+.glesson>*{min-width:0}
