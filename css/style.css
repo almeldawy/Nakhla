@@ -200,7 +200,7 @@ nav button .ic{width:24px;height:24px}nav button.on{color:var(--acc);font-weight
 .sp{width:48px;height:48px;padding:0;border-radius:50%;background:var(--pr);color:#fff;display:inline-grid;place-items:center;border:0}
 .sp .ic{width:22px;height:22px}
 .sp.sm{width:36px;height:36px;background:var(--bl);color:var(--b)}.sp.sm .ic{width:17px;height:17px}
-:root[data-theme="dark"] .sp:not(.sm){background:#2C4F7C}
+:root[data-theme="dark"] .sp:not(.sm){background:#2C4F7C}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sp:not(.sm){background:#2C4F7C}}
 .opt{background:var(--card);border:2px solid var(--line);border-bottom-width:5px;border-radius:18px;font-weight:800;font-family:inherit;min-height:60px}
 .opt:active{transform:translateY(3px);border-bottom-width:2px}
 .opt.ok{background:var(--gl);border-color:var(--g);color:var(--okt)}.opt.ko{background:var(--rl);border-color:var(--r);color:var(--kot)}
@@ -216,7 +216,7 @@ nav button .ic{width:24px;height:24px}nav button.on{color:var(--acc);font-weight
 .cx::before{content:"";position:absolute;right:12px;top:-11px;width:28px;height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 22'%3E%3Cpath d='M2 20V11C2 5 6 2 11 1v4C8 6 7 8 7 11h4v9zM16 20V11c0-6 4-9 9-10v4c-3 1-4 3-4 6h4v9z' fill='%23C8963E'/%3E%3C/svg%3E") no-repeat}
 .cx blockquote{margin:0;font-size:1.3rem;line-height:1.9}
 .cx mark{background:var(--glow);color:inherit;border-radius:6px;padding:0 4px}
-:root:not([data-theme="dark"]) .cx mark{background:#F2D58A}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]) .cx mark{background:#F2D58A}}:root[data-theme="light"] .cx mark{background:#F2D58A}
 .cx figcaption{font-size:.72rem;font-weight:800;color:var(--mut);margin-top:2px;text-align:left}
 /* listes de mots */
 .in{border:2px solid var(--line);border-radius:16px;background:var(--card)}
@@ -861,3 +861,4 @@ header{min-width:0}header h1{min-width:0;flex:1 1 auto}header .brand{overflow:hi
 .saw{font-family:"AmiriL","Amiri",serif;font-size:1.35em;line-height:1;vertical-align:-.1em}
 .gpi{margin:6px 0 14px}.gpi .gex{border-top:1px dashed var(--line);margin-top:4px;padding-top:4px}.gpi .gex:first-of-type{border-top:0}.gpi .ar.gblk{font-size:1.25rem}
 .sp.spl{width:104px;height:72px;padding:0;border-radius:36px}.sp.spl .ic,.sp.spl svg{width:34px;height:34px}
+.phx blockquote .sp{display:inline-grid;vertical-align:middle;margin-inline-end:8px}
