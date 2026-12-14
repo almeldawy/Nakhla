@@ -90,7 +90,7 @@ GQ("Quel est l’impératif de ce verbe ?","يَجْلِسُ",["اِجْلِسْ
 GQ("Quel est l’impératif de ce verbe (apporter) ?","يُحْضِرُ",["أَحْضِرْ","اِحْضِرْ","اُحْضُرْ"],"","« Apporter » a quatre lettres à l’accompli → hamza avec fatha."),
 GQ("Quel est l’impératif de ce verbe (accueillir) ?","يَسْتَقْبِلُ",["اِسْتَقْبِلْ","أَسْتَقْبِلْ","اُسْتُقْبِلْ"],"","istaqbala a six lettres → hamza avec kasra."),
 GQ("Quel est l’impératif de ce verbe (rencontrer) ?","يُقَابِلُ",["قَابِلْ","أَقَابِلْ","اِقْبَلْ"],"","Après le préfixe vient une lettre vocalisée : pas de hamza."),
-GQ("Quelle est la voyelle du préfixe de l’inaccompli de ce verbe ?","أَسْلَمَ",["la damma : يُسْلِمُ","la fatha : يَسْلَمُ","la kasra : يِسْلِمُ"],"Se faire musulman."),
+GQ("Quelle est la voyelle du préfixe de l’inaccompli de ce verbe ?","أَسْلَمَ",["la damma (yuslimu)","la fatha (yaslamu)","la kasra (yislimu)"],"Se faire musulman."),
 GQ(CH,"يَا عُثْمَانُ، ___ النَّافِذَةَ.",["أَصْلِحْ","اِصْلَحْ","يُصْلِحُ"],"ʿUthmân, répare la fenêtre !"),
 GQ(CH,"يَا مُسَافِرُونَ، ___ الْحَقَائِبَ.",["سَلِّمُوا","سَلِّمْ","يُسَلِّمُونَ"],"Voyageurs, remettez les bagages !"),
 GQ(CH,"___ يَا طَالِبُ فِي دُرُوسِكَ.",["اِجْتَهِدْ","أَجْتَهِدْ","اُجْتَهَدْ"],"Applique-toi dans tes études, étudiant !")]});

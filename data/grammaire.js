@@ -45,8 +45,8 @@ var GRAMMAIRE = {
       fr: "La particule (ḥarf) est un mot dont le sens n’apparaît qu’avec d’autres mots, comme : « vers », « et », « dans »." }
    ],
    pieges: [
-    "Les adjectifs sont des noms : en grammaire arabe, « grand » (كَبِيرٌ) ou « belle » (جَمِيلَةٌ) sont des ism, pas une catégorie à part comme en français.",
-    "Certains mots arabes s’écrivent collés : dans وَذَهَبَ (« et il est allé »), il y a deux mots, la particule وَ puis le verbe ذَهَبَ."
+    "Les adjectifs sont des noms : en grammaire arabe, « grand » (kabîr) ou « belle » (jamîla) sont des ism, pas une catégorie à part comme en français.",
+    "Certains mots arabes s’écrivent collés : dans wa-dhahaba (« et il est allé »), il y a deux mots, la particule wa puis le verbe dhahaba."
    ],
    // Exercices
    classer: [

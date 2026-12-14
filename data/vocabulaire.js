@@ -14516,13 +14516,13 @@ var VOCAB_FILE={
 },
 {
 "ar": "أَلِفُ التَّأْنِيثِ المَقْصُورَةُ",
-"fr": "Alif féminin court (ى)",
+"fr": "Alif féminin court (alif maqṣûra)",
 "ex": "«الْأَلِفُ فِي كَلِمَةِ (كُبْرَى) هِيَ أَلِفُ التَّأْنِيثِ الْمَقْصُورَةُ».",
 "q": 2.27,
 "t": "gram",
 "r": "أ ل ف",
 "sk": [
-"alif féminin court ى"
+"alif féminin court"
 ],
 "exf": "« L'alif du mot (kubrâ) est l'alif féminin court. »"
 },
@@ -14540,13 +14540,13 @@ var VOCAB_FILE={
 },
 {
 "ar": "أَلِفُ التَّأْنِيثِ المَمْدُودَةُ",
-"fr": "Alif féminin long (اء)",
+"fr": "Alif féminin long (alif mamdûda)",
 "ex": "«الْأَلِفُ فِي (صَحْرَاءَ) هِيَ أَلِفُ التَّأْنِيثِ الْمَمْدُودَةُ».",
 "q": 2.27,
 "t": "gram",
 "r": "أ ل ف",
 "sk": [
-"alif féminin long اء"
+"alif féminin long"
 ],
 "exf": "« L'alif de (sahrâ') est l'alif féminin long. »"
 },
@@ -16190,23 +16190,23 @@ var VOCAB_FILE={
 },
 {
 "ar": "التَّاءُ المَرْبُوطَةُ",
-"fr": "Tâ’ marbûta (ة)",
+"fr": "Tâ’ marbûta",
 "ex": "هِيَ تَاءٌ تَأْتِي فِي آخِرِ الِاسْمِ الْمُؤَنَّثِ. «فَاطِمَةُ طَبِيبَةٌ».",
 "q": 2.86,
 "t": "gram",
 "sk": [
-"tâ marbûta ة"
+"tâ marbûta"
 ],
 "exf": "C'est le tâ' qui vient à la fin du nom féminin. « Fâtima est médecin. »"
 },
 {
 "ar": "التَّاءُ (المَفْتُوحَةُ)",
-"fr": "Tâ’ ouvert (ت)",
+"fr": "Tâ’ ouvert (tâʾ maftûḥa)",
 "ex": "≠ التَّاءُ الْمَرْبُوطَةُ. «الْكَعْبَةُ بَيْتُ اللَّهِ».",
 "q": 3.16,
 "t": "gram",
 "sk": [
-"tâ ouvert ت"
+"tâ ouvert"
 ],
 "exf": "≠ le tâ' marbûta. « La Kaaba est la Maison d'Allah. »"
 },
@@ -18369,13 +18369,13 @@ var VOCAB_FILE={
 },
 {
 "ar": "أَحْرُفُ المُضَارَعَةِ",
-"fr": "Préfixes de l’inaccompli (أ ن ي ت)",
+"fr": "Préfixes de l’inaccompli (a-, na-, ya-, ta-)",
 "ex": "الْأَحْرُفُ الَّتِي تَأْتِي فِي أَوَّلِ الْفِعْلِ الْمُضَارِعِ.",
 "q": 1.74,
 "t": "gram",
 "r": "ح ر ف",
 "sk": [
-"préfixes de l inaccompli أ ن ي ت"
+"préfixes de l inaccompli"
 ],
 "exf": "Les lettres qui viennent au début du verbe à l'inaccompli."
 },
@@ -19250,12 +19250,12 @@ var VOCAB_FILE={
 },
 {
 "ar": "المُحَلَّى (بِأَلْ)",
-"fr": "Nom avec l’article ال",
+"fr": "Nom avec l’article (al-)",
 "ex": "الِاسْمُ الْمَبْدُوءُ بِـ(الْ).",
 "q": 3.48,
 "t": "gram",
 "sk": [
-"nom avec l article ال"
+"nom avec l article"
 ],
 "exf": "Le nom qui commence par (al-).",
 "r": "ح ل ي"
@@ -22871,13 +22871,13 @@ var VOCAB_FILE={
 },
 {
 "ar": "زِيَادَةُ الأَلِفِ وَالنُّونِ (مص)",
-"fr": "Ajout de ـان (duel)",
+"fr": "Ajout de l’alif et du nûn (-ân)",
 "ex": "أَنْ تَزِيدَ الْأَلِفَ وَالنُّونَ فِي آخِرِ الِاسْمِ الْمُفْرَدِ فَيَصِيرَ مُثَنًّى، مِثْلُ : الْكِتَابَانِ.",
 "q": 2.21,
 "t": "gram",
 "r": "ز ي د",
 "sk": [
-"ajout de ـان duel"
+"ajout de alif et nun"
 ],
 "exf": "Ajouter l'alif et le nûn à la fin du nom singulier pour qu'il devienne un duel, par exemple : al-kitâbân."
 },
@@ -28780,7 +28780,8 @@ var VOCAB_FILE={
 "r": "ع ل م",
 "sk": [
 "apprentissage"
-]
+],
+"exf": "Verbe correspondant : apprendre."
 },
 {
 "ar": "عُلُومٌ (ج)",
@@ -30820,12 +30821,12 @@ var VOCAB_FILE={
 },
 {
 "ar": "فُو",
-"fr": "Bouche (forme de فَمٌ)",
+"fr": "Bouche (forme de fam)",
 "ex": "= فَمٌ.",
 "q": 3.91,
 "t": "corp",
 "sk": [
-"bouche forme de فم"
+"bouche forme de fam"
 ],
 "exf": "= bouche.",
 "r": "ف و ه"
@@ -31134,7 +31135,8 @@ var VOCAB_FILE={
 "r": "ق ت ل",
 "sk": [
 "meurtre"
-]
+],
+"exf": "Verbe correspondant : tuer."
 },
 {
 "ar": "قِتَالٌ (مص)",
@@ -34174,7 +34176,8 @@ var VOCAB_FILE={
 "sk": [
 "royauté",
 "possession"
-]
+],
+"exf": "Verbe correspondant : posséder, régner."
 },
 {
 "ar": "الْمَلَائِكَةُ (ج)",
@@ -34273,7 +34276,8 @@ var VOCAB_FILE={
 "r": "م ن ع",
 "sk": [
 "empêchement"
-]
+],
+"exf": "Verbe correspondant : empêcher."
 },
 {
 "ar": "مَمْنُونٌ",
@@ -35053,7 +35057,8 @@ var VOCAB_FILE={
 "sk": [
 "diffusion",
 "publication"
-]
+],
+"exf": "Verbe correspondant : diffuser, publier."
 }
 ]
 },
@@ -36708,7 +36713,8 @@ var VOCAB_FILE={
 "r": "و ص ف",
 "sk": [
 "description"
-]
+],
+"exf": "Verbe correspondant : décrire."
 },
 {
 "ar": "صِفَةٌ",
@@ -37732,7 +37738,8 @@ var VOCAB_FILE={
 "r": "أ ث ر",
 "sk": [
 "fait d être influencé"
-]
+],
+"exf": "Verbe correspondant : être influencé."
 },
 {
 "ar": "اسْتَأْثَرَ (بِهِ) / يَسْتَأْثِرُ",
@@ -39943,7 +39950,8 @@ var VOCAB_FILE={
 "r": "ب ع ث",
 "sk": [
 "résurrection"
-]
+],
+"exf": "(Le fait de faire sortir des tombes.) Verbe correspondant : ressusciter, envoyer."
 },
 {
 "ar": "مَبْعُوثُونَ (ج)",
@@ -41838,7 +41846,8 @@ var VOCAB_FILE={
 "r": "ج ز م",
 "sk": [
 "jussif"
-]
+],
+"exf": "Verbe correspondant : trancher ; mettre au jussif."
 },
 {
 "ar": "مَجْزُومٌ (بِالسُّكُونِ)",
@@ -43452,7 +43461,8 @@ var VOCAB_FILE={
 "sk": [
 "soin",
 "zèle"
-]
+],
+"exf": "Verbe correspondant : tenir à, veiller à."
 },
 {
 "ar": "أَحْرُفُ الْعِلَّةِ (فِي النَّحْوِ)",
@@ -45246,7 +45256,8 @@ var VOCAB_FILE={
 "sk": [
 "sceau",
 "conclusion"
-]
+],
+"exf": "Verbe correspondant : sceller, conclure."
 },
 {
 "ar": "خَاتَمٌ",
@@ -46279,7 +46290,8 @@ var VOCAB_FILE={
 "sk": [
 "fait d ôter"
 ],
-"r": "خ ل ع"
+"r": "خ ل ع",
+"exf": "Verbe correspondant : ôter."
 },
 {
 "ar": "خِلَافٌ",
@@ -46365,7 +46377,8 @@ var VOCAB_FILE={
 "r": "خ ل ق",
 "sk": [
 "création"
-]
+],
+"exf": "Verbe correspondant : créer."
 },
 {
 "ar": "خُلُقٌ",
@@ -46909,7 +46922,8 @@ var VOCAB_FILE={
 "r": "د ر ج",
 "sk": [
 "progression graduelle"
-]
+],
+"exf": "Verbe correspondant : progresser graduellement."
 },
 {
 "ar": "دَرَّ / يَدُرُّ",
@@ -47711,7 +47725,8 @@ var VOCAB_FILE={
 "sk": [
 "souvenir",
 "rappel"
-]
+],
+"exf": "Verbe correspondant : se souvenir."
 },
 {
 "ar": "مُذَكَّرٌ (2)",
@@ -49675,7 +49690,8 @@ var VOCAB_FILE={
 "sk": [
 "reptation",
 "avancée armée"
-]
+],
+"exf": "Verbe correspondant : ramper ; avancer."
 },
 {
 "ar": "زَرَابِيُّ",
@@ -51061,7 +51077,8 @@ var VOCAB_FILE={
 "r": "س م ع",
 "sk": [
 "ouïe"
-]
+],
+"exf": "Verbe correspondant : entendre."
 }
 ]
 },
@@ -55389,7 +55406,8 @@ var VOCAB_FILE={
 "r": "ط م س",
 "sk": [
 "effacement"
-]
+],
+"exf": "Verbe correspondant : effacer."
 },
 {
 "ar": "الطَّمَعُ",
@@ -55590,7 +55608,8 @@ var VOCAB_FILE={
 "r": "ط و ر",
 "sk": [
 "évolution"
-]
+],
+"exf": "Verbe correspondant : évoluer."
 },
 {
 "ar": "طَائِعٌ – طَائِعَةٌ",
@@ -55895,7 +55914,8 @@ var VOCAB_FILE={
 "sk": [
 "supposition"
 ],
-"r": "ظ ن ن"
+"r": "ظ ن ن",
+"exf": "Verbe correspondant : supposer."
 },
 {
 "ar": "أَظْهَرَ / يُظْهِرُ",
@@ -56116,7 +56136,8 @@ var VOCAB_FILE={
 "r": "ع ج ب",
 "sk": [
 "étonnement"
-]
+],
+"exf": "Verbe correspondant : s’étonner."
 },
 {
 "ar": "عَجَزَ / يَعْجِزُ",
@@ -60626,7 +60647,8 @@ var VOCAB_FILE={
 "r": "ف ق د",
 "sk": [
 "perte"
-]
+],
+"exf": "Verbe correspondant : perdre."
 },
 {
 "ar": "فَقَدَ (صَوَابَهُ) / يَفْقِدُ",
@@ -60791,7 +60813,8 @@ var VOCAB_FILE={
 "r": "ف ه م",
 "sk": [
 "compréhension"
-]
+],
+"exf": "Verbe correspondant : comprendre."
 },
 {
 "ar": "اسْمُ اسْتِفْهَامٍ",
@@ -62020,7 +62043,8 @@ var VOCAB_FILE={
 "r": "ق ط ع",
 "sk": [
 "coupure"
-]
+],
+"exf": "Verbe correspondant : couper."
 },
 {
 "ar": "قَطَّعَ / يُقَطِّعُ",
@@ -68022,7 +68046,8 @@ var VOCAB_FILE={
 "sk": [
 "prise",
 "consommation"
-]
+],
+"exf": "Verbe correspondant : prendre, consommer."
 },
 {
 "ar": "أَنَامَ / يُنِيمُ",
@@ -68443,7 +68468,8 @@ var VOCAB_FILE={
 "r": "ه ر م",
 "sk": [
 "décrépitude"
-]
+],
+"exf": "Verbe correspondant : devenir décrépit."
 },
 {
 "ar": "الْأَهْرَامَاتُ",
@@ -76377,7 +76403,8 @@ var VOCAB_FILE={
 "sk": [
 "soucieux",
 "avide"
-]
+],
+"exf": "Verbe correspondant : tenir à, veiller à."
 },
 {
 "ar": "حَرَّضَ / يُحَرِّضُ",
@@ -78849,7 +78876,8 @@ var VOCAB_FILE={
 "r": "خ ط ف",
 "sk": [
 "enlèvement"
-]
+],
+"exf": "Verbe correspondant : enlever, ravir."
 },
 {
 "ar": "مَخْفَرٌ (لِلشُّرْطَةِ)",
@@ -79122,7 +79150,8 @@ var VOCAB_FILE={
 "r": "خ ل ق",
 "sk": [
 "création"
-]
+],
+"exf": "Verbe correspondant : créer."
 },
 {
 "ar": "خَلَلٌ",
@@ -79967,7 +79996,8 @@ var VOCAB_FILE={
 "sk": [
 "enterrement"
 ],
-"r": "د ف ن"
+"r": "د ف ن",
+"exf": "Verbe correspondant : enterrer."
 },
 {
 "ar": "دَقَّقَ / يُدَقِّقُ",
@@ -81982,7 +82012,8 @@ var VOCAB_FILE={
 "r": "ر ف ع",
 "sk": [
 "élévation"
-]
+],
+"exf": "Verbe correspondant : élever, lever."
 },
 {
 "ar": "رَفَعَ / يَرْفَعُ (دَرَجَتَهُ)",

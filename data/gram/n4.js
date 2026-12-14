@@ -13,8 +13,8 @@ ex:[GQ(CH,"جَاءَ الطِّفْلُ ___.",["بَاكِيًا","بَاكٍ",
 GQ(CH,"رَجَعَتِ الْبِنْتُ ___.",["مَسْرُورَةً","مَسْرُورًا","مَسْرُورَةٌ"],"La fille est revenue joyeuse."),
 GQ(CH,"عَادَ الْحُجَّاجُ ___.",["فَرِحِينَ","فَرِحُونَ","فَرِحًا"],"Les pèlerins sont revenus joyeux.","Accord au pluriel, accusatif avec yâʾ."),
 GQ(WH,"دَخَلَ يُوسُفُ السِّجْنَ [[مَظْلُومًا]].",["ḥâl","mafʿûl bihi","adjectif (naʿt)"],"Joseph entra en prison injustement accusé."),
-GQ("Qui est le ṣâḥib al-ḥâl ?","شَرِبْتُ الْمَاءَ [[بَارِدًا]].",["الْمَاءَ (le complément)","التَّاءُ (le sujet)"],"J’ai bu l’eau fraîche.","C’est l’eau qui était froide."),
-GQ("Qui est le ṣâḥib al-ḥâl ?","خَرَجَ الطَّالِبُ [[مُسْرِعًا]].",["الطَّالِبُ (le fâʿil)","il n’y en a pas"],"L’étudiant est sorti en se dépêchant."),
+GQ("Qui est le ṣâḥib al-ḥâl ?","شَرِبْتُ الْمَاءَ [[بَارِدًا]].",["le complément (l’eau)","le sujet (le « je » de « j’ai bu »)"],"J’ai bu l’eau fraîche.","C’est l’eau qui était froide."),
+GQ("Qui est le ṣâḥib al-ḥâl ?","خَرَجَ الطَّالِبُ [[مُسْرِعًا]].",["l’étudiant (le fâʿil)","il n’y en a pas"],"L’étudiant est sorti en se dépêchant."),
 GT("Touchez le ḥâl","أَقْبَلَ الضَّيْفُ مُبْتَسِمًا",[2],"L’invité arriva en souriant.")]});
 
 L({id:"n4-2",num:2,ar:"أَنْوَاعُ الْحَالِ",fr:"Les sortes de ḥâl",res:"Mot simple, phrase, ou quasi-phrase.",
