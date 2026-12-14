@@ -151452,16 +151452,15 @@ var VOCAB_FILE={
 0
 ],
 [
-"لَا يَخْفَى عَلَى اللَّهِ شَيْءٌ.",
-"Rien n’est caché à Allah.",
+"إِنَّ اللَّهَ لَا يَخْفَى عَلَيْهِ شَيْءٌ.",
+"Rien n’est caché à Allah. (Âl ʿImrân, 3:5)",
 3572,
-1,
+3,
 [
 36,
-498,
-631
+498
 ],
-0
+1
 ],
 [
 "كَانَ الصَّوْتُ خَفِيًّا.",
@@ -163531,14 +163530,14 @@ var VOCAB_FILE={
 0
 ],
 [
-"اللَّهُ وَلِيُّ الْمُؤْمِنِينَ.",
-"Allah est l’allié des croyants.",
+"وَاللَّهُ وَلِيُّ الْمُؤْمِنِينَ.",
+"Et Allah est l’allié des croyants. (Âl ʿImrân, 3:68)",
 5471,
 1,
 [
 36
 ],
-0
+1
 ],
 [
 "الْأَوْلِيَاءُ هُمُ الْمُؤْمِنُونَ الْمُتَّقُونَ.",
@@ -163704,6 +163703,20997 @@ var VOCAB_FILE={
 3,
 [
 647
+],
+0
+],
+[
+"وَفَاكِهَةً وَأَبًّا.",
+"Et des fruits et du pâturage. (ʿAbasa, 80:31)",
+5491,
+1,
+[],
+1
+],
+[
+"وَضَعَ الطَّبِيبُ مِيزَانَ الْحَرَارَةِ تَحْتَ إِبْطِهِ.",
+"Le médecin a mis le thermomètre sous son aisselle.",
+5492,
+5,
+[
+112,
+546,
+1021,
+1414
+],
+0
+],
+[
+"رَفَضَ الظُّلْمَ بِإِبَاءٍ.",
+"Il a refusé l’injustice avec fierté.",
+5493,
+2,
+[
+1710
+],
+0
+],
+[
+"رَوَى الْعَالِمُ أَثَرًا عَنِ ابْنِ عَبَّاسٍ.",
+"Le savant a rapporté une tradition d’Ibn ʿAbbâs.",
+5494,
+2,
+[
+97,
+624,
+647
+],
+0
+],
+[
+"تَابَ الْآثِمُ إِلَى رَبِّهِ.",
+"Le pécheur s’est repenti auprès de son Seigneur.",
+5496,
+1,
+[
+28,
+3164
+],
+0
+],
+[
+"يُجِلُّ الطُّلَّابُ مُعَلِّمَهُمْ.",
+"Les étudiants vénèrent leur maître.",
+5499,
+0,
+[
+4274
+],
+0
+],
+[
+"أَخَذَ الْعُقَلَاءُ عَلَى يَدِ السَّفِيهِ.",
+"Les gens sensés ont retenu la main de l’insensé.",
+5500,
+0,
+[
+631,
+1063,
+2213
+],
+0
+],
+[
+"اسْتَأْخَرَ الطَّالِبُ مَوْعِدَ الِامْتِحَانِ.",
+"L’étudiant a demandé le report de la date de l’examen.",
+5501,
+0,
+[
+559,
+1041,
+5035
+],
+0
+],
+[
+"نَجْتَهِدُ فِي أَوَاخِرِ رَمَضَانَ.",
+"Nous redoublons d’efforts dans les derniers jours de Ramaḍân.",
+5502,
+2,
+[
+362,
+726
+],
+0
+],
+[
+"تَأَدَّبَ الطِّفْلُ مَعَ الضُّيُوفِ.",
+"L’enfant s’est bien comporté avec les invités.",
+5505,
+0,
+[
+888,
+2045,
+2075
+],
+0
+],
+[
+"دُعِينَا إِلَى مَأْدُبَةِ عَشَاءٍ.",
+"Nous avons été invités à un banquet du soir.",
+5506,
+2,
+[
+28
+],
+0
+],
+[
+"صَنَعَ الْحِرْفِيُّ حَقِيبَةً مِنَ الْأَدِيمِ.",
+"L’artisan a fabriqué un sac en cuir.",
+5508,
+4,
+[
+220
+],
+0
+],
+[
+"سَدَّ الطِّفْلُ آذَانَهُ مِنَ الصَّوْتِ.",
+"L’enfant s’est bouché les oreilles à cause du bruit.",
+5509,
+2,
+[
+2005,
+2075
+],
+0
+],
+[
+"أَرَّخَ الْعُلَمَاءُ لِلْفُتُوحَاتِ.",
+"Les savants ont fait l’histoire des conquêtes.",
+5510,
+0,
+[
+2227,
+2321
+],
+0
+],
+[
+"آزَرَ الْأَخُ أَخَاهُ فِي الشِّدَّةِ.",
+"Le frère a soutenu son frère dans l’adversité.",
+5511,
+0,
+[
+726,
+1096
+],
+0
+],
+[
+"مَرَّتِ الْبِلَادُ بِأَزْمَةٍ اقْتِصَادِيَّةٍ.",
+"Le pays a traversé une crise économique.",
+5514,
+2,
+[],
+0
+],
+[
+"أَطْلَقَ الْجَيْشُ الْأَسْرَى.",
+"L’armée a libéré les captifs.",
+5515,
+2,
+[
+180
+],
+0
+],
+[
+"آسَفَنِي مَا سَمِعْتُ.",
+"Ce que j’ai entendu m’a attristé.",
+5516,
+0,
+[],
+0
+],
+[
+"تَأَسَّفَ الرَّجُلُ عَلَى مَا فَاتَهُ.",
+"L’homme a regretté ce qu’il avait manqué.",
+5517,
+0,
+[
+631
+],
+0
+],
+[
+"أَبْحَرَ الْأُسْطُولُ نَحْوَ الْجَزِيرَةِ.",
+"La flotte a fait voile vers l’île.",
+5518,
+1,
+[
+1318
+],
+0
+],
+[
+"لَقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ.",
+"Vous avez certes dans le Messager d’Allah un excellent modèle. (al-Aḥzâb, 33:21)",
+5519,
+6,
+[
+36,
+726,
+737,
+1446
+],
+1
+],
+[
+"حَصَلْتُ عَلَى تَأْشِيرَةِ السَّفَرِ.",
+"J’ai obtenu le visa de voyage.",
+5520,
+2,
+[
+426,
+631
+],
+0
+],
+[
+"تَتَمَيَّزُ هَذِهِ الْمَدِينَةُ بِالْأَصَالَةِ.",
+"Cette ville se distingue par son authenticité.",
+5521,
+3,
+[
+304
+],
+0
+],
+[
+"أَفَكَهُ أَصْحَابُ السُّوءِ عَنِ الْحَقِّ.",
+"Les mauvaises fréquentations l’ont détourné de la vérité.",
+5524,
+0,
+[
+647,
+3988
+],
+0
+],
+[
+"نَجَاحُكَ أَكِيدٌ إِنْ شَاءَ اللَّهُ.",
+"Ta réussite est certaine, si Allah le veut.",
+5525,
+1,
+[
+36,
+497
+],
+0
+],
+[
+"«لَا عَيْبَ فِيهِ إِلَّا أَنَّهُ بَخِيلٌ» مِنْ تَأْكِيدِ الذَّمِّ بِمَا يُشْبِهُ الْمَدْحَ.",
+"« Il n’a aucun défaut, si ce n’est qu’il est avare » relève du blâme renforcé sous forme d’éloge.",
+5526,
+7,
+[
+29,
+4527
+],
+0
+],
+[
+"«لَا عَيْبَ فِيهِ إِلَّا أَنَّهُ كَرِيمٌ» مِنْ تَأْكِيدِ الْمَدْحِ بِمَا يُشْبِهُ الذَّمَّ.",
+"« Il n’a aucun défaut, si ce n’est qu’il est généreux » relève de l’éloge renforcé sous forme de blâme.",
+5527,
+7,
+[
+29,
+4527,
+4885
+],
+0
+],
+[
+"تُسَمَّى الْأَلِفُ فِي آخِرِ الْقَافِيَةِ أَلِفَ الْإِطْلَاقِ.",
+"L’alif à la fin de la rime s’appelle l’alif de prolongation.",
+5528,
+5,
+[
+726,
+4814
+],
+0
+],
+[
+"كَانَ الْكِتَابُ إِلْفَهُ فِي السَّفَرِ.",
+"Le livre était son compagnon en voyage.",
+5530,
+2,
+[
+426,
+726
+],
+0
+],
+[
+"بَيْنَ الْجِيرَانِ أُلْفَةٌ.",
+"Il y a de l’affection entre les voisins.",
+5531,
+2,
+[
+1375
+],
+0
+],
+[
+"اللَّهُمَّ اغْفِرْ لِي.",
+"Ô Allah, pardonne-moi.",
+5532,
+0,
+[],
+1
+],
+[
+"حَكَمَ الْإِمْبِرَاطُورُ بِلَادًا وَاسِعَةً.",
+"L’empereur a gouverné de vastes pays.",
+5533,
+1,
+[
+1024
+],
+0
+],
+[
+"أَمَّرَ النَّبِيُّ ﷺ أُسَامَةَ عَلَى الْجَيْشِ.",
+"Le Prophète ﷺ a nommé Usâma chef de l’armée.",
+5536,
+0,
+[
+180,
+631,
+917
+],
+0
+],
+[
+"كَشَفَتِ الشُّرْطَةُ الْمُؤَامَرَةَ.",
+"La police a découvert le complot.",
+5537,
+2,
+[],
+0
+],
+[
+"تَحَقَّقَتْ آمَالُ الطَّالِبِ.",
+"Les espoirs de l’étudiant se sont réalisés.",
+5540,
+1,
+[
+559
+],
+0
+],
+[
+"أَمَّلَ الْفَلَّاحُ أَنْ يَنْزِلَ الْمَطَرُ.",
+"Le paysan a espéré que la pluie tombe.",
+5541,
+0,
+[
+2637
+],
+0
+],
+[
+"كَانَ الْيَهُودُ يُسَمُّونَ غَيْرَهُمْ الْأُمِّيِّينَ.",
+"Les juifs appelaient les autres peuples « les gentils ».",
+5543,
+4,
+[],
+0
+],
+[
+"كَانَ التَّاجِرُ أَمِينًا.",
+"Le commerçant était digne de confiance.",
+5545,
+2,
+[
+3149
+],
+0
+],
+[
+"كَانَ لِلْمَلِكِ إِمَاءٌ كَثِيرَاتٌ.",
+"Le roi avait de nombreuses servantes.",
+5546,
+2,
+[],
+0
+],
+[
+"اسْتَعْمَرَ الْإِنْجِلِيزُ بِلَادًا كَثِيرَةً.",
+"Les Anglais ont colonisé de nombreux pays.",
+5547,
+1,
+[
+796,
+2238
+],
+0
+],
+[
+"آنَسَ الْوَلَدُ جَدَّتَهُ فِي وَحْدَتِهَا.",
+"L’enfant a tenu compagnie à sa grand-mère dans sa solitude.",
+5548,
+0,
+[
+726
+],
+0
+],
+[
+"جَاءَ أُنَاسٌ مِنْ بَلَدٍ بَعِيدٍ.",
+"Des gens sont venus d’un pays lointain.",
+5549,
+1,
+[
+179
+],
+0
+],
+[
+"الْكِتَابُ صَدِيقٌ مُؤْنِسٌ.",
+"Le livre est un ami agréable.",
+5550,
+2,
+[],
+0
+],
+[
+"رَفَضَ الْعَرَبِيُّ الذُّلَّ بِأَنَفَةٍ.",
+"L’Arabe a refusé l’humiliation avec fierté.",
+5551,
+3,
+[
+1710
+],
+0
+],
+[
+"تَأَنَّقَ الْعَرِيسُ فِي لِبَاسِهِ.",
+"Le marié s’est habillé avec élégance.",
+5552,
+0,
+[
+726
+],
+0
+],
+[
+"الْأَنَاةُ مِنْ صِفَاتِ الْحُكَمَاءِ.",
+"La patience fait partie des qualités des sages.",
+5553,
+0,
+[
+6008
+],
+0
+],
+[
+"الْأَنَانِيَّةُ تُفْسِدُ الْعَلَاقَاتِ.",
+"L’égoïsme gâte les relations.",
+5554,
+0,
+[],
+0
+],
+[
+"يَنْجَحُ الْمُتَأَنِّي فِي عَمَلِهِ.",
+"Celui qui est posé réussit dans son travail.",
+5555,
+1,
+[
+726,
+2679
+],
+0
+],
+[
+"بَدَأَ التَّأَهُّبُ لِلسَّفَرِ.",
+"La préparation du voyage a commencé.",
+5556,
+1,
+[
+426
+],
+0
+],
+[
+"حَصَلَ الشَّابُّ عَلَى مُؤَهِّلٍ جَامِعِيٍّ.",
+"Le jeune homme a obtenu un diplôme universitaire.",
+5559,
+3,
+[
+631,
+1869
+],
+0
+],
+[
+"فَكِّرْ فِي مَآلِ الْأُمُورِ.",
+"Réfléchis à l’issue des choses.",
+5562,
+2,
+[
+726,
+1133
+],
+0
+],
+[
+"أَوَّلَ الْعَالِمُ الْحُلْمَ.",
+"Le savant a interprété le rêve.",
+5563,
+0,
+[
+624
+],
+0
+],
+[
+"بِئْسَ الْخُلُقُ الْكَذِبُ.",
+"Quel mauvais trait que le mensonge !",
+5568,
+0,
+[],
+0
+],
+[
+"أَعْطَى الْغَنِيُّ الْبَائِسَ طَعَامًا.",
+"Le riche a donné de la nourriture au misérable.",
+5569,
+2,
+[
+613,
+2301
+],
+0
+],
+[
+"انْبَثَقَ النُّورُ مِنَ النَّافِذَةِ.",
+"La lumière a jailli de la fenêtre.",
+5572,
+0,
+[
+953
+],
+0
+],
+[
+"يَحْتَوِي الْكِتَابُ عَلَى مَبَاحِثَ مُفِيدَةٍ.",
+"Le livre contient des recherches utiles.",
+5573,
+3,
+[
+631,
+727,
+3484
+],
+0
+],
+[
+"نَظَمَ الشَّاعِرُ عَلَى الْبُحُورِ الْخَفِيفَةِ.",
+"Le poète a composé sur les mètres légers.",
+5575,
+3,
+[
+631,
+1556,
+4074,
+5202
+],
+0
+],
+[
+"طَيَّبَتِ الْأُمُّ الْبَيْتَ بِالْبَخُورِ.",
+"La mère a parfumé la maison avec de l’encens.",
+5576,
+3,
+[],
+0
+],
+[
+"اسْتَبَدَّ الْحَاكِمُ بِالشَّعْبِ.",
+"Le gouvernant a tyrannisé le peuple.",
+5579,
+0,
+[],
+0
+],
+[
+"تَبَدَّلَ حَالُهُ بَعْدَ التَّوْبَةِ.",
+"Son état a changé après le repentir.",
+5583,
+0,
+[],
+0
+],
+[
+"يَحْتَاجُ الْفَنُّ إِلَى الْإِبْدَاعِ.",
+"L’art a besoin de créativité.",
+5585,
+3,
+[
+28,
+233,
+2387
+],
+0
+],
+[
+"تَمَّتِ الْمُبَادَلَةُ بَيْنَ التَّاجِرَيْنِ.",
+"L’échange a eu lieu entre les deux commerçants.",
+5586,
+1,
+[],
+0
+],
+[
+"زَرَعَ الْفَلَّاحُ الْبُذُورَ.",
+"Le paysan a semé les semences.",
+5588,
+2,
+[
+1743
+],
+0
+],
+[
+"الْمُبَذِّرُ يُضَيِّعُ مَالَهُ.",
+"Le dépensier gaspille son argent.",
+5589,
+0,
+[],
+0
+],
+[
+"التَّبْذِيرُ مَذْمُومٌ.",
+"Le gaspillage est blâmable.",
+5590,
+0,
+[
+1647
+],
+0
+],
+[
+"بَذَلَ الطَّالِبُ جُهْدَهُ.",
+"L’étudiant a déployé ses efforts.",
+5591,
+0,
+[
+559
+],
+0
+],
+[
+"نَجَحَ بِبَذْلِ الْجُهْدِ.",
+"Il a réussi en déployant des efforts.",
+5592,
+1,
+[
+2679,
+3285
+],
+0
+],
+[
+"لَا تَسْتَعْمِلِ الْكَلَامَ الْمُبْتَذَلَ.",
+"N’utilise pas un langage vulgaire.",
+5593,
+3,
+[
+2545
+],
+0
+],
+[
+"أَطْلَقَ الْقَاضِي الْأَبْرِيَاءَ.",
+"Le juge a libéré les innocents.",
+5594,
+2,
+[
+2456
+],
+0
+],
+[
+"فَمَنِ اتَّقَى الشُّبُهَاتِ اسْتَبْرَأَ لِدِينِهِ وَعِرْضِهِ.",
+"Celui qui se garde des choses douteuses préserve sa religion et son honneur. (hadith rapporté par Muslim)",
+5595,
+3,
+[
+2889,
+6632
+],
+1
+],
+[
+"صَقَلَ النَّجَّارُ الْخَشَبَ بِالْمِبْرَدِ.",
+"Le menuisier a poli le bois avec la lime.",
+5597,
+3,
+[
+1540,
+2683
+],
+0
+],
+[
+"إِنَّهُ هُوَ الْبَرُّ الرَّحِيمُ.",
+"C’est Lui le Bienfaisant, le Miséricordieux. (aṭ-Ṭûr, 52:28)",
+5598,
+2,
+[
+331,
+994
+],
+1
+],
+[
+"اشْتَرَى الْفَلَّاحُ كِيسًا مِنَ الْبُرِّ.",
+"Le paysan a acheté un sac de blé.",
+5599,
+4,
+[
+477
+],
+0
+],
+[
+"كِرَامٍ بَرَرَةٍ.",
+"Nobles et vertueux. (ʿAbasa, 80:16)",
+5600,
+1,
+[
+4881
+],
+1
+],
+[
+"بَرَزَ الْقَمَرُ مِنْ بَيْنِ الْغُيُومِ.",
+"La lune est apparue entre les nuages.",
+5602,
+0,
+[
+2472,
+4607
+],
+0
+],
+[
+"أَبْرَزَ الْكَاتِبُ أَهَمَّ الْأَفْكَارِ.",
+"L’écrivain a mis en évidence les idées les plus importantes.",
+5603,
+0,
+[
+987,
+2375
+],
+0
+],
+[
+"انْتَصَرَ عَلِيٌّ فِي الْمُبَارَزَةِ.",
+"ʿAlî a vaincu en duel.",
+5605,
+3,
+[
+726,
+5188
+],
+0
+],
+[
+"بَرَعَ الطَّالِبُ فِي الرِّيَاضِيَّاتِ.",
+"L’étudiant a excellé en mathématiques.",
+5606,
+0,
+[
+559,
+726
+],
+0
+],
+[
+"أُعْجِبْنَا بِبَرَاعَةِ الْخَطَّاطِ.",
+"Nous avons admiré l’habileté du calligraphe.",
+5607,
+1,
+[],
+0
+],
+[
+"جَمَعَتِ الْجَمْعِيَّةُ التَّبَرُّعَاتِ.",
+"L’association a collecté les dons.",
+5608,
+2,
+[
+3269
+],
+0
+],
+[
+"لَبِسَتِ الْمَرْأَةُ الْبُرْقُعَ.",
+"La femme a porté le voile.",
+5609,
+2,
+[
+3723
+],
+0
+],
+[
+"سَبَحَ الْبَطُّ فِي الْبِرْكَةِ.",
+"Le canard a nagé dans le bassin.",
+5611,
+3,
+[
+726
+],
+0
+],
+[
+"تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ.",
+"Béni soit Celui dans la main de qui est la royauté. (al-Mulk, 67:1)",
+5612,
+0,
+[
+841
+],
+1
+],
+[
+"انْتَظَرْنَا بُرْهَةً ثُمَّ دَخَلْنَا.",
+"Nous avons attendu un instant puis nous sommes entrés.",
+5613,
+1,
+[],
+0
+],
+[
+"بَرْهَنَ الطَّالِبُ عَلَى صِحَّةِ رَأْيِهِ.",
+"L’étudiant a démontré la justesse de son avis.",
+5614,
+0,
+[
+559,
+631
+],
+0
+],
+[
+"قَدَّمَ الْعَالِمُ بُرْهَانًا قَوِيًّا.",
+"Le savant a présenté une preuve solide.",
+5615,
+2,
+[
+624
+],
+0
+],
+[
+"عَرَضَ الْبَرَاهِينَ عَلَى وُجُودِ الْخَالِقِ.",
+"Il a exposé les preuves de l’existence du Créateur.",
+5616,
+1,
+[
+631
+],
+0
+],
+[
+"فِي الْقَرْيَةِ بَسَاتِينُ جَمِيلَةٌ.",
+"Il y a de beaux vergers dans le village.",
+5618,
+2,
+[
+161,
+726,
+2442
+],
+0
+],
+[
+"جَلَسْنَا عَلَى الْبِسَاطِ.",
+"Nous nous sommes assis sur le tapis.",
+5619,
+2,
+[
+631
+],
+0
+],
+[
+"قَاتَلَ الْجُنُودُ بِبَسَالَةٍ.",
+"Les soldats ont combattu avec bravoure.",
+5620,
+2,
+[
+1354,
+4735
+],
+0
+],
+[
+"التَّبَسُّمُ فِي وَجْهِ أَخِيكَ صَدَقَةٌ.",
+"Sourire à ton frère est une aumône.",
+5622,
+0,
+[
+726,
+1975
+],
+0
+],
+[
+"تَبَسَّمَ الْمُعَلِّمُ لِلطُّلَّابِ.",
+"Le maître a souri aux élèves.",
+5623,
+0,
+[
+627,
+4274
+],
+0
+],
+[
+"كُلُّ بَشَرٍ يُخْطِئُ.",
+"Tout être humain commet des erreurs.",
+5624,
+1,
+[
+810
+],
+0
+],
+[
+"جَاءَ الْبَشِيرُ بِخَبَرِ النَّصْرِ.",
+"L’annonciateur est venu avec la nouvelle de la victoire.",
+5625,
+1,
+[
+179
+],
+0
+],
+[
+"قَالَ يَا بُشْرَى هَذَا غُلَامٌ.",
+"Il dit : quelle bonne nouvelle ! Voici un garçon. (Yûsuf, 12:19)",
+5626,
+1,
+[
+303,
+773,
+2296
+],
+1
+],
+[
+"بَصُرَ الْحَارِسُ بِاللِّصِّ.",
+"Le gardien a aperçu le voleur.",
+5627,
+0,
+[],
+0
+],
+[
+"كَانَ الْقَائِدُ ذَا بَصَرٍ بِالْأُمُورِ.",
+"Le chef avait de la clairvoyance dans les affaires.",
+5628,
+3,
+[
+1133,
+2479
+],
+0
+],
+[
+"بَصَّرَ الْمُعَلِّمُ الطُّلَّابَ بِأَخْطَائِهِمْ.",
+"Le maître a fait comprendre leurs erreurs aux étudiants.",
+5629,
+0,
+[
+627,
+4274
+],
+0
+],
+[
+"يَتَمَتَّعُ الْعَالِمُ بِبَصِيرَةٍ.",
+"Le savant possède du discernement.",
+5630,
+2,
+[
+624,
+7672
+],
+0
+],
+[
+"هَذَا الْحَاسُوبُ بَطِيءٌ.",
+"Cet ordinateur est lent.",
+5631,
+2,
+[
+303
+],
+0
+],
+[
+"اسْتَبْطَأَ الْأَبُ رُجُوعَ ابْنِهِ.",
+"Le père a trouvé le retour de son fils trop lent.",
+5632,
+0,
+[],
+0
+],
+[
+"خَافَ النَّاسُ بَطْشَ الْمَلِكِ.",
+"Les gens ont craint la rigueur du roi.",
+5633,
+2,
+[
+59,
+1580
+],
+0
+],
+[
+"اللَّهُ يَعْلَمُ الظَّاهِرَ وَالْبَاطِنَ.",
+"Allah connaît l’apparent et le caché.",
+5636,
+3,
+[
+36,
+6948
+],
+0
+],
+[
+"اخْتَارَ الْحَاكِمُ بِطَانَةً صَالِحَةً.",
+"Le gouvernant a choisi un entourage intime vertueux.",
+5637,
+2,
+[
+522,
+1589
+],
+0
+],
+[
+"سَأَلَهُ الْقَاضِي عَنِ الْبَاعِثِ عَلَى فِعْلِهِ.",
+"Le juge l’a interrogé sur le motif de son acte.",
+5638,
+3,
+[
+631,
+647,
+2456
+],
+0
+],
+[
+"أَرْسَلَ الْخَلِيفَةُ الْبُعُوثَ إِلَى الثُّغُورِ.",
+"Le calife a envoyé des détachements aux frontières.",
+5639,
+2,
+[
+28,
+337
+],
+0
+],
+[
+"حَزِنَتِ الْأُمُّ لِبُعْدِ ابْنِهَا.",
+"La mère s’est attristée de l’éloignement de son fils.",
+5640,
+2,
+[],
+0
+],
+[
+"عُرِفَ الْقَائِدُ بِبُعْدِ النَّظَرِ.",
+"Le chef était connu pour sa clairvoyance.",
+5641,
+2,
+[
+2479
+],
+0
+],
+[
+"جَاءَ الْمَطَرُ بَغْتَةً.",
+"La pluie est arrivée soudainement.",
+5643,
+2,
+[
+179,
+2637
+],
+0
+],
+[
+"ظَهَرَتِ الْبَغْضَاءُ بَيْنَهُمْ.",
+"La haine est apparue entre eux.",
+5645,
+1,
+[],
+0
+],
+[
+"نَهَى الْإِسْلَامُ عَنِ التَّبَاغُضِ.",
+"L’islam a interdit la haine mutuelle.",
+5646,
+3,
+[
+647,
+2770
+],
+0
+],
+[
+"بَغَى الْقَوِيُّ عَلَى الضَّعِيفِ.",
+"Le fort a opprimé le faible.",
+5648,
+0,
+[
+631
+],
+0
+],
+[
+"زَارَ الرَّحَّالَةُ بِقَاعًا كَثِيرَةً.",
+"Le grand voyageur a visité de nombreux lieux.",
+5652,
+2,
+[
+376,
+796,
+6314
+],
+0
+],
+[
+"نَالَ الْمُهَنْدِسُ جَائِزَةَ الِابْتِكَارِ.",
+"L’ingénieur a reçu le prix de l’innovation.",
+5655,
+3,
+[
+992,
+3306,
+5283
+],
+0
+],
+[
+"قَدَّمَ الطَّالِبُ فِكْرَةً مُبْتَكَرَةً.",
+"L’étudiant a présenté une idée innovante.",
+5656,
+3,
+[
+559
+],
+0
+],
+[
+"تَعَلَّمَ الْأَطْفَالُ الْبُكْمُ لُغَةَ الْإِشَارَةِ.",
+"Les enfants muets ont appris la langue des signes.",
+5657,
+2,
+[
+847,
+2076
+],
+0
+],
+[
+"أَبْكَتْنَا الْقِصَّةُ.",
+"L’histoire nous a fait pleurer.",
+5658,
+0,
+[
+2452
+],
+0
+],
+[
+"غَنَّى الْبُلْبُلُ عَلَى الْغُصْنِ.",
+"Le rossignol a chanté sur la branche.",
+5659,
+1,
+[
+631,
+2288,
+4592
+],
+0
+],
+[
+"نَزَلْنَا فِي بَلْدَةٍ صَغِيرَةٍ.",
+"Nous avons fait halte dans une petite localité.",
+5660,
+2,
+[
+518,
+726
+],
+0
+],
+[
+"كَانَ الْخُلَفَاءُ مِنَ الْبُلَغَاءِ.",
+"Les califes faisaient partie des gens éloquents.",
+5661,
+3,
+[],
+0
+],
+[
+"وَصَلَ الْبَلَاغُ إِلَى الشُّرْطَةِ.",
+"Le signalement est parvenu à la police.",
+5662,
+1,
+[
+28
+],
+0
+],
+[
+"دَفَعَ الرَّجُلُ مَبْلَغًا كَبِيرًا.",
+"L’homme a payé une grosse somme.",
+5663,
+2,
+[],
+0
+],
+[
+"ضَحِكَ النَّاسُ مِنَ الْمَرْأَةِ الْبَلْهَاءِ.",
+"Les gens ont ri de la femme sotte.",
+5664,
+4,
+[
+59,
+539,
+3723
+],
+0
+],
+[
+"صَبَرَ الْمُؤْمِنُ عَلَى الْبَلْوَى.",
+"Le croyant a patienté face à l’épreuve.",
+5666,
+3,
+[
+46,
+631
+],
+0
+],
+[
+"اسْتَمَعَ إِلَى النَّصِيحَةِ بِمُبَالَاةٍ.",
+"Il a écouté le conseil avec intérêt.",
+5667,
+3,
+[
+28,
+1835,
+2725
+],
+0
+],
+[
+"كُلُّ ابْنِ آدَمَ خَطَّاءٌ وَخَيْرُ الْخَطَّائِينَ التَّوَّابُونَ.",
+"Tout fils d’Adam commet des fautes, et les meilleurs fautifs sont ceux qui se repentent. (hadith rapporté par at-Tirmidhî)",
+5668,
+1,
+[
+810,
+5507
+],
+1
+],
+[
+"عَمَّتِ الْبَهْجَةُ الْبَيْتَ.",
+"La joie a envahi la maison.",
+5670,
+1,
+[],
+0
+],
+[
+"أَخِي سَائِقٌ مَاهِرٌ.",
+"Mon frère est un conducteur habile.",
+5671,
+2,
+[
+455
+],
+0
+],
+[
+"فِي كَلَامِهِ إِبْهَامٌ.",
+"Il y a de l’ambiguïté dans ses paroles.",
+5672,
+2,
+[
+726
+],
+0
+],
+[
+"تَبَاهَى الْغَنِيُّ بِمَالِهِ.",
+"Le riche s’est vanté de sa richesse.",
+5673,
+0,
+[
+2301
+],
+0
+],
+[
+"التَّبَاهِي بِالْمَالِ مَذْمُومٌ.",
+"La vantardise au sujet de la richesse est blâmable.",
+5674,
+0,
+[
+1647
+],
+0
+],
+[
+"أَنْفَقَ الْمَالَ بِمُبَاهَاةٍ.",
+"Il a dépensé l’argent avec ostentation.",
+5675,
+2,
+[
+2749
+],
+0
+],
+[
+"مَنِ اسْتَطَاعَ مِنْكُمُ الْبَاءَةَ فَلْيَتَزَوَّجْ.",
+"Que celui d’entre vous qui a les moyens de se marier se marie. (hadith rapporté par al-Bukhârî et Muslim)",
+5677,
+3,
+[
+566
+],
+1
+],
+[
+"الْأَصْلُ فِي الْأَشْيَاءِ الْإِبَاحَةُ.",
+"Le principe de base des choses est la licéité.",
+5679,
+3,
+[
+726,
+1118,
+1943
+],
+0
+],
+[
+"نَفَخَ الْجُنْدِيُّ فِي الْبُوقِ.",
+"Le soldat a soufflé dans le clairon.",
+5681,
+3,
+[
+726,
+1355,
+2739
+],
+0
+],
+[
+"مَا الَّذِي يَشْغَلُ بَالَكَ؟",
+"Qu’est-ce qui préoccupe ton esprit ?",
+5682,
+3,
+[
+841,
+1914
+],
+0
+],
+[
+"نُهِيَ عَنِ التَّبَوُّلِ فِي الْمَاءِ الرَّاكِدِ.",
+"Il est interdit d’uriner dans l’eau stagnante.",
+5683,
+2,
+[
+647,
+726
+],
+0
+],
+[
+"بَادَتِ الْحَضَارَاتُ الْقَدِيمَةُ.",
+"Les anciennes civilisations ont péri.",
+5685,
+0,
+[
+744
+],
+0
+],
+[
+"بَاضَتِ الدَّجَاجَةُ بَيْضَةً.",
+"La poule a pondu un œuf.",
+5687,
+0,
+[
+5689
+],
+0
+],
+[
+"لَبِسَ الْحُجَّاجُ ثِيَابًا بِيضًا.",
+"Les pèlerins ont porté des vêtements blancs.",
+5688,
+3,
+[
+833,
+1390
+],
+0
+],
+[
+"أَكَلْتُ بَيْضَةً فِي الْفُطُورِ.",
+"J’ai mangé un œuf au petit déjeuner.",
+5689,
+1,
+[
+726
+],
+0
+],
+[
+"لِلطَّاوِلَةِ شَكْلٌ بَيْضَاوِيٌّ.",
+"La table a une forme ovale.",
+5690,
+2,
+[],
+0
+],
+[
+"ابْيَضَّ شَعْرُ جَدِّي.",
+"Les cheveux de mon grand-père ont blanchi.",
+5691,
+0,
+[],
+0
+],
+[
+"زَارَ السَّائِحُ الْبِيَعَ الْقَدِيمَةَ.",
+"Le touriste a visité les anciennes églises.",
+5692,
+2,
+[
+376,
+744
+],
+0
+],
+[
+"صَلَّى النَّصَارَى فِي الْبِيعَةِ.",
+"Les chrétiens ont prié à l’église.",
+5693,
+3,
+[
+524,
+726,
+2726
+],
+0
+],
+[
+"دَرَسْنَا كِتَابَ الْبُيُوعِ.",
+"Nous avons étudié le livre des ventes.",
+5694,
+2,
+[],
+0
+],
+[
+"الْبَيِّعَانِ بِالْخِيَارِ مَا لَمْ يَتَفَرَّقَا.",
+"Les deux contractants ont le droit de se rétracter tant qu’ils ne se sont pas séparés. (hadith rapporté par al-Bukhârî et Muslim)",
+5695,
+0,
+[
+851
+],
+1
+],
+[
+"بَانَ الْحَقُّ.",
+"La vérité est apparue.",
+5696,
+0,
+[],
+0
+],
+[
+"الْحَلَالُ بَيِّنٌ وَالْحَرَامُ بَيِّنٌ.",
+"Le licite est évident et l’illicite est évident. (hadith rapporté par al-Bukhârî et Muslim)",
+5697,
+1,
+[
+1246,
+1482
+],
+1
+],
+[
+"تَبَيَّنَ لِلْقَاضِي صِدْقُ الشَّاهِدِ.",
+"La sincérité du témoin s’est révélée au juge.",
+5698,
+0,
+[
+492,
+2456
+],
+0
+],
+[
+"ظَهَرَ التَّبَايُنُ بَيْنَ الرَّأْيَيْنِ.",
+"La divergence entre les deux avis est apparue.",
+5699,
+1,
+[],
+0
+],
+[
+"جَاءَ الْأَمِيرُ وَمَعَهُ تَبَعُهُ.",
+"Le prince est venu avec sa suite.",
+5700,
+3,
+[
+179
+],
+0
+],
+[
+"تَحَمَّلَ الْمُدِيرُ التَّبِعَةَ.",
+"Le directeur a assumé la responsabilité.",
+5702,
+2,
+[
+3680
+],
+0
+],
+[
+"رَفَضَ الشَّعْبُ التَّبَعِيَّةَ لِلْأَجْنَبِيِّ.",
+"Le peuple a refusé la dépendance envers l’étranger.",
+5703,
+2,
+[
+1710,
+3279
+],
+0
+],
+[
+"تَابَعَ الطَّالِبُ دِرَاسَتَهُ.",
+"L’étudiant a poursuivi ses études.",
+5704,
+0,
+[
+559
+],
+0
+],
+[
+"أَخَذَ التَّابِعُونَ الْعِلْمَ عَنِ الصَّحَابَةِ.",
+"Les Successeurs ont reçu le savoir des Compagnons.",
+5705,
+1,
+[
+647
+],
+0
+],
+[
+"لَاحَظْنَا تَتَابُعَ الْأَحْدَاثِ.",
+"Nous avons remarqué la succession des événements.",
+5706,
+1,
+[
+3342
+],
+0
+],
+[
+"تَتَابَعَتِ الْأَيَّامُ بِسُرْعَةٍ.",
+"Les jours se sont succédé rapidement.",
+5707,
+0,
+[
+414,
+1070
+],
+0
+],
+[
+"صَامَ ثَلَاثَةَ أَيَّامٍ مُتَتَابِعَةٍ.",
+"Il a jeûné trois jours successifs.",
+5708,
+3,
+[
+132,
+532,
+1070
+],
+0
+],
+[
+"زُرِعَتِ الْبُذُورُ فِي تُرْبَةٍ خِصْبَةٍ.",
+"Les graines ont été semées dans une terre fertile.",
+5709,
+3,
+[
+726,
+5588
+],
+0
+],
+[
+"لَعِبَ الطِّفْلُ مَعَ أَتْرَابِهِ.",
+"L’enfant a joué avec les enfants de son âge.",
+5710,
+3,
+[
+888,
+2075,
+2581
+],
+0
+],
+[
+"يَعْمَلُ أَخِي فِي التَّرْجَمَةِ.",
+"Mon frère travaille dans la traduction.",
+5712,
+3,
+[
+726
+],
+0
+],
+[
+"نَقَلَ الْمُتَرْجِمُ الْكِتَابَ إِلَى الْفَرَنْسِيَّةِ.",
+"Le traducteur a traduit le livre en français.",
+5713,
+1,
+[
+28
+],
+0
+],
+[
+"الْأُرْدُنُّ بَلَدٌ مُتَاخِمٌ لِسُورِيَا.",
+"La Jordanie est un pays limitrophe de la Syrie.",
+5714,
+2,
+[
+453,
+2953
+],
+0
+],
+[
+"رَجَعَ الْعَامِلُ تَعِبًا.",
+"L’ouvrier est rentré fatigué.",
+5715,
+2,
+[],
+0
+],
+[
+"خَرَجَ التَّلَامِيذُ مِنَ الْفَصْلِ.",
+"Les élèves sont sortis de la classe.",
+5716,
+1,
+[
+6075
+],
+0
+],
+[
+"دَرَسَ جَيِّدًا، وَبِالتَّالِي نَجَحَ.",
+"Il a bien étudié et, par conséquent, il a réussi.",
+5718,
+2,
+[
+2679
+],
+0
+],
+[
+"أَتَمَّ الطَّالِبُ حِفْظَ الْقُرْآنِ.",
+"L’étudiant a achevé la mémorisation du Coran.",
+5719,
+0,
+[
+559,
+749
+],
+0
+],
+[
+"تَعْلِيقُ التَّمِيمَةِ مِنَ الشِّرْكِ.",
+"Suspendre une amulette relève du polythéisme.",
+5720,
+1,
+[
+4065,
+4466
+],
+0
+],
+[
+"بَرَّأَ الْقَاضِي الرَّجُلَ مِنَ التُّهْمَةِ.",
+"Le juge a lavé l’homme de l’accusation.",
+5721,
+4,
+[
+2456,
+3049
+],
+0
+],
+[
+"بَابُ التَّوْبَةِ مَفْتُوحٌ.",
+"La porte du repentir est ouverte.",
+5722,
+1,
+[
+2322
+],
+0
+],
+[
+"إِلَى اللَّهِ الْمَتَابُ.",
+"Le repentir est vers Allah.",
+5723,
+2,
+[
+28,
+36
+],
+0
+],
+[
+"لَبِسَ الْمُلُوكُ التِّيجَانَ.",
+"Les rois ont porté les couronnes.",
+5724,
+2,
+[
+833,
+5089
+],
+0
+],
+[
+"يَعْمَلُ تَارَةً فِي الْمَكْتَبِ وَتَارَةً فِي الْبَيْتِ.",
+"Il travaille tantôt au bureau, tantôt à la maison.",
+5725,
+1,
+[
+726,
+794
+],
+0
+],
+[
+"مَشَى الْمُتَكَبِّرُ فِي تِيهٍ.",
+"L’orgueilleux a marché avec orgueil.",
+5726,
+3,
+[
+726,
+886
+],
+0
+],
+[
+"يَحْتَاجُ الْعِلْمُ إِلَى ثَبَاتٍ.",
+"Le savoir a besoin de constance.",
+5728,
+3,
+[
+28,
+233
+],
+0
+],
+[
+"الرَّفُّ مُثَبَّتٌ عَلَى الْجِدَارِ.",
+"L’étagère est fixée au mur.",
+5729,
+1,
+[
+348,
+631,
+3215
+],
+0
+],
+[
+"تَحَقَّقَ الْعُلَمَاءُ مِنْ ثُبُوتِ الْحَدِيثِ.",
+"Les savants ont vérifié l’authenticité du hadith.",
+5730,
+3,
+[
+2227,
+3418
+],
+0
+],
+[
+"لَمْ يُغَيِّرِ الثَّرَاءُ أَخْلَاقَهُ.",
+"La richesse n’a pas changé son caractère.",
+5733,
+2,
+[
+851
+],
+0
+],
+[
+"أَثْرَى التَّاجِرُ مِنَ التِّجَارَةِ.",
+"Le commerçant s’est enrichi par le commerce.",
+5734,
+0,
+[
+111,
+3149
+],
+0
+],
+[
+"حَرَسَ الْجُنُودُ ثُغُورَ الْبِلَادِ.",
+"Les soldats ont gardé les frontières du pays.",
+5735,
+2,
+[
+1354,
+3361
+],
+0
+],
+[
+"ثَقَبَ الْعَامِلُ الْجِدَارَ بِالْمِثْقَابِ.",
+"L’ouvrier a percé le mur avec la perceuse.",
+5736,
+3,
+[
+3180,
+3215
+],
+0
+],
+[
+"فِي الثَّوْبِ ثُقُوبٌ كَثِيرَةٌ.",
+"Il y a de nombreux trous dans le vêtement.",
+5737,
+2,
+[
+726,
+796
+],
+0
+],
+[
+"ثَقِفَ الْجُنُودُ الْعَدُوَّ.",
+"Les soldats ont rattrapé l’ennemi.",
+5738,
+0,
+[
+596,
+1354
+],
+0
+],
+[
+"اثَّاقَلَ الْكَسُولُ عَنِ الْعَمَلِ.",
+"Le paresseux a traîné à faire le travail.",
+5740,
+0,
+[
+647
+],
+0
+],
+[
+"الِاسْتِثْمَارُ فِي التَّعْلِيمِ مُفِيدٌ.",
+"L’investissement dans l’éducation est utile.",
+5742,
+0,
+[
+626,
+726,
+727
+],
+0
+],
+[
+"ذَهَبْنَا إِلَى السُّوقِ وَثَمَّ اشْتَرَيْنَا الْخُبْزَ.",
+"Nous sommes allés au marché et là-bas nous avons acheté le pain.",
+5743,
+3,
+[
+28,
+1860
+],
+0
+],
+[
+"الْوَقْتُ أَثْمَنُ مِنَ الذَّهَبِ.",
+"Le temps est plus précieux que l’or.",
+5744,
+1,
+[],
+0
+],
+[
+"لِكُلِّ قَاعِدَةٍ اسْتِثْنَاءٌ.",
+"Chaque règle a une exception.",
+5747,
+2,
+[
+810
+],
+0
+],
+[
+"«مَا جَاءَ إِلَّا زَيْدٌ» اسْتِثْنَاءٌ مُفَرَّغٌ.",
+"« Seul Zayd est venu » est une exception sans terme général.",
+5748,
+4,
+[
+29,
+179
+],
+0
+],
+[
+"«زَيْدًا» فِي «جَاءَ الْقَوْمُ إِلَّا زَيْدًا» هُوَ الْمُسْتَثْنَى.",
+"« Zaydan » dans « tout le monde est venu sauf Zayd » est le terme excepté.",
+5750,
+7,
+[
+29,
+179,
+726,
+994
+],
+0
+],
+[
+"«الْقَوْمُ» فِي «جَاءَ الْقَوْمُ إِلَّا زَيْدًا» هُوَ الْمُسْتَثْنَى مِنْهُ.",
+"« Al-qawm » dans « tout le monde est venu sauf Zayd » est le terme général.",
+5751,
+7,
+[
+29,
+179,
+726,
+994
+],
+0
+],
+[
+"يَرْجُو الْمُؤْمِنُ مَثُوبَةَ اللَّهِ.",
+"Le croyant espère la récompense d’Allah.",
+5754,
+2,
+[
+36,
+46,
+333
+],
+0
+],
+[
+"ثَارَ الشَّعْبُ عَلَى الْمُسْتَعْمِرِ.",
+"Le peuple s’est révolté contre le colonisateur.",
+5755,
+0,
+[
+631
+],
+0
+],
+[
+"قَامَتِ الثَّوْرَةُ فِي الْبِلَادِ.",
+"La révolution a éclaté dans le pays.",
+5756,
+1,
+[
+726,
+7520
+],
+0
+],
+[
+"اسْتَثَارَ كَلَامُهُ غَضَبَ النَّاسِ.",
+"Ses paroles ont provoqué la colère des gens.",
+5757,
+0,
+[
+59,
+2289
+],
+0
+],
+[
+"الثَّيِّبُ أَحَقُّ بِنَفْسِهَا مِنْ وَلِيِّهَا.",
+"La femme déjà mariée a plus de droit sur elle-même que son tuteur. (hadith rapporté par Muslim)",
+5760,
+0,
+[
+1468
+],
+1
+],
+[
+"تَجَبَّرَ الْحَاكِمُ عَلَى النَّاسِ.",
+"Le gouvernant a tyrannisé les gens.",
+5761,
+0,
+[
+59,
+631
+],
+0
+],
+[
+"هَرَبَ الْجَبَانُ مِنَ الْمَعْرَكَةِ.",
+"Le lâche a fui la bataille.",
+5762,
+1,
+[
+2168,
+5305
+],
+0
+],
+[
+"جَابَهَ الْجُنُودُ الْعَدُوَّ.",
+"Les soldats ont affronté l’ennemi.",
+5764,
+0,
+[
+596,
+1354
+],
+0
+],
+[
+"وَقَفَ الْجُنُودُ عَلَى الْجَبْهَةِ.",
+"Les soldats se sont tenus sur le front.",
+5765,
+3,
+[
+631,
+1045,
+1354
+],
+0
+],
+[
+"وَضَعَ الْمُصَلُّونَ جِبَاهَهُمْ عَلَى الْأَرْضِ.",
+"Les fidèles ont posé leurs fronts sur le sol.",
+5766,
+2,
+[
+631,
+1109
+],
+0
+],
+[
+"انْتَهَتِ الْمُجَابَهَةُ بِالصُّلْحِ.",
+"La confrontation s’est terminée par la réconciliation.",
+5767,
+1,
+[],
+0
+],
+[
+"وَجَدَتِ الشُّرْطَةُ جُثَّةً فِي النَّهْرِ.",
+"La police a trouvé un cadavre dans le fleuve.",
+5769,
+2,
+[
+726
+],
+0
+],
+[
+"دَخَلَ الثَّعْلَبُ جُحْرَهُ.",
+"Le renard est entré dans son terrier.",
+5770,
+2,
+[
+270,
+1274
+],
+0
+],
+[
+"نَعُوذُ بِاللَّهِ مِنْ عَذَابِ الْجَحِيمِ.",
+"Nous cherchons refuge auprès d’Allah contre le châtiment de la Géhenne.",
+5771,
+4,
+[
+36,
+2148
+],
+0
+],
+[
+"أَصَابَ الْجَدْبُ الْأَرْضَ.",
+"La sécheresse a frappé la terre.",
+5772,
+1,
+[
+1109,
+4199
+],
+0
+],
+[
+"جَدَّ فِي الْمَدِينَةِ بِنَاءٌ لَمْ نَعْرِفْهُ.",
+"Un bâtiment nouveau, que nous ne connaissions pas, est apparu en ville.",
+5774,
+0,
+[
+726,
+851
+],
+0
+],
+[
+"جَدَّ الطَّالِبُ فِي دِرَاسَتِهِ.",
+"L’étudiant s’est appliqué dans ses études.",
+5775,
+0,
+[
+559,
+726
+],
+0
+],
+[
+"يَحْتَاجُ الْإِيمَانُ إِلَى التَّجَدُّدِ.",
+"La foi a besoin de renouvellement.",
+5776,
+3,
+[
+28,
+233
+],
+0
+],
+[
+"أَعْجَبَتْنِي جِدَّةُ الْفِكْرَةِ.",
+"La nouveauté de l’idée m’a plu.",
+5777,
+1,
+[
+717
+],
+0
+],
+[
+"سَارَ عَلَى طَرِيقِ أَجْدَادِهِ.",
+"Il a marché sur la voie de ses ancêtres.",
+5778,
+3,
+[
+457,
+553,
+631
+],
+0
+],
+[
+"يُبْلِي الْجَدِيدَانِ كُلَّ شَيْءٍ.",
+"La nuit et le jour usent toute chose.",
+5779,
+1,
+[
+498,
+810,
+5665
+],
+0
+],
+[
+"الْمُجْتَهِدُ جَدِيرٌ بِالْجَائِزَةِ.",
+"L’étudiant appliqué est digne du prix.",
+5782,
+1,
+[
+1364,
+3306
+],
+0
+],
+[
+"دَارَ جَدَلٌ بَيْنَ الْعُلَمَاءِ.",
+"Une controverse a eu lieu entre les savants.",
+5783,
+1,
+[
+1624,
+2227
+],
+0
+],
+[
+"لَا جَدْوَى مِنَ الْبُكَاءِ.",
+"Il ne sert à rien de pleurer.",
+5784,
+1,
+[
+1217
+],
+0
+],
+[
+"شَعَرَ بِانْجِذَابٍ إِلَى الْعِلْمِ.",
+"Il a ressenti une attirance pour le savoir.",
+5785,
+1,
+[
+28
+],
+0
+],
+[
+"أَخَذَ الرَّاعِي جَذْوَةً مِنَ النَّارِ.",
+"Le berger a pris un tison du feu.",
+5786,
+2,
+[
+964
+],
+0
+],
+[
+"لَمْ يَجْرُؤْ أَحَدٌ عَلَى الْكَلَامِ.",
+"Personne n’a osé parler.",
+5788,
+1,
+[
+631,
+851,
+1012,
+2545
+],
+0
+],
+[
+"تَكَلَّمَ بِجُرْأَةٍ أَمَامَ الْحَاكِمِ.",
+"Il a parlé avec audace devant le gouvernant.",
+5789,
+1,
+[
+812
+],
+0
+],
+[
+"نَظَّفَ الطَّبِيبُ الْجُرْحَ.",
+"Le médecin a nettoyé la blessure.",
+5791,
+2,
+[
+546,
+5199
+],
+0
+],
+[
+"شُفِيَتْ جِرَاحُهُ.",
+"Ses blessures ont guéri.",
+5792,
+1,
+[],
+0
+],
+[
+"تَجَرَّدَ الظَّالِمُ مِنَ الرَّحْمَةِ.",
+"L’injuste s’est dépouillé de toute miséricorde.",
+5794,
+0,
+[
+329,
+2104
+],
+0
+],
+[
+"قَرَأْتُ الْخَبَرَ فِي الْجَرِيدَةِ.",
+"J’ai lu la nouvelle dans le journal.",
+5795,
+3,
+[
+726
+],
+0
+],
+[
+"صَنَعَ الْفَلَّاحُ سَلَّةً مِنْ جَرِيدِ النَّخْلِ.",
+"Le paysan a fabriqué un panier avec des palmes.",
+5796,
+4,
+[],
+0
+],
+[
+"انْتَشَرَتِ الْجُرْذَانُ فِي الْمَخْزَنِ.",
+"Les rats se sont répandus dans l’entrepôt.",
+5797,
+1,
+[
+726
+],
+0
+],
+[
+"جَرَّهُ رِفَاقُ السُّوءِ إِلَى الْمَعْصِيَةِ.",
+"Les mauvaises fréquentations l’ont entraîné vers le péché.",
+5798,
+0,
+[
+28,
+609,
+3988
+],
+0
+],
+[
+"مَلَأَتِ الْمَرْأَةُ الْجَرَّةَ مَاءً.",
+"La femme a rempli la jarre d’eau.",
+5799,
+2,
+[
+3723
+],
+0
+],
+[
+"سَمِعْنَا أَجْرَاسَ الْمَدْرَسَةِ.",
+"Nous avons entendu les cloches de l’école.",
+5800,
+1,
+[],
+0
+],
+[
+"قَلَّتِ الْجَرَائِمُ فِي الْمَدِينَةِ.",
+"Les crimes ont diminué dans la ville.",
+5802,
+1,
+[
+726
+],
+0
+],
+[
+"حَاوَلَ مُجَارَاةَ أَصْدِقَائِهِ فِي الْجَرْيِ.",
+"Il a essayé de suivre le rythme de ses amis à la course.",
+5804,
+1,
+[
+236,
+726,
+1313
+],
+0
+],
+[
+"تَوَقَّفَ جَرَيَانُ النَّهْرِ فِي الصَّيْفِ.",
+"L’écoulement du fleuve s’est arrêté en été.",
+5805,
+1,
+[
+537,
+726,
+5456
+],
+0
+],
+[
+"أَجْزَأَتْهُ الصَّلَاةُ.",
+"Sa prière a été valable.",
+5806,
+0,
+[
+523
+],
+0
+],
+[
+"قُسِّمَ الْكِتَابُ إِلَى أَجْزَاءٍ.",
+"Le livre a été divisé en parties.",
+5807,
+3,
+[
+28
+],
+0
+],
+[
+"لَا تَجْزَعْ عِنْدَ الْمُصِيبَةِ.",
+"Ne t’impatiente pas lors du malheur.",
+5808,
+1,
+[
+648,
+4202
+],
+0
+],
+[
+"ظَهَرَ عَلَيْهِ الْجَزَعُ.",
+"L’affliction s’est vue sur lui.",
+5809,
+2,
+[],
+0
+],
+[
+"تَتَمَيَّزُ لُغَةُ الشَّاعِرِ بِالْجَزَالَةِ.",
+"La langue du poète se distingue par sa vigueur.",
+5811,
+3,
+[
+847,
+4074
+],
+0
+],
+[
+"دَفَعَ أَهْلُ الذِّمَّةِ الْجِزْيَةَ.",
+"Les protégés (dhimmî) ont payé la jizya.",
+5812,
+3,
+[
+6273
+],
+0
+],
+[
+"تَجَاسَرَ الطِّفْلُ عَلَى السُّؤَالِ.",
+"L’enfant a osé poser la question.",
+5813,
+0,
+[
+631,
+2075
+],
+0
+],
+[
+"قَبَضَتِ الشُّرْطَةُ عَلَى الْجَاسُوسِ.",
+"La police a arrêté l’espion.",
+5814,
+3,
+[
+631
+],
+0
+],
+[
+"الْجَشَعُ يُفْسِدُ التِّجَارَةَ.",
+"L’avidité gâte le commerce.",
+5816,
+0,
+[
+111
+],
+0
+],
+[
+"أَغْمَضَ الطِّفْلُ جَفْنَهُ.",
+"L’enfant a fermé la paupière.",
+5817,
+2,
+[
+2075,
+7217
+],
+0
+],
+[
+"ثَقُلَتْ أَجْفَانُهُ مِنَ النُّعَاسِ.",
+"Ses paupières se sont alourdies de sommeil.",
+5818,
+1,
+[],
+0
+],
+[
+"جَلَدَ الْحَاكِمُ الشَّارِبَ.",
+"Le gouverneur a fait flageller le buveur.",
+5819,
+0,
+[],
+0
+],
+[
+"جَالَدَ الْجُنُودُ الْعَدُوَّ.",
+"Les soldats ont combattu l’ennemi avec endurance.",
+5821,
+0,
+[
+596,
+1354
+],
+0
+],
+[
+"خَافَ النَّاسُ مِنَ الْجَلَّادِ.",
+"Les gens ont eu peur du bourreau.",
+5822,
+3,
+[
+59,
+1580
+],
+0
+],
+[
+"تَجَالَسَ الْأَصْدِقَاءُ فِي الْحَدِيقَةِ.",
+"Les amis se sont assis ensemble dans le jardin.",
+5825,
+0,
+[
+512,
+726,
+1402
+],
+0
+],
+[
+"جَمَدَ الْمَاءُ مِنْ شِدَّةِ الْبَرْدِ.",
+"L’eau a gelé à cause du froid intense.",
+5827,
+0,
+[],
+0
+],
+[
+"رَمَى الْحُجَّاجُ جَمْرَةَ الْعَقَبَةِ.",
+"Les pèlerins ont lapidé la grande stèle (Jamrat al-ʿAqaba).",
+5829,
+2,
+[
+363,
+1390
+],
+0
+],
+[
+"رَمَى الْحَاجُّ الْجَمْرَةَ الْوُسْطَى.",
+"Le pèlerin a lapidé la stèle médiane.",
+5830,
+2,
+[
+363,
+1389
+],
+0
+],
+[
+"جَمَّعَ الْبَخِيلُ الْمَالَ.",
+"L’avare a amassé l’argent.",
+5831,
+0,
+[
+3026
+],
+0
+],
+[
+"جَمُلَتِ الْحَدِيقَةُ فِي الرَّبِيعِ.",
+"Le jardin s’est embelli au printemps.",
+5832,
+0,
+[
+726,
+1402,
+1658
+],
+0
+],
+[
+"ذَكَرَ الْمُعَلِّمُ الْقَاعِدَةَ مُجْمَلَةً.",
+"Le maître a exposé la règle de façon globale.",
+5833,
+3,
+[
+627
+],
+0
+],
+[
+"الْمُبَالَغَةُ فِي الْمُجَامَلَةِ نِفَاقٌ.",
+"L’excès de courtoisie est de l’hypocrisie.",
+5834,
+2,
+[
+726,
+3107
+],
+0
+],
+[
+"اسْتَقْبَلَتِ الْجَمَاهِيرُ الْفَرِيقَ.",
+"Les foules ont accueilli l’équipe.",
+5835,
+1,
+[],
+0
+],
+[
+"نَشْكُرُ جَنَابَكُمْ عَلَى الزِّيَارَةِ.",
+"Nous remercions Votre Excellence pour sa visite.",
+5836,
+1,
+[
+378,
+631
+],
+0
+],
+[
+"نَامَ الْمُسَافِرُونَ عَلَى جُنُوبِهِمْ.",
+"Les voyageurs ont dormi sur leurs flancs.",
+5837,
+3,
+[
+631,
+968
+],
+0
+],
+[
+"كَانَ مُجَانِبًا لِلصَّوَابِ.",
+"Il était éloigné de la vérité.",
+5838,
+1,
+[
+4200
+],
+0
+],
+[
+"اجْتَنَبَ الْمُؤْمِنُ الْحَرَامَ.",
+"Le croyant a évité l’illicite.",
+5839,
+0,
+[
+46
+],
+0
+],
+[
+"عَاشَ مُجْتَنِبًا لِلشُّبُهَاتِ.",
+"Il a vécu en évitant les choses douteuses.",
+5840,
+1,
+[
+2272,
+6632
+],
+0
+],
+[
+"يَطِيرُ الطَّائِرُ بِأَجْنِحَتِهِ.",
+"L’oiseau vole avec ses ailes.",
+5843,
+2,
+[
+2095,
+6929
+],
+0
+],
+[
+"كُسِرَ جَنَاحُ الْحَمَامَةِ.",
+"L’aile de la colombe a été cassée.",
+5844,
+1,
+[
+1499
+],
+0
+],
+[
+"فِي هَذَا الْبَيْتِ جِنَاسٌ جَمِيلٌ.",
+"Il y a une belle paronomase dans ce vers.",
+5846,
+3,
+[
+161,
+303,
+726
+],
+0
+],
+[
+"فَمَنْ خَافَ مِنْ مُوصٍ جَنَفًا أَوْ إِثْمًا فَأَصْلَحَ بَيْنَهُمْ فَلَا إِثْمَ عَلَيْهِ.",
+"Quiconque craint d’un testateur quelque partialité ou péché, et les réconcilie, nul péché sur lui. (al-Baqara, 2:182)",
+5848,
+4,
+[
+63,
+1580,
+1995,
+5496
+],
+1
+],
+[
+"زَرَعَ الْفَلَّاحُ جَنَّةً مِنَ النَّخِيلِ.",
+"Le paysan a planté un jardin de palmiers.",
+5849,
+2,
+[
+1743,
+7789
+],
+0
+],
+[
+"كَانَ الْإِمَامُ جِهْبِذًا فِي الْحَدِيثِ.",
+"L’imam était un érudit éminent en hadith.",
+5850,
+2,
+[
+726
+],
+0
+],
+[
+"فَعَلَ ذَلِكَ عَنْ جَهَالَةٍ.",
+"Il a fait cela par ignorance.",
+5854,
+3,
+[
+302,
+647
+],
+0
+],
+[
+"لَا تُجَادِلِ الْجُهَلَاءَ.",
+"Ne discute pas avec les ignorants.",
+5857,
+2,
+[
+3217
+],
+0
+],
+[
+"إِنَّهُ كَانَ ظَلُومًا جَهُولًا.",
+"Car il est très injuste et très ignorant. (al-Aḥzâb, 33:72)",
+5858,
+3,
+[],
+1
+],
+[
+"تَجَهَّمَ وَجْهُهُ حِينَ سَمِعَ الْخَبَرَ.",
+"Son visage s’est renfrogné en entendant la nouvelle.",
+5859,
+0,
+[
+239
+],
+0
+],
+[
+"جَادَ الْكَرِيمُ بِمَالِهِ.",
+"L’homme généreux a donné de son argent.",
+5860,
+0,
+[],
+0
+],
+[
+"كَانَ حَاتِمٌ جَوَادًا.",
+"Ḥâtim était généreux.",
+5861,
+2,
+[],
+0
+],
+[
+"هَذِهِ الْبِضَاعَةُ عَالِيَةُ الْجَوْدَةِ.",
+"Cette marchandise est de grande qualité.",
+5862,
+3,
+[
+304,
+3084,
+4479
+],
+0
+],
+[
+"تَعَلَّمَ الطَّالِبُ أَحْكَامَ التَّجْوِيدِ.",
+"L’étudiant a appris les règles du tajwîd.",
+5863,
+3,
+[
+559,
+6007
+],
+0
+],
+[
+"اشْتَهَرَ الْعَرَبُ بِالْجُودِ.",
+"Les Arabes sont célèbres pour leur générosité.",
+5864,
+2,
+[
+1935
+],
+0
+],
+[
+"كَانَ النَّبِيُّ ﷺ أَجْوَدَ النَّاسِ.",
+"Le Prophète ﷺ était le plus généreux des hommes.",
+5865,
+2,
+[
+59,
+917
+],
+0
+],
+[
+"تَجْرِي الْجَوَارِي فِي السَّمَاءِ.",
+"Les astres courent dans le ciel.",
+5867,
+1,
+[
+726,
+1843,
+5803
+],
+0
+],
+[
+"ثَارَ النَّاسُ عَلَى الْجَوْرِ.",
+"Les gens se sont révoltés contre l’oppression.",
+5868,
+3,
+[
+59,
+631
+],
+0
+],
+[
+"أَجَارَ الْعَرَبِيُّ الْمُسْتَجِيرَ.",
+"L’Arabe a protégé celui qui demandait sa protection.",
+5869,
+0,
+[],
+0
+],
+[
+"جَاوَرَ الشَّيْخُ رَبَّهُ بَعْدَ عُمُرٍ طَوِيلٍ.",
+"Le vieil homme a rejoint son Seigneur après une longue vie.",
+5870,
+0,
+[
+570
+],
+0
+],
+[
+"جَازَ الْمُسَافِرُ الصَّحْرَاءَ.",
+"Le voyageur a traversé le désert.",
+5871,
+0,
+[
+428,
+1967
+],
+0
+],
+[
+"أَجَازَ الشَّيْخُ تِلْمِيذَهُ فِي رِوَايَةِ الْحَدِيثِ.",
+"Le maître a autorisé son élève à transmettre le hadith.",
+5872,
+0,
+[
+726
+],
+0
+],
+[
+"تَجَاوَزَ الْمُعَلِّمُ عَنْ خَطَأِ الطَّالِبِ.",
+"Le maître a pardonné l’erreur de l’étudiant.",
+5873,
+0,
+[
+559,
+627,
+647
+],
+0
+],
+[
+"عَامَلَ النَّاسَ بِالتَّجَاوُزِ.",
+"Il a traité les gens avec indulgence.",
+5874,
+2,
+[
+59
+],
+0
+],
+[
+"فِي «رَأَيْتُ أَسَدًا يَخْطُبُ» مَجَازٌ.",
+"Dans « j’ai vu un lion qui prononçait un discours », il y a un sens figuré.",
+5875,
+4,
+[
+726,
+1549
+],
+0
+],
+[
+"«بَنَى الْأَمِيرُ الْمَدِينَةَ» مِنَ الْمَجَازِ الْعَقْلِيِّ.",
+"« Le prince a bâti la ville » relève du majâz ʿaqlî.",
+5876,
+4,
+[],
+0
+],
+[
+"«شَرِبْتُ مَاءَ النِّيلِ» مِنَ الْمَجَازِ الْمُرْسَلِ.",
+"« J’ai bu l’eau du Nil » relève de la métonymie.",
+5877,
+4,
+[],
+0
+],
+[
+"أَكَلَتِ الضِّبَاعُ الْجِيفَةَ.",
+"Les hyènes ont mangé la charogne.",
+5878,
+2,
+[],
+0
+],
+[
+"تَتَغَيَّرُ الْأَجْوَاءُ فِي الرَّبِيعِ.",
+"Le temps change au printemps.",
+5880,
+1,
+[
+726,
+1658
+],
+0
+],
+[
+"كَانَ أُسَامَةُ حِبَّ رَسُولِ اللَّهِ ﷺ.",
+"Usâma était le bien-aimé du Messager d’Allah ﷺ.",
+5881,
+2,
+[
+36
+],
+0
+],
+[
+"اجْتَمَعَ الْأَحِبَّةُ فِي الْعِيدِ.",
+"Les bien-aimés se sont réunis pour la fête.",
+5883,
+1,
+[
+726,
+1338
+],
+0
+],
+[
+"اسْتَحَبَّ الْعُلَمَاءُ صِيَامَ يَوْمِ عَرَفَةَ.",
+"Les savants ont recommandé le jeûne du jour de ʿArafa.",
+5884,
+0,
+[
+535,
+1069,
+2227
+],
+0
+],
+[
+"السِّوَاكُ مِنَ الْمُسْتَحَبِّ.",
+"Le siwâk fait partie des actes recommandés.",
+5885,
+2,
+[],
+0
+],
+[
+"كَانَ الْأَحْبَارُ يَعْلَمُونَ التَّوْرَاةَ.",
+"Les rabbins connaissaient la Torah.",
+5887,
+1,
+[],
+0
+],
+[
+"حُكِمَ عَلَيْهِ بِالْحَبْسِ.",
+"Il a été condamné à l’emprisonnement.",
+5888,
+2,
+[],
+0
+],
+[
+"بَقِيَ الطَّائِرُ حَبِيسًا فِي الْقَفَصِ.",
+"L’oiseau est resté enfermé dans la cage.",
+5889,
+2,
+[
+726,
+1213,
+6929
+],
+0
+],
+[
+"إِلَّا بِحَبْلٍ مِنَ اللَّهِ وَحَبْلٍ مِنَ النَّاسِ.",
+"Sauf par un pacte d’Allah et un pacte des hommes. (Âl ʿImrân, 3:112)",
+5890,
+1,
+[
+29,
+36,
+59,
+185
+],
+1
+],
+[
+"الْمُحَابَاةُ فِي الْعَمَلِ ظُلْمٌ.",
+"Le favoritisme au travail est une injustice.",
+5892,
+0,
+[
+726,
+2102
+],
+0
+],
+[
+"سَيَأْتِي الْمَوْتُ حَتْمًا.",
+"La mort viendra inévitablement.",
+5893,
+2,
+[
+5105
+],
+0
+],
+[
+"حَجَبَ الْجِدَارُ الشَّمْسَ عَنِ الْحَدِيقَةِ.",
+"Le mur a caché le soleil au jardin.",
+5894,
+0,
+[
+490,
+647,
+1402,
+3215
+],
+0
+],
+[
+"كَانَتْ حِجَابَةُ الْكَعْبَةِ لِبَنِي شَيْبَةَ.",
+"La garde de la Kaaba revenait aux Banû Shayba.",
+5896,
+1,
+[
+805,
+1224
+],
+0
+],
+[
+"أَقَامَ الْعَالِمُ الْحُجَّةَ عَلَى خَصْمِهِ.",
+"Le savant a établi l’argument contre son adversaire.",
+5897,
+2,
+[
+624,
+631
+],
+0
+],
+[
+"احْتَجَّ الْعُمَّالُ عَلَى قِلَّةِ الْأُجُورِ.",
+"Les ouvriers ont protesté contre la faiblesse des salaires.",
+5898,
+0,
+[
+631,
+2928,
+4825
+],
+0
+],
+[
+"جَلَسَ الطِّفْلُ فِي حِجْرِ أُمِّهِ.",
+"L’enfant s’est assis dans le giron de sa mère.",
+5899,
+3,
+[
+153,
+726,
+2075
+],
+0
+],
+[
+"وَضَعَ الْحَجَّامُ الْمِحْجَمَ عَلَى الظَّهْرِ.",
+"Le praticien de la hijâma a posé la ventouse sur le dos.",
+5900,
+2,
+[
+631
+],
+0
+],
+[
+"كَانَ افْتِتَاحُ الْمَسْجِدِ حَدَثًا كَبِيرًا.",
+"L’inauguration de la mosquée a été un grand événement.",
+5902,
+3,
+[
+399
+],
+0
+],
+[
+"أَحْدَثَتِ الرِّيحُ أَضْرَارًا.",
+"Le vent a causé des dégâts.",
+5903,
+0,
+[],
+0
+],
+[
+"هَذَا الْهَاتِفُ أَحْدَثُ مِنْ ذَلِكَ.",
+"Ce téléphone est plus récent que celui-là.",
+5904,
+2,
+[
+302,
+303,
+977
+],
+0
+],
+[
+"اسْتَحْدَثَتِ الْمَدْرَسَةُ طَرِيقَةً جَدِيدَةً.",
+"L’école a mis au point une nouvelle méthode.",
+5905,
+0,
+[
+144
+],
+0
+],
+[
+"كَثُرَتْ حَوَادِثُ السَّيَّارَاتِ.",
+"Les accidents de voiture se sont multipliés.",
+5906,
+1,
+[],
+0
+],
+[
+"كَانَ حَدُّ السَّيْفِ قَاطِعًا.",
+"Le tranchant du sabre était coupant.",
+5907,
+1,
+[
+1866
+],
+0
+],
+[
+"أَقَامَ الْقَاضِي الْحُدُودَ.",
+"Le juge a appliqué les peines légales.",
+5909,
+2,
+[
+2456
+],
+0
+],
+[
+"وَقَفَ الْجُنُودُ عَلَى حُدُودِ الْبَلَدِ.",
+"Les soldats se sont tenus aux frontières du pays.",
+5910,
+3,
+[
+631,
+1045,
+1354
+],
+0
+],
+[
+"دَخْلُهُ مَحْدُودٌ.",
+"Son revenu est limité.",
+5911,
+1,
+[],
+0
+],
+[
+"تَحَدَّى الطَّالِبُ زَمِيلَهُ فِي الْمُسَابَقَةِ.",
+"L’étudiant a défié son camarade au concours.",
+5912,
+0,
+[
+559,
+726
+],
+0
+],
+[
+"لَمْ يُجِبِ الْعَالِمُ الْمُتَحَدِّيَ.",
+"Le savant n’a pas répondu au provocateur.",
+5913,
+3,
+[
+624,
+851,
+2814
+],
+0
+],
+[
+"احْتَذَى الْوَلَدُ حَذْوَ أَبِيهِ.",
+"L’enfant a imité son père.",
+5914,
+0,
+[],
+0
+],
+[
+"حَارَبَ الْجَيْشُ الْعَدُوَّ.",
+"L’armée a combattu l’ennemi.",
+5915,
+0,
+[
+180,
+596
+],
+0
+],
+[
+"حَمَلَ الْجُنُودُ الْحِرَابَ.",
+"Les soldats ont porté les lances.",
+5916,
+2,
+[
+1354
+],
+0
+],
+[
+"وَقَفَ الْإِمَامُ فِي الْمِحْرَابِ.",
+"L’imam s’est tenu dans le mihrab.",
+5917,
+3,
+[
+726,
+1045
+],
+0
+],
+[
+"زُيِّنَتْ مَحَارِيبُ الْمَسَاجِدِ.",
+"Les mihrabs des mosquées ont été décorés.",
+5918,
+1,
+[
+400
+],
+0
+],
+[
+"حَرَّرَ الْمُسْلِمُونَ الْمَدِينَةَ.",
+"Les musulmans ont libéré la ville.",
+5919,
+0,
+[],
+0
+],
+[
+"رَفَضَ الْأَحْرَارُ الذُّلَّ.",
+"Les hommes libres ont refusé l’humiliation.",
+5920,
+1,
+[
+1710
+],
+0
+],
+[
+"لُبْسُ الْحَرِيرِ حَرَامٌ عَلَى الرِّجَالِ.",
+"Porter de la soie est interdit aux hommes.",
+5923,
+1,
+[
+631,
+833,
+1670,
+3372
+],
+0
+],
+[
+"تَوَلَّى الْجُنُودُ حِرَاسَةَ الْقَصْرِ.",
+"Les soldats ont pris en charge la garde du palais.",
+5924,
+2,
+[
+1354,
+2896
+],
+0
+],
+[
+"وَقَفَ الْأَحْرَاسُ عِنْدَ الْبَابِ.",
+"Les gardes se sont tenus à la porte.",
+5925,
+1,
+[
+648,
+1045
+],
+0
+],
+[
+"فِي «سَقَى اللَّهُ أَرْضَكَ غَيْرَ مُفْسِدِهَا» احْتِرَاسٌ.",
+"Dans « qu’Allah arrose ta terre sans la dévaster », il y a une précaution de style.",
+5926,
+6,
+[
+36,
+726,
+1810
+],
+0
+],
+[
+"قَادَ السَّيَّارَةَ بِاحْتِرَاسٍ.",
+"Il a conduit la voiture avec prudence.",
+5927,
+2,
+[
+458,
+2478
+],
+0
+],
+[
+"نَامَ الْحُرَّاسُ فِي اللَّيْلِ.",
+"Les gardiens ont dormi la nuit.",
+5928,
+1,
+[
+726,
+859,
+968
+],
+0
+],
+[
+"كَانَ الطَّالِبُ حَرِيصًا عَلَى الْوَقْتِ.",
+"L’étudiant était soucieux du temps.",
+5929,
+2,
+[
+559,
+631
+],
+0
+],
+[
+"حَرَّضَ الْخَطِيبُ النَّاسَ عَلَى الْخَيْرِ.",
+"Le prédicateur a incité les gens au bien.",
+5930,
+0,
+[
+59,
+631,
+1551
+],
+0
+],
+[
+"حَرَّفَ الْكَاذِبُ الْكَلَامَ.",
+"Le menteur a altéré les paroles.",
+5931,
+0,
+[
+2514,
+2545
+],
+0
+],
+[
+"حَفِظَ اللَّهُ الْقُرْآنَ مِنَ التَّحْرِيفِ.",
+"Allah a préservé le Coran de l’altération.",
+5932,
+4,
+[
+36,
+749
+],
+0
+],
+[
+"انْحَرَفَ الْقِطَارُ عَنْ سِكَّتِهِ.",
+"Le train a dévié de ses rails.",
+5933,
+0,
+[
+647,
+762
+],
+0
+],
+[
+"الْعَيْنُ وَالْحَاءُ مِنْ حُرُوفِ الْحَلْقِ.",
+"Le ʿayn et le ḥâ’ font partie des lettres gutturales.",
+5934,
+3,
+[],
+0
+],
+[
+"تَحَرَّكَ الْقِطَارُ.",
+"Le train a bougé.",
+5935,
+0,
+[
+762
+],
+0
+],
+[
+"لِلْمَسْجِدِ حُرْمَةٌ.",
+"La mosquée a un caractère sacré.",
+5936,
+1,
+[
+399
+],
+0
+],
+[
+"تُسَافِرُ الْمَرْأَةُ مَعَ أَحَدِ مَحَارِمِهَا.",
+"La femme voyage avec l’un de ses proches interdits au mariage.",
+5937,
+4,
+[
+888,
+1012,
+3723
+],
+0
+],
+[
+"الْأَحْرَى بِكَ أَنْ تَعْتَذِرَ.",
+"Il serait plus approprié que tu t’excuses.",
+5938,
+0,
+[],
+0
+],
+[
+"تَحَرَّى الْقَاضِي الْحَقَّ.",
+"Le juge a recherché la vérité avec soin.",
+5940,
+0,
+[
+2456
+],
+0
+],
+[
+"أَدَارَ الْأَمْرَ بِحَزْمٍ.",
+"Il a géré l’affaire avec fermeté.",
+5941,
+2,
+[],
+0
+],
+[
+"الْحَازِمُ لَا يُؤَجِّلُ عَمَلَهُ.",
+"L’homme résolu ne reporte pas son travail.",
+5942,
+0,
+[
+1091
+],
+0
+],
+[
+"أَحْزَنَهُ فِرَاقُ أَصْدِقَائِهِ.",
+"La séparation d’avec ses amis l’a attristé.",
+5943,
+0,
+[
+7291
+],
+0
+],
+[
+"نَسِيَ الرَّجُلُ أَحْزَانَهُ.",
+"L’homme a oublié ses chagrins.",
+5944,
+2,
+[
+2708
+],
+0
+],
+[
+"تُنْكَحُ الْمَرْأَةُ لِأَرْبَعٍ: لِمَالِهَا وَلِحَسَبِهَا وَجَمَالِهَا وَلِدِينِهَا.",
+"On épouse une femme pour quatre raisons : sa fortune, sa noblesse, sa beauté et sa religion. (hadith rapporté par al-Bukhârî et Muslim)",
+5945,
+4,
+[
+322,
+3723
+],
+1
+],
+[
+"حَسْبُكَ مِنَ الْكَلَامِ مَا قُلْتَ.",
+"Ce que tu as dit te suffit.",
+5947,
+0,
+[
+2545
+],
+0
+],
+[
+"جَاءَ الْأَمْرُ عَلَى غَيْرِ حُسْبَانٍ.",
+"L’affaire est arrivée sans qu’on s’y attende.",
+5948,
+4,
+[
+179,
+631
+],
+0
+],
+[
+"تَزَوَّجَ امْرَأَةً حَسِيبَةً.",
+"Il a épousé une femme de noble rang.",
+5949,
+2,
+[
+871,
+1762
+],
+0
+],
+[
+"حَارَبَ الْمُدِيرُ الْمَحْسُوبِيَّةَ.",
+"Le directeur a combattu le favoritisme.",
+5950,
+2,
+[
+3680,
+5915
+],
+0
+],
+[
+"نَظَرَ إِلَى الْمَاضِي بِحَسْرَةٍ.",
+"Il a regardé le passé avec un amer regret.",
+5951,
+3,
+[
+28,
+941,
+2636
+],
+0
+],
+[
+"لِلشَّاعِرِ حِسٌّ رَقِيقٌ.",
+"Le poète a une sensibilité délicate.",
+5952,
+1,
+[
+3804,
+4074
+],
+0
+],
+[
+"عَبَّرَ الشَّاعِرُ عَنْ أَحَاسِيسِهِ.",
+"Le poète a exprimé ses sentiments.",
+5953,
+3,
+[
+647,
+4074
+],
+0
+],
+[
+"عِنْدِي حَسَاسِيَّةٌ مِنَ الْغُبَارِ.",
+"J’ai une allergie à la poussière.",
+5954,
+1,
+[
+649,
+2276
+],
+0
+],
+[
+"فِي هَذَا الْبَيْتِ حُسْنُ تَعْلِيلٍ.",
+"Il y a une étiologie fantaisiste dans ce vers.",
+5955,
+3,
+[
+303,
+726,
+4468
+],
+0
+],
+[
+"أَحْسِنْ إِلَى جَارِكَ.",
+"Traite bien ton voisin.",
+5956,
+0,
+[
+28
+],
+0
+],
+[
+"دَرَسْنَا الْمُحَسِّنَاتِ الْبَدِيعِيَّةَ.",
+"Nous avons étudié les ornements rhétoriques.",
+5957,
+1,
+[],
+0
+],
+[
+"يَوْمُ الْحَشْرِ يَوْمٌ عَظِيمٌ.",
+"Le Jour du Rassemblement est un jour immense.",
+5959,
+1,
+[
+1069,
+2199
+],
+0
+],
+[
+"نَمَتِ الْحَشَائِشُ فِي الْحَدِيقَةِ.",
+"Les herbes ont poussé dans le jardin.",
+5960,
+1,
+[
+726,
+1402
+],
+0
+],
+[
+"لَا تَحْشُ كَلَامَكَ بِمَا لَا يُفِيدُ.",
+"Ne remplis pas tes propos de choses inutiles.",
+5961,
+1,
+[],
+0
+],
+[
+"تَحَاشَى الْوَلَدُ الْكَلْبَ.",
+"L’enfant a évité le chien.",
+5962,
+0,
+[
+2542
+],
+0
+],
+[
+"حَصَدَ الْفَلَّاحُ الْقَمْحَ.",
+"Le paysan a moissonné le blé.",
+5963,
+0,
+[
+2471
+],
+0
+],
+[
+"حَصَرَ الْمُوَظَّفُ عَدَدَ السُّكَّانِ.",
+"L’employé a dénombré les habitants.",
+5964,
+0,
+[
+1040,
+3931
+],
+0
+],
+[
+"انْحَصَرَ الْخِلَافُ فِي مَسْأَلَةٍ وَاحِدَةٍ.",
+"Le désaccord s’est limité à une seule question.",
+5965,
+0,
+[
+726,
+1013,
+3872
+],
+0
+],
+[
+"بَقِيَ الْجَيْشُ مَحْصُورًا فِي الْمَدِينَةِ.",
+"L’armée est restée cernée dans la ville.",
+5966,
+2,
+[
+180,
+726,
+1213
+],
+0
+],
+[
+"كَانَتِ الْمُحَصِّلَةُ إِيجَابِيَّةً.",
+"Le résultat a été positif.",
+5967,
+1,
+[],
+0
+],
+[
+"تَحَصَّنَ الْجُنُودُ فِي الْحِصْنِ.",
+"Les soldats se sont retranchés dans la forteresse.",
+5968,
+3,
+[
+726,
+1354,
+5971
+],
+0
+],
+[
+"حُكْمُ الزَّانِي الْمُحْصَنِ يَخْتَلِفُ عَنْ غَيْرِهِ.",
+"Le statut légal du fornicateur marié diffère de celui des autres.",
+5969,
+2,
+[
+647,
+1566
+],
+0
+],
+[
+"تَحَصَّنَ الْأَعْدَاءُ خَلْفَ الْأَسْوَارِ.",
+"Les ennemis se sont retranchés derrière les murailles.",
+5971,
+0,
+[
+4366
+],
+0
+],
+[
+"كَانَتِ الْمَدِينَةُ حَصِينَةً.",
+"La ville était fortifiée.",
+5973,
+2,
+[],
+0
+],
+[
+"تَكَلَّمَ فِي حَضْرَةِ الْأَمِيرِ.",
+"Il a parlé en présence du prince.",
+5974,
+2,
+[
+726,
+812
+],
+0
+],
+[
+"أَجَابَ الْمُحَاضِرُ عَلَى الْأَسْئِلَةِ.",
+"Le conférencier a répondu aux questions.",
+5975,
+1,
+[
+167,
+631
+],
+0
+],
+[
+"حَضَرْنَا مُحَاضَرَةً مُفِيدَةً.",
+"Nous avons assisté à une conférence utile.",
+5976,
+1,
+[
+727
+],
+0
+],
+[
+"كَانَ فِي خُطْبَتِهِ حَضٌّ عَلَى الصَّدَقَةِ.",
+"Il y avait dans son sermon une exhortation à l’aumône.",
+5977,
+3,
+[
+631,
+726,
+1975
+],
+0
+],
+[
+"ذَهَبَ الطِّفْلُ إِلَى دَارِ الْحَضَانَةِ.",
+"L’enfant est allé à la crèche.",
+5978,
+4,
+[
+28,
+1624,
+2075
+],
+0
+],
+[
+"الْخِيَانَةُ أَحَطُّ الصِّفَاتِ.",
+"La trahison est le plus vil des défauts.",
+5982,
+1,
+[
+1585
+],
+0
+],
+[
+"حَذَّرَ الْمُعَلِّمُ مِنَ الْأَفْلَامِ الْمُنْحَطَّةِ.",
+"Le maître a mis en garde contre les films dépravés.",
+5983,
+4,
+[
+627,
+3354
+],
+0
+],
+[
+"حَطَمَ الْعَدَّاءُ الرَّقْمَ الْقِيَاسِيَّ.",
+"Le coureur a battu le record.",
+5984,
+0,
+[
+352,
+7537
+],
+0
+],
+[
+"حَطَّمَ الْمَوْجُ السَّفِينَةَ.",
+"Les vagues ont fracassé le navire.",
+5985,
+0,
+[
+429,
+7748
+],
+0
+],
+[
+"تَحَطَّمَ الزُّجَاجُ.",
+"Le verre s’est brisé.",
+5986,
+0,
+[
+3844
+],
+0
+],
+[
+"يَجْتَنِبُ الْمُحْرِمُ الْمَحْظُورَاتِ.",
+"Celui qui est en état de sacralisation évite les interdits.",
+5987,
+2,
+[
+5839
+],
+0
+],
+[
+"نَالَ الْعَالِمُ حُظْوَةً عِنْدَ الْخَلِيفَةِ.",
+"Le savant a obtenu la faveur du calife.",
+5988,
+2,
+[
+624,
+648,
+5283
+],
+0
+],
+[
+"حَظِيَ الطَّالِبُ بِتَقْدِيرِ مُعَلِّمِيهِ.",
+"L’étudiant a obtenu l’estime de ses maîtres.",
+5989,
+0,
+[
+559
+],
+0
+],
+[
+"وَجَعَلَ لَكُمْ مِنْ أَزْوَاجِكُمْ بَنِينَ وَحَفَدَةً.",
+"Et Il vous a donné, par vos épouses, des enfants et des petits-enfants. (an-Naḥl, 16:72)",
+5990,
+5,
+[],
+1
+],
+[
+"حَكَى الْجَدُّ لِأَحْفَادِهِ قِصَّةً.",
+"Le grand-père a raconté une histoire à ses descendants.",
+5991,
+2,
+[
+2452,
+3429
+],
+0
+],
+[
+"يُحِبُّ جَدِّي حَفِيدَهُ.",
+"Mon grand-père aime son petit-fils.",
+5992,
+2,
+[
+182
+],
+0
+],
+[
+"الْجَائِزَةُ حَفْزٌ لِلطُّلَّابِ.",
+"Le prix est une stimulation pour les étudiants.",
+5994,
+1,
+[
+3306,
+4274
+],
+0
+],
+[
+"تَخَرَّجَ الْحُفَّاظُ مِنَ الْمَدْرَسَةِ.",
+"Ceux qui ont mémorisé le Coran ont été diplômés de l’école.",
+5995,
+1,
+[],
+0
+],
+[
+"إِنَّ رَبِّي عَلَى كُلِّ شَيْءٍ حَفِيظٌ.",
+"Mon Seigneur est certes Gardien par excellence sur toute chose. (Hûd, 11:57)",
+5996,
+5,
+[
+498,
+631,
+810
+],
+1
+],
+[
+"حَفَّ النَّاسُ بِالْعَالِمِ.",
+"Les gens ont entouré le savant.",
+5997,
+0,
+[
+59,
+624
+],
+0
+],
+[
+"عَاشَ الْعَرَبُ حِقْبَةً طَوِيلَةً فِي الْبَادِيَةِ.",
+"Les Arabes ont vécu une longue époque dans le désert.",
+5998,
+2,
+[
+570,
+726,
+2272,
+3047
+],
+0
+],
+[
+"مَرَّتْ أَحْقَابٌ عَلَى هَذِهِ الْمَدِينَةِ.",
+"Des époques se sont succédé sur cette ville.",
+5999,
+1,
+[
+304,
+631
+],
+0
+],
+[
+"الْكَذِبُ عَمَلٌ حَقِيرٌ.",
+"Le mensonge est un acte méprisable.",
+6001,
+2,
+[],
+0
+],
+[
+"حَقَّقَ الْعَالِمُ الْمَخْطُوطَ.",
+"Le savant a édité le manuscrit.",
+6003,
+0,
+[
+624
+],
+0
+],
+[
+"يَعْمَلُ الْفَلَّاحُ فِي الْحَقْلِ.",
+"Le paysan travaille dans le champ.",
+6004,
+3,
+[
+726
+],
+0
+],
+[
+"تَمَّ الصُّلْحُ حَقْنًا لِلدِّمَاءِ.",
+"La paix a été conclue pour épargner le sang.",
+6005,
+2,
+[
+3161,
+6227
+],
+0
+],
+[
+"اسْتَشَارَ الْمَلِكُ الْحُكَمَاءَ.",
+"Le roi a consulté les sages.",
+6008,
+2,
+[
+1937
+],
+0
+],
+[
+"احْتَكَمَ الْخَصْمَانِ إِلَى الْقَاضِي.",
+"Les deux adversaires ont eu recours à l’arbitrage du juge.",
+6009,
+0,
+[
+28,
+2456
+],
+0
+],
+[
+"قَبِلَ الطَّرَفَانِ التَّحْكِيمَ.",
+"Les deux parties ont accepté l’arbitrage.",
+6010,
+2,
+[],
+0
+],
+[
+"اجْتَمَعَ الْحُلَفَاءُ ضِدَّ الْعَدُوِّ.",
+"Les alliés se sont unis contre l’ennemi.",
+6011,
+1,
+[
+596,
+1338,
+2025
+],
+0
+],
+[
+"تَحَالَفَتِ الْقَبَائِلُ.",
+"Les tribus se sont alliées.",
+6012,
+0,
+[
+4734
+],
+0
+],
+[
+"الْحَلْقُ أَفْضَلُ مِنَ التَّقْصِيرِ لِلْحَاجِّ.",
+"Le rasage est préférable au raccourcissement pour le pèlerin.",
+6013,
+0,
+[
+710,
+1389
+],
+0
+],
+[
+"حَلَّقَ الشَّاعِرُ بِخَيَالِهِ.",
+"Le poète s’est envolé en imagination.",
+6014,
+0,
+[
+4074
+],
+0
+],
+[
+"حَلَّ الضُّيُوفُ فِي دَارِنَا.",
+"Les invités ont séjourné dans notre maison.",
+6015,
+0,
+[
+726,
+2045
+],
+0
+],
+[
+"لَبِسَ الْعَرِيسُ حُلَّةً جَدِيدَةً.",
+"Le marié a porté un habit neuf.",
+6016,
+2,
+[
+144,
+833
+],
+0
+],
+[
+"حَلَّلَ النَّاقِدُ أُسْلُوبَ الْكَاتِبِ.",
+"Le critique a analysé le style de l’écrivain.",
+6017,
+0,
+[
+3933
+],
+0
+],
+[
+"يَكُونُ التَّحَلُّلُ بَعْدَ رَمْيِ جَمْرَةِ الْعَقَبَةِ.",
+"La sortie de l’état de sacralisation a lieu après la lapidation de Jamrat al-ʿAqaba.",
+6018,
+1,
+[],
+0
+],
+[
+"كَتَبَ الطَّالِبُ تَحْلِيلًا لِلْقَصِيدَةِ.",
+"L’étudiant a écrit une analyse du poème.",
+6019,
+2,
+[
+559,
+7446
+],
+0
+],
+[
+"حَذَّرَ الْعُلَمَاءُ مِنَ الِانْحِلَالِ.",
+"Les savants ont mis en garde contre la dépravation.",
+6020,
+3,
+[
+2227,
+3354
+],
+0
+],
+[
+"عُرِفَ الْأَحْنَفُ بِالْحِلْمِ.",
+"Al-Aḥnaf était connu pour sa mansuétude.",
+6021,
+2,
+[],
+0
+],
+[
+"حَلَا الْجُلُوسُ فِي الْحَدِيقَةِ.",
+"Il est devenu agréable de s’asseoir dans le jardin.",
+6022,
+0,
+[
+154,
+726,
+1402
+],
+0
+],
+[
+"اسْتَحْلَى الطِّفْلُ الْعَسَلَ.",
+"L’enfant a trouvé le miel agréable.",
+6023,
+0,
+[
+2075,
+4411
+],
+0
+],
+[
+"ذَكَرَ الْخَطِيبُ مَحَامِدَ الصَّحَابَةِ.",
+"Le prédicateur a cité les qualités louables des Compagnons.",
+6025,
+2,
+[
+1551
+],
+0
+],
+[
+"لَأَنْ يَهْدِيَ اللَّهُ بِكَ رَجُلًا وَاحِدًا خَيْرٌ لَكَ مِنْ حُمْرِ النَّعَمِ.",
+"Qu’Allah guide par toi un seul homme vaut mieux pour toi que les chameaux roux. (hadith rapporté par al-Bukhârî et Muslim)",
+6026,
+9,
+[
+36
+],
+1
+],
+[
+"طَبَخَتْ أُمِّي الْحِمَّصَ.",
+"Ma mère a cuisiné des pois chiches.",
+6028,
+2,
+[],
+0
+],
+[
+"ضَحِكَ النَّاسُ مِنْ حُمْقِهِ.",
+"Les gens ont ri de sa sottise.",
+6029,
+3,
+[
+59,
+539
+],
+0
+],
+[
+"لَا تُجَادِلِ الْحَمْقَى.",
+"Ne discute pas avec les sots.",
+6030,
+2,
+[
+3217
+],
+0
+],
+[
+"حَمْلُ الْأَثْقَالِ مُتْعِبٌ.",
+"Porter des fardeaux est fatigant.",
+6031,
+0,
+[
+1279,
+3155
+],
+0
+],
+[
+"مُدَّةُ الْحَمْلِ تِسْعَةُ أَشْهُرٍ.",
+"La durée de la grossesse est de neuf mois.",
+6032,
+1,
+[
+117,
+1934,
+2616
+],
+0
+],
+[
+"حَمَلَتِ الْمَرْأَةُ بِطِفْلِهَا الْأَوَّلِ.",
+"La femme est tombée enceinte de son premier enfant.",
+6033,
+0,
+[
+3723
+],
+0
+],
+[
+"حَمَلَهُ الْخَوْفُ عَلَى الْكَذِبِ.",
+"La peur l’a amené à mentir.",
+6034,
+0,
+[
+631
+],
+0
+],
+[
+"قَادَ صَلَاحُ الدِّينِ الْحَمْلَةَ.",
+"Ṣalâḥ ad-Dîn a mené la campagne militaire.",
+6035,
+3,
+[
+2478,
+4189
+],
+0
+],
+[
+"نَقَدَ الْكِتَابَ دُونَ تَحَامُلٍ.",
+"Il a critiqué le livre sans parti pris.",
+6037,
+3,
+[
+6249,
+7892
+],
+0
+],
+[
+"حَمَّلَ الْأَبُ ابْنَهُ الْمَسْؤُولِيَّةَ.",
+"Le père a chargé son fils de la responsabilité.",
+6038,
+0,
+[],
+0
+],
+[
+"جَاءَهُ الْحِمَامُ وَهُوَ شَيْخٌ كَبِيرٌ.",
+"La mort l’a atteint alors qu’il était un vieillard.",
+6039,
+1,
+[
+789,
+994,
+1944
+],
+0
+],
+[
+"رَعَتِ الْإِبِلُ فِي الْحِمَى.",
+"Les chameaux ont pâturé dans le domaine protégé.",
+6040,
+3,
+[
+726,
+2913
+],
+0
+],
+[
+"يَوْمَ يُحْمَى عَلَيْهَا فِي نَارِ جَهَنَّمَ.",
+"Le jour où ces trésors seront portés à incandescence dans le feu de l’Enfer. (at-Tawba, 9:35)",
+6041,
+1,
+[
+166,
+726,
+964,
+1069
+],
+1
+],
+[
+"دَرَسَ الطَّالِبُ الْفِقْهَ الْحَنْبَلِيَّ.",
+"L’étudiant a étudié le fiqh hanbalite.",
+6042,
+3,
+[
+559
+],
+0
+],
+[
+"حَنِثَ الرَّجُلُ فِي يَمِينِهِ فَكَفَّرَ عَنْهَا.",
+"L’homme a violé son serment et l’a expié.",
+6043,
+0,
+[
+726
+],
+0
+],
+[
+"اتَّبَعَ أَهْلُ الْبَلَدِ الْمَذْهَبَ الْحَنَفِيَّ.",
+"Les gens du pays ont suivi l’école hanafite.",
+6044,
+4,
+[
+3704
+],
+0
+],
+[
+"الْحَنِيفِيَّةُ مِلَّةُ إِبْرَاهِيمَ.",
+"Le monothéisme pur est la religion d’Ibrâhîm.",
+6045,
+0,
+[],
+0
+],
+[
+"قَادَ السَّفِينَةَ رُبَّانٌ مُحَنَّكٌ.",
+"Un capitaine expérimenté a dirigé le navire.",
+6046,
+3,
+[
+429,
+2478
+],
+0
+],
+[
+"أَحْوَجَهُ الْفَقْرُ إِلَى النَّاسِ.",
+"La pauvreté l’a rendu dépendant des gens.",
+6047,
+0,
+[
+28,
+59,
+7332
+],
+0
+],
+[
+"دَرَسَتِ الْحُكُومَةُ احْتِيَاجَاتِ السُّكَّانِ.",
+"Le gouvernement a étudié les besoins des habitants.",
+6048,
+2,
+[
+1478,
+3931
+],
+0
+],
+[
+"وَحُورٌ عِينٌ.",
+"Et des houris aux grands yeux. (al-Wâqiʿa, 56:22)",
+6049,
+0,
+[],
+1
+],
+[
+"«مُسْرِعًا» فِي «جَاءَ مُسْرِعًا» حَالٌ.",
+"« Musriʿan » dans « il est venu en se pressant » est un complément d’état.",
+6053,
+4,
+[
+179,
+726
+],
+0
+],
+[
+"تَحَسَّنَتْ أَحْوَالُ النَّاسِ.",
+"La situation des gens s’est améliorée.",
+6054,
+1,
+[
+59
+],
+0
+],
+[
+"يَسْتَحِيلُ الْوُصُولُ قَبْلَ اللَّيْلِ.",
+"Il est impossible d’arriver avant la nuit.",
+6055,
+0,
+[
+859,
+1032
+],
+0
+],
+[
+"حَيَّرَنِي سُؤَالُهُ.",
+"Sa question m’a déconcerté.",
+6058,
+0,
+[],
+0
+],
+[
+"سَمِعْتُ الْأَذَانَ حِينَئِذٍ.",
+"C’est alors que j’ai entendu l’appel à la prière.",
+6060,
+2,
+[],
+0
+],
+[
+"يَحْيَا الْمُؤْمِنُ عَلَى الطَّاعَةِ.",
+"Le croyant vit dans l’obéissance.",
+6061,
+0,
+[
+46,
+565,
+631
+],
+0
+],
+[
+"سَكَنَ الْفُقَرَاءُ فِي أَحْيَاءٍ قَدِيمَةٍ.",
+"Les pauvres ont habité des quartiers anciens.",
+6062,
+3,
+[
+726,
+744,
+2371
+],
+0
+],
+[
+"خَبَّأَ الطِّفْلُ الْحَلْوَى.",
+"L’enfant a caché les bonbons.",
+6063,
+0,
+[
+2075,
+3451
+],
+0
+],
+[
+"رَوَى الْمُحَدِّثُ خَبَرًا عَنِ الصَّحَابَةِ.",
+"Le traditionniste a rapporté un récit des Compagnons.",
+6064,
+2,
+[
+647,
+1399
+],
+0
+],
+[
+"اشْتَرَيْتُ الْخُبْزَ مِنَ الْخَبَّازِ.",
+"J’ai acheté le pain chez le boulanger.",
+6065,
+3,
+[],
+0
+],
+[
+"قَرَأْتُ خَاتِمَةَ الْكِتَابِ.",
+"J’ai lu la conclusion du livre.",
+6066,
+1,
+[],
+0
+],
+[
+"كَانَ الطِّفْلُ خَجِلًا أَمَامَ الضُّيُوفِ.",
+"L’enfant était timide devant les invités.",
+6067,
+2,
+[
+2045,
+2075
+],
+0
+],
+[
+"حَارَبَتِ الشُّرْطَةُ الْمُخَدِّرَاتِ.",
+"La police a combattu les stupéfiants.",
+6068,
+2,
+[],
+0
+],
+[
+"خَدَعَ الثَّعْلَبُ الْغُرَابَ.",
+"Le renard a trompé le corbeau.",
+6069,
+0,
+[
+1274,
+7180
+],
+0
+],
+[
+"لَمْ تَنْجَحِ الْخُدْعَةُ.",
+"La ruse n’a pas réussi.",
+6070,
+2,
+[
+851
+],
+0
+],
+[
+"الْخِدَاعُ مِنْ صِفَاتِ الْمُنَافِقِينَ.",
+"La tromperie fait partie des traits des hypocrites.",
+6071,
+0,
+[],
+0
+],
+[
+"لَا تَنْخَدِعْ بِالْكَلَامِ الْجَمِيلِ.",
+"Ne te laisse pas tromper par les belles paroles.",
+6072,
+1,
+[
+161,
+2545
+],
+0
+],
+[
+"شَكَا الرَّجُلُ خِذْلَانَ أَصْحَابِهِ.",
+"L’homme s’est plaint de l’abandon de ses amis.",
+6073,
+2,
+[
+489
+],
+0
+],
+[
+"فَرَضَ عُمَرُ الْخَرَاجَ عَلَى الْأَرْضِ.",
+"ʿUmar a imposé le kharâj sur la terre.",
+6076,
+2,
+[
+631,
+1109,
+4650
+],
+0
+],
+[
+"تَعَلَّمَ الطَّالِبُ مَخْرَجَ حَرْفِ الْعَيْنِ.",
+"L’étudiant a appris le point d’articulation de la lettre ʿayn.",
+6077,
+2,
+[
+559
+],
+0
+],
+[
+"كَانَ ذَلِكَ أَمْرًا خَارِقًا لِلْعَادَةِ.",
+"C’était une chose extraordinaire.",
+6078,
+3,
+[
+302,
+2260
+],
+0
+],
+[
+"خَرَقَ الْعَدُوُّ الْمُعَاهَدَةَ.",
+"L’ennemi a violé le traité.",
+6079,
+0,
+[
+596
+],
+0
+],
+[
+"اخْتَرَقَ الْقِطَارُ الْجَبَلَ.",
+"Le train a traversé la montagne.",
+6080,
+0,
+[
+762
+],
+0
+],
+[
+"لَبِسَ الْأَمِيرُ ثَوْبًا مِنَ الْخَزِّ.",
+"Le prince a porté un vêtement de soie.",
+6083,
+4,
+[
+833
+],
+0
+],
+[
+"امْتَلَأَتِ الْخَزَائِنُ بِالْمَالِ.",
+"Les coffres se sont remplis d’argent.",
+6086,
+1,
+[],
+0
+],
+[
+"نَعُوذُ بِاللَّهِ مِنَ الْخِزْيِ.",
+"Nous cherchons refuge auprès d’Allah contre l’opprobre.",
+6087,
+3,
+[
+36
+],
+0
+],
+[
+"خَزِيَ الْكَاذِبُ أَمَامَ النَّاسِ.",
+"Le menteur a été humilié devant les gens.",
+6088,
+0,
+[
+59,
+2514
+],
+0
+],
+[
+"كَشَفَ التَّارِيخُ مَخَازِيَ الظَّالِمِينَ.",
+"L’histoire a dévoilé les infamies des injustes.",
+6089,
+2,
+[],
+0
+],
+[
+"سَبَّبَ الْفَيَضَانُ خَسَائِرَ كَبِيرَةً.",
+"La crue a causé de grandes pertes.",
+6090,
+2,
+[
+789,
+4723
+],
+0
+],
+[
+"تَرَفَّعَ الْكَرِيمُ عَنْ كُلِّ خَسِيسَةٍ.",
+"L’homme généreux s’est tenu au-dessus de tout acte vil.",
+6092,
+4,
+[
+647,
+810,
+6372
+],
+0
+],
+[
+"كَانَ الْقُمَاشُ خَشِنًا.",
+"Le tissu était rugueux.",
+6094,
+2,
+[],
+0
+],
+[
+"بَكَى الْعَابِدُ مِنْ خَشْيَةِ اللَّهِ.",
+"L’adorateur a pleuré par crainte d’Allah.",
+6095,
+3,
+[
+36,
+585,
+1216
+],
+0
+],
+[
+"تَكَلَّمَ الْخَطِيبُ بِاخْتِصَارٍ.",
+"Le prédicateur a parlé avec concision.",
+6097,
+2,
+[
+812,
+1551
+],
+0
+],
+[
+"لِكُلِّ لُغَةٍ خَاصِّيَّةٌ.",
+"Chaque langue a sa particularité.",
+6098,
+2,
+[
+810,
+847
+],
+0
+],
+[
+"خَصَّصَتِ الْمَدْرَسَةُ غُرْفَةً لِلْمَكْتَبَةِ.",
+"L’école a affecté une pièce à la bibliothèque.",
+6099,
+0,
+[
+674,
+795
+],
+0
+],
+[
+"تَكَلَّمْنَا فِي هَذَا الْخُصُوصِ.",
+"Nous avons parlé à ce sujet particulier.",
+6101,
+3,
+[
+303,
+726
+],
+0
+],
+[
+"«بِئْسَ الْخُلُقُ الْكَذِبُ»: «الْكَذِبُ» هُوَ الْمَخْصُوصُ بِالذَّمِّ.",
+"« Quel mauvais trait que le mensonge » : « le mensonge » est le terme visé par le blâme.",
+6102,
+5,
+[
+994,
+5568
+],
+0
+],
+[
+"«نِعْمَ الْخُلُقُ الصِّدْقُ»: «الصِّدْقُ» هُوَ الْمَخْصُوصُ بِالْمَدْحِ.",
+"« Quel beau trait que la sincérité » : « la sincérité » est le terme visé par l’éloge.",
+6103,
+5,
+[
+994
+],
+0
+],
+[
+"طَالَ الْخِصَامُ بَيْنَ الْجَارَيْنِ.",
+"La dispute entre les deux voisins s’est prolongée.",
+6104,
+1,
+[
+4308
+],
+0
+],
+[
+"اخْتَصَمَ الرَّجُلَانِ إِلَى الْقَاضِي.",
+"Les deux hommes se sont disputés devant le juge.",
+6105,
+0,
+[
+28,
+2456
+],
+0
+],
+[
+"أَنْصَفَ الْقَاضِي الْخُصُومَ.",
+"Le juge a été équitable envers les adversaires.",
+6106,
+2,
+[
+2456,
+7854
+],
+0
+],
+[
+"أَخْضَعَ الْجَيْشُ الْمُتَمَرِّدِينَ.",
+"L’armée a soumis les rebelles.",
+6107,
+0,
+[
+180
+],
+0
+],
+[
+"الَّذِي بَدَأَ بِالشَّتْمِ أَخْطَأُ.",
+"Celui qui a commencé l’insulte est le plus fautif.",
+6108,
+3,
+[
+841,
+4030
+],
+0
+],
+[
+"صَحَّحَ الْمُعَلِّمُ الْأَخْطَاءَ.",
+"Le maître a corrigé les erreurs.",
+6109,
+2,
+[
+627
+],
+0
+],
+[
+"الْخَطَّاءُونَ يَحْتَاجُونَ إِلَى التَّوْبَةِ.",
+"Ceux qui fautent souvent ont besoin du repentir.",
+6110,
+0,
+[
+28
+],
+0
+],
+[
+"تَابَ الرَّجُلُ مِنَ الْخَطِيئَةِ.",
+"L’homme s’est repenti du péché grave.",
+6111,
+3,
+[
+3164
+],
+0
+],
+[
+"اشْتَهَرَ الْخُطَبَاءُ بِالْفَصَاحَةِ.",
+"Les orateurs sont devenus célèbres pour leur éloquence.",
+6113,
+1,
+[
+1935,
+4679
+],
+0
+],
+[
+"جَاءَ الْخَاطِبُ إِلَى أَبِي الْفَتَاةِ.",
+"Le prétendant est venu chez le père de la jeune fille.",
+6114,
+1,
+[
+28,
+179,
+695
+],
+0
+],
+[
+"اخْتَطَبَ الْإِمَامُ فِي النَّاسِ.",
+"L’imam a prononcé un sermon devant les gens.",
+6115,
+0,
+[
+59,
+726
+],
+0
+],
+[
+"زَارَتِ الْمَخْطُوبَةُ أُسْرَةَ خَطِيبِهَا.",
+"La fiancée a rendu visite à la famille de son fiancé.",
+6117,
+1,
+[],
+0
+],
+[
+"كَتَبَ الشَّاعِرُ خَوَاطِرَهُ.",
+"Le poète a écrit ses pensées.",
+6120,
+2,
+[
+4074
+],
+0
+],
+[
+"أَدْرَكَ النَّاسُ خُطُورَةَ الْمَرَضِ.",
+"Les gens ont pris conscience de la gravité de la maladie.",
+6121,
+2,
+[
+59,
+1600
+],
+0
+],
+[
+"تَقَعُ هَذِهِ الْبِلَادُ عَلَى خَطِّ الِاسْتِوَاءِ.",
+"Ce pays se trouve sur l’équateur.",
+6122,
+4,
+[
+304,
+631
+],
+0
+],
+[
+"حَدَّدَ الْبَحَّارُ خَطَّ الْعَرْضِ.",
+"Le marin a déterminé le parallèle.",
+6123,
+2,
+[
+3348,
+5574
+],
+0
+],
+[
+"قَبَضَتِ الشُّرْطَةُ عَلَى عِصَابَةِ الْخَطْفِ.",
+"La police a arrêté la bande d’enlèvement.",
+6124,
+4,
+[
+631,
+7037
+],
+0
+],
+[
+"ذَهَبَ الرَّجُلُ إِلَى مَخْفَرِ الشُّرْطَةِ.",
+"L’homme est allé au poste de police.",
+6125,
+3,
+[
+28
+],
+0
+],
+[
+"يَطِيرُ الْخُفَّاشُ فِي اللَّيْلِ.",
+"La chauve-souris vole la nuit.",
+6126,
+1,
+[
+726,
+859,
+2095
+],
+0
+],
+[
+"خَفْضُ الصَّوْتِ مِنَ الْأَدَبِ.",
+"Baisser la voix fait partie de la politesse.",
+6127,
+0,
+[
+2005
+],
+0
+],
+[
+"لَاحَظْنَا انْخِفَاضَ الْحَرَارَةِ.",
+"Nous avons remarqué la baisse de la température.",
+6128,
+1,
+[
+1414
+],
+0
+],
+[
+"يَتَحَرَّكُ الْقِطُّ بِخِفَّةٍ.",
+"Le chat se déplace avec légèreté.",
+6129,
+2,
+[
+2457,
+5935
+],
+0
+],
+[
+"ضَحِكَ النَّاسُ مِنْ خِفَّةِ عَقْلِهِ.",
+"Les gens ont ri de son étourderie.",
+6130,
+3,
+[
+59,
+539
+],
+0
+],
+[
+"الرِّيشُ أَخَفُّ مِنَ الْحَجَرِ.",
+"La plume est plus légère que la pierre.",
+6131,
+1,
+[
+370
+],
+0
+],
+[
+"خَفَّفَ الطَّبِيبُ عَنِ الْمَرِيضِ أَلَمَهُ.",
+"Le médecin a allégé la douleur du malade.",
+6132,
+0,
+[
+546,
+647,
+876
+],
+0
+],
+[
+"التَّخَفُّفُ مِنَ الْأَمْتِعَةِ يُرِيحُ الْمُسَافِرَ.",
+"S’alléger de bagages soulage le voyageur.",
+6133,
+0,
+[
+428,
+5021
+],
+0
+],
+[
+"لَا تَنْظُرْ إِلَى النَّاسِ بِاسْتِخْفَافٍ.",
+"Ne regarde pas les gens avec mépris.",
+6134,
+4,
+[
+28,
+59
+],
+0
+],
+[
+"«أَنْ» فِي «عَلِمْتُ أَنْ سَيَنْجَحُ» مُخَفَّفَةٌ مِنَ الثَّقِيلَةِ.",
+"« An » dans « j’ai su qu’il réussirait » est allégée de « anna ».",
+6135,
+5,
+[
+726
+],
+0
+],
+[
+"تَعَلَّمْنَا حُكْمَ الْإِخْفَاءِ فِي التَّجْوِيدِ.",
+"Nous avons appris la règle de l’ikhfâ’ en tajwîd.",
+6138,
+2,
+[
+726,
+5863
+],
+0
+],
+[
+"دَعَا السَّجِينُ رَبَّهُ بِالْخَلَاصِ.",
+"Le prisonnier a invoqué son Seigneur pour sa délivrance.",
+6140,
+3,
+[],
+0
+],
+[
+"خَالَطَ الشَّابُّ الصَّالِحِينَ.",
+"Le jeune homme a fréquenté les gens vertueux.",
+6141,
+0,
+[
+1869
+],
+0
+],
+[
+"سَارَ الْخَلَفُ عَلَى طَرِيقِ السَّلَفِ.",
+"Les successeurs ont suivi la voie des prédécesseurs.",
+6142,
+1,
+[
+457,
+553,
+631,
+3941
+],
+0
+],
+[
+"عُيِّنَ مُدِيرٌ جَدِيدٌ خَلَفًا لِلْقَدِيمِ.",
+"Un nouveau directeur a été nommé en remplacement de l’ancien.",
+6143,
+3,
+[
+144,
+744
+],
+0
+],
+[
+"يُحَارِبُ الْعِلْمُ التَّخَلُّفَ.",
+"Le savoir combat le sous-développement.",
+6145,
+2,
+[
+5915
+],
+0
+],
+[
+"تَأَمَّلْ فِي خَلْقِ الْإِنْسَانِ.",
+"Médite sur la création de l’homme.",
+6146,
+2,
+[
+58,
+726,
+2988
+],
+0
+],
+[
+"وَجَدَ الْمُهَنْدِسُ خَلَلًا فِي الْآلَةِ.",
+"L’ingénieur a trouvé un défaut dans la machine.",
+6147,
+2,
+[
+726,
+992,
+1157
+],
+0
+],
+[
+"خَلَا الْعَابِدُ إِلَى رَبِّهِ فِي اللَّيْلِ.",
+"L’adorateur s’est isolé avec son Seigneur la nuit.",
+6148,
+0,
+[
+28,
+585,
+726,
+859
+],
+0
+],
+[
+"حَضَرَ الطُّلَّابُ مَا خَلَا وَاحِدًا.",
+"Les étudiants sont venus, excepté un seul.",
+6149,
+2,
+[
+209,
+3596,
+4274
+],
+0
+],
+[
+"حَرَّمَ الْإِسْلَامُ الْخَمْرَ.",
+"L’islam a interdit le vin.",
+6153,
+2,
+[],
+0
+],
+[
+"تُسَاعِدُ الْخَمَائِرُ عَلَى الْهَضْمِ.",
+"Les enzymes aident à la digestion.",
+6155,
+1,
+[
+631
+],
+0
+],
+[
+"كَانَ الطَّالِبُ خَامِلًا فِي الْفَصْلِ.",
+"L’étudiant était apathique en classe.",
+6156,
+2,
+[
+559,
+726
+],
+0
+],
+[
+"يُرَبِّي بَعْضُ النَّاسِ الْخَنَازِيرَ.",
+"Certaines personnes élèvent des porcs.",
+6157,
+3,
+[
+59
+],
+0
+],
+[
+"فَلَا أُقْسِمُ بِالْخُنَّسِ.",
+"Non !… Je jure par les astres qui se cachent. (at-Takwîr, 81:15)",
+6158,
+2,
+[
+756
+],
+1
+],
+[
+"خَنَقَ الدُّخَانُ الْحَاضِرِينَ.",
+"La fumée a étouffé les présents.",
+6159,
+0,
+[],
+0
+],
+[
+"اخْتَنَقَ الطِّفْلُ بِالطَّعَامِ.",
+"L’enfant s’est étouffé avec la nourriture.",
+6160,
+0,
+[
+555,
+2075
+],
+0
+],
+[
+"لَا يَحِلُّ أَكْلُ الْمُنْخَنِقَةِ.",
+"Il n’est pas permis de manger la bête étouffée.",
+6161,
+3,
+[],
+0
+],
+[
+"خَوَّفَ الْكَلْبُ الطِّفْلَ.",
+"Le chien a effrayé l’enfant.",
+6163,
+0,
+[
+2075,
+2542
+],
+0
+],
+[
+"كَانَ صَوْتُ الرَّعْدِ مُخِيفًا.",
+"Le bruit du tonnerre était effrayant.",
+6164,
+3,
+[
+3781
+],
+0
+],
+[
+"خِلْتُهُ صَادِقًا فَإِذَا هُوَ كَاذِبٌ.",
+"Je le croyais sincère, et voilà qu’il était menteur.",
+6165,
+0,
+[
+994,
+2514
+],
+0
+],
+[
+"وُضِعَ الطَّعَامُ عَلَى الْخِوَانِ.",
+"La nourriture a été posée sur la table.",
+6166,
+3,
+[
+555,
+631
+],
+0
+],
+[
+"إِنَّ اللَّهَ لَا يُحِبُّ كُلَّ خَوَّانٍ كَفُورٍ.",
+"Allah n’aime aucun traître ingrat. (al-Ḥajj, 22:38)",
+6167,
+5,
+[
+36,
+182,
+810,
+7568
+],
+1
+],
+[
+"كَانَتِ الْبُيُوتُ خَاوِيَةً.",
+"Les maisons étaient vides.",
+6168,
+2,
+[
+1242
+],
+0
+],
+[
+"لَكَ الْخِيَارُ بَيْنَ الْأَمْرَيْنِ.",
+"Tu as le choix entre les deux choses.",
+6169,
+1,
+[],
+0
+],
+[
+"تَخَيَّرْ لِنُطْفَتِكَ.",
+"Choisis bien pour ta descendance.",
+6170,
+0,
+[],
+0
+],
+[
+"فِي كَفَّارَةِ الْيَمِينِ تَخْيِيرٌ.",
+"Dans l’expiation du serment, il y a une alternative.",
+6171,
+3,
+[
+726,
+4906
+],
+0
+],
+[
+"كَانَ الْمُتَخَيَّرُ أَفْضَلَ الطُّلَّابِ.",
+"Celui qui a été choisi était le meilleur des étudiants.",
+6172,
+1,
+[
+710,
+4274
+],
+0
+],
+[
+"تَعَلَّمَتِ الْبِنْتُ الْخِيَاطَةَ.",
+"La fille a appris la couture.",
+6173,
+2,
+[
+99
+],
+0
+],
+[
+"اشْتَرَتِ الْأُمُّ خُيُوطًا مُلَوَّنَةً.",
+"La mère a acheté des fils de couleur.",
+6174,
+2,
+[],
+0
+],
+[
+"لِلشَّاعِرِ خَيَالٌ وَاسِعٌ.",
+"Le poète a une vaste imagination.",
+6176,
+1,
+[
+1024,
+4074
+],
+0
+],
+[
+"مَنْ جَرَّ ثَوْبَهُ خُيَلَاءَ لَمْ يَنْظُرِ اللَّهُ إِلَيْهِ يَوْمَ الْقِيَامَةِ.",
+"Celui qui traîne son vêtement par arrogance, Allah ne le regardera pas le Jour de la Résurrection. (hadith rapporté par al-Bukhârî et Muslim)",
+6177,
+3,
+[
+36,
+851,
+941,
+1069
+],
+1
+],
+[
+"كَانَ الْعَالِمُ دَءُوبًا عَلَى الْبَحْثِ.",
+"Le savant était assidu dans la recherche.",
+6179,
+2,
+[
+624,
+631
+],
+0
+],
+[
+"دَبَّ الطِّفْلُ عَلَى الْأَرْضِ.",
+"L’enfant a rampé par terre.",
+6180,
+0,
+[
+631,
+1109,
+2075
+],
+0
+],
+[
+"لَبِسَ الْمَلِكُ ثَوْبًا مِنَ الدِّيبَاجِ.",
+"Le roi a porté un vêtement de brocart.",
+6181,
+4,
+[
+833
+],
+0
+],
+[
+"أَدْبَرَ الْعَدُوُّ هَارِبًا.",
+"L’ennemi a tourné le dos en fuyant.",
+6182,
+0,
+[
+596
+],
+0
+],
+[
+"يُدَبِّرُ اللَّهُ أَمْرَ الْخَلْقِ.",
+"Allah règle l’affaire des créatures.",
+6184,
+0,
+[
+36
+],
+0
+],
+[
+"التَّدَبُّرُ فِي الْقُرْآنِ عِبَادَةٌ.",
+"La méditation du Coran est une adoration.",
+6185,
+0,
+[
+726,
+749,
+2113
+],
+0
+],
+[
+"تَدَبَّرَ الْعَالِمُ الْآيَاتِ.",
+"Le savant a médité les versets.",
+6186,
+0,
+[
+624,
+1161
+],
+0
+],
+[
+"يَحْتَاجُ الْبَيْتُ إِلَى حُسْنِ التَّدْبِيرِ.",
+"La maison a besoin d’une bonne gestion.",
+6187,
+4,
+[
+28,
+233
+],
+0
+],
+[
+"دَرَسَتِ الْبَنَاتُ التَّدْبِيرَ الْمَنْزِلِيَّ.",
+"Les filles ont étudié l’économie domestique.",
+6188,
+2,
+[
+928,
+1225
+],
+0
+],
+[
+"أَدْحَضَ الْعَالِمُ حُجَّةَ خَصْمِهِ.",
+"Le savant a réfuté l’argument de son adversaire.",
+6189,
+0,
+[
+624,
+3336
+],
+0
+],
+[
+"وَالْأَرْضَ بَعْدَ ذَلِكَ دَحَاهَا.",
+"Et la terre, après cela, Il l’a étendue. (an-Nâziʿât, 79:30)",
+6190,
+3,
+[
+302,
+1109
+],
+1
+],
+[
+"الْمَسَائِلُ مُتَدَاخِلَةٌ.",
+"Les questions sont imbriquées.",
+6192,
+1,
+[
+1772
+],
+0
+],
+[
+"خَرَجَ الدُّخَانُ مِنَ الْمَصْنَعِ.",
+"La fumée est sortie de l’usine.",
+6194,
+1,
+[
+2001,
+6075
+],
+0
+],
+[
+"دَرَجَ الطِّفْلُ فِي بَيْتِ جَدِّهِ.",
+"L’enfant a grandi dans la maison de son grand-père.",
+6195,
+0,
+[
+726,
+1241,
+2075
+],
+0
+],
+[
+"التَّدْرِيجُ فِي التَّعْلِيمِ مُهِمٌّ.",
+"La progressivité dans l’enseignement est importante.",
+6197,
+0,
+[
+626,
+726,
+2801
+],
+0
+],
+[
+"وَجَدَ الْغَوَّاصُ دُرَّةً.",
+"Le plongeur a trouvé une perle.",
+6198,
+2,
+[],
+0
+],
+[
+"لَبِسَ الْفَارِسُ الدِّرْعَ.",
+"Le cavalier a porté la cuirasse.",
+6199,
+2,
+[
+833
+],
+0
+],
+[
+"صَنَعَ الْحَدَّادُ الدُّرُوعَ.",
+"Le forgeron a fabriqué les cuirasses.",
+6200,
+2,
+[],
+0
+],
+[
+"لَهُ دِرَايَةٌ بِالطِّبِّ.",
+"Il a une expertise en médecine.",
+6201,
+1,
+[
+2051
+],
+0
+],
+[
+"دَسَّ اللِّصُّ الْمَالَ فِي جَيْبِهِ.",
+"Le voleur a glissé l’argent dans sa poche.",
+6202,
+0,
+[
+726
+],
+0
+],
+[
+"كَشَفَ الْأَمِيرُ الدَّسَائِسَ.",
+"Le prince a découvert les intrigues.",
+6203,
+2,
+[],
+0
+],
+[
+"دَعَّمَ الْعَالِمُ رَأْيَهُ بِالْأَدِلَّةِ.",
+"Le savant a renforcé son avis par des preuves.",
+6205,
+0,
+[
+624,
+6216
+],
+0
+],
+[
+"ادَّعَى الرَّجُلُ أَنَّهُ طَبِيبٌ.",
+"L’homme a prétendu qu’il était médecin.",
+6206,
+0,
+[
+546
+],
+0
+],
+[
+"اسْتَدْعَى الْمُدِيرُ الْمُوَظَّفَ.",
+"Le directeur a convoqué l’employé.",
+6208,
+0,
+[
+1040,
+3680
+],
+0
+],
+[
+"طَلَبَ الْقَاضِي الْبَيِّنَةَ مِنَ الْمُدَّعِي.",
+"Le juge a demandé la preuve au plaignant.",
+6209,
+4,
+[
+1248,
+2456
+],
+0
+],
+[
+"تَعِيشُ الْقُرُودُ فِي الْأَدْغَالِ.",
+"Les singes vivent dans la jungle.",
+6210,
+3,
+[
+726
+],
+0
+],
+[
+"مَا الدَّافِعُ إِلَى هَذَا الْعَمَلِ؟",
+"Quel est le motif de cet acte ?",
+6212,
+1,
+[
+28,
+303
+],
+0
+],
+[
+"حَضَرَ النَّاسُ دَفْنَ الْمَيِّتِ.",
+"Les gens ont assisté à l’enterrement du défunt.",
+6213,
+2,
+[
+59,
+209
+],
+0
+],
+[
+"دَقَّقَ الْمُعَلِّمُ فِي الْأَوْرَاقِ.",
+"Le maître a examiné minutieusement les copies.",
+6214,
+0,
+[
+627,
+726
+],
+0
+],
+[
+"أُغْلِقَتِ الدَّكَاكِينُ يَوْمَ الْعِيدِ.",
+"Les boutiques ont été fermées le jour de la fête.",
+6215,
+1,
+[
+1069
+],
+0
+],
+[
+"ذَكَرَ الْعَالِمُ الْأَدِلَّةَ مِنَ الْقُرْآنِ.",
+"Le savant a cité les preuves tirées du Coran.",
+6216,
+2,
+[
+624,
+749
+],
+0
+],
+[
+"شَرَحَ الْمُعَلِّمُ دَلَالَةَ الْكَلِمَةِ.",
+"Le maître a expliqué la signification du mot.",
+6217,
+2,
+[
+627,
+2546
+],
+0
+],
+[
+"كَانَ الْعَالِمُ مُسْتَدِلًّا بِالسُّنَّةِ.",
+"Le savant argumentait en s’appuyant sur la Sunna.",
+6218,
+2,
+[
+624
+],
+0
+],
+[
+"دَمَّرَ الزِّلْزَالُ الْمَدِينَةَ.",
+"Le séisme a détruit la ville.",
+6220,
+0,
+[],
+0
+],
+[
+"حَزِنَ النَّاسُ لِتَدْمِيرِ الْقَرْيَةِ.",
+"Les gens se sont attristés de la destruction du village.",
+6221,
+2,
+[
+59,
+2442,
+3380
+],
+0
+],
+[
+"سَقَطَتْ دَمْعَةٌ مِنْ عَيْنِهِ.",
+"Une larme est tombée de son œil.",
+6224,
+1,
+[],
+0
+],
+[
+"وَقَفَ الشَّاعِرُ عَلَى دِمَنِ الْأَحْبَابِ.",
+"Le poète s’est arrêté devant les vestiges du campement des êtres aimés.",
+6225,
+3,
+[
+631,
+1045,
+4074
+],
+0
+],
+[
+"عَلَى الْحَاجِّ الْمُتَمَتِّعِ دَمٌ.",
+"Le pèlerin qui fait le tamattuʿ doit offrir un sacrifice.",
+6226,
+3,
+[
+631,
+1389,
+7671
+],
+0
+],
+[
+"لَا تُدَنِّسْ نَفْسَكَ بِالْمَعَاصِي.",
+"Ne souille pas ton âme par les péchés.",
+6228,
+1,
+[
+2184
+],
+0
+],
+[
+"مَرَّتْ دُهُورٌ عَلَى هَذِهِ الْآثَارِ.",
+"Des âges ont passé sur ces vestiges.",
+6230,
+1,
+[
+304,
+631
+],
+0
+],
+[
+"أَصَابَتْهُ الدَّهْشَةُ.",
+"La stupéfaction l’a saisi.",
+6231,
+1,
+[],
+0
+],
+[
+"أَدْهَشَنَا جَمَالُ الْمَكَانِ.",
+"La beauté du lieu nous a étonnés.",
+6232,
+0,
+[
+822
+],
+0
+],
+[
+"وَكَأْسًا دِهَاقًا.",
+"Et une coupe débordante. (an-Naba’, 78:34)",
+6233,
+1,
+[],
+1
+],
+[
+"دَهَتْهُمْ مُصِيبَةٌ عَظِيمَةٌ.",
+"Un immense malheur les a frappés.",
+6234,
+0,
+[
+4202
+],
+0
+],
+[
+"اشْتَهَرَ عَمْرُو بْنُ الْعَاصِ بِالدَّهَاءِ.",
+"ʿAmr ibn al-ʿÂṣ était célèbre pour sa ruse habile.",
+6235,
+4,
+[
+96,
+1935
+],
+0
+],
+[
+"جَلَسْنَا تَحْتَ الدَّوْحِ.",
+"Nous nous sommes assis sous les grands arbres.",
+6236,
+2,
+[
+112
+],
+0
+],
+[
+"بُنِيَتْ دُورٌ جَدِيدَةٌ لِلْأَيْتَامِ.",
+"De nouvelles maisons ont été construites pour les orphelins.",
+6238,
+1,
+[
+144,
+8165
+],
+0
+],
+[
+"تَأَخَّرَتِ الدَّوْرَةُ الشَّهْرِيَّةُ.",
+"Les règles ont été en retard.",
+6239,
+1,
+[],
+0
+],
+[
+"عَادَ الْمُسَافِرُونَ إِلَى دِيَارِهِمْ.",
+"Les voyageurs sont retournés dans leurs demeures.",
+6240,
+3,
+[
+28
+],
+0
+],
+[
+"نَسْأَلُ اللَّهَ خَيْرَ الدَّارَيْنِ.",
+"Nous demandons à Allah le bien des deux demeures (ce monde et l’au-delà).",
+6242,
+3,
+[
+36
+],
+0
+],
+[
+"لَا يَكُونُ الْمَالُ دُولَةً بَيْنَ الْأَغْنِيَاءِ.",
+"Que la richesse ne circule pas seulement entre les riches.",
+6244,
+3,
+[
+2302
+],
+0
+],
+[
+"دَاوَلَ الْأَعْضَاءُ الْمَسْأَلَةَ.",
+"Les membres ont débattu de la question.",
+6245,
+0,
+[
+3872
+],
+0
+],
+[
+"لَا يَدُومُ شَيْءٌ.",
+"Rien ne dure.",
+6246,
+1,
+[
+498
+],
+0
+],
+[
+"أَحَبُّ الْأَعْمَالِ إِلَى اللَّهِ أَدْوَمُهَا وَإِنْ قَلَّ.",
+"Les œuvres les plus aimées d’Allah sont les plus constantes, même si elles sont modestes. (hadith rapporté par al-Bukhârî et Muslim)",
+6247,
+4,
+[
+28,
+36,
+2242,
+2467
+],
+1
+],
+[
+"دَوَّنَ الطَّالِبُ مُلَاحَظَاتِهِ.",
+"L’étudiant a consigné ses notes.",
+6249,
+0,
+[
+559
+],
+0
+],
+[
+"سَمِعْنَا دَوِيَّ الْمَدَافِعِ.",
+"Nous avons entendu le grondement des canons.",
+6250,
+1,
+[],
+0
+],
+[
+"سُمِعَ صَوْتُ انْفِجَارٍ مُدَوٍّ.",
+"On a entendu le bruit d’une explosion retentissante.",
+6251,
+3,
+[],
+0
+],
+[
+"دَاوَى الطَّبِيبُ الْمَرِيضَ.",
+"Le médecin a soigné le malade.",
+6252,
+0,
+[
+546,
+876
+],
+0
+],
+[
+"وَقَعَتْ ذُبَابَةٌ فِي الشَّرَابِ.",
+"Une mouche est tombée dans la boisson.",
+6253,
+1,
+[
+470,
+726
+],
+0
+],
+[
+"ذَبَّحَ فِرْعَوْنُ أَبْنَاءَ بَنِي إِسْرَائِيلَ.",
+"Pharaon a massacré les fils des Banû Isrâ’îl.",
+6254,
+0,
+[
+1224,
+1226,
+2343
+],
+0
+],
+[
+"الْعَمَلُ الصَّالِحُ ذُخْرٌ لِلْآخِرَةِ.",
+"La bonne œuvre est un trésor pour l’au-delà.",
+6255,
+2,
+[
+522,
+1094
+],
+0
+],
+[
+"ذَخَرَ الْفَلَّاحُ الْقَمْحَ لِلشِّتَاءِ.",
+"Le paysan a mis du blé en réserve pour l’hiver.",
+6256,
+0,
+[
+464,
+2471
+],
+0
+],
+[
+"وَهُوَ الَّذِي ذَرَأَكُمْ فِي الْأَرْضِ.",
+"C’est Lui qui vous a disséminés sur la terre. (al-Mu’minûn, 23:79)",
+6257,
+2,
+[
+726,
+841,
+994,
+1109
+],
+1
+],
+[
+"غَطَّى الثَّلْجُ ذُرَا الْجِبَالِ.",
+"La neige a couvert les sommets des montagnes.",
+6258,
+2,
+[
+1292,
+2292
+],
+0
+],
+[
+"قَبِلَ الْحُكْمَ بِإِذْعَانٍ.",
+"Il a accepté le jugement avec soumission.",
+6260,
+2,
+[],
+0
+],
+[
+"ادَّكَرَ الرَّجُلُ بَعْدَ زَمَنٍ طَوِيلٍ.",
+"L’homme s’est souvenu après longtemps.",
+6261,
+0,
+[
+570,
+1757
+],
+0
+],
+[
+"تَذَكَّرَ الطَّالِبُ الْجَوَابَ.",
+"L’étudiant s’est rappelé la réponse.",
+6262,
+0,
+[
+559,
+3295
+],
+0
+],
+[
+"وَلَدَتِ الشَّاةُ ذُكُورًا.",
+"La brebis a mis bas des mâles.",
+6263,
+2,
+[
+1942
+],
+0
+],
+[
+"غَابَتْ ذُكَاءُ خَلْفَ الْجَبَلِ.",
+"Le soleil a disparu derrière la montagne.",
+6264,
+1,
+[],
+0
+],
+[
+"ذَكَّى الْجَزَّارُ الشَّاةَ.",
+"Le boucher a égorgé rituellement la brebis.",
+6265,
+0,
+[
+1942,
+3236
+],
+0
+],
+[
+"عَاشَ الْأَسِيرُ فِي ذِلَّةٍ.",
+"Le captif a vécu dans l’humiliation.",
+6267,
+3,
+[
+726,
+2272,
+2960
+],
+0
+],
+[
+"ذَلَّلَ الْمُعَلِّمُ الصُّعُوبَاتِ لِلطُّلَّابِ.",
+"Le maître a aplani les difficultés pour les étudiants.",
+6268,
+0,
+[
+627,
+4274
+],
+0
+],
+[
+"خَتَمَ الشَّاعِرُ بَيْتَهُ بِتَذْيِيلٍ.",
+"Le poète a conclu son vers par un tadhyîl.",
+6269,
+3,
+[
+4074
+],
+0
+],
+[
+"هُوَ الَّذِي جَعَلَ لَكُمُ الْأَرْضَ ذَلُولًا.",
+"C’est Lui qui vous a soumis la terre. (al-Mulk, 67:15)",
+6270,
+5,
+[
+841,
+994,
+1109
+],
+1
+],
+[
+"لَمْ يَسْلَمْ مِنْ ذَمِّ النَّاسِ.",
+"Il n’a pas échappé au blâme des gens.",
+6271,
+3,
+[
+59,
+851
+],
+0
+],
+[
+"ذَمَّ الشَّاعِرُ الْبُخْلَ.",
+"Le poète a blâmé l’avarice.",
+6272,
+0,
+[
+4074
+],
+0
+],
+[
+"عَاشَ أَهْلُ الذِّمَّةِ فِي أَمَانٍ.",
+"Les protégés ont vécu en sécurité.",
+6273,
+2,
+[
+726,
+2272,
+2993
+],
+0
+],
+[
+"ذَهَبَ كَلَامُهُ مَثَلًا.",
+"Sa parole est devenue proverbiale.",
+6274,
+0,
+[],
+0
+],
+[
+"كَانَتِ النَّتِيجَةُ مُذْهِلَةً.",
+"Le résultat était stupéfiant.",
+6276,
+2,
+[
+919
+],
+0
+],
+[
+"تَعْلَقُ الْأَفْكَارُ فِي الْأَذْهَانِ.",
+"Les idées restent dans les esprits.",
+6277,
+3,
+[
+726,
+2217,
+2375
+],
+0
+],
+[
+"قَامَ الْجُنُودُ بِالذَّوْدِ عَنِ الْوَطَنِ.",
+"Les soldats ont assuré la défense de la patrie.",
+6278,
+2,
+[
+647,
+1354,
+2858
+],
+0
+],
+[
+"لِلْكَاتِبِ ذَوْقٌ رَفِيعٌ.",
+"L’écrivain a un goût raffiné.",
+6279,
+1,
+[],
+0
+],
+[
+"لِلتَّمْرِ مَذَاقٌ حُلْوٌ.",
+"La datte a une saveur sucrée.",
+6281,
+1,
+[
+1269,
+3447
+],
+0
+],
+[
+"كَانَ أَبُو بَكْرٍ رَأْسَ الْمُسْلِمِينَ بَعْدَ النَّبِيِّ ﷺ.",
+"Abû Bakr était le chef des musulmans après le Prophète ﷺ.",
+6282,
+3,
+[
+917
+],
+0
+],
+[
+"تَوَلَّى أَخِي رِيَاسَةَ الْجَمْعِيَّةِ.",
+"Mon frère a pris la présidence de l’association.",
+6283,
+2,
+[
+2896,
+3269
+],
+0
+],
+[
+"كَشَفَ الرَّادَارُ الطَّائِرَةَ.",
+"Le radar a détecté l’avion.",
+6284,
+1,
+[
+575
+],
+0
+],
+[
+"عَامَلَ الضُّعَفَاءَ بِرَأْفَةٍ.",
+"Il a traité les faibles avec compassion.",
+6285,
+2,
+[
+4234
+],
+0
+],
+[
+"فَرِحْنَا بِرُؤْيَةِ الْهِلَالِ.",
+"Nous nous sommes réjouis de voir le croissant de lune.",
+6286,
+1,
+[],
+0
+],
+[
+"رُبَّمَا يَنْزِلُ الْمَطَرُ غَدًا.",
+"Il pleuvra peut-être demain.",
+6287,
+0,
+[
+2637
+],
+0
+],
+[
+"كَانَ الْقَائِدُ رَابِطَ الْجَأْشِ.",
+"Le chef était imperturbable.",
+6288,
+2,
+[
+2479
+],
+0
+],
+[
+"نَجَاحُكَ مُرْتَبِطٌ بِجُهْدِكَ.",
+"Ta réussite est liée à ton effort.",
+6289,
+1,
+[],
+0
+],
+[
+"كَانَ كَلَامُ الْخَطِيبِ مُتَرَابِطًا.",
+"Le discours du prédicateur était cohérent.",
+6290,
+3,
+[
+1551,
+5009
+],
+0
+],
+[
+"يُعَانِي جَدِّي مِنَ الرَّبْوِ.",
+"Mon grand-père souffre d’asthme.",
+6292,
+3,
+[],
+0
+],
+[
+"رَبَا الزَّرْعُ بَعْدَ الْمَطَرِ.",
+"Les cultures ont crû après la pluie.",
+6293,
+0,
+[
+1743,
+2637
+],
+0
+],
+[
+"رِبَا النَّسِيئَةِ حَرَامٌ.",
+"L’usure par délai est interdite.",
+6294,
+0,
+[
+3372
+],
+0
+],
+[
+"بَيْعُ الذَّهَبِ بِالذَّهَبِ مَعَ الزِّيَادَةِ رِبَا الْفَضْلِ.",
+"Vendre de l’or contre de l’or avec un excédent est de l’usure par excédent.",
+6295,
+5,
+[
+888
+],
+0
+],
+[
+"قُسِّمَ الْمَالُ أَرْبَاعًا.",
+"L’argent a été partagé en quarts.",
+6296,
+2,
+[],
+0
+],
+[
+"أَرْبَى التَّاجِرُ فِي تِجَارَتِهِ فَخَسِرَ الْبَرَكَةَ.",
+"Le commerçant a pratiqué l’usure dans son commerce et a perdu la bénédiction.",
+6297,
+0,
+[
+726,
+3149
+],
+0
+],
+[
+"ذَمَّ النَّاسُ الْمُرَابِيَ.",
+"Les gens ont blâmé l’usurier.",
+6298,
+2,
+[
+59
+],
+0
+],
+[
+"اعْتَنَتِ الْمُرَبِّيَةُ بِالْأَطْفَالِ.",
+"L’éducatrice a pris soin des enfants.",
+6299,
+1,
+[
+2076
+],
+0
+],
+[
+"نَالَ الضَّابِطُ رُتْبَةً عَالِيَةً.",
+"L’officier a obtenu un rang élevé.",
+6300,
+2,
+[
+4479,
+5283
+],
+0
+],
+[
+"بَلَغَ الْعَالِمُ مَرْتَبَةً رَفِيعَةً.",
+"Le savant a atteint un rang élevé.",
+6301,
+2,
+[
+624,
+1219
+],
+0
+],
+[
+"ظَهَرَ رُجْحَانُ هَذَا الرَّأْيِ.",
+"La prépondérance de cet avis est apparue.",
+6302,
+1,
+[
+303,
+316
+],
+0
+],
+[
+"رَجَعَهُ أَبُوهُ إِلَى الْبَيْتِ.",
+"Son père l’a ramené à la maison.",
+6303,
+0,
+[
+28
+],
+0
+],
+[
+"انْتَظَرْنَا رُجُوعَ الْمُسَافِرِ.",
+"Nous avons attendu le retour du voyageur.",
+6307,
+1,
+[
+428
+],
+0
+],
+[
+"خَرَجَ الْحُجَّاجُ رِجَالًا وَرُكْبَانًا.",
+"Les pèlerins sont partis à pied et à monture.",
+6308,
+2,
+[
+1390,
+6075
+],
+0
+],
+[
+"كَانَ لِلْبَلَدِ رِجَالَاتٌ عُظَمَاءُ.",
+"Le pays a eu de grands hommes.",
+6309,
+2,
+[],
+0
+],
+[
+"تَرَجَّلَ الْفَارِسُ عَنْ فَرَسِهِ.",
+"Le cavalier a mis pied à terre.",
+6310,
+0,
+[
+647
+],
+0
+],
+[
+"يُقِيمُ الْقَاضِي حَدَّ الرَّجْمِ بِشُرُوطِهِ.",
+"Le juge applique la peine de lapidation selon ses conditions.",
+6311,
+3,
+[
+2456
+],
+0
+],
+[
+"قَرَّرَ الْمُدِيرُ إِرْجَاءَ الِاجْتِمَاعِ.",
+"Le directeur a décidé l’ajournement de la réunion.",
+6312,
+2,
+[
+754,
+3265,
+3680
+],
+0
+],
+[
+"قَضَى عُمُرَهُ فِي التَّرْحَالِ.",
+"Il a passé sa vie en pérégrinations.",
+6313,
+3,
+[
+726
+],
+0
+],
+[
+"كَانَ ابْنُ بَطُّوطَةَ رَحَّالَةً مَشْهُورًا.",
+"Ibn Baṭṭûṭa était un grand voyageur célèbre.",
+6314,
+3,
+[
+97
+],
+0
+],
+[
+"حَانَ وَقْتُ الرَّحِيلِ.",
+"L’heure du départ est arrivée.",
+6315,
+2,
+[
+238
+],
+0
+],
+[
+"يَنْمُو الْجَنِينُ فِي الرَّحِمِ.",
+"Le fœtus grandit dans l’utérus.",
+6316,
+3,
+[
+726,
+1358,
+2766
+],
+0
+],
+[
+"أَشِدَّاءُ عَلَى الْكُفَّارِ رُحَمَاءُ بَيْنَهُمْ.",
+"Durs envers les mécréants, miséricordieux entre eux. (al-Fatḥ, 48:29)",
+6317,
+3,
+[
+631
+],
+1
+],
+[
+"عَاشَ أَهْلُ الْقَرْيَةِ فِي تَرَاحُمٍ.",
+"Les villageois ont vécu dans la compassion mutuelle.",
+6318,
+4,
+[
+726,
+2272,
+2442
+],
+0
+],
+[
+"قَدَّمَ الْمُتَّهَمُ طَلَبَ اسْتِرْحَامٍ.",
+"L’accusé a présenté une demande de grâce.",
+6319,
+3,
+[],
+0
+],
+[
+"عَاشَ النَّاسُ فِي رَخَاءٍ.",
+"Les gens ont vécu dans la prospérité.",
+6320,
+3,
+[
+59,
+726,
+2272
+],
+0
+],
+[
+"اشْتَكَى الزَّبَائِنُ مِنْ رَدَاءَةِ الْبِضَاعَةِ.",
+"Les clients se sont plaints de la mauvaise qualité de la marchandise.",
+6321,
+3,
+[
+3084,
+4096
+],
+0
+],
+[
+"كَانَ رَدُّ الْهَدِيَّةِ سَبَبًا لِلْحُزْنِ.",
+"Le rejet du cadeau a été une cause de tristesse.",
+6322,
+1,
+[
+2790
+],
+0
+],
+[
+"قَاتَلَ أَبُو بَكْرٍ أَهْلَ الرِّدَّةِ.",
+"Abû Bakr a combattu les apostats.",
+6323,
+4,
+[
+4735
+],
+0
+],
+[
+"ارْتَدَّ السَّهْمُ إِلَى صَاحِبِهِ.",
+"La flèche est revenue vers son lanceur.",
+6324,
+0,
+[
+28,
+3987
+],
+0
+],
+[
+"الْمَوْتُ أَمْرٌ لَا مَرَدَّ لَهُ.",
+"La mort est une chose inéluctable.",
+6326,
+2,
+[
+5105
+],
+0
+],
+[
+"دَعَا الْعُلَمَاءُ الْمُرْتَدَّ إِلَى التَّوْبَةِ.",
+"Les savants ont appelé l’apostat au repentir.",
+6327,
+2,
+[
+28,
+2227
+],
+0
+],
+[
+"الْعُقُوبَةُ تَرْدَعُ الْمُجْرِمِينَ.",
+"La punition dissuade les criminels.",
+6328,
+1,
+[
+4453
+],
+0
+],
+[
+"تَتْبَعُهَا الرَّادِفَةُ.",
+"Que suivra le second souffle. (an-Nâziʿât, 79:7)",
+6329,
+1,
+[],
+1
+],
+[
+"طَوَى الرَّجُلُ رُدْنَ قَمِيصِهِ.",
+"L’homme a retroussé la manche de sa chemise.",
+6330,
+2,
+[],
+0
+],
+[
+"ارْتَدَى الطَّالِبُ ثَوْبًا أَبْيَضَ.",
+"L’étudiant a revêtu un vêtement blanc.",
+6331,
+0,
+[
+559
+],
+0
+],
+[
+"لَا تُؤْكَلُ الْمُتَرَدِّيَةُ.",
+"La bête morte d’une chute ne se mange pas.",
+6332,
+2,
+[],
+0
+],
+[
+"الْأَرْزَاقُ بِيَدِ اللَّهِ.",
+"Les subsistances sont dans la main d’Allah.",
+6333,
+0,
+[
+36
+],
+0
+],
+[
+"رَسَخَ الْإِيمَانُ فِي قَلْبِهِ.",
+"La foi s’est enracinée dans son cœur.",
+6334,
+0,
+[
+726
+],
+0
+],
+[
+"كَانَ الْعَالِمُ رَاسِخًا فِي الْعِلْمِ.",
+"Le savant était ferme dans la science.",
+6335,
+2,
+[
+624,
+726
+],
+0
+],
+[
+"عُرِفَ بِرُسُوخِ الْقَدَمِ فِي الْفِقْهِ.",
+"Il était connu pour sa fermeté en fiqh.",
+6336,
+1,
+[
+726
+],
+0
+],
+[
+"تَعْمَلُ الْمَدْرَسَةُ عَلَى تَرْسِيخِ الْقِيَمِ.",
+"L’école œuvre à consolider les valeurs.",
+6337,
+3,
+[
+631
+],
+0
+],
+[
+"أَرْسَلَ الصَّيَّادُ الطَّائِرَ.",
+"Le chasseur a lâché l’oiseau.",
+6338,
+0,
+[
+2011,
+6929
+],
+0
+],
+[
+"عُلِّقَتْ رُسُومُ الْأَطْفَالِ عَلَى الْجِدَارِ.",
+"Les dessins des enfants ont été accrochés au mur.",
+6340,
+1,
+[
+631,
+2076,
+3215
+],
+0
+],
+[
+"أَرْسَى الْعَدْلُ الْأَمْنَ فِي الْبِلَادِ.",
+"La justice a établi la sécurité dans le pays.",
+6341,
+0,
+[
+726
+],
+0
+],
+[
+"بَلَغَ الشَّابُّ الرُّشْدَ.",
+"Le jeune homme a atteint la maturité.",
+6342,
+2,
+[
+1219,
+1869
+],
+0
+],
+[
+"عُمَرُ بْنُ عَبْدِ الْعَزِيزِ خَلِيفَةٌ رَاشِدٌ.",
+"ʿUmar ibn ʿAbd al-ʿAzîz est un calife bien guidé.",
+6343,
+5,
+[
+96,
+2170,
+3588
+],
+0
+],
+[
+"نَسْأَلُ اللَّهَ الرَّشَادَ.",
+"Nous demandons à Allah la bonne voie.",
+6344,
+2,
+[
+36
+],
+0
+],
+[
+"اسْتَرْشَدَ الطَّالِبُ بِرَأْيِ أُسْتَاذِهِ.",
+"L’étudiant a demandé conseil à son professeur.",
+6345,
+0,
+[
+316,
+559
+],
+0
+],
+[
+"رَصَدَ الْعُلَمَاءُ حَرَكَةَ النُّجُومِ.",
+"Les savants ont observé le mouvement des étoiles.",
+6347,
+0,
+[
+2227,
+2686
+],
+0
+],
+[
+"يَعْمَلُ أَخِي فِي الْإِرْصَادِ الْجَوِّيِّ.",
+"Mon frère travaille à la surveillance météorologique.",
+6348,
+3,
+[
+178,
+726
+],
+0
+],
+[
+"كَانَ الشَّيْخُ رَجُلًا رَصِينًا.",
+"Le vieil homme était un homme posé.",
+6350,
+3,
+[],
+0
+],
+[
+"اشْتَهَرَ أُسْلُوبُهُ بِالرَّصَانَةِ.",
+"Son style était célèbre pour sa fermeté.",
+6351,
+2,
+[
+1935
+],
+0
+],
+[
+"أَرْضَعَتِ الْمَرَاضِعُ الْأَطْفَالَ.",
+"Les nourrices ont allaité les enfants.",
+6352,
+1,
+[
+1695,
+2076
+],
+0
+],
+[
+"ارْتَضَى النَّاسُ حُكْمَ الْقَاضِي.",
+"Les gens ont agréé le jugement du juge.",
+6354,
+0,
+[
+59,
+2456
+],
+0
+],
+[
+"ارْتَطَمَتِ السَّفِينَةُ بِالصَّخْرَةِ.",
+"Le navire a heurté le rocher.",
+6355,
+0,
+[
+429,
+6741
+],
+0
+],
+[
+"نُصِرْتُ بِالرُّعْبِ مَسِيرَةَ شَهْرٍ.",
+"J’ai été secouru par la terreur (inspirée à l’ennemi) à un mois de marche. (hadith rapporté par al-Bukhârî et Muslim)",
+6356,
+1,
+[
+494
+],
+1
+],
+[
+"رَعَبَ الرَّعْدُ الْأَطْفَالَ.",
+"Le tonnerre a terrifié les enfants.",
+6357,
+0,
+[
+2076,
+3781
+],
+0
+],
+[
+"عَدَلَ الْحَاكِمُ بَيْنَ رَعَايَاهُ.",
+"Le gouvernant a été juste envers ses sujets.",
+6359,
+3,
+[],
+0
+],
+[
+"حَقَّقَ اللَّهُ لَهُ الرِّغَابَ.",
+"Allah a exaucé ses désirs.",
+6361,
+3,
+[
+36
+],
+0
+],
+[
+"لَا إِرْغَامَ فِي هَذَا الْأَمْرِ.",
+"Il n’y a pas de contrainte dans cette affaire.",
+6362,
+1,
+[
+303,
+726
+],
+0
+],
+[
+"يَصُبُّ الرَّافِدُ فِي النَّهْرِ.",
+"L’affluent se jette dans le fleuve.",
+6363,
+1,
+[
+726,
+1948
+],
+0
+],
+[
+"كَانَتِ الرِّفَادَةُ لِبَنِي هَاشِمٍ.",
+"L’approvisionnement des pèlerins revenait aux Banû Hâshim.",
+6364,
+1,
+[
+1224
+],
+0
+],
+[
+"لِلنِّيلِ رَوَافِدُ كَثِيرَةٌ.",
+"Le Nil a de nombreux affluents.",
+6365,
+1,
+[
+796
+],
+0
+],
+[
+"رَفْرَفَتِ الرَّايَةُ فَوْقَ الْقَلْعَةِ.",
+"L’étendard a flotté au-dessus de la citadelle.",
+6366,
+0,
+[
+725,
+3835,
+7500
+],
+0
+],
+[
+"قُوبِلَ طَلَبُهُ بِالرَّفْضِ.",
+"Sa demande a essuyé un refus.",
+6367,
+2,
+[],
+0
+],
+[
+"طَالَبَ الْعُمَّالُ بِرَفْعِ الْأُجُورِ.",
+"Les ouvriers ont réclamé une hausse des salaires.",
+6368,
+2,
+[
+559,
+2928
+],
+0
+],
+[
+"رَفَعَ اللَّهُ دَرَجَةَ الْعُلَمَاءِ.",
+"Allah a élevé le rang des savants.",
+6369,
+0,
+[
+36,
+275,
+2227
+],
+0
+],
+[
+"الْعِلْمُ سَبَبُ الرِّفْعَةِ.",
+"Le savoir est une cause d’élévation.",
+6371,
+2,
+[],
+0
+],
+[
+"حَسَّنَتِ الْبَلَدِيَّةُ الْمَرَافِقَ الْعَامَّةَ.",
+"La municipalité a amélioré les services publics.",
+6375,
+2,
+[
+4496
+],
+0
+],
+[
+"رَفُهَ النَّاسُ بَعْدَ الْفَقْرِ.",
+"Les gens ont vécu dans l’aisance après la pauvreté.",
+6377,
+0,
+[
+59,
+7332
+],
+0
+],
+[
+"أَصْبَحَتْ حَيَاتُهُمْ أَرْفَهَ مِنْ قَبْلُ.",
+"Leur vie est devenue plus aisée qu’avant.",
+6378,
+2,
+[],
+0
+],
+[
+"يَعِيشُ النَّاسُ فِي رَفَاهَةٍ.",
+"Les gens vivent dans le bien-être.",
+6379,
+3,
+[
+59,
+726,
+2272
+],
+0
+],
+[
+"لَيْسَتِ الرَّفَاهِيَةُ هَدَفَ الْمُؤْمِنِ.",
+"Le confort n’est pas le but du croyant.",
+6380,
+1,
+[
+46,
+2788
+],
+0
+],
+[
+"كَرِهَ الشَّيْخُ الرَّقْصَ.",
+"Le vieil homme a désapprouvé la danse.",
+6383,
+2,
+[],
+0
+],
+[
+"كَتَبَ الصَّحَابَةُ الْقُرْآنَ عَلَى الرِّقَاعِ.",
+"Les Compagnons ont écrit le Coran sur des morceaux de cuir.",
+6384,
+4,
+[
+631,
+749
+],
+0
+],
+[
+"تَكَلَّمَ بِرِقَّةٍ.",
+"Il a parlé avec délicatesse.",
+6385,
+1,
+[
+812
+],
+0
+],
+[
+"يُرَقِّقُ الْقَارِئُ حَرْفَ الرَّاءِ فِي بَعْضِ الْمَوَاضِعِ.",
+"Le récitateur prononce le râ’ léger dans certains cas.",
+6386,
+0,
+[
+726,
+2429
+],
+0
+],
+[
+"الرُّقْيَةُ الشَّرْعِيَّةُ تَكُونُ بِالْقُرْآنِ.",
+"La ruqya légale se fait avec le Coran.",
+6387,
+0,
+[
+749,
+2557
+],
+0
+],
+[
+"ارْتَقَى الْمُتَسَلِّقُ الْجَبَلَ.",
+"Le grimpeur est monté sur la montagne.",
+6388,
+0,
+[],
+0
+],
+[
+"ارْتَكَبَ الرَّجُلُ ذَنْبًا ثُمَّ تَابَ.",
+"L’homme a commis un péché puis s’est repenti.",
+6389,
+0,
+[
+3164
+],
+0
+],
+[
+"«عَبْدُ اللَّهِ» اسْمٌ مُرَكَّبٌ.",
+"« ʿAbd Allâh » est un nom composé.",
+6391,
+3,
+[
+36
+],
+0
+],
+[
+"وَصَلَ الرُّكْبَانُ إِلَى مَكَّةَ.",
+"Les cavaliers sont arrivés à La Mecque.",
+6392,
+1,
+[
+28
+],
+0
+],
+[
+"«بَعْلَبَكُّ» تَرْكِيبٌ مَزْجِيٌّ.",
+"« Baʿlabakk » est un composé par fusion.",
+6393,
+1,
+[],
+0
+],
+[
+"دَرَسْنَا التَّرَاكِيبَ النَّحْوِيَّةَ.",
+"Nous avons étudié les structures grammaticales.",
+6394,
+1,
+[],
+0
+],
+[
+"لِلطَّائِفِينَ وَالْعَاكِفِينَ وَالرُّكَّعِ السُّجُودِ.",
+"Pour ceux qui tournent autour, ceux qui y font retraite, ceux qui s’inclinent et se prosternent. (al-Baqara, 2:125)",
+6396,
+2,
+[
+401
+],
+1
+],
+[
+"أَدَّى تَرَاكُمُ الثُّلُوجِ إِلَى إِغْلَاقِ الطَّرِيقِ.",
+"L’accumulation des neiges a entraîné la fermeture de la route.",
+6397,
+1,
+[
+28,
+553,
+3186
+],
+0
+],
+[
+"لَا يَكُنْ رُكُونُكَ إِلَى الدُّنْيَا.",
+"Ne te laisse pas pencher vers ce bas monde.",
+6398,
+2,
+[
+28,
+1619
+],
+0
+],
+[
+"حَمَلَ الْفُرْسَانُ الرِّمَاحَ.",
+"Les cavaliers ont porté les lances.",
+6399,
+2,
+[
+4647
+],
+0
+],
+[
+"لَمْ يَبْقَ مِنَ النَّارِ إِلَّا الرَّمَادُ.",
+"Il ne restait du feu que la cendre.",
+6400,
+5,
+[
+29,
+851,
+964
+],
+0
+],
+[
+"مَشَى حَافِيًا عَلَى الرَّمْضَاءِ.",
+"Il a marché pieds nus sur le sol brûlant.",
+6403,
+3,
+[
+631,
+886
+],
+0
+],
+[
+"الرَّمَلُ سُنَّةٌ فِي طَوَافِ الْقُدُومِ.",
+"Le pas pressé est une sunna lors de la circumambulation d’arrivée.",
+6404,
+0,
+[
+568,
+726,
+743
+],
+0
+],
+[
+"رَمَلَ الْحَاجُّ فِي الْأَشْوَاطِ الثَّلَاثَةِ الْأُولَى.",
+"Le pèlerin a pressé le pas lors des trois premiers tours.",
+6405,
+0,
+[
+132,
+496,
+726,
+1389
+],
+0
+],
+[
+"وَقَفَ الرُّمَاةُ عَلَى الْجَبَلِ.",
+"Les archers se sont tenus sur la montagne.",
+6406,
+1,
+[
+631,
+1045
+],
+0
+],
+[
+"رَنَا الطِّفْلُ إِلَى السَّمَاءِ.",
+"L’enfant a contemplé le ciel.",
+6407,
+0,
+[
+28,
+1843,
+2075
+],
+0
+],
+[
+"حَارَبَتِ الدَّوْلَةُ الْإِرْهَابَ.",
+"L’État a combattu la terreur.",
+6408,
+2,
+[],
+0
+],
+[
+"التَّرْهِيبُ لَا يَصْنَعُ طَالِبًا مُجْتَهِدًا.",
+"L’intimidation ne fait pas un élève travailleur.",
+6409,
+0,
+[
+4197
+],
+0
+],
+[
+"عَاشَ الرُّهْبَانُ فِي الْأَدْيِرَةِ.",
+"Les moines ont vécu dans les monastères.",
+6410,
+1,
+[
+726,
+2272
+],
+0
+],
+[
+"وَرَهْبَانِيَّةً ابْتَدَعُوهَا.",
+"Et le monachisme qu’ils ont inventé. (al-Ḥadîd, 57:27)",
+6411,
+0,
+[],
+1
+],
+[
+"لِلشَّاعِرِ إِحْسَاسٌ مُرْهَفٌ.",
+"Le poète a une sensibilité raffinée.",
+6412,
+2,
+[
+3387,
+4074
+],
+0
+],
+[
+"نَظَرَ إِلَيْهِ بِرِيبَةٍ.",
+"Il l’a regardé avec soupçon.",
+6415,
+2,
+[
+941
+],
+0
+],
+[
+"الرُّوبْلُ عُمْلَةُ رُوسْيَا.",
+"Le rouble est la monnaie de la Russie.",
+6416,
+0,
+[
+641,
+1736
+],
+0
+],
+[
+"وَلَا تَيْأَسُوا مِنْ رَوْحِ اللَّهِ.",
+"Et ne désespérez pas du réconfort d’Allah. (Yûsuf, 12:87)",
+6417,
+3,
+[
+36
+],
+1
+],
+[
+"خَرَجْنَا إِلَى الْحَدِيقَةِ لِلتَّرْوِيحِ.",
+"Nous sommes sortis au jardin pour nous détendre.",
+6419,
+3,
+[
+28,
+1402
+],
+0
+],
+[
+"مَا الْمُرَادُ مِنْ هَذَا الْكَلَامِ؟",
+"Quel est le but de ces paroles ?",
+6421,
+1,
+[
+303,
+2545
+],
+0
+],
+[
+"جَلَسْنَا فِي الرِّيَاضِ الْخَضْرَاءِ.",
+"Nous nous sommes assis dans les jardins verdoyants.",
+6422,
+2,
+[
+726
+],
+0
+],
+[
+"يَذْهَبُ أَخِي الصَّغِيرُ إِلَى رِيَاضِ الْأَطْفَالِ.",
+"Mon petit frère va à l’école maternelle.",
+6423,
+4,
+[
+28,
+518,
+2076
+],
+0
+],
+[
+"أُعْجِبْنَا بِرَوْعَةِ الْمَنْظَرِ.",
+"Nous avons admiré la splendeur du paysage.",
+6424,
+1,
+[
+2733
+],
+0
+],
+[
+"رَاعَنَا جَمَالُ الْمَسْجِدِ.",
+"La beauté de la mosquée nous a émerveillés.",
+6425,
+0,
+[
+399
+],
+0
+],
+[
+"هَذَا أَرْوَعُ مَا رَأَيْتُ.",
+"C’est la plus splendide chose que j’aie vue.",
+6426,
+1,
+[
+303
+],
+0
+],
+[
+"أَرَاقَ الرَّجُلُ الْمَاءَ عَلَى الْأَرْضِ.",
+"L’homme a versé l’eau sur le sol.",
+6427,
+0,
+[
+631,
+1109
+],
+0
+],
+[
+"ارْتَوَى الْعَطْشَانُ مِنَ الْبِئْرِ.",
+"L’assoiffé s’est désaltéré au puits.",
+6428,
+0,
+[
+70,
+4434
+],
+0
+],
+[
+"بَلَعَ رِيقَهُ مِنَ الْخَوْفِ.",
+"Il a avalé sa salive de peur.",
+6431,
+1,
+[
+3100
+],
+0
+],
+[
+"لَمْ يَنْفَعْ الزَّجْرُ مَعَ الْوَلَدِ.",
+"La réprimande n’a pas été utile avec l’enfant.",
+6432,
+2,
+[
+851,
+888,
+956
+],
+0
+],
+[
+"فَإِنَّمَا هِيَ زَجْرَةٌ وَاحِدَةٌ.",
+"Il n’y aura qu’une seule clameur. (an-Nâziʿât, 79:13)",
+6433,
+2,
+[
+996,
+1013
+],
+1
+],
+[
+"زَحْزَحَ الْعُمَّالُ الصَّخْرَةَ.",
+"Les ouvriers ont écarté le rocher.",
+6435,
+0,
+[
+6741
+],
+0
+],
+[
+"زَاحَمَ الْمُشْتَرُونَ بَعْضُهُمْ بَعْضًا.",
+"Les acheteurs se sont bousculés.",
+6436,
+0,
+[],
+0
+],
+[
+"حَذَّرَ الْمُرْشِدُ مِنَ الْمُزَاحَمَةِ عِنْدَ الْحَجَرِ.",
+"Le guide a mis en garde contre la bousculade près de la Pierre noire.",
+6437,
+3,
+[
+648,
+3354,
+3772
+],
+0
+],
+[
+"تَزْخَرُ الْمَكْتَبَةُ بِالْكُتُبِ.",
+"La bibliothèque regorge de livres.",
+6438,
+0,
+[
+795
+],
+0
+],
+[
+"لَا تَغُرَّنَّكَ زُخْرُفُ الدُّنْيَا.",
+"Que l’ornement de ce monde ne te trompe pas.",
+6439,
+2,
+[
+1619
+],
+0
+],
+[
+"زُيِّنَ الْمَسْجِدُ بِالزَّخَارِفِ.",
+"La mosquée a été décorée d’ornements.",
+6440,
+2,
+[
+399,
+6471
+],
+0
+],
+[
+"تَزَعْزَعَ الْبِنَاءُ بَعْدَ الزِّلْزَالِ.",
+"Le bâtiment a chancelé après le séisme.",
+6442,
+0,
+[],
+0
+],
+[
+"تَوَلَّى زَعَامَةَ الْقَبِيلَةِ.",
+"Il a pris la direction de la tribu.",
+6443,
+1,
+[
+2896,
+4733
+],
+0
+],
+[
+"الصَّدَقَةُ أَزْكَى لِلنَّفْسِ.",
+"L’aumône est plus purifiante pour l’âme.",
+6444,
+1,
+[
+1975
+],
+0
+],
+[
+"وَأُزْلِفَتِ الْجَنَّةُ لِلْمُتَّقِينَ.",
+"Et le Paradis sera rapproché pour les pieux. (ash-Shuʿarâ’, 26:90)",
+6445,
+0,
+[],
+1
+],
+[
+"ابْتَعِدْ عَنِ التَّزَلُّفِ لِلْأَغْنِيَاءِ.",
+"Éloigne-toi de la flatterie envers les riches.",
+6446,
+2,
+[
+90,
+647,
+2302
+],
+0
+],
+[
+"وَأَنْ تَسْتَقْسِمُوا بِالْأَزْلَامِ.",
+"Et de consulter le sort au moyen de flèches. (al-Mâ’ida, 5:3)",
+6447,
+2,
+[],
+1
+],
+[
+"زَمِّلُونِي زَمِّلُونِي.",
+"Enveloppez-moi, enveloppez-moi. (hadith rapporté par al-Bukhârî)",
+6448,
+0,
+[],
+1
+],
+[
+"أَمْسَكَ الْفَارِسُ بِأَزِمَّةِ الْخَيْلِ.",
+"Le cavalier a tenu les rênes des chevaux.",
+6449,
+2,
+[
+2628
+],
+0
+],
+[
+"تَغَيَّرَتِ الْأَحْوَالُ عَبْرَ الْأَزْمَانِ.",
+"Les situations ont changé au fil des époques.",
+6450,
+3,
+[],
+0
+],
+[
+"عَاشَ الْإِنْسَانُ فِي أَزْمِنَةٍ مُخْتَلِفَةٍ.",
+"L’homme a vécu à des époques différentes.",
+6451,
+3,
+[
+58,
+260,
+726,
+2272
+],
+0
+],
+[
+"لَا يَزْنِي الْمُؤْمِنُ الصَّادِقُ.",
+"Le croyant sincère ne commet pas la fornication.",
+6452,
+1,
+[
+46
+],
+0
+],
+[
+"عُرِفَ الشَّيْخُ بِالزُّهْدِ.",
+"Le vieil homme était connu pour son ascétisme.",
+6453,
+2,
+[],
+0
+],
+[
+"قَطَفَتِ الْبِنْتُ زُهُورًا مِنَ الْحَدِيقَةِ.",
+"La fille a cueilli des fleurs dans le jardin.",
+6457,
+2,
+[
+99,
+1402
+],
+0
+],
+[
+"إِنَّ الْبَاطِلَ كَانَ زَهُوقًا.",
+"Car le faux est voué à disparaître. (al-Isrâ’, 17:81)",
+6459,
+3,
+[
+1201
+],
+1
+],
+[
+"مَشَى الْغَنِيُّ فِي زَهْوٍ.",
+"Le riche a marché avec vanité.",
+6460,
+3,
+[
+726,
+886,
+2301
+],
+0
+],
+[
+"يَعِيشُ الْأَزْوَاجُ فِي بَيْتٍ صَغِيرٍ.",
+"Les couples vivent dans une petite maison.",
+6461,
+1,
+[
+518,
+726,
+1241,
+2272
+],
+0
+],
+[
+"طَلَبَ الطَّالِبُ الِاسْتِزَادَةَ مِنَ الْعِلْمِ.",
+"L’étudiant a demandé davantage de savoir.",
+6462,
+2,
+[
+559
+],
+0
+],
+[
+"زَوَّدَ الْأَبُ ابْنَهُ بِالنَّصَائِحِ.",
+"Le père a muni son fils de conseils.",
+6463,
+0,
+[
+5182
+],
+0
+],
+[
+"تَمَّ تَزْوِيدُ الْقَرْيَةِ بِالْمَاءِ.",
+"Le village a été approvisionné en eau.",
+6464,
+1,
+[
+2442,
+3161
+],
+0
+],
+[
+"تَزَوَّدَ الْمُسَافِرُ بِالطَّعَامِ.",
+"Le voyageur s’est approvisionné en nourriture.",
+6465,
+0,
+[
+428,
+555
+],
+0
+],
+[
+"الْمُخْتَبَرُ مُزَوَّدٌ بِالْأَجْهِزَةِ.",
+"Le laboratoire est équipé d’appareils.",
+6466,
+1,
+[
+244,
+1368
+],
+0
+],
+[
+"شَهَادَةُ الزُّورِ مِنَ الْكَبَائِرِ.",
+"Le faux témoignage fait partie des grands péchés.",
+6467,
+1,
+[
+4865
+],
+0
+],
+[
+"لَا يَدُومُ شَيْءٌ، فَكُلُّ شَيْءٍ إِلَى زَوَالٍ.",
+"Rien ne dure : tout va vers sa disparition.",
+6468,
+6,
+[
+28,
+498,
+810,
+6246
+],
+0
+],
+[
+"زَاغَ بَصَرُهُ مِنَ الْخَوْفِ.",
+"Son regard a vacillé de peur.",
+6470,
+0,
+[],
+0
+],
+[
+"زَيَّنَ الْأَطْفَالُ الْفَصْلَ.",
+"Les enfants ont décoré la classe.",
+6471,
+0,
+[
+2076
+],
+0
+],
+[
+"الْمَالُ زِينَةُ الْحَيَاةِ الدُّنْيَا.",
+"La richesse est la parure de la vie d’ici-bas.",
+6472,
+1,
+[
+1521,
+1619
+],
+0
+],
+[
+"تَزَيَّنَتِ الْمَدِينَةُ لِلْعِيدِ.",
+"La ville s’est parée pour la fête.",
+6473,
+0,
+[],
+0
+],
+[
+"انْتَهَى تَزْيِينُ الْمَسْجِدِ.",
+"La décoration de la mosquée est terminée.",
+6474,
+1,
+[
+399,
+962
+],
+0
+],
+[
+"لِهَذَا الْبَيْتِ مَزَايَا كَثِيرَةٌ.",
+"Cette maison a de nombreux avantages.",
+6475,
+2,
+[
+303,
+796
+],
+0
+],
+[
+"لَا تَسُبَّ أَحَدًا.",
+"N’insulte personne.",
+6477,
+1,
+[],
+0
+],
+[
+"يَدْخُلُ الدُّبُّ فِي سُبَاتٍ طَوِيلٍ.",
+"L’ours entre dans un long sommeil.",
+6478,
+3,
+[
+570,
+726
+],
+0
+],
+[
+"هَجَمَ السَّبُعُ عَلَى الْغَنَمِ.",
+"Le fauve a attaqué les moutons.",
+6480,
+1,
+[
+631,
+2785
+],
+0
+],
+[
+"كَانَ لَهُ السَّبْقُ فِي الْإِسْلَامِ.",
+"Il a été parmi les premiers à embrasser l’islam.",
+6481,
+2,
+[
+726
+],
+0
+],
+[
+"وَالسَّابِقُونَ السَّابِقُونَ.",
+"Et les premiers (à la foi), ce sont eux les premiers. (al-Wâqiʿa, 56:10)",
+6482,
+0,
+[],
+1
+],
+[
+"تَعَدَّدَتْ سُبُلُ الْخَيْرِ.",
+"Les voies du bien sont nombreuses.",
+6483,
+1,
+[],
+0
+],
+[
+"وَقَعَ الْأَطْفَالُ فِي السَّبْيِ.",
+"Les enfants sont tombés en captivité.",
+6484,
+3,
+[
+726,
+2076
+],
+0
+],
+[
+"أَسْجَدَ اللَّهُ الْمَلَائِكَةَ لِآدَمَ.",
+"Allah a fait se prosterner les anges devant Âdam.",
+6485,
+0,
+[
+36,
+2647,
+5507
+],
+0
+],
+[
+"بَيْنَ الْأَلْوَانِ انْسِجَامٌ.",
+"Il y a une harmonie entre les couleurs.",
+6487,
+2,
+[],
+0
+],
+[
+"امْتَلَأَتِ السُّجُونُ بِالْمُجْرِمِينَ.",
+"Les prisons se sont remplies de criminels.",
+6488,
+1,
+[],
+0
+],
+[
+"سَحْبُ السَّيَّارَةِ كَانَ صَعْبًا.",
+"Le remorquage de la voiture était difficile.",
+6489,
+0,
+[
+458
+],
+0
+],
+[
+"تَجَمَّعَتِ السَّحَائِبُ فِي السَّمَاءِ.",
+"Les nuages se sont rassemblés dans le ciel.",
+6490,
+1,
+[
+726,
+1843
+],
+0
+],
+[
+"أَعْلَنَ الْجَيْشُ الِانْسِحَابَ.",
+"L’armée a annoncé le retrait.",
+6491,
+2,
+[
+180
+],
+0
+],
+[
+"عَالَجَ الرَّاقِي الْمَسْحُورَ.",
+"Le praticien de la ruqya a soigné l’ensorcelé.",
+6492,
+2,
+[
+619
+],
+0
+],
+[
+"تَمْتَدُّ السَّوَاحِلُ عَلَى الْبَحْرِ.",
+"Les côtes s’étendent le long de la mer.",
+6493,
+1,
+[
+631
+],
+0
+],
+[
+"سَخَّنَتِ الْأُمُّ الْمَاءَ.",
+"La mère a chauffé l’eau.",
+6495,
+0,
+[],
+0
+],
+[
+"سَخَا الْكَرِيمُ بِمَالِهِ.",
+"L’homme généreux a été prodigue de ses biens.",
+6496,
+0,
+[],
+0
+],
+[
+"اشْتَهَرَ حَاتِمٌ بِالسَّخَاءِ.",
+"Ḥâtim était célèbre pour sa générosité.",
+6497,
+2,
+[
+1935
+],
+0
+],
+[
+"السَّخِيُّ قَرِيبٌ مِنَ النَّاسِ.",
+"Le généreux est proche des gens.",
+6498,
+0,
+[
+59,
+752
+],
+0
+],
+[
+"عِنْدَ سِدْرَةِ الْمُنْتَهَى.",
+"Près du jujubier de la limite. (an-Najm, 53:14)",
+6499,
+1,
+[
+648,
+5270
+],
+1
+],
+[
+"خَرَجَ فِي سُدْفَةِ اللَّيْلِ.",
+"Il est sorti dans l’obscurité de la nuit.",
+6500,
+2,
+[
+726,
+859,
+6075
+],
+0
+],
+[
+"انْقَشَعَتِ السُّدَفُ بِطُلُوعِ الْفَجْرِ.",
+"Les ténèbres se sont dissipées au lever de l’aube.",
+6501,
+1,
+[],
+0
+],
+[
+"كَانَ السَّدَنَةُ يَخْدُمُونَ الْمَعْبَدَ.",
+"Les gardiens servaient le temple.",
+6502,
+1,
+[
+2115
+],
+0
+],
+[
+"طَارَ سِرْبٌ مِنَ الطُّيُورِ.",
+"Une nuée d’oiseaux s’est envolée.",
+6503,
+1,
+[
+2095,
+2096
+],
+0
+],
+[
+"ظَنَّ الْعَطْشَانُ السَّرَابَ مَاءً.",
+"L’assoiffé a pris le mirage pour de l’eau.",
+6504,
+2,
+[
+4434
+],
+0
+],
+[
+"خَرَجَتْ أَسْرَابُ النَّحْلِ مِنَ الْخَلِيَّةِ.",
+"Des essaims d’abeilles sont sortis de la ruche.",
+6505,
+1,
+[
+6150
+],
+0
+],
+[
+"أَشْعَلَ الرَّاعِي السِّرَاجَ.",
+"Le berger a allumé la lampe.",
+6506,
+2,
+[
+1912
+],
+0
+],
+[
+"حَضَرَ الطُّلَّابُ عَرْضًا فِي الْمَسْرَحِ.",
+"Les étudiants ont assisté à une représentation au théâtre.",
+6507,
+4,
+[
+209,
+726,
+4274
+],
+0
+],
+[
+"تَهَلَّلَتْ أَسَارِيرُهُ فَرَحًا.",
+"Les traits de son visage se sont illuminés de joie.",
+6508,
+1,
+[],
+0
+],
+[
+"أُصِيبَ الرَّجُلُ بِالسَّرَطَانِ.",
+"L’homme a été atteint d’un cancer.",
+6509,
+2,
+[],
+0
+],
+[
+"سَارَعَ الشَّبَابُ إِلَى مُسَاعَدَةِ الْجِيرَانِ.",
+"Les jeunes se sont hâtés d’aider les voisins.",
+6510,
+0,
+[
+28,
+417,
+1375,
+1870
+],
+0
+],
+[
+"لَا تَتَسَرَّعْ فِي الْحُكْمِ.",
+"Ne te précipite pas dans ton jugement.",
+6511,
+1,
+[
+726
+],
+0
+],
+[
+"سُرْعَانَ مَا عَادَ الْمُسَافِرُ.",
+"Le voyageur est bien vite revenu.",
+6512,
+0,
+[
+428
+],
+0
+],
+[
+"لَا تُسْرِفْ فِي الْمَاءِ.",
+"Ne gaspille pas l’eau.",
+6513,
+1,
+[
+726
+],
+0
+],
+[
+"الْإِسْرَافُ مَذْمُومٌ فِي كُلِّ شَيْءٍ.",
+"La prodigalité est blâmable en toute chose.",
+6514,
+0,
+[
+498,
+726,
+810,
+1647
+],
+0
+],
+[
+"سَرَقَ اللِّصُّ الْمَالَ.",
+"Le voleur a volé l’argent.",
+6515,
+0,
+[],
+0
+],
+[
+"دَرَسَ النُّقَّادُ السَّرِقَاتِ الْأَدَبِيَّةَ.",
+"Les critiques ont étudié le plagiat littéraire.",
+6516,
+2,
+[
+7894
+],
+0
+],
+[
+"أَرْسَلَ النَّبِيُّ ﷺ سَرِيَّةً إِلَى نَجْدٍ.",
+"Le Prophète ﷺ a envoyé un détachement au Najd.",
+6517,
+2,
+[
+28,
+337,
+917
+],
+0
+],
+[
+"سَطْحُ الْبَيْتِ مُسَطَّحٌ.",
+"Le toit de la maison est plat.",
+6518,
+2,
+[],
+0
+],
+[
+"قَرَأْنَا الْقَصِيدَةَ الْمُسَطَّرَةَ فِي الْكِتَابِ.",
+"Nous avons lu le poème écrit dans le livre.",
+6519,
+2,
+[
+726,
+7446
+],
+0
+],
+[
+"سَطَا اللُّصُوصُ عَلَى الْبَنْكِ.",
+"Les voleurs ont cambriolé la banque.",
+6520,
+0,
+[
+631,
+7638
+],
+0
+],
+[
+"سَعِدَ الْأَبُ بِنَجَاحِ ابْنِهِ.",
+"Le père a été heureux de la réussite de son fils.",
+6521,
+0,
+[
+921
+],
+0
+],
+[
+"أَنَا أَسْعَدُ النَّاسِ بِلِقَائِكَ.",
+"Je suis le plus heureux des hommes de te rencontrer.",
+6522,
+1,
+[
+49,
+59
+],
+0
+],
+[
+"عَاشَ أَهْلُ الْقَرْيَةِ سُعَدَاءَ.",
+"Les villageois ont vécu heureux.",
+6523,
+3,
+[
+2272,
+2442
+],
+0
+],
+[
+"صَنَعَ الْفَلَّاحُ حَصِيرًا مِنَ السَّعَفِ.",
+"Le paysan a fabriqué une natte en palmes.",
+6525,
+4,
+[],
+0
+],
+[
+"أَصَابَ الطِّفْلَ سُعَالٌ شَدِيدٌ.",
+"L’enfant a eu une forte toux.",
+6526,
+2,
+[
+467,
+2075,
+4199
+],
+0
+],
+[
+"لَا تَسْمَعْ كَلَامَ السَّاعِي بِالنَّمِيمَةِ.",
+"N’écoute pas les paroles du délateur.",
+6527,
+3,
+[
+5009,
+5260,
+6580
+],
+0
+],
+[
+"تَرْعَى الْغَنَمُ عَلَى سُفُوحِ الْجِبَالِ.",
+"Les moutons paissent sur les flancs des montagnes.",
+6529,
+3,
+[
+631,
+1292
+],
+0
+],
+[
+"أَسْفَرَتِ الْمَعْرَكَةُ عَنِ انْتِصَارِ الْمُسْلِمِينَ.",
+"La bataille a abouti à la victoire des musulmans.",
+6530,
+0,
+[
+647,
+2168
+],
+0
+],
+[
+"جِبْرِيلُ سَفِيرٌ بَيْنَ اللَّهِ وَرُسُلِهِ.",
+"Jibrîl est un messager entre Allah et Ses envoyés.",
+6532,
+1,
+[
+36,
+3204
+],
+0
+],
+[
+"اجْتَمَعَ السُّفَرَاءُ فِي وِزَارَةِ الْخَارِجِيَّةِ.",
+"Les ambassadeurs se sont réunis au ministère des Affaires étrangères.",
+6533,
+1,
+[
+726,
+1022,
+1338
+],
+0
+],
+[
+"بِأَيْدِي سَفَرَةٍ.",
+"Entre les mains d’anges scribes. (ʿAbasa, 80:15)",
+6534,
+1,
+[],
+1
+],
+[
+"سَقَطَتِ الدَّوْلَةُ الْعَبَّاسِيَّةُ.",
+"L’État abbasside est tombé.",
+6538,
+0,
+[],
+0
+],
+[
+"أَسْقَطَ الْمَغُولُ دَوْلَةَ بَغْدَادَ.",
+"Les Mongols ont renversé l’État de Bagdad.",
+6539,
+0,
+[
+1210,
+5078,
+6244
+],
+0
+],
+[
+"عَادَ الطَّبِيبُ السَّقِيمَ.",
+"Le médecin a rendu visite au malade.",
+6541,
+2,
+[
+546
+],
+0
+],
+[
+"اسْتَقَى الرَّاعِي مِنَ الْبِئْرِ.",
+"Le berger a puisé au puits.",
+6542,
+0,
+[
+70
+],
+0
+],
+[
+"اسْتَسْقَى النَّاسُ فَنَزَلَ الْمَطَرُ.",
+"Les gens ont demandé la pluie et elle est tombée.",
+6543,
+0,
+[
+59,
+2637
+],
+0
+],
+[
+"وَجَاءَتْ سَكْرَةُ الْمَوْتِ بِالْحَقِّ.",
+"L’agonie de la mort fait apparaître la vérité. (Qâf, 50:19)",
+6545,
+1,
+[
+5105
+],
+1
+],
+[
+"كُلُّ مُسْكِرٍ حَرَامٌ.",
+"Tout enivrant est illicite. (hadith rapporté par Muslim)",
+6546,
+1,
+[
+810,
+3372
+],
+1
+],
+[
+"سَكَنَ الزَّوْجُ إِلَى زَوْجَتِهِ.",
+"L’époux a trouvé la quiétude auprès de son épouse.",
+6547,
+0,
+[
+28
+],
+0
+],
+[
+"بُنِيَتْ مَسَاكِنُ جَدِيدَةٌ لِلْفُقَرَاءِ.",
+"De nouvelles habitations ont été construites pour les pauvres.",
+6548,
+1,
+[
+144,
+2371
+],
+0
+],
+[
+"عَاشَ فِي مَسْكَنَةٍ وَصَبْرٍ.",
+"Il a vécu dans la misère et la patience.",
+6549,
+2,
+[
+726,
+2272
+],
+0
+],
+[
+"عِنْدَ الْوَقْفِ عَلَى «الْعَالَمِينَ» يَكُونُ السُّكُونُ الْعَارِضُ.",
+"En faisant la pause sur « al-ʿâlamîn », on applique le sukûn accidentel.",
+6550,
+5,
+[
+631,
+648
+],
+0
+],
+[
+"أَسْكَنَ الرَّجُلُ الْمُسَافِرَ فِي بَيْتِهِ.",
+"L’homme a logé le voyageur dans sa maison.",
+6551,
+0,
+[
+428,
+726
+],
+0
+],
+[
+"الْأَمْرُ وَالنَّهْيُ مِنَ الْأُسْلُوبِ الْإِنْشَائِيِّ.",
+"L’ordre et l’interdiction relèvent de l’énoncé performatif.",
+6553,
+3,
+[
+2771
+],
+0
+],
+[
+"حَارَبَ الْحَاكِمُ سَلْبَ الْأَمْوَالِ.",
+"Le gouvernant a combattu le pillage des biens.",
+6555,
+2,
+[
+2664,
+5915
+],
+0
+],
+[
+"دَرَسَ الْمُحَدِّثُ سِلْسِلَةَ الرِّجَالِ.",
+"Le traditionniste a étudié la chaîne des transmetteurs.",
+6557,
+2,
+[
+1399,
+1670
+],
+0
+],
+[
+"وَقَعَتْ سِلْسِلَةٌ مِنَ الْأَحْدَاثِ.",
+"Une série d’événements s’est produite.",
+6558,
+1,
+[
+3342
+],
+0
+],
+[
+"لِلْقَاضِي سُلْطَةٌ كَبِيرَةٌ.",
+"Le juge a une grande autorité.",
+6559,
+1,
+[
+789,
+2456
+],
+0
+],
+[
+"رَفَضَ الشَّعْبُ التَّسَلُّطَ.",
+"Le peuple a refusé la domination.",
+6560,
+2,
+[
+1710
+],
+0
+],
+[
+"اسْتَعْمَلَ الْأَمِيرُ سُلْطَانَهُ فِي الْخَيْرِ.",
+"Le prince a utilisé son pouvoir pour le bien.",
+6561,
+2,
+[
+643,
+726
+],
+0
+],
+[
+"حَكَمَ السَّلَاطِينُ الْعُثْمَانِيُّونَ قُرُونًا.",
+"Les sultans ottomans ont régné pendant des siècles.",
+6562,
+1,
+[],
+0
+],
+[
+"ارْتَفَعَ ثَمَنُ السِّلْعَةِ.",
+"Le prix de la marchandise a augmenté.",
+6563,
+2,
+[
+1714,
+3189
+],
+0
+],
+[
+"سَارَ عَلَى طَرِيقِ أَسْلَافِهِ.",
+"Il a suivi la voie de ses ancêtres.",
+6564,
+3,
+[
+457,
+553,
+631
+],
+0
+],
+[
+"تَعَدَّدَتْ مَسَالِكُ الْعِلْمِ.",
+"Les voies du savoir sont nombreuses.",
+6565,
+1,
+[],
+0
+],
+[
+"اسْتَلَمَ الْحَاجُّ الْحَجَرَ الْأَسْوَدَ.",
+"Le pèlerin a touché la Pierre noire.",
+6567,
+0,
+[
+1389,
+1855
+],
+0
+],
+[
+"صَعِدَ الطُّلَّابُ السَّلَالِمَ.",
+"Les étudiants ont monté les escaliers.",
+6569,
+2,
+[
+1984,
+4274
+],
+0
+],
+[
+"رَاجَعَ الْكَاتِبُ النَّصَّ لِسَلَامَتِهِ مِنَ الْخَطَأِ.",
+"L’écrivain a relu le texte pour en assurer la correction.",
+6570,
+3,
+[],
+0
+],
+[
+"الْإِسْلَامُ دِينٌ سَمْحٌ.",
+"L’islam est une religion facile.",
+6572,
+2,
+[
+301
+],
+0
+],
+[
+"عُرِفَ التَّاجِرُ بِالسَّمَاحَةِ.",
+"Le commerçant était connu pour sa magnanimité.",
+6573,
+2,
+[
+3149
+],
+0
+],
+[
+"طَلَبَ الطَّالِبُ السَّمَاحَ بِالْخُرُوجِ.",
+"L’étudiant a demandé la permission de sortir.",
+6574,
+2,
+[
+559
+],
+0
+],
+[
+"التَّسَامُحُ بَيْنَ النَّاسِ جَمِيلٌ.",
+"La tolérance entre les gens est une belle chose.",
+6575,
+0,
+[
+59,
+161
+],
+0
+],
+[
+"حَمَلَ الْفُرْسَانُ السُّمْرَ.",
+"Les cavaliers ont porté les lances.",
+6576,
+2,
+[
+4647
+],
+0
+],
+[
+"«لِلَّهِ دَرُّهُ» مِنَ التَّعَجُّبِ السَّمَاعِيِّ.",
+"« Li-Llâhi darruhu » (quel homme admirable !) relève de l’exclamation par usage.",
+6578,
+3,
+[],
+0
+],
+[
+"أَسْمَعَ الْمُؤَذِّنُ النَّاسَ الْأَذَانَ.",
+"Le muezzin a fait entendre l’appel aux gens.",
+6579,
+0,
+[
+18,
+59
+],
+0
+],
+[
+"نُهِيَ عَنِ التَّسَمُّعِ عَلَى النَّاسِ.",
+"Il est interdit d’écouter les gens en cachette.",
+6580,
+2,
+[
+59,
+631,
+647
+],
+0
+],
+[
+"رَفَعَ سَمْكَهَا فَسَوَّاهَا.",
+"Il a élevé sa voûte, puis l’a harmonieusement ordonnée. (an-Nâziʿât, 79:28)",
+6581,
+1,
+[],
+1
+],
+[
+"نُقِلَ الْمَرِيضُ إِلَى الْمُسْتَشْفَى بِسَبَبِ التَّسَمُّمِ.",
+"Le malade a été transporté à l’hôpital à cause d’un empoisonnement.",
+6582,
+5,
+[
+28,
+485,
+876
+],
+0
+],
+[
+"«قَوْمٌ» اسْمُ جَمْعٍ.",
+"« Qawm » est un nom collectif.",
+6583,
+1,
+[],
+0
+],
+[
+"صَحَّ سَنَدُ هَذَا الْحَدِيثِ.",
+"La chaîne de transmission de ce hadith est authentique.",
+6587,
+1,
+[
+303,
+1959
+],
+0
+],
+[
+"الْإِسْنَادُ مِنَ الدِّينِ.",
+"L’isnâd fait partie de la religion. (parole d’Ibn al-Mubârak rapportée par Muslim)",
+6588,
+0,
+[],
+1
+],
+[
+"كَانَ أَخِي مُسَانِدًا لِي.",
+"Mon frère était mon soutien.",
+6590,
+2,
+[],
+0
+],
+[
+"سَنَّ الرَّسُولُ ﷺ صَلَاةَ الْعِيدِ.",
+"Le Messager ﷺ a institué la prière de la fête.",
+6592,
+0,
+[
+340,
+523
+],
+0
+],
+[
+"سَارَ عَلَى سَنَنِ الصَّالِحِينَ.",
+"Il a suivi la voie des gens vertueux.",
+6593,
+2,
+[
+457,
+631
+],
+0
+],
+[
+"لَمَعَتِ الْأَسِنَّةُ فِي الشَّمْسِ.",
+"Les fers de lance ont brillé au soleil.",
+6594,
+1,
+[
+490,
+726
+],
+0
+],
+[
+"كَانَ السِّنَانُ حَادًّا.",
+"Le fer de lance était aiguisé.",
+6595,
+1,
+[],
+0
+],
+[
+"أَسْهَرَهُ الْأَلَمُ.",
+"La douleur l’a empêché de dormir.",
+6597,
+0,
+[
+33
+],
+0
+],
+[
+"فَإِذَا هُمْ بِالسَّاهِرَةِ.",
+"Et les voilà sur la surface de la terre. (an-Nâziʿât, 79:14)",
+6598,
+2,
+[],
+1
+],
+[
+"أُصِيبَ الطِّفْلُ بِالْإِسْهَالِ.",
+"L’enfant a eu la diarrhée.",
+6599,
+2,
+[
+2075
+],
+0
+],
+[
+"رَمَى الرُّمَاةُ السِّهَامَ.",
+"Les archers ont tiré les flèches.",
+6600,
+2,
+[
+363,
+6406
+],
+0
+],
+[
+"أَسْهَمَ الْأَغْنِيَاءُ فِي بِنَاءِ الْمَدْرَسَةِ.",
+"Les riches ont contribué à la construction de l’école.",
+6601,
+0,
+[
+726,
+2302
+],
+0
+],
+[
+"شَكَرَ الْمُدِيرُ الْجَمِيعَ عَلَى الْإِسْهَامِ.",
+"Le directeur a remercié tout le monde pour sa contribution.",
+6602,
+4,
+[
+486,
+631,
+3680
+],
+0
+],
+[
+"اسْتَهَمَ الرَّجُلَانِ عَلَى الْمَكَانِ.",
+"Les deux hommes ont tiré au sort l’emplacement.",
+6603,
+0,
+[
+631,
+822
+],
+0
+],
+[
+"سَجَدَ الْمُصَلِّي لِالسَّهْوِ.",
+"Celui qui priait a fait la prosternation de l’oubli.",
+6604,
+2,
+[
+525,
+1782
+],
+0
+],
+[
+"سَاءَهُ مَا سَمِعَ عَنْ صَدِيقِهِ.",
+"Ce qu’il a entendu sur son ami l’a affligé.",
+6605,
+0,
+[
+647
+],
+0
+],
+[
+"اجْتَمَعَ النَّاسُ فِي السَّاحَةِ.",
+"Les gens se sont réunis sur la place.",
+6606,
+3,
+[
+59,
+726,
+1338
+],
+0
+],
+[
+"دَافَعَ الشَّعْبُ عَنْ سِيَادَةِ الْبِلَادِ.",
+"Le peuple a défendu la souveraineté du pays.",
+6607,
+3,
+[
+647
+],
+0
+],
+[
+"لَا مَسَاغَ لِهَذَا الْفِعْلِ.",
+"Cet acte n’a aucune justification.",
+6608,
+1,
+[
+303
+],
+0
+],
+[
+"سَاوَمَ الْمُشْتَرِي التَّاجِرَ.",
+"L’acheteur a marchandé avec le commerçant.",
+6610,
+0,
+[
+3149
+],
+0
+],
+[
+"وُلِدَ الطِّفْلُ سَوِيًّا.",
+"L’enfant est né bien formé.",
+6611,
+2,
+[
+2075
+],
+0
+],
+[
+"تَزْدَهِرُ السِّيَاحَةُ فِي الصَّيْفِ.",
+"Le tourisme prospère en été.",
+6617,
+1,
+[
+537,
+726
+],
+0
+],
+[
+"سَيَّرَتِ الشَّرِكَةُ رِحْلَاتٍ إِلَى مَكَّةَ.",
+"La compagnie a organisé des voyages vers La Mecque.",
+6619,
+0,
+[
+28,
+4066
+],
+0
+],
+[
+"عُلِّقَتِ الْأَسْيَافُ فِي الْمُتْحَفِ.",
+"Les épées ont été suspendues au musée.",
+6620,
+1,
+[
+726,
+1258
+],
+0
+],
+[
+"خَافَ النَّاسُ مِنَ السَّيَّافِ.",
+"Les gens ont eu peur du bourreau.",
+6621,
+3,
+[
+59,
+1580
+],
+0
+],
+[
+"جَرَفَ السَّيْلُ السَّيَّارَاتِ.",
+"Le torrent a emporté les voitures.",
+6623,
+1,
+[],
+0
+],
+[
+"نَزَلَتِ السُّيُولُ مِنَ الْجِبَالِ.",
+"Les torrents sont descendus des montagnes.",
+6624,
+1,
+[
+1292
+],
+0
+],
+[
+"نَهَى الْإِسْلَامُ عَنِ التَّشَاؤُمِ.",
+"L’islam a interdit le pessimisme.",
+6626,
+3,
+[
+647,
+2770
+],
+0
+],
+[
+"يُسَمَّى مَدُّ الْحَرَكَةِ فِي الْقَافِيَةِ إِشْبَاعًا.",
+"L’allongement de la voyelle à la rime s’appelle ishbâʿ.",
+6627,
+5,
+[
+726,
+2613,
+4814
+],
+0
+],
+[
+"بَيْنَ الْجُمْلَتَيْنِ شِبْهُ كَمَالِ الِاتِّصَالِ.",
+"Entre les deux propositions, il y a une quasi-liaison parfaite.",
+6628,
+2,
+[
+2849
+],
+0
+],
+[
+"يَجْتَمِعُ الْأَشْبَاهُ بَعْضُهُمْ مَعَ بَعْضٍ.",
+"Les semblables se rassemblent entre eux.",
+6629,
+1,
+[
+888,
+1338
+],
+0
+],
+[
+"فَمَنِ اتَّقَى الشُّبُهَاتِ اسْتَبْرَأَ لِدِينِهِ وَعِرْضِهِ.",
+"Celui qui se garde des choses douteuses préserve sa religion et son honneur. (hadith rapporté par Muslim)",
+6632,
+2,
+[
+2889,
+5595
+],
+1
+],
+[
+"اشْتَبَهَ عَلَيْهِ الْأَمْرُ.",
+"L’affaire lui a paru confuse.",
+6633,
+0,
+[],
+0
+],
+[
+"كَانَ الْخَطَّانِ مُتَشَابِهَيْنِ.",
+"Les deux écritures étaient semblables.",
+6634,
+2,
+[],
+0
+],
+[
+"لَا تَتَشَبَّهْ بِالْكُفَّارِ.",
+"N’imite pas les mécréants.",
+6635,
+1,
+[],
+0
+],
+[
+"لَيْسَ لِهَذَا الْعَالِمِ شَبِيهٌ.",
+"Ce savant n’a pas son pareil.",
+6637,
+3,
+[
+303,
+624,
+857
+],
+0
+],
+[
+"جَمَعَ الْإِسْلَامُ شَتَاتَ الْقَبَائِلِ.",
+"L’islam a rassemblé les tribus dispersées.",
+6638,
+2,
+[
+4734
+],
+0
+],
+[
+"خَرَجَتِ الشَّوَاتِي إِلَى بِلَادِ الرُّومِ.",
+"Les expéditions d’hiver sont parties vers le pays des Byzantins.",
+6639,
+1,
+[
+28
+],
+0
+],
+[
+"زَرَعَ الْفَلَّاحُ الشَّجَرَ حَوْلَ بَيْتِهِ.",
+"Le paysan a planté des arbres autour de sa maison.",
+6640,
+2,
+[
+1743
+],
+0
+],
+[
+"انْتَهَتِ الْمُشَاجَرَةُ بِتَدَخُّلِ الْجِيرَانِ.",
+"La rixe s’est terminée grâce à l’intervention des voisins.",
+6641,
+1,
+[
+1375,
+3628
+],
+0
+],
+[
+"كَانَ عَلِيٌّ مِنْ أَشْجَعِ النَّاسِ.",
+"ʿAlî était parmi les plus courageux des hommes.",
+6642,
+3,
+[
+59
+],
+0
+],
+[
+"لَا يُعْطِي الشَّحِيحُ أَحَدًا.",
+"L’avare ne donne à personne.",
+6644,
+2,
+[
+613
+],
+0
+],
+[
+"فِي «ضَحِكَتِ الْأَزْهَارُ» تَشْخِيصٌ.",
+"Dans « les fleurs ont ri », il y a une personnification.",
+6646,
+3,
+[
+726,
+1759
+],
+0
+],
+[
+"اشْتَدَّ عُودُ الْغُلَامِ.",
+"Le garçon s’est fortifié.",
+6647,
+0,
+[
+2296,
+4519
+],
+0
+],
+[
+"حَرَسَ الْمَدِينَةَ رِجَالٌ شِدَادٌ.",
+"Des hommes durs ont gardé la ville.",
+6648,
+3,
+[
+3361
+],
+0
+],
+[
+"صَبَرَ الْمُؤْمِنُ عَلَى الشَّدَائِدِ.",
+"Le croyant a patienté face aux adversités.",
+6649,
+3,
+[
+46,
+631
+],
+0
+],
+[
+"كَانَ الصَّحَابَةُ أَشِدَّاءَ عَلَى الْكُفَّارِ.",
+"Les Compagnons étaient durs envers les mécréants.",
+6650,
+2,
+[
+631
+],
+0
+],
+[
+"دَرَسَ الْمُحَدِّثُونَ شُذُوذَ الرِّوَايَةِ.",
+"Les traditionnistes ont étudié l’irrégularité de la transmission.",
+6651,
+2,
+[],
+0
+],
+[
+"تُقَدَّمُ الْأَشْرِبَةُ الْبَارِدَةُ فِي الصَّيْفِ.",
+"Les boissons fraîches sont servies en été.",
+6652,
+1,
+[
+537,
+726,
+1184
+],
+0
+],
+[
+"ابْتَعِدْ عَنْ الْأَشْرَارِ.",
+"Éloigne-toi des méchants.",
+6653,
+2,
+[
+90,
+647
+],
+0
+],
+[
+"وَضَعَ الْكَاتِبُ شَرْطَةً بَيْنَ الْكَلِمَتَيْنِ.",
+"L’écrivain a mis un tiret entre les deux mots.",
+6654,
+2,
+[],
+0
+],
+[
+"تُكْتَبُ الْجُمْلَةُ الِاعْتِرَاضِيَّةُ بَيْنَ الشَّرْطَتَيْنِ.",
+"La proposition incise s’écrit entre deux tirets.",
+6655,
+4,
+[],
+0
+],
+[
+"لِكُلِّ أُمَّةٍ شِرْعَةٌ.",
+"Chaque communauté a sa loi.",
+6656,
+2,
+[
+810
+],
+0
+],
+[
+"خُتِمَتِ الشَّرَائِعُ بِالْإِسْلَامِ.",
+"Les législations ont été scellées par l’islam.",
+6658,
+1,
+[],
+0
+],
+[
+"كَانَ الْجِدَارُ مُشْرِفًا عَلَى السُّقُوطِ.",
+"Le mur était sur le point de tomber.",
+6659,
+2,
+[
+631,
+3215,
+6540
+],
+0
+],
+[
+"كَانَ الشَّرِيفُ يُكْرِمُ الضُّيُوفَ.",
+"Le noble honorait les invités.",
+6661,
+1,
+[
+2045,
+2518
+],
+0
+],
+[
+"أَيَّامُ التَّشْرِيقِ أَيَّامُ أَكْلٍ وَشُرْبٍ.",
+"Les jours du tashrîq sont des jours où l’on mange et boit. (hadith rapporté par Muslim)",
+6662,
+1,
+[
+1070
+],
+1
+],
+[
+"أَشْرَكَهُ أَخُوهُ فِي التِّجَارَةِ.",
+"Son frère l’a associé au commerce.",
+6663,
+0,
+[
+111,
+726
+],
+0
+],
+[
+"جَلَسْنَا عَلَى الشَّوَاطِئِ الرَّمْلِيَّةِ.",
+"Nous nous sommes assis sur les rivages sablonneux.",
+6665,
+2,
+[
+631
+],
+0
+],
+[
+"جَلَسَ الصَّيَّادُ عَلَى شَطِّ النَّهْرِ.",
+"Le pêcheur s’est assis sur la rive du fleuve.",
+6667,
+3,
+[
+153,
+631,
+2011
+],
+0
+],
+[
+"حَذَّرَ الْخَطِيبُ مِنْ شَيَاطِينَ يُزَيِّنُونَ الْبَاطِلَ.",
+"Le prédicateur a mis en garde contre des démons qui embellissent le faux.",
+6668,
+3,
+[
+1201,
+1551,
+3354
+],
+0
+],
+[
+"نَزَلَ النَّبِيُّ ﷺ فِي شِعْبِ أَبِي طَالِبٍ.",
+"Le Prophète ﷺ s’est retrouvé dans le défilé d’Abû Ṭâlib.",
+6669,
+3,
+[
+559,
+726,
+917
+],
+0
+],
+[
+"دَرَسْنَا الشِّعْرَ الرَّمْزِيَّ.",
+"Nous avons étudié la poésie symboliste.",
+6670,
+1,
+[],
+0
+],
+[
+"اسْتَشْعَرَ الْخَطَرَ فَهَرَبَ.",
+"Il a ressenti le danger et s’est enfui.",
+6672,
+0,
+[
+5305
+],
+0
+],
+[
+"خَبَزَتِ الْمَرْأَةُ خُبْزَ الشَّعِيرِ.",
+"La femme a fait du pain d’orge.",
+6673,
+3,
+[
+3723
+],
+0
+],
+[
+"حَذَّرَ الْعُلَمَاءُ مِنَ الشَّعْوَذَةِ.",
+"Les savants ont mis en garde contre la charlatanerie.",
+6675,
+3,
+[
+2227,
+3354
+],
+0
+],
+[
+"كَشَفَتِ الشُّرْطَةُ الْمُشَعْوِذَ.",
+"La police a démasqué le charlatan.",
+6676,
+2,
+[],
+0
+],
+[
+"تَشَاغَلَ الطَّالِبُ عَنِ السُّؤَالِ.",
+"L’étudiant a feint d’être occupé pour éviter la question.",
+6677,
+0,
+[
+559,
+647
+],
+0
+],
+[
+"نَرْجُو شَفَاعَةَ النَّبِيِّ ﷺ يَوْمَ الْقِيَامَةِ.",
+"Nous espérons l’intercession du Prophète ﷺ le Jour de la Résurrection.",
+6678,
+1,
+[
+917,
+1069
+],
+0
+],
+[
+"لَا يَشْفَعُ الشُّفَعَاءُ إِلَّا بِإِذْنِ اللَّهِ.",
+"Les intercesseurs n’intercèdent qu’avec la permission d’Allah.",
+6679,
+2,
+[
+29,
+36,
+4083
+],
+0
+],
+[
+"بَيَّنَ الْعَالِمُ حُكْمَ الِاسْتِشْفَاعِ.",
+"Le savant a expliqué le statut de la demande d’intercession.",
+6680,
+3,
+[
+624
+],
+0
+],
+[
+"أَشْفَقَتِ الْأُمُّ عَلَى طِفْلِهَا.",
+"La mère a eu pitié de son enfant.",
+6681,
+0,
+[
+631
+],
+0
+],
+[
+"ظَهَرَ شَقٌّ فِي الْجِدَارِ.",
+"Une fente est apparue dans le mur.",
+6683,
+1,
+[
+726,
+3215
+],
+0
+],
+[
+"شَقَّ النَّهْرُ طَرِيقَهُ بَيْنَ الْجِبَالِ.",
+"Le fleuve s’est frayé un chemin entre les montagnes.",
+6684,
+0,
+[
+1292
+],
+0
+],
+[
+"دَرَسْنَا الِاشْتِقَاقَ فِي الصَّرْفِ.",
+"Nous avons étudié la dérivation en morphologie.",
+6686,
+1,
+[
+726
+],
+0
+],
+[
+"انْشَقَّ بَعْضُ الْجُنُودِ عَنِ الْجَيْشِ.",
+"Certains soldats ont fait sécession de l’armée.",
+6688,
+0,
+[
+180,
+647,
+1354
+],
+0
+],
+[
+"ظَهَرَتِ الشُّقُوقُ فِي الْأَرْضِ.",
+"Des fissures sont apparues dans le sol.",
+6689,
+1,
+[
+726,
+1109
+],
+0
+],
+[
+"الْأَشْقِيَاءُ يَعْصُونَ رَبَّهُمْ.",
+"Les malheureux désobéissent à leur Seigneur.",
+6690,
+0,
+[],
+0
+],
+[
+"زَالَتْ شُكُوكُهُ بَعْدَ الْبَيَانِ.",
+"Ses doutes ont disparu après l’explication.",
+6691,
+1,
+[],
+0
+],
+[
+"حَذَّرَ الْعُلَمَاءُ مِنَ التَّشْكِيكِ فِي الدِّينِ.",
+"Les savants ont mis en garde contre le fait de semer le doute sur la religion.",
+6692,
+3,
+[
+726,
+2227,
+3354
+],
+0
+],
+[
+"كَتَبْتُ الرِّسَالَةَ عَلَى هَذَا الشَّكْلِ.",
+"J’ai écrit la lettre de cette manière.",
+6693,
+4,
+[
+303,
+631
+],
+0
+],
+[
+"لِلْبَيْتِ شَكْلٌ جَمِيلٌ.",
+"La maison a une belle forme.",
+6694,
+1,
+[
+161
+],
+0
+],
+[
+"شَكَّلَ الطُّلَّابُ فَرِيقًا.",
+"Les étudiants ont formé une équipe.",
+6695,
+0,
+[
+4274
+],
+0
+],
+[
+"كَمِشْكَاةٍ فِيهَا مِصْبَاحٌ.",
+"Comme une niche où se trouve une lampe. (an-Nûr, 24:35)",
+6696,
+0,
+[],
+1
+],
+[
+"وَقَفَ الْجَبَلُ شَامِخًا.",
+"La montagne se dressait, altière.",
+6697,
+2,
+[
+1045
+],
+0
+],
+[
+"جَمَعَ الْعِيدُ شَمْلَ الْأُسْرَةِ.",
+"La fête a réuni la famille.",
+6698,
+2,
+[],
+0
+],
+[
+"يَتَمَيَّزُ الْإِسْلَامُ بِالشُّمُولِ.",
+"L’islam se distingue par son universalité.",
+6699,
+2,
+[
+7751
+],
+0
+],
+[
+"الْكِتَابُ مُشْتَمِلٌ عَلَى عَشَرَةِ أَبْوَابٍ.",
+"Le livre comprend dix chapitres.",
+6700,
+1,
+[
+601,
+631
+],
+0
+],
+[
+"الْغَدْرُ مِنْ أَشْنَعِ الصِّفَاتِ.",
+"La perfidie est l’un des traits les plus horribles.",
+6701,
+2,
+[],
+0
+],
+[
+"ذَكَرَ النَّحْوِيُّ الشَّوَاهِدَ مِنَ الشِّعْرِ.",
+"Le grammairien a cité des preuves tirées de la poésie.",
+6704,
+2,
+[],
+0
+],
+[
+"دُفِنَ الشَّهِيدُ فِي ثِيَابِهِ.",
+"Le martyr a été enterré dans ses vêtements.",
+6705,
+1,
+[
+726,
+6213
+],
+0
+],
+[
+"هَذَا مَثَلٌ مَشْهُورٌ.",
+"C’est un proverbe célèbre.",
+6706,
+2,
+[
+303
+],
+0
+],
+[
+"لَمْ تُغَيِّرِ الشُّهْرَةُ أَخْلَاقَهُ.",
+"La célébrité n’a pas changé son caractère.",
+6707,
+2,
+[
+851,
+2311
+],
+0
+],
+[
+"زَارَنَا عَالِمٌ شَهِيرٌ.",
+"Un savant célèbre nous a rendu visite.",
+6708,
+2,
+[
+624
+],
+0
+],
+[
+"التَّشْهِيرُ بِالنَّاسِ حَرَامٌ.",
+"La diffamation des gens est interdite.",
+6709,
+0,
+[
+59,
+3372
+],
+0
+],
+[
+"سَكَنَ فِي عِمَارَةٍ شَاهِقَةٍ.",
+"Il a habité dans un immeuble élevé.",
+6710,
+3,
+[
+726,
+4491
+],
+0
+],
+[
+"عُرِفَ الْعَرَبُ بِالشَّهَامَةِ.",
+"Les Arabes étaient connus pour leur noblesse d’âme.",
+6711,
+2,
+[],
+0
+],
+[
+"فَقَدَ الْمَرِيضُ شَهِيَّتَهُ.",
+"Le malade a perdu l’appétit.",
+6712,
+2,
+[
+876
+],
+0
+],
+[
+"شَابَ الْمَاءَ شَيْءٌ مِنَ التُّرَابِ.",
+"Un peu de terre s’est mêlé à l’eau.",
+6713,
+0,
+[
+113,
+498
+],
+0
+],
+[
+"أَشَارَ عَلَيَّ صَدِيقِي بِالسَّفَرِ.",
+"Mon ami m’a conseillé de voyager.",
+6714,
+0,
+[
+426
+],
+0
+],
+[
+"شَاوَرَ الْقَائِدُ أَصْحَابَهُ.",
+"Le chef a consulté ses compagnons.",
+6715,
+0,
+[
+2479
+],
+0
+],
+[
+"تَشَاوَرَ أَهْلُ الْقَرْيَةِ فِي الْأَمْرِ.",
+"Les villageois se sont concertés sur l’affaire.",
+6716,
+0,
+[
+726,
+2442
+],
+0
+],
+[
+"وَأَمْرُهُمْ شُورَى بَيْنَهُمْ.",
+"Et leurs affaires se décident par consultation entre eux. (ash-Shûrâ, 42:38)",
+6717,
+1,
+[],
+1
+],
+[
+"تَمَّ الْقَرَارُ بَعْدَ الْمُشَاوَرَةِ.",
+"La décision a été prise après concertation.",
+6718,
+3,
+[
+3161
+],
+0
+],
+[
+"أَنَا مُشْتَاقٌ إِلَى أَهْلِي.",
+"Mes proches me manquent.",
+6720,
+1,
+[
+28,
+49
+],
+0
+],
+[
+"تَشَوَّقَ الْمُسَافِرُ إِلَى وَطَنِهِ.",
+"Le voyageur a désiré ardemment sa patrie.",
+6721,
+0,
+[
+28,
+428
+],
+0
+],
+[
+"شَوَّهَ الْحَرِيقُ وَجْهَهُ.",
+"L’incendie lui a défiguré le visage.",
+6723,
+0,
+[
+3365
+],
+0
+],
+[
+"ظَهَرَ الشَّيْبُ فِي رَأْسِهِ.",
+"Les cheveux blancs sont apparus sur sa tête.",
+6724,
+1,
+[
+726
+],
+0
+],
+[
+"بَلَغَ الرَّجُلُ سِنَّ الْمَشِيبِ.",
+"L’homme a atteint l’âge de la vieillesse.",
+6725,
+3,
+[
+1219,
+6592
+],
+0
+],
+[
+"ضَعُفَ جِسْمُهُ فِي الشَّيْخُوخَةِ.",
+"Son corps s’est affaibli dans la vieillesse.",
+6726,
+3,
+[
+726
+],
+0
+],
+[
+"شَادَ الْمُلُوكُ قُصُورًا عَالِيَةً.",
+"Les rois ont bâti de hauts palais.",
+6728,
+0,
+[
+4479,
+5089
+],
+0
+],
+[
+"نَسْتَعِيذُ بِاللَّهِ مِنَ الشَّيَاطِينِ.",
+"Nous cherchons refuge auprès d’Allah contre les démons.",
+6729,
+3,
+[
+36
+],
+0
+],
+[
+"الْكَرَمُ مِنْ شِيَمِ الْعَرَبِ.",
+"La générosité fait partie des traits de caractère des Arabes.",
+6730,
+2,
+[
+2517
+],
+0
+],
+[
+"اسْتَعْمَلَ الصَّانِعُ أَصْبَاغًا طَبِيعِيَّةً.",
+"L’artisan a utilisé des teintures naturelles.",
+6733,
+2,
+[
+643
+],
+0
+],
+[
+"أَرْسَلَ النَّبِيُّ ﷺ رِسَالَةً إِلَى صَاحِبِ الرُّومِ.",
+"Le Prophète ﷺ a envoyé une lettre à César.",
+6735,
+4,
+[
+28,
+337,
+917
+],
+0
+],
+[
+"سَأَلَ الصَّحَفِيُّ الْوَزِيرَ.",
+"Le journaliste a interrogé le ministre.",
+6736,
+1,
+[
+8059
+],
+0
+],
+[
+"يَدْرُسُ أَخِي الصَّحَافَةَ.",
+"Mon frère étudie le journalisme.",
+6737,
+2,
+[
+277
+],
+0
+],
+[
+"وُزِّعَتِ الْمَصَاحِفُ فِي الْمَسْجِدِ.",
+"Les exemplaires du Coran ont été distribués à la mosquée.",
+6739,
+1,
+[
+399,
+726
+],
+0
+],
+[
+"غَسَلَتِ الْبِنْتُ الصَّحْنَ.",
+"La fille a lavé le plat.",
+6740,
+2,
+[
+99
+],
+0
+],
+[
+"جَلَسَ الرَّاعِي عَلَى الصَّخْرَةِ.",
+"Le berger s’est assis sur le rocher.",
+6741,
+3,
+[
+153,
+631
+],
+0
+],
+[
+"تَتَكَسَّرُ الْأَمْوَاجُ عَلَى الصُّخُورِ.",
+"Les vagues se brisent sur les rochers.",
+6742,
+3,
+[
+631
+],
+0
+],
+[
+"«الْإِنْسَانِيَّةُ» مَصْدَرٌ صِنَاعِيٌّ.",
+"« Al-insâniyya » (l’humanité) est un nom abstrait.",
+6745,
+1,
+[
+7832
+],
+0
+],
+[
+"«مَدْخَلٌ» بِمَعْنَى الدُّخُولِ مَصْدَرٌ مِيمِيٌّ.",
+"« Madkhal » au sens de « fait d’entrer » est un masdar mîmî.",
+6746,
+3,
+[
+272,
+3629
+],
+0
+],
+[
+"فَاصْدَعْ بِمَا تُؤْمَرُ.",
+"Expose donc clairement ce qu’on t’a commandé. (al-Ḥijr, 15:94)",
+6747,
+0,
+[],
+1
+],
+[
+"كَانَ الرَّاوِي صَدُوقًا.",
+"Le transmetteur était très véridique.",
+6749,
+2,
+[],
+0
+],
+[
+"كَانَ الْخَبَرُ صَدْمَةً لِلْجَمِيعِ.",
+"La nouvelle a été un choc pour tous.",
+6752,
+2,
+[],
+0
+],
+[
+"أَحْتَرِمُ صَرَاحَتَكَ.",
+"Je respecte ta franchise.",
+6755,
+1,
+[
+3374
+],
+0
+],
+[
+"صَرَّحَ الْوَزِيرُ لِلصَّحَافَةِ.",
+"Le ministre a fait une déclaration à la presse.",
+6756,
+0,
+[
+6737,
+8059
+],
+0
+],
+[
+"قَرَأْتُ تَصْرِيحَ الْمُدِيرِ.",
+"J’ai lu la déclaration du directeur.",
+6758,
+1,
+[
+3680
+],
+0
+],
+[
+"صَرَخَ الطِّفْلُ مِنَ الْأَلَمِ.",
+"L’enfant a crié de douleur.",
+6759,
+0,
+[
+33,
+2075
+],
+0
+],
+[
+"صَارَعَ الْبَحَّارُ الْأَمْوَاجَ.",
+"Le marin a lutté contre les vagues.",
+6760,
+0,
+[
+5574
+],
+0
+],
+[
+"لَا يُصْرَفُ الِاسْمُ «أَحْمَدُ».",
+"Le nom « Aḥmad » ne se décline pas (diptote).",
+6763,
+1,
+[],
+0
+],
+[
+"بِصَرْفِ النَّظَرِ عَنِ النَّتِيجَةِ، اجْتَهَدَ الطَّالِبُ.",
+"Abstraction faite du résultat, l’étudiant s’est appliqué.",
+6764,
+0,
+[
+559,
+647,
+919
+],
+0
+],
+[
+"«مُحَمَّدٌ» اسْمٌ مَصْرُوفٌ.",
+"« Muḥammad » est un nom déclinable (triptote).",
+6767,
+2,
+[],
+0
+],
+[
+"كَانَ الْمُدِيرُ صَارِمًا فِي تَطْبِيقِ الْقَانُونِ.",
+"Le directeur était strict dans l’application de la loi.",
+6768,
+2,
+[
+726,
+3680,
+4834,
+6875
+],
+0
+],
+[
+"تَغَلَّبَ عَلَى الصِّعَابِ.",
+"Il a surmonté les difficultés.",
+6769,
+2,
+[
+631
+],
+0
+],
+[
+"خَرَجَ الْعَدُوُّ صَاغِرًا.",
+"L’ennemi est sorti humilié.",
+6771,
+2,
+[
+596,
+6075
+],
+0
+],
+[
+"هَذِهِ الْغُرْفَةُ الصُّغْرَى.",
+"C’est la plus petite chambre.",
+6772,
+2,
+[
+304,
+674
+],
+0
+],
+[
+"الصَّفْحُ مِنْ أَخْلَاقِ الْكِرَامِ.",
+"Le pardon fait partie du caractère des gens nobles.",
+6773,
+0,
+[
+1572,
+4881
+],
+0
+],
+[
+"عَلَتْ وَجْهَهُ صُفْرَةٌ.",
+"Son visage a pâli (litt. une couleur jaune l’a recouvert).",
+6774,
+2,
+[],
+0
+],
+[
+"اصْفَرَّتْ أَوْرَاقُ الشَّجَرِ فِي الْخَرِيفِ.",
+"Les feuilles des arbres ont jauni en automne.",
+6775,
+0,
+[
+726,
+1536
+],
+0
+],
+[
+"نَهَى الْإِسْلَامُ أَنْ يَصْفَعَ الرَّجُلُ وَجْهَ غَيْرِهِ.",
+"L’islam interdit de gifler le visage d’autrui.",
+6776,
+3,
+[
+2770
+],
+0
+],
+[
+"أَتْلَفَ الصَّقِيعُ الزَّرْعَ.",
+"Le gel a détruit les cultures.",
+6778,
+1,
+[
+1743
+],
+0
+],
+[
+"رَفَعَ الصَّلِيبِيُّونَ الصُّلْبَانَ.",
+"Les croisés ont levé les croix.",
+6780,
+2,
+[],
+0
+],
+[
+"صَمَدَ الْجُنُودُ أَمَامَ الْعَدُوِّ.",
+"Les soldats ont résisté face à l’ennemi.",
+6786,
+0,
+[
+596,
+1354
+],
+0
+],
+[
+"أُعْجِبَ النَّاسُ بِصُمُودِ الْمَدِينَةِ.",
+"Les gens ont admiré la résistance de la ville.",
+6787,
+2,
+[
+59,
+587
+],
+0
+],
+[
+"عَاشَ الرُّهْبَانُ فِي الصَّوَامِعِ.",
+"Les moines ont vécu dans les ermitages.",
+6788,
+3,
+[
+726,
+2272,
+6410
+],
+0
+],
+[
+"تَعَلَّمَ الْأَطْفَالُ الصُّمُّ لُغَةَ الْإِشَارَةِ.",
+"Les enfants sourds ont appris la langue des signes.",
+6789,
+2,
+[
+847,
+2076
+],
+0
+],
+[
+"صَمَّمَ الطَّالِبُ عَلَى النَّجَاحِ.",
+"L’étudiant s’est résolu à réussir.",
+6790,
+0,
+[
+559,
+631,
+921
+],
+0
+],
+[
+"هَذِهِ السَّاعَةُ مِنْ صُنْعِ الْيَابَانِ.",
+"Cette montre est de fabrication japonaise.",
+6791,
+3,
+[
+304,
+2901
+],
+0
+],
+[
+"لَا تَنْسَ صَنِيعَ الْمُحْسِنِ إِلَيْكَ.",
+"N’oublie pas le bienfait de celui qui t’a fait du bien.",
+6792,
+2,
+[
+3390
+],
+0
+],
+[
+"فِي شِعْرِهِ كَثِيرٌ مِنَ الصَّنْعَةِ.",
+"Il y a beaucoup d’artifice dans sa poésie.",
+6793,
+4,
+[
+726,
+796
+],
+0
+],
+[
+"صَنَائِعُ الْمَعْرُوفِ تَقِي مَصَارِعَ السُّوءِ.",
+"Les bienfaits préservent des mauvaises morts. (hadith rapporté par aṭ-Ṭabarânî)",
+6794,
+0,
+[
+2167,
+3988
+],
+1
+],
+[
+"يَعْمَلُ الْعُمَّالُ فِي الْمَصَانِعِ.",
+"Les ouvriers travaillent dans les usines.",
+6795,
+3,
+[
+726
+],
+0
+],
+[
+"حَطَّمَ الْمُسْلِمُونَ الْأَصْنَامَ يَوْمَ الْفَتْحِ.",
+"Les musulmans ont brisé les idoles le jour de la conquête.",
+6798,
+2,
+[
+1069
+],
+0
+],
+[
+"زَارَهُ صِهْرُهُ فِي الْعِيدِ.",
+"Son allié par mariage lui a rendu visite pour la fête.",
+6799,
+1,
+[
+726
+],
+0
+],
+[
+"سَمِعْنَا صَهِيلَ الْخَيْلِ.",
+"Nous avons entendu le hennissement des chevaux.",
+6800,
+1,
+[],
+0
+],
+[
+"قَفَزَ الْفَارِسُ عَلَى صَهْوَةِ الْجَوَادِ.",
+"Le cavalier a sauté sur le dos du cheval.",
+6801,
+3,
+[
+631,
+5861
+],
+0
+],
+[
+"دَرَسْنَا الصُّوَرَ الْخَيَالِيَّةَ فِي الْقَصِيدَةِ.",
+"Nous avons étudié les images rhétoriques du poème.",
+6804,
+1,
+[
+726,
+7446
+],
+0
+],
+[
+"لَيْسَ عِنْدَهُ تَصَوُّرٌ وَاضِحٌ لِلْمَشْرُوعِ.",
+"Il n’a pas une idée claire du projet.",
+6805,
+2,
+[
+857,
+4057,
+5417
+],
+0
+],
+[
+"تَصَوَّرْ أَنَّكَ فِي مَكَّةَ.",
+"Imagine que tu es à La Mecque.",
+6806,
+0,
+[
+726
+],
+0
+],
+[
+"«مَسَاجِدُ» عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ.",
+"« Masâjid » est au schème du pluriel maximal.",
+6807,
+2,
+[
+400,
+631,
+5270
+],
+0
+],
+[
+"تَعَلَّمْنَا صِيَغَ الْأَفْعَالِ.",
+"Nous avons appris les formes des verbes.",
+6808,
+1,
+[],
+0
+],
+[
+"كَتَبَ الْعُلَمَاءُ فِي نَقْدِ التَّصَوُّفِ.",
+"Les savants ont écrit pour critiquer le soufisme.",
+6809,
+4,
+[
+726,
+2227,
+7892
+],
+0
+],
+[
+"لَا يَعْلَمُ الْمَصَائِرَ إِلَّا اللَّهُ.",
+"Seul Allah connaît les destinées.",
+6810,
+2,
+[
+29,
+36
+],
+0
+],
+[
+"خَرَجَتِ الصَّوَائِفُ فِي الصَّيْفِ.",
+"Les expéditions d’été sont parties en été.",
+6811,
+1,
+[
+537,
+726
+],
+0
+],
+[
+"تَضَاءَلَ عَدَدُ السُّكَّانِ.",
+"Le nombre d’habitants a diminué.",
+6812,
+0,
+[
+3931
+],
+0
+],
+[
+"غَطَّى الضَّبَابُ الْمَدِينَةَ.",
+"Le brouillard a couvert la ville.",
+6813,
+1,
+[
+2292
+],
+0
+],
+[
+"اشْتَرَطَ الْمُحَدِّثُونَ الضَّبْطَ فِي الرَّاوِي.",
+"Les traditionnistes ont exigé la rigueur chez le transmetteur.",
+6814,
+2,
+[
+726,
+4053
+],
+0
+],
+[
+"كَانَ الرَّاوِي ضَابِطًا لِمَا يَرْوِي.",
+"Le transmetteur était rigoureux dans ce qu’il rapportait.",
+6815,
+2,
+[],
+0
+],
+[
+"كَانَ الْمَرِيضُ ضَجِرًا مِنْ طُولِ الِانْتِظَارِ.",
+"Le malade était impatienté par la longue attente.",
+6816,
+2,
+[
+876,
+4309,
+5196
+],
+0
+],
+[
+"اضْطَبَعَ الْحَاجُّ فِي طَوَافِ الْقُدُومِ.",
+"Le pèlerin a découvert son épaule droite lors de la circumambulation d’arrivée.",
+6817,
+0,
+[
+568,
+726,
+743,
+1389
+],
+0
+],
+[
+"قَدَّمَ الْجُنْدِيُّ التَّضْحِيَةَ مِنْ أَجْلِ وَطَنِهِ.",
+"Le soldat a fait le sacrifice pour sa patrie.",
+6821,
+2,
+[
+1355
+],
+0
+],
+[
+"رَفَعَتِ الْمِضَخَّةُ الْمَاءَ.",
+"La pompe a monté l’eau.",
+6822,
+1,
+[],
+0
+],
+[
+"هَذَا ضَرْبٌ مِنَ الْجُنُونِ.",
+"C’est une sorte de folie.",
+6824,
+1,
+[
+303,
+1357
+],
+0
+],
+[
+"ضَرَبَ الْجَلَّادُ عُنُقَ الْقَاتِلِ.",
+"Le bourreau a décapité le meurtrier.",
+6825,
+0,
+[
+650,
+4735
+],
+0
+],
+[
+"وَضُرِبَتْ عَلَيْهِمُ الذِّلَّةُ وَالْمَسْكَنَةُ.",
+"Et l’humiliation et la misère s’abattirent sur eux. (al-Baqara, 2:61)",
+6826,
+0,
+[
+6267,
+6549
+],
+1
+],
+[
+"«بَلْ» حَرْفُ إِضْرَابٍ.",
+"« Bal » est une particule de rectification.",
+6827,
+2,
+[
+1218
+],
+0
+],
+[
+"بَنَى بَعْضُ النَّاسِ أَضْرِحَةً عَلَى الْقُبُورِ.",
+"Certaines personnes ont bâti des mausolées sur les tombes.",
+6828,
+3,
+[
+59,
+631,
+2400
+],
+0
+],
+[
+"كَشَفَ اللَّهُ عَنْهُ الضُّرَّ.",
+"Allah a dissipé son mal.",
+6829,
+3,
+[
+36
+],
+0
+],
+[
+"لَا ضَرَرَ وَلَا ضِرَارَ.",
+"Pas de préjudice ni de nuisance réciproque. (hadith rapporté par Ibn Mâja)",
+6830,
+3,
+[],
+1
+],
+[
+"اضْطُرَّ الرَّجُلُ إِلَى بَيْعِ بَيْتِهِ.",
+"L’homme a été contraint de vendre sa maison.",
+6831,
+0,
+[
+28
+],
+0
+],
+[
+"لَا مَضَرَّةَ فِي هَذَا الدَّوَاءِ.",
+"Ce médicament ne cause aucun préjudice.",
+6832,
+1,
+[
+300,
+303,
+726
+],
+0
+],
+[
+"بَيَّنَ الطَّبِيبُ مَضَارَّ التَّدْخِينِ.",
+"Le médecin a exposé les méfaits du tabac.",
+6833,
+2,
+[
+546
+],
+0
+],
+[
+"دَعَا الْعَبْدُ رَبَّهُ بِتَضَرُّعٍ.",
+"Le serviteur a invoqué son Seigneur avec une humble imploration.",
+6834,
+3,
+[],
+0
+],
+[
+"سَاعَدَ الْأَقْوِيَاءُ الضَّعَفَةَ.",
+"Les forts ont aidé les faibles.",
+6837,
+2,
+[
+416,
+4853
+],
+0
+],
+[
+"ضَاعَفَ اللَّهُ لَهُ الْأَجْرَ أَضْعَافًا مُضَاعَفَةً.",
+"Allah lui a multiplié la récompense de nombreuses fois.",
+6839,
+5,
+[
+36,
+1086,
+6838
+],
+0
+],
+[
+"نَصَرَ الْعَادِلُ الْمُسْتَضْعَفَ.",
+"L’homme juste a secouru l’opprimé.",
+6840,
+2,
+[],
+0
+],
+[
+"صَفَّفَتِ الْبِنْتُ ضَفِيرَتَهَا.",
+"La fille a arrangé sa tresse.",
+6844,
+2,
+[
+99
+],
+0
+],
+[
+"أَضْفَى الْمَطَرُ جَمَالًا عَلَى الْحَدِيقَةِ.",
+"La pluie a conféré de la beauté au jardin.",
+6846,
+0,
+[
+631,
+1402,
+2637
+],
+0
+],
+[
+"هَدَى اللَّهُ بِالْإِسْلَامِ قَوْمًا ضُلَّالًا.",
+"Allah a guidé par l’islam des gens égarés.",
+6847,
+4,
+[
+36,
+980
+],
+0
+],
+[
+"يَأْتُوكَ رِجَالًا وَعَلَى كُلِّ ضَامِرٍ.",
+"Ils viendront vers toi, à pied, et sur toute monture amaigrie. (al-Ḥajj, 22:27)",
+6849,
+4,
+[
+631,
+810,
+6308
+],
+1
+],
+[
+"تَسَابَقَتِ الْخَيْلُ فِي الْمِضْمَارِ.",
+"Les chevaux ont couru sur la piste.",
+6850,
+3,
+[
+726
+],
+0
+],
+[
+"حَاسِبْ ضَمِيرَكَ قَبْلَ أَنْ تُحَاسَبَ.",
+"Interroge ta conscience avant d’être jugé.",
+6851,
+1,
+[
+1436
+],
+0
+],
+[
+"تَضَمَّنَ الْكِتَابُ فَوَائِدَ كَثِيرَةً.",
+"Le livre a contenu de nombreux enseignements.",
+6853,
+0,
+[
+796
+],
+0
+],
+[
+"أَظْهَرَ الْمُسْلِمُونَ التَّضَامُنَ مَعَ إِخْوَانِهِمْ.",
+"Les musulmans ont montré leur solidarité avec leurs frères.",
+6854,
+2,
+[
+888,
+4330
+],
+0
+],
+[
+"وَمَا هُوَ عَلَى الْغَيْبِ بِضَنِينٍ.",
+"Et il ne garde pas avarement pour lui-même ce qui lui a été révélé. (at-Takwîr, 81:24)",
+6857,
+4,
+[
+631,
+994,
+4598
+],
+1
+],
+[
+"اضْطَهَدَ الظَّالِمُ الضُّعَفَاءَ.",
+"L’oppresseur a persécuté les faibles.",
+6858,
+0,
+[
+2104,
+4234
+],
+0
+],
+[
+"لَا يُضَاهِي الْقُرْآنَ كَلَامٌ.",
+"Aucune parole n’égale le Coran.",
+6859,
+1,
+[
+749,
+5009
+],
+0
+],
+[
+"عَبَرَتِ السَّفِينَةُ مَضِيقَ جَبَلِ طَارِقٍ.",
+"Le navire a traversé le détroit de Gibraltar.",
+6862,
+2,
+[
+429
+],
+0
+],
+[
+"احْتَاجَ الْمَرِيضُ إِلَى تَطْبِيبٍ.",
+"Le malade a eu besoin d’un traitement médical.",
+6863,
+3,
+[
+28,
+233,
+876
+],
+0
+],
+[
+"الطَّبْعُ يَغْلِبُ التَّطَبُّعَ.",
+"Le naturel l’emporte sur l’habitude acquise.",
+6864,
+0,
+[
+4575
+],
+0
+],
+[
+"تَخْتَلِفُ طِبَاعُ النَّاسِ.",
+"Les tempéraments des gens diffèrent.",
+6865,
+1,
+[
+59
+],
+0
+],
+[
+"لِكُلِّ شَعْبٍ طَبَائِعُ خَاصَّةٌ.",
+"Chaque peuple a ses habitudes propres.",
+6866,
+2,
+[
+810
+],
+0
+],
+[
+"يُطَابِقُ النَّعْتُ مَنْعُوتَهُ.",
+"L’adjectif s’accorde avec le nom qu’il qualifie.",
+6869,
+0,
+[],
+0
+],
+[
+"بَيْنَ «اللَّيْلِ» وَ«النَّهَارِ» طِبَاقٌ.",
+"Entre « la nuit » et « le jour », il y a une antithèse.",
+6870,
+4,
+[
+859,
+960
+],
+0
+],
+[
+"«يَعْلَمُونَ وَلَا يَعْلَمُونَ» طِبَاقُ سَلْبٍ.",
+"« Ils savent et ne savent pas » est une antithèse négative.",
+6871,
+3,
+[
+6554
+],
+0
+],
+[
+"دَرَسَ الْمُحَدِّثُ طَبَقَاتِ السَّنَدِ.",
+"Le traditionniste a étudié les générations de transmetteurs.",
+6873,
+2,
+[
+1399
+],
+0
+],
+[
+"تَطْبِيقُ الْقَوَاعِدِ يُثَبِّتُهَا.",
+"L’application des règles les fixe.",
+6875,
+0,
+[],
+0
+],
+[
+"طَرَأَ أَمْرٌ مُهِمٌّ.",
+"Une chose importante est survenue.",
+6877,
+0,
+[
+2801
+],
+0
+],
+[
+"عُوقِبَ الطَّالِبُ بِالطَّرْدِ.",
+"L’étudiant a été puni d’expulsion.",
+6878,
+2,
+[
+559
+],
+0
+],
+[
+"طَرَدَ الرَّاعِي الذِّئْبَ.",
+"Le berger a chassé le loup.",
+6879,
+0,
+[
+1633
+],
+0
+],
+[
+"اطَّرَدَتِ الْقَاعِدَةُ فِي كُلِّ الْأَمْثِلَةِ.",
+"La règle s’est vérifiée dans tous les exemples.",
+6880,
+0,
+[
+726,
+810,
+5027
+],
+0
+],
+[
+"تَعَلَّمَتِ الْبِنْتُ التَّطْرِيزَ.",
+"La fille a appris la broderie.",
+6881,
+2,
+[
+99
+],
+0
+],
+[
+"وَقَّعَ كُلُّ طَرَفٍ عَلَى الْعَقْدِ.",
+"Chaque partie a signé le contrat.",
+6882,
+2,
+[
+631,
+810
+],
+0
+],
+[
+"حَكَى لَنَا طَرَفًا مِنْ تَارِيخِ الْأَنْدَلُسِ.",
+"Il nous a raconté un aperçu de l’histoire d’al-Andalus.",
+6883,
+2,
+[
+1149,
+3429
+],
+0
+],
+[
+"بَرَدَتْ أَطْرَافُ الطِّفْلِ.",
+"Les membres de l’enfant se sont refroidis.",
+6885,
+1,
+[
+2075
+],
+0
+],
+[
+"أَعْجَبَتْنَا طَرَافَةُ الْقِصَّةِ.",
+"L’originalité de l’histoire nous a plu.",
+6886,
+1,
+[
+2452
+],
+0
+],
+[
+"حَكَى أَخِي خَبَرًا طَرِيفًا.",
+"Mon frère a raconté une nouvelle originale.",
+6887,
+3,
+[
+3429
+],
+0
+],
+[
+"جَمَعَ الْمُحَدِّثُ طُرُقَ الْحَدِيثِ.",
+"Le traditionniste a réuni les voies de transmission du hadith.",
+6888,
+2,
+[
+1399
+],
+0
+],
+[
+"أُضِيئَتِ الطُّرُقُ فِي اللَّيْلِ.",
+"Les chemins ont été éclairés la nuit.",
+6889,
+1,
+[
+726,
+859
+],
+0
+],
+[
+"أَطْرَى الشَّاعِرُ الْأَمِيرَ.",
+"Le poète a fait l’éloge du prince.",
+6892,
+0,
+[
+4074
+],
+0
+],
+[
+"غَسَلَ الطِّفْلُ يَدَيْهِ فِي الطَّسْتِ.",
+"L’enfant s’est lavé les mains dans la bassine.",
+6893,
+4,
+[
+726,
+2075
+],
+0
+],
+[
+"الطَّعْنُ فِي أَعْرَاضِ النَّاسِ حَرَامٌ.",
+"La diffamation des gens est interdite.",
+6894,
+0,
+[
+59,
+726,
+3372
+],
+0
+],
+[
+"سَقَطَ الطُّغَاةُ وَبَقِيَ الْحَقُّ.",
+"Les tyrans sont tombés et la vérité est restée.",
+6896,
+1,
+[
+1213
+],
+0
+],
+[
+"ثَارَ الشَّعْبُ عَلَى الطَّاغِيَةِ.",
+"Le peuple s’est révolté contre le despote.",
+6897,
+3,
+[
+631
+],
+0
+],
+[
+"قَضَى طُفُولَتَهُ فِي الْقَرْيَةِ.",
+"Il a passé son enfance au village.",
+6899,
+1,
+[
+726,
+2442
+],
+0
+],
+[
+"قَدَّمَ الْمُوَظَّفُ طَلَبًا لِلْإِجَازَةِ.",
+"L’employé a présenté une demande de congé.",
+6901,
+2,
+[
+1040
+],
+0
+],
+[
+"اسْتَجَابَ الْمُدِيرُ لِمَطَالِبِ الْعُمَّالِ.",
+"Le directeur a répondu aux revendications des ouvriers.",
+6903,
+2,
+[
+1372,
+3680
+],
+0
+],
+[
+"الطَّالِبُ مُطَالَبٌ بِحِفْظِ الدَّرْسِ.",
+"L’étudiant est tenu de mémoriser la leçon.",
+6904,
+1,
+[
+559
+],
+0
+],
+[
+"لِلنَّخْلَةِ طَلْعٌ جَمِيلٌ.",
+"Le palmier a une belle spathe.",
+6905,
+1,
+[
+161,
+5150
+],
+0
+],
+[
+"طَالَعَنَا الْقَمَرُ مِنْ خَلْفِ الْجَبَلِ.",
+"La lune nous est apparue de derrière la montagne.",
+6906,
+0,
+[
+2472
+],
+0
+],
+[
+"تَخْتَلِفُ مَطَالِعُ الْهِلَالِ.",
+"Les levers du croissant de lune diffèrent.",
+6909,
+1,
+[],
+0
+],
+[
+"كَانَ التَّاجِرُ طَلْقَ الْوَجْهِ.",
+"Le commerçant avait le visage avenant.",
+6910,
+2,
+[
+3149
+],
+0
+],
+[
+"يُطْلِقُ الْعُلَمَاءُ لَفْظَ «السُّنَّةِ» عَلَى مَعَانٍ كَثِيرَةٍ.",
+"Les savants appliquent le terme « sunna » à de nombreux sens.",
+6912,
+0,
+[
+631,
+796,
+2227
+],
+0
+],
+[
+"وَقَفَ الشَّاعِرُ عَلَى الْأَطْلَالِ.",
+"Le poète s’est arrêté devant les vestiges.",
+6913,
+3,
+[
+631,
+1045,
+4074
+],
+0
+],
+[
+"لِلشَّابِّ طُمُوحٌ كَبِيرٌ.",
+"Le jeune homme a une grande ambition.",
+6914,
+1,
+[
+789,
+1869
+],
+0
+],
+[
+"فَإِذَا جَاءَتِ الطَّامَّةُ الْكُبْرَى.",
+"Puis quand viendra le grand cataclysme. (an-Nâziʿât, 79:34)",
+6916,
+2,
+[
+2499
+],
+1
+],
+[
+"تَطَامَنَ الْعَالِمُ لِتَلَامِيذِهِ.",
+"Le savant s’est montré humble envers ses élèves.",
+6917,
+0,
+[
+624
+],
+0
+],
+[
+"فِي الْخُطْبَةِ إِطْنَابٌ.",
+"Il y a de la prolixité dans le sermon.",
+6918,
+2,
+[
+726
+],
+0
+],
+[
+"حَمَلَتِ الشَّاحِنَةُ عَشَرَةَ أَطْنَانٍ.",
+"Le camion a transporté dix tonnes.",
+6919,
+3,
+[
+601
+],
+0
+],
+[
+"كَانَ الصَّحَابَةُ مِنَ الْأَطْهَارِ.",
+"Les Compagnons faisaient partie des purs.",
+6920,
+3,
+[],
+0
+],
+[
+"التَّطَهُّرُ قَبْلَ الصَّلَاةِ وَاجِبٌ.",
+"La purification avant la prière est obligatoire.",
+6921,
+0,
+[
+523,
+1003
+],
+0
+],
+[
+"هَذَا طَعَامٌ مُسْتَطَابٌ.",
+"C’est une nourriture agréable.",
+6922,
+2,
+[
+303,
+555
+],
+0
+],
+[
+"تَابَعْنَا تَطَوُّرَاتِ الْأَحْدَاثِ.",
+"Nous avons suivi les évolutions des événements.",
+6923,
+1,
+[
+3342
+],
+0
+],
+[
+"طَوَّعَ الْفَارِسُ الْحِصَانَ.",
+"Le cavalier a dompté le cheval.",
+6924,
+0,
+[
+1453
+],
+0
+],
+[
+"وَلْيَطَّوَّفُوا بِالْبَيْتِ الْعَتِيقِ.",
+"Et qu’ils fassent les circumambulations autour de l’Antique Maison. (al-Ḥajj, 22:29)",
+6925,
+0,
+[],
+1
+],
+[
+"كَانَ الرَّجُلُ طَيِّبَ النَّفْسِ.",
+"L’homme était d’une âme généreuse.",
+6928,
+2,
+[],
+0
+],
+[
+"تَطَايَرَ الزُّجَاجُ بَعْدَ الِانْفِجَارِ.",
+"Le verre a volé en éclats après l’explosion.",
+6930,
+0,
+[
+3844
+],
+0
+],
+[
+"لَا أُطِيقُ الْبَرْدَ.",
+"Je ne supporte pas le froid.",
+6931,
+1,
+[],
+0
+],
+[
+"وَضَعَ الرِّسَالَةَ فِي الظَّرْفِ.",
+"Il a mis la lettre dans l’enveloppe.",
+6932,
+3,
+[
+726
+],
+0
+],
+[
+"اشْتَهَرَ الْأَدِيبُ بِالظَّرْفِ.",
+"L’homme de lettres était connu pour son esprit.",
+6933,
+2,
+[
+1935,
+2941
+],
+0
+],
+[
+"مَشَيْنَا عَلَى ظِشٍّ صَعْبٍ.",
+"Nous avons marché sur un terrain rocailleux difficile.",
+6934,
+2,
+[
+631
+],
+0
+],
+[
+"دَخَلْنَا فِي ظُلْمَةِ اللَّيْلِ.",
+"Nous sommes entrés dans les ténèbres de la nuit.",
+6937,
+2,
+[
+726,
+859
+],
+0
+],
+[
+"رُفِعَتِ الظُّلَامَاتُ إِلَى الْخَلِيفَةِ.",
+"Les griefs ont été portés au calife.",
+6938,
+1,
+[
+28
+],
+0
+],
+[
+"لَا تَظَالَمُوا.",
+"Ne vous opprimez pas les uns les autres. (hadith qudsî rapporté par Muslim)",
+6940,
+1,
+[],
+1
+],
+[
+"تَظَلَّمَ الرَّجُلُ إِلَى الْقَاضِي.",
+"L’homme s’est plaint d’injustice auprès du juge.",
+6941,
+0,
+[
+28,
+2456
+],
+0
+],
+[
+"رَدَّ الْحَاكِمُ الْمَظْلَمَةَ إِلَى صَاحِبِهَا.",
+"Le gouvernant a rendu justice à celui qui avait subi le tort.",
+6942,
+2,
+[
+28
+],
+0
+],
+[
+"جَلَسَ الْخَلِيفَةُ لِلنَّظَرِ فِي الْمَظَالِمِ.",
+"Le calife a siégé pour examiner les injustices.",
+6943,
+4,
+[
+153,
+726
+],
+0
+],
+[
+"كَانَتِ الْأَرْضُ ظَمْأَى إِلَى الْمَطَرِ.",
+"La terre était assoiffée de pluie.",
+6944,
+2,
+[
+28,
+1109,
+2637
+],
+0
+],
+[
+"لَا تَتَّبِعِ الظُّنُونَ.",
+"Ne suis pas les suppositions.",
+6945,
+2,
+[
+3146
+],
+0
+],
+[
+"ظَهَرَ الْمُسْلِمُونَ عَلَى عَدُوِّهِمْ.",
+"Les musulmans l’ont emporté sur leur ennemi.",
+6946,
+0,
+[
+631
+],
+0
+],
+[
+"ظَاهَرَ بَعْضُهُمْ بَعْضًا عَلَى الظُّلْمِ.",
+"Ils se sont prêté main-forte dans l’injustice.",
+6947,
+0,
+[
+631
+],
+0
+],
+[
+"يَحْكُمُ الْقَاضِي بِالظَّاهِرِ.",
+"Le juge statue sur l’apparent.",
+6948,
+2,
+[
+1472,
+2456
+],
+0
+],
+[
+"دَرَسَ الْعُلَمَاءُ هَذِهِ الظَّاهِرَةَ.",
+"Les savants ont étudié ce phénomène.",
+6949,
+3,
+[
+304,
+2227
+],
+0
+],
+[
+"يَكُونُ الْإِظْهَارُ قَبْلَ حُرُوفِ الْحَلْقِ.",
+"L’iẓhâr a lieu devant les lettres gutturales.",
+6950,
+1,
+[],
+0
+],
+[
+"حَمَلَ الْأَبُ عِبْءَ الْأُسْرَةِ.",
+"Le père a porté le fardeau de la famille.",
+6952,
+2,
+[],
+0
+],
+[
+"لَمْ يَعْبَأْ بِكَلَامِ النَّاسِ.",
+"Il ne s’est pas soucié des propos des gens.",
+6953,
+1,
+[
+59,
+851
+],
+0
+],
+[
+"كَثُرَتْ أَعْبَاءُ الْعَمَلِ.",
+"Les charges du travail se sont multipliées.",
+6954,
+1,
+[],
+0
+],
+[
+"اسْتَعْبَدَ الظَّالِمُ الضُّعَفَاءَ.",
+"L’oppresseur a asservi les faibles.",
+6956,
+0,
+[
+2104,
+4234
+],
+0
+],
+[
+"فِي قَصَصِ الْأَنْبِيَاءِ عِبَرٌ.",
+"Les récits des prophètes contiennent des leçons.",
+6958,
+3,
+[
+726,
+2668
+],
+0
+],
+[
+"خُذْ الْعِبْرَةَ مِنَ الْمَاضِي.",
+"Tire la leçon du passé.",
+6959,
+1,
+[
+2636
+],
+0
+],
+[
+"عَبَّرَ الطَّالِبُ عَنْ رَأْيِهِ.",
+"L’étudiant a exprimé son avis.",
+6960,
+0,
+[
+559,
+647
+],
+0
+],
+[
+"اعْتَبَرَ الْعَاقِلُ بِمَا حَدَثَ لِغَيْرِهِ.",
+"L’homme sensé a tiré la leçon de ce qui est arrivé aux autres.",
+6961,
+0,
+[
+2212
+],
+0
+],
+[
+"نَظَرَ إِلَى الْأَمْرِ بِاعْتِبَارٍ.",
+"Il a considéré l’affaire avec réflexion.",
+6962,
+3,
+[
+28,
+941
+],
+0
+],
+[
+"بِاعْتِبَارِ سِنِّهِ، نَجَحَ نَجَاحًا كَبِيرًا.",
+"Compte tenu de son âge, il a obtenu une grande réussite.",
+6963,
+0,
+[
+2679
+],
+0
+],
+[
+"عَبَرَ النَّاسُ مِنَ الْمَعْبَرِ.",
+"Les gens ont traversé par le passage.",
+6964,
+3,
+[
+59
+],
+0
+],
+[
+"هَذَا رَأْيٌ مُعْتَبَرٌ.",
+"C’est un avis considéré.",
+6965,
+2,
+[
+303,
+316
+],
+0
+],
+[
+"عَبَسَ وَتَوَلَّى.",
+"Il a froncé les sourcils et s’est détourné. (ʿAbasa, 80:1)",
+6966,
+0,
+[
+2896
+],
+1
+],
+[
+"إِنَّ اللَّهَ عَزَّ وَجَلَّ قَدْ أَذْهَبَ عَنْكُمْ عُبِّيَّةَ الْجَاهِلِيَّةِ.",
+"Allah, Puissant et Majestueux, a ôté de vous l’orgueil de la Jâhiliyya. (hadith rapporté par Abû Dâwûd)",
+6967,
+7,
+[
+36,
+737,
+3293,
+3703,
+4402
+],
+1
+],
+[
+"وَقَفَ الضُّيُوفُ عَلَى أَعْتَابِ الْبَيْتِ.",
+"Les invités se sont tenus sur les seuils de la maison.",
+6968,
+3,
+[
+631,
+1045,
+2045
+],
+0
+],
+[
+"حَمَلَ الْحَطَبَ عَلَى عَاتِقِهِ.",
+"Il a porté le bois sur son épaule.",
+6971,
+3,
+[
+214,
+631
+],
+0
+],
+[
+"طَافَ الْحُجَّاجُ بِالْبَيْتِ الْعَتِيقِ.",
+"Les pèlerins ont tourné autour de l’Antique Maison.",
+6973,
+3,
+[
+567,
+1390
+],
+0
+],
+[
+"عَثَرَ الْبَاحِثُ عَلَى مَخْطُوطٍ قَدِيمٍ.",
+"Le chercheur a trouvé un ancien manuscrit.",
+6974,
+0,
+[
+631,
+744
+],
+0
+],
+[
+"الْعُجْبُ يُفْسِدُ الْعَمَلَ.",
+"La vanité gâte l’œuvre.",
+6976,
+0,
+[],
+0
+],
+[
+"إِنَّ هَذَا لَشَيْءٌ عُجَابٌ.",
+"Voilà une chose vraiment étonnante. (Ṣâd, 38:5)",
+6977,
+3,
+[
+303,
+498
+],
+1
+],
+[
+"رَأَيْنَا عَجَائِبَ الْمَخْلُوقَاتِ فِي الْبَحْرِ.",
+"Nous avons vu des merveilles de la création dans la mer.",
+6978,
+1,
+[
+726,
+1573
+],
+0
+],
+[
+"فِي الْعَجَلَةِ النَّدَامَةُ.",
+"Dans la hâte, il y a le regret.",
+6979,
+1,
+[
+726
+],
+0
+],
+[
+"تَعَجَّلَ الْمُسَافِرُ الرُّجُوعَ.",
+"Le voyageur s’est hâté de revenir.",
+6981,
+0,
+[
+428,
+6307
+],
+0
+],
+[
+"لَا تَتَعَجَّلِ الْإِجَابَةَ.",
+"Ne presse pas l’exaucement.",
+6982,
+1,
+[],
+0
+],
+[
+"خَرَجَ عَجْلَانَ إِلَى عَمَلِهِ.",
+"Il est sorti pressé vers son travail.",
+6983,
+1,
+[
+28,
+6075
+],
+0
+],
+[
+"يُسَنُّ تَعْجِيلُ الْفِطْرِ.",
+"Il est recommandé de hâter la rupture du jeûne.",
+6984,
+1,
+[
+6592
+],
+0
+],
+[
+"تَعَلَّمَ الطَّالِبُ الْأَعْجَمِيُّ الْعَرَبِيَّةَ.",
+"L’étudiant non arabe a appris l’arabe.",
+6985,
+2,
+[
+559,
+597
+],
+0
+],
+[
+"أَعَدَّ الْجَيْشُ الْعُدَّةَ لِلْحَرْبِ.",
+"L’armée a préparé l’équipement pour la guerre.",
+6989,
+2,
+[
+180,
+1410,
+2129
+],
+0
+],
+[
+"تَعَلَّمَ الطِّفْلُ الْأَعْدَادَ.",
+"L’enfant a appris les nombres.",
+6990,
+2,
+[
+2075
+],
+0
+],
+[
+"عَدَلَ الْحَاكِمُ بَيْنَ النَّاسِ.",
+"Le gouvernant a été juste envers les gens.",
+6993,
+0,
+[
+59
+],
+0
+],
+[
+"عَدَلَ الرَّجُلُ عَنْ رَأْيِهِ.",
+"L’homme a renoncé à son avis.",
+6994,
+0,
+[
+647
+],
+0
+],
+[
+"يُعَادِلُ الدِّينَارُ عَشَرَةَ دَرَاهِمَ.",
+"Le dinar équivaut à dix dirhams.",
+6996,
+0,
+[
+601,
+1618
+],
+0
+],
+[
+"عُرِفَ الرَّاوِي بِالْعَدَالَةِ.",
+"Le transmetteur était connu pour sa probité.",
+6997,
+2,
+[],
+0
+],
+[
+"شَهِدَ عَلَى الْعَقْدِ رِجَالٌ عُدُولٌ.",
+"Des hommes intègres ont été témoins du contrat.",
+7000,
+4,
+[
+631
+],
+0
+],
+[
+"حَضَرَ الْقَوْمُ مَا عَدَا زَيْدًا.",
+"Les gens sont venus, excepté Zayd.",
+7001,
+2,
+[
+209,
+2139
+],
+0
+],
+[
+"رَدَّ الْجَيْشُ الْعَادِيَ.",
+"L’armée a repoussé l’agresseur.",
+7002,
+2,
+[
+180
+],
+0
+],
+[
+"لَا خَيْرَ فِي الْمُعَادَاةِ.",
+"Il n’y a aucun bien dans l’hostilité.",
+7003,
+3,
+[
+726
+],
+0
+],
+[
+"سَاعَدَ الْغَنِيُّ الرَّجُلَ الْمُعْدِمَ.",
+"Le riche a aidé l’homme démuni.",
+7004,
+3,
+[
+416,
+2301
+],
+0
+],
+[
+"أَعْدَاهُ أَخُوهُ بِالزُّكَامِ.",
+"Son frère lui a transmis le rhume.",
+7005,
+0,
+[],
+0
+],
+[
+"عُوقِبَ الْمُعْتَدِي.",
+"L’agresseur a été puni.",
+7006,
+1,
+[],
+0
+],
+[
+"تَزَوَّجَ الشَّابُّ عَذْرَاءَ.",
+"Le jeune homme a épousé une vierge.",
+7008,
+2,
+[
+1762,
+1869
+],
+0
+],
+[
+"عَرْبَدَ السَّكْرَانُ فِي الشَّارِعِ.",
+"L’homme ivre a fait du tapage dans la rue.",
+7009,
+0,
+[
+472,
+726
+],
+0
+],
+[
+"اعْتَرَضَ الطَّالِبُ عَلَى النَّتِيجَةِ.",
+"L’étudiant s’est opposé au résultat.",
+7011,
+0,
+[
+559,
+631,
+919
+],
+0
+],
+[
+"وَضَعَ الْكَاتِبُ الِاعْتِرَاضَ بَيْنَ شَرْطَتَيْنِ.",
+"L’écrivain a mis l’incise entre deux tirets.",
+7012,
+2,
+[],
+0
+],
+[
+"أُمِرْنَا بِالْعُرْفِ.",
+"Il nous a été commandé de faire le bien.",
+7014,
+1,
+[],
+0
+],
+[
+"يَحْتَرِمُ النَّاسُ الْعُرْفَ فِي الْقَرْيَةِ.",
+"Les gens respectent la coutume au village.",
+7016,
+2,
+[
+59,
+726,
+2442,
+3374
+],
+0
+],
+[
+"أَكَلَ عِرْقًا مِنَ اللَّحْمِ.",
+"Il a mangé un morceau de viande maigre.",
+7019,
+1,
+[
+838
+],
+0
+],
+[
+"عَزَّزَ الْجَيْشُ قُوَّاتِهِ.",
+"L’armée a renforcé ses forces.",
+7022,
+0,
+[
+180
+],
+0
+],
+[
+"قَوِيَتْ عَزَائِمُ الْجُنُودِ.",
+"Les résolutions des soldats se sont renforcées.",
+7024,
+1,
+[
+1354
+],
+0
+],
+[
+"حَرَّمَ الْإِسْلَامُ الْعَزَائِمَ الشِّرْكِيَّةَ.",
+"L’islam a interdit les incantations polythéistes.",
+7025,
+2,
+[],
+0
+],
+[
+"قَدَّمَ النَّاسُ التَّعَازِيَ لِلْأُسْرَةِ.",
+"Les gens ont présenté leurs condoléances à la famille.",
+7027,
+2,
+[
+59
+],
+0
+],
+[
+"أَمْهَلَ الدَّائِنُ الْمُعْسِرَ.",
+"Le créancier a accordé un délai à l’indigent.",
+7028,
+2,
+[
+5102
+],
+0
+],
+[
+"عَاشَرَ الزَّوْجُ زَوْجَتَهُ بِالْمَعْرُوفِ.",
+"L’époux a cohabité avec son épouse avec bienveillance.",
+7031,
+0,
+[
+2167
+],
+0
+],
+[
+"وَإِذَا الْعِشَارُ عُطِّلَتْ.",
+"Et quand les chamelles à terme seront délaissées. (at-Takwîr, 81:4)",
+7032,
+1,
+[],
+1
+],
+[
+"عَشِقَ الشَّاعِرُ الصَّحْرَاءَ.",
+"Le poète a aimé passionnément le désert.",
+7033,
+0,
+[
+1967,
+4074
+],
+0
+],
+[
+"رَجَعَ الْقَوْمُ عَشِيَّةً.",
+"Les gens sont revenus le soir.",
+7034,
+2,
+[],
+0
+],
+[
+"جَاءَتْ عُصْبَةٌ مِنَ الشَّبَابِ.",
+"Un groupe de jeunes est venu.",
+7035,
+1,
+[
+1870
+],
+0
+],
+[
+"أَخَذَ الْعَصَبَةُ بَاقِيَ الْمِيرَاثِ.",
+"Les agnats ont pris le reste de l’héritage.",
+7036,
+1,
+[],
+0
+],
+[
+"قَبَضَتِ الشُّرْطَةُ عَلَى الْعِصَابَةِ.",
+"La police a arrêté la bande.",
+7037,
+3,
+[
+631
+],
+0
+],
+[
+"التَّعَصُّبُ يُفَرِّقُ النَّاسَ.",
+"Le fanatisme divise les gens.",
+7038,
+0,
+[
+59
+],
+0
+],
+[
+"لَا تَتَعَصَّبْ لِرَأْيِكَ.",
+"Ne t’entête pas dans ton avis.",
+7039,
+1,
+[],
+0
+],
+[
+"ضَرَبَتِ الْعَوَاصِفُ السُّفُنَ.",
+"Les tempêtes ont frappé les navires.",
+7043,
+1,
+[
+430
+],
+0
+],
+[
+"النَّبِيُّ ﷺ مَعْصُومٌ فِي تَبْلِيغِ الرِّسَالَةِ.",
+"Le Prophète ﷺ est infaillible dans la transmission du message.",
+7045,
+1,
+[
+726,
+917,
+3110
+],
+0
+],
+[
+"زَارَ الْوَزِيرُ عَوَاصِمَ كَثِيرَةً.",
+"Le ministre a visité de nombreuses capitales.",
+7046,
+2,
+[
+376,
+796,
+8059
+],
+0
+],
+[
+"الْعِصْيَانُ سَبَبُ الشَّقَاءِ.",
+"La désobéissance est une cause de malheur.",
+7048,
+0,
+[
+1923
+],
+0
+],
+[
+"كَانَ الطَّالِبُ مُتَعَطِّشًا إِلَى الْعِلْمِ.",
+"L’étudiant était assoiffé de savoir.",
+7052,
+2,
+[
+28,
+559
+],
+0
+],
+[
+"الْوَاوُ مِنْ حُرُوفِ الْعَطْفِ.",
+"Le wâw fait partie des particules de coordination.",
+7053,
+3,
+[],
+0
+],
+[
+"ثَانِيَ عِطْفِهِ لِيُضِلَّ عَنْ سَبِيلِ اللَّهِ.",
+"Se détournant avec orgueil pour égarer du chemin d’Allah. (al-Ḥajj, 22:9)",
+7054,
+1,
+[
+36,
+647,
+2034
+],
+1
+],
+[
+"قَدَّمَ رِسَالَةَ اسْتِعْطَافٍ.",
+"Il a présenté une lettre de supplication.",
+7055,
+2,
+[],
+0
+],
+[
+"فِي «جَاءَ زَيْدٌ وَعَمْرٌو»: «عَمْرٌو» مَعْطُوفٌ.",
+"Dans « Zayd et ʿAmr sont venus » : « ʿAmr » est le terme coordonné.",
+7056,
+5,
+[
+179,
+726
+],
+0
+],
+[
+"فِي «جَاءَ زَيْدٌ وَعَمْرٌو»: «زَيْدٌ» مَعْطُوفٌ عَلَيْهِ.",
+"Dans « Zayd et ʿAmr sont venus » : « Zayd » est le terme auquel on coordonne.",
+7057,
+5,
+[
+179,
+726
+],
+0
+],
+[
+"تَغْلِبُ الْعَاطِفِيَّةُ عَلَى شِعْرِهِ.",
+"L’affectif domine sa poésie.",
+7058,
+1,
+[
+631
+],
+0
+],
+[
+"كَانَ جِيدُهَا عُطْلًا مِنَ الْحُلِيِّ.",
+"Son cou était dépourvu de bijoux.",
+7059,
+2,
+[
+3453
+],
+0
+],
+[
+"شَكَرْنَا الْكَرِيمَ عَلَى الْعَطَاءِ.",
+"Nous avons remercié l’homme généreux pour son don.",
+7061,
+3,
+[
+631
+],
+0
+],
+[
+"وَزَّعَ الْخَلِيفَةُ الْأُعْطِيَاتِ عَلَى الْجُنُودِ.",
+"Le calife a distribué les dons aux soldats.",
+7062,
+2,
+[
+631,
+1354
+],
+0
+],
+[
+"تَعَاطِي السِّحْرِ حَرَامٌ.",
+"La pratique de la magie est interdite.",
+7063,
+0,
+[
+3372,
+3891
+],
+0
+],
+[
+"كَانَتْ فَرْحَتُهُ الْعُظْمَى يَوْمَ تَخَرُّجِهِ.",
+"Sa plus grande joie a été le jour de sa remise de diplôme.",
+7067,
+2,
+[
+1069
+],
+0
+],
+[
+"أَصَابَ الشَّوْكُ عَقِبَهُ.",
+"L’épine lui a blessé le talon.",
+7070,
+2,
+[
+4114,
+4199
+],
+0
+],
+[
+"طَارَ الْعُقَابُ فَوْقَ الْجَبَلِ.",
+"L’aigle a volé au-dessus de la montagne.",
+7071,
+1,
+[
+725,
+2095
+],
+0
+],
+[
+"وَيْلٌ لِلْأَعْقَابِ مِنَ النَّارِ.",
+"Malheur aux talons (non lavés) à cause du Feu. (hadith rapporté par al-Bukhârî et Muslim)",
+7072,
+1,
+[
+964,
+1055
+],
+1
+],
+[
+"تَعِيشُ الْعِقْبَانُ فِي الْجِبَالِ.",
+"Les aigles vivent dans les montagnes.",
+7073,
+1,
+[
+726,
+1292
+],
+0
+],
+[
+"تَعَاقَبَ اللَّيْلُ وَالنَّهَارُ.",
+"La nuit et le jour se sont succédé.",
+7074,
+0,
+[
+859,
+960
+],
+0
+],
+[
+"مَرَّتْ سَنَوَاتٌ مُتَعَاقِبَاتٌ.",
+"Des années successives se sont écoulées.",
+7075,
+2,
+[],
+0
+],
+[
+"«الْفَاءُ» لِلتَّرْتِيبِ وَالتَّعْقِيبِ.",
+"« Fa » exprime l’ordre et la succession immédiate.",
+7076,
+2,
+[
+1663
+],
+0
+],
+[
+"عَقَدَ الرَّجُلُ عَلَى خَطِيبَتِهِ.",
+"L’homme a conclu le mariage avec sa fiancée.",
+7077,
+0,
+[
+631
+],
+0
+],
+[
+"دَرَسَ الْبَاحِثُ مُعْتَقَدَاتِ الشُّعُوبِ.",
+"Le chercheur a étudié les croyances des peuples.",
+7078,
+2,
+[
+1909
+],
+0
+],
+[
+"هَذَا السُّؤَالُ مُعَقَّدٌ.",
+"Cette question est compliquée.",
+7079,
+2,
+[
+303
+],
+0
+],
+[
+"انْعَقَدَ لِسَانُهُ مِنَ الْخَوْفِ.",
+"Il a eu la langue nouée de peur.",
+7081,
+0,
+[],
+0
+],
+[
+"لَبِسَتِ الْعَرُوسُ الْعُقُودَ.",
+"La mariée a porté les colliers.",
+7082,
+2,
+[],
+0
+],
+[
+"بَاعَ الرَّجُلُ عَقَارَهُ.",
+"L’homme a vendu son bien immobilier.",
+7085,
+2,
+[
+107
+],
+0
+],
+[
+"رَبَطَ الْأَعْرَابِيُّ نَاقَتَهُ بِالْعِقَالِ.",
+"Le bédouin a attaché sa chamelle avec l’entrave.",
+7088,
+3,
+[
+320,
+2153
+],
+0
+],
+[
+"اعْتَقَلَتِ الشُّرْطَةُ اللِّصَّ.",
+"La police a arrêté le voleur.",
+7089,
+0,
+[],
+0
+],
+[
+"تَمَّ اعْتِقَالُ الْمُتَّهَمِ.",
+"L’arrestation de l’accusé a eu lieu.",
+7090,
+1,
+[
+3161
+],
+0
+],
+[
+"تَحَصَّنَ الْجُنُودُ فِي الْمَعْقِلِ.",
+"Les soldats se sont retranchés dans la forteresse.",
+7091,
+3,
+[
+726,
+1354,
+5971
+],
+0
+],
+[
+"فَتَحَ الْجَيْشُ مَعَاقِلَ الْعَدُوِّ.",
+"L’armée a pris les forteresses de l’ennemi.",
+7092,
+2,
+[
+180,
+596
+],
+0
+],
+[
+"تَتَفَاوَتُ الْعُقُولُ فِي الْفَهْمِ.",
+"Les esprits diffèrent dans leur compréhension.",
+7093,
+1,
+[
+726
+],
+0
+],
+[
+"عَالَجَ الطَّبِيبُ الْعُقْمَ.",
+"Le médecin a traité la stérilité.",
+7094,
+2,
+[
+546,
+619
+],
+0
+],
+[
+"مَشَى الشَّيْخُ عَلَى الْعُكَّازِ.",
+"Le vieil homme a marché avec une canne.",
+7095,
+3,
+[
+631,
+886
+],
+0
+],
+[
+"عَكَفَ الْعَالِمُ عَلَى الْكُتُبِ.",
+"Le savant s’est attaché à ses livres.",
+7096,
+0,
+[
+624,
+631
+],
+0
+],
+[
+"الْعُكُوفُ فِي الْمَسْجِدِ سُنَّةٌ فِي رَمَضَانَ.",
+"La retraite à la mosquée est une sunna en Ramaḍân.",
+7097,
+0,
+[
+362,
+399,
+726
+],
+0
+],
+[
+"أَصَابَتْهُ عِلَّةٌ شَدِيدَةٌ.",
+"Une grave maladie l’a atteint.",
+7098,
+1,
+[
+467
+],
+0
+],
+[
+"كَشَفَ الْمُحَدِّثُ عِلَّةَ الْحَدِيثِ.",
+"Le traditionniste a mis au jour le défaut caché du hadith.",
+7099,
+2,
+[
+1399
+],
+0
+],
+[
+"عَلَّلَ الطَّالِبُ جَوَابَهُ.",
+"L’étudiant a justifié sa réponse.",
+7100,
+0,
+[
+559
+],
+0
+],
+[
+"دَرَسْنَا عِلْمَ الْمَعَانِي.",
+"Nous avons étudié la science des significations.",
+7101,
+1,
+[
+4512
+],
+0
+],
+[
+"مِنْ عُلُومِ الْبَلَاغَةِ عِلْمُ الْبَدِيعِ.",
+"La science des ornements fait partie des sciences de la rhétorique.",
+7102,
+3,
+[
+1175,
+2229
+],
+0
+],
+[
+"لَا يَكْفِي الْعِلْمُ الْمُجَرَّدُ دُونَ عَمَلٍ.",
+"Le savoir théorique ne suffit pas sans pratique.",
+7103,
+2,
+[
+1308,
+4912,
+6249
+],
+0
+],
+[
+"تُوضَعُ عَلَامَةُ الْحَذْفِ بَعْدَ الْكَلَامِ النَّاقِصِ.",
+"On met les points de suspension après une phrase inachevée.",
+7104,
+1,
+[
+1407,
+2545,
+5235
+],
+0
+],
+[
+"تُوضَعُ عَلَامَةُ التَّعَجُّبِ بَعْدَ جُمْلَةِ التَّعَجُّبِ.",
+"On met le point d’exclamation après une phrase exclamative.",
+7105,
+1,
+[
+3273
+],
+0
+],
+[
+"يُكْتَبُ كَلَامُ الْغَيْرِ بَيْنَ عَلَامَتَيِ التَّنْصِيصِ.",
+"Les paroles d’autrui s’écrivent entre guillemets.",
+7106,
+4,
+[
+790,
+5009
+],
+0
+],
+[
+"وَضَعَ الْعُلَمَاءُ مَعَالِمَ الطَّرِيقِ.",
+"Les savants ont posé les repères de la voie.",
+7108,
+2,
+[
+553,
+2227
+],
+0
+],
+[
+"نَاقَشَ الْكَاتِبُ الْعَلْمَانِيَّةَ.",
+"L’écrivain a discuté de la laïcité.",
+7109,
+2,
+[
+5231
+],
+0
+],
+[
+"قَالَ ذَلِكَ فِي الْعَلَنِ.",
+"Il a dit cela publiquement.",
+7110,
+3,
+[
+302,
+726,
+773
+],
+0
+],
+[
+"أَعْلَنَ الْمُدِيرُ النَّتَائِجَ.",
+"Le directeur a annoncé les résultats.",
+7111,
+0,
+[
+3680,
+7773
+],
+0
+],
+[
+"طَلَبَ الشَّابُّ الْعُلَا.",
+"Le jeune homme a recherché la grandeur.",
+7112,
+2,
+[
+1869
+],
+0
+],
+[
+"ارْتَفَعَ النَّسْرُ إِلَى الْعَلْيَاءِ.",
+"L’aigle s’est élevé vers les hauteurs.",
+7114,
+3,
+[
+28,
+1714
+],
+0
+],
+[
+"كَانَ الْخَطَأُ مُتَعَمَّدًا.",
+"L’erreur était délibérée.",
+7116,
+2,
+[],
+0
+],
+[
+"اسْتَقْبَلَ الْعَمِيدُ الطُّلَّابَ الْجُدُدَ.",
+"Le doyen a accueilli les nouveaux étudiants.",
+7117,
+1,
+[
+735,
+1296,
+4274
+],
+0
+],
+[
+"لَعَمْرِي إِنَّهُ لَرَجُلٌ كَرِيمٌ.",
+"Par ma vie, c’est un homme généreux !",
+7118,
+0,
+[
+4885
+],
+0
+],
+[
+"زَادَ الْعُمْرَانُ فِي الْمَدِينَةِ.",
+"L’urbanisation s’est accrue dans la ville.",
+7120,
+1,
+[
+726
+],
+0
+],
+[
+"تَخْتَلِفُ أَعْمَارُ الطُّلَّابِ.",
+"Les âges des étudiants diffèrent.",
+7121,
+1,
+[
+4274
+],
+0
+],
+[
+"أُعْجِبْنَا بِالْمِعْمَارِيَّةِ الْإِسْلَامِيَّةِ.",
+"Nous avons admiré l’architecture islamique.",
+7122,
+1,
+[],
+0
+],
+[
+"غَاصَ الْغَوَّاصُ فِي أَعْمَاقِ الْبَحْرِ.",
+"Le plongeur a plongé dans les profondeurs de la mer.",
+7124,
+3,
+[
+726,
+7229
+],
+0
+],
+[
+"أُصِيبَ بِالْعَمَى فِي كِبَرِهِ.",
+"Il a été frappé de cécité dans sa vieillesse.",
+7129,
+1,
+[
+726
+],
+0
+],
+[
+"يُسَاعِدُ الْمُتَطَوِّعُونَ الْعُمْيَ.",
+"Les bénévoles aident les aveugles.",
+7130,
+2,
+[
+416
+],
+0
+],
+[
+"تَعَلَّمَ الْعُمْيَانُ الْقِرَاءَةَ بِطَرِيقَةِ بْرَايْل.",
+"Les aveugles ont appris à lire en braille.",
+7131,
+1,
+[
+748
+],
+0
+],
+[
+"زَرَعَ الْفَلَّاحُ الْأَعْنَابَ.",
+"Le paysan a planté des vignes.",
+7133,
+2,
+[
+1743
+],
+0
+],
+[
+"لَقِيَ الْمُسَافِرُ عَنَتًا فِي الطَّرِيقِ.",
+"Le voyageur a rencontré de la peine en chemin.",
+7134,
+2,
+[
+428,
+553,
+726
+],
+0
+],
+[
+"أَمْسَكَ الْفَارِسُ بِعِنَانِ الْفَرَسِ.",
+"Le cavalier a tenu les rênes du cheval.",
+7139,
+2,
+[
+2338,
+2628
+],
+0
+],
+[
+"فُكُّوا الْعَانِيَ.",
+"Libérez le captif. (hadith rapporté par al-Bukhârî)",
+7141,
+1,
+[],
+1
+],
+[
+"عَانَى الْفُقَرَاءُ مِنَ الْبَرْدِ.",
+"Les pauvres ont enduré le froid.",
+7142,
+0,
+[
+2371
+],
+0
+],
+[
+"قَالَ مَعَاذَ اللَّهِ.",
+"Il dit : qu’Allah m’en préserve ! (Yûsuf, 12:23)",
+7147,
+1,
+[
+36,
+773
+],
+1
+],
+[
+"حَفِظَ الطِّفْلُ التَّعَوُّذَاتِ.",
+"L’enfant a mémorisé les formules de protection.",
+7148,
+2,
+[
+2075
+],
+0
+],
+[
+"تَعَوَّضَ التَّاجِرُ عَنْ خَسَارَتِهِ.",
+"Le commerçant a été dédommagé de sa perte.",
+7150,
+0,
+[
+647,
+3149
+],
+0
+],
+[
+"عَاقَ الْمَطَرُ سَفَرَنَا.",
+"La pluie a entravé notre voyage.",
+7151,
+0,
+[
+2637
+],
+0
+],
+[
+"لَا عَائِقَ أَمَامَ الْمُجْتَهِدِ.",
+"Il n’y a pas d’obstacle devant l’homme appliqué.",
+7152,
+1,
+[
+1364
+],
+0
+],
+[
+"تَغَلَّبَ الْمَشْرُوعُ عَلَى الْعَوَائِقِ.",
+"Le projet a surmonté les obstacles.",
+7153,
+3,
+[
+631,
+4057
+],
+0
+],
+[
+"اجْتَمَعَتِ الْعَائِلَةُ فِي الْعِيدِ.",
+"La famille s’est réunie pour la fête.",
+7154,
+1,
+[
+726
+],
+0
+],
+[
+"عَاوَنَ الشَّبَابُ الْعَجَزَةَ.",
+"Les jeunes ont aidé les personnes âgées.",
+7155,
+0,
+[
+1870
+],
+0
+],
+[
+"لَا تَعِبْ طَعَامًا.",
+"Ne critique pas une nourriture.",
+7157,
+1,
+[],
+0
+],
+[
+"يَحْتَفِلُ الْمُسْلِمُونَ بِعِيدَيْنِ.",
+"Les musulmans célèbrent deux fêtes.",
+7160,
+2,
+[],
+0
+],
+[
+"الْعَارُ يَلْحَقُ الْخَائِنَ.",
+"La honte poursuit le traître.",
+7161,
+0,
+[],
+0
+],
+[
+"لَا تُعَيِّرْ أَحَدًا بِفَقْرِهِ.",
+"Ne reproche à personne sa pauvreté.",
+7162,
+1,
+[],
+0
+],
+[
+"«رَأَيْتُ أَسَدًا يَخْطُبُ» اسْتِعَارَةٌ أَصْلِيَّةٌ.",
+"« J’ai vu un lion qui prononçait un discours » est une métaphore primaire.",
+7163,
+3,
+[
+1549
+],
+0
+],
+[
+"فِي «أَنْشَبَتِ الْمَنِيَّةُ أَظْفَارَهَا» اسْتِعَارَةٌ مَكْنِيَّةٌ.",
+"Dans « la mort a planté ses griffes », il y a une métaphore implicite.",
+7164,
+4,
+[
+726,
+5096
+],
+0
+],
+[
+"فِي «رَأَيْتُ بَحْرًا يُعْطِي» اسْتِعَارَةٌ تَصْرِيحِيَّةٌ.",
+"Dans « j’ai vu une mer qui donnait », il y a une métaphore explicite.",
+7165,
+4,
+[
+613,
+726
+],
+0
+],
+[
+"فِي «نَطَقَتِ الْحَالُ» اسْتِعَارَةٌ تَبَعِيَّةٌ.",
+"Dans « la situation a parlé », il y a une métaphore dérivée.",
+7166,
+3,
+[
+726
+],
+0
+],
+[
+"ارْتَفَعَتْ تَكَالِيفُ الْمَعِيشَةِ.",
+"Le coût de la vie a augmenté.",
+7168,
+2,
+[
+4918
+],
+0
+],
+[
+"الْمُعَايَشَةُ بَيْنَ الْجِيرَانِ سَلِيمَةٌ.",
+"La cohabitation entre voisins est saine.",
+7169,
+0,
+[
+1375
+],
+0
+],
+[
+"قَرَأْتُ عُيُونَ الشِّعْرِ الْعَرَبِيِّ.",
+"J’ai lu des chefs-d’œuvre de la poésie arabe.",
+7171,
+1,
+[],
+0
+],
+[
+"ارْتَفَعَ سِعْرُ الْغَازِ.",
+"Le prix du gaz a augmenté.",
+7173,
+2,
+[
+1714
+],
+0
+],
+[
+"يَغْبِطُ الطَّالِبُ زَمِيلَهُ عَلَى حِفْظِهِ.",
+"L’étudiant envie (sans malveillance) son camarade pour sa mémorisation.",
+7174,
+0,
+[
+559,
+631
+],
+0
+],
+[
+"عَاشَ فِي غِبْطَةٍ وَسُرُورٍ.",
+"Il a vécu dans la félicité et la joie.",
+7175,
+2,
+[
+410,
+726,
+2272
+],
+0
+],
+[
+"أَغْدَقَ الْكَرِيمُ عَلَى الْفُقَرَاءِ.",
+"L’homme généreux a été prodigue envers les pauvres.",
+7176,
+0,
+[
+631,
+2371
+],
+0
+],
+[
+"غَدَا الْفَلَّاحُ إِلَى حَقْلِهِ.",
+"Le paysan est parti le matin vers son champ.",
+7177,
+0,
+[
+28
+],
+0
+],
+[
+"خَرَجَ الْجَيْشُ غَدَاةَ يَوْمِ الْجُمُعَةِ.",
+"L’armée est sortie le matin du vendredi.",
+7179,
+2,
+[
+159,
+180,
+1069,
+6075
+],
+0
+],
+[
+"وَقَفَ غُرَابٌ عَلَى الشَّجَرَةِ.",
+"Un corbeau s’est posé sur l’arbre.",
+7180,
+1,
+[
+631,
+1045,
+1876
+],
+0
+],
+[
+"اغْتَرَبَ الشَّابُّ لِطَلَبِ الْعِلْمِ.",
+"Le jeune homme s’est expatrié pour chercher le savoir.",
+7183,
+0,
+[
+1869
+],
+0
+],
+[
+"انْتَشَرَ الْإِسْلَامُ فِي مَشَارِقِ الْأَرْضِ وَمَغَارِبِهَا.",
+"L’islam s’est répandu en Orient et en Occident.",
+7184,
+5,
+[
+726,
+1109,
+2714
+],
+0
+],
+[
+"عُوقِبَ الْجَانِي بِالتَّغْرِيبِ.",
+"Le coupable a été puni par le bannissement.",
+7185,
+2,
+[],
+0
+],
+[
+"لِلْحِصَانِ غُرَّةٌ بَيْضَاءُ.",
+"Le cheval a une liste blanche sur le front.",
+7188,
+1,
+[
+106,
+1453
+],
+0
+],
+[
+"تَحَمَّلَتِ الْقَبِيلَةُ الْمَغَارِمَ.",
+"La tribu a assumé les réparations.",
+7192,
+2,
+[
+4733
+],
+0
+],
+[
+"رَدَّ أَهْلُ الْمَدِينَةِ الْغُزَاةَ.",
+"Les habitants de la ville ont repoussé les conquérants.",
+7194,
+3,
+[],
+0
+],
+[
+"إِلَّا حَمِيمًا وَغَسَّاقًا.",
+"Hormis une eau bouillante et un pus. (an-Naba’, 78:25)",
+7195,
+2,
+[
+29
+],
+1
+],
+[
+"غَسَّلَ الرِّجَالُ الْمَيِّتَ.",
+"Les hommes ont lavé soigneusement le défunt.",
+7196,
+0,
+[
+1670
+],
+0
+],
+[
+"الْغِشُّ فِي الْبَيْعِ حَرَامٌ.",
+"La fraude dans la vente est interdite.",
+7197,
+0,
+[
+726,
+3372
+],
+0
+],
+[
+"فَغَطَّنِي حَتَّى بَلَغَ مِنِّي الْجَهْدَ.",
+"Il m’étreignit fortement jusqu’à épuisement. (hadith rapporté par al-Bukhârî)",
+7203,
+0,
+[
+1219,
+3285
+],
+1
+],
+[
+"خَدَعَ اللِّصُّ الرَّجُلَ الْمُغَفَّلَ.",
+"Le voleur a trompé l’homme naïf.",
+7205,
+3,
+[
+6069
+],
+0
+],
+[
+"وَهُمْ مِنْ بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ.",
+"Et après leur défaite, ils seront les vainqueurs. (ar-Rûm, 30:3)",
+7206,
+3,
+[],
+1
+],
+[
+"أَخَذَ الْمُلْكَ غِلَابًا.",
+"Il a pris le pouvoir par la force.",
+7208,
+2,
+[],
+0
+],
+[
+"وَافَقَتِ الْأَغْلَبِيَّةُ عَلَى الْقَرَارِ.",
+"La majorité a approuvé la décision.",
+7209,
+1,
+[
+631
+],
+0
+],
+[
+"وَقَعَ الْكَاتِبُ فِي غَلَطٍ.",
+"L’écrivain a commis une erreur.",
+7210,
+3,
+[
+726
+],
+0
+],
+[
+"أَعَادَ الْجُنُودُ السُّيُوفَ إِلَى أَغْمَادِهَا.",
+"Les soldats ont remis les épées dans leurs fourreaux.",
+7213,
+4,
+[
+28,
+1354,
+4015
+],
+0
+],
+[
+"عَبَرَ الْمُغَامِرُ الصَّحْرَاءَ وَحْدَهُ.",
+"L’aventurier a traversé le désert seul.",
+7215,
+1,
+[
+1014,
+1967
+],
+0
+],
+[
+"شَرَحَ الْمُعَلِّمُ الْكَلَامَ الْغَامِضَ.",
+"Le maître a expliqué les propos obscurs.",
+7216,
+3,
+[
+627,
+2545
+],
+0
+],
+[
+"أَزَالَ الشَّرْحُ الْغُمُوضَ.",
+"L’explication a dissipé l’ambiguïté.",
+7218,
+2,
+[
+379
+],
+0
+],
+[
+"أَصَابَهُ الْإِغْمَاءُ مِنَ الْحَرِّ.",
+"Il s’est évanoui à cause de la chaleur.",
+7219,
+1,
+[
+2004
+],
+0
+],
+[
+"أَفَاقَ الْمُغْمَى عَلَيْهِ.",
+"L’évanoui a repris connaissance.",
+7220,
+1,
+[
+4720
+],
+0
+],
+[
+"اغْتِنَامُ الْوَقْتِ مِنْ صِفَاتِ النَّاجِحِينَ.",
+"Saisir le temps fait partie des qualités de ceux qui réussissent.",
+7223,
+0,
+[],
+0
+],
+[
+"قُسِّمَتِ الْغَنِيمَةُ بَيْنَ الْمُقَاتِلِينَ.",
+"Le butin a été partagé entre les combattants.",
+7224,
+1,
+[],
+0
+],
+[
+"تُنْطَقُ الْغُنَّةُ مِنَ الْأَنْفِ.",
+"La nasalisation se prononce par le nez.",
+7225,
+1,
+[
+60
+],
+0
+],
+[
+"نَهَى الْعَالِمُ عَنِ الْغِنَاءِ الْفَاحِشِ.",
+"Le savant a interdit le chant obscène.",
+7226,
+3,
+[
+624,
+647,
+2770,
+4626
+],
+0
+],
+[
+"اسْتَغَاثَ الْغَرِيقُ فَأَنْقَذُوهُ.",
+"Celui qui se noyait a appelé au secours et ils l’ont sauvé.",
+7227,
+0,
+[],
+0
+],
+[
+"أَغَاثَ الشُّرْطِيُّ الْمُسْتَغِيثَ.",
+"Le policier a secouru celui qui appelait au secours.",
+7228,
+2,
+[
+4052,
+4594
+],
+0
+],
+[
+"غَاصَتِ الْغَوَّاصَةُ فِي الْبَحْرِ.",
+"Le sous-marin a plongé dans la mer.",
+7230,
+1,
+[
+726
+],
+0
+],
+[
+"مَا ضَلَّ صَاحِبُكُمْ وَمَا غَوَى.",
+"Votre compagnon ne s’est pas égaré et n’a pas erré. (an-Najm, 53:2)",
+7231,
+4,
+[
+2034
+],
+1
+],
+[
+"قَدْ تَبَيَّنَ الرُّشْدُ مِنَ الْغَيِّ.",
+"La bonne voie s’est distinguée de l’égarement. (al-Baqara, 2:256)",
+7232,
+4,
+[
+737,
+5698
+],
+1
+],
+[
+"أَتَدْرُونَ مَا الْغِيبَةُ؟ قَالَ: ذِكْرُكَ أَخَاكَ بِمَا يَكْرَهُ.",
+"Savez-vous ce qu’est la médisance ? Il dit : c’est mentionner ton frère par ce qu’il déteste. (hadith rapporté par Muslim)",
+7233,
+2,
+[
+773
+],
+1
+],
+[
+"تَغَيَّبَ الطَّالِبُ عَنِ الدَّرْسِ.",
+"L’étudiant s’est absenté de la leçon.",
+7234,
+0,
+[
+559,
+647
+],
+0
+],
+[
+"سَأَلَ الْمُدِيرُ عَنْ سَبَبِ التَّغَيُّبِ.",
+"Le directeur a demandé la raison de l’absence.",
+7235,
+4,
+[
+647,
+3680
+],
+0
+],
+[
+"شَنَّ الْعَدُوُّ غَارَةً عَلَى الْقَرْيَةِ.",
+"L’ennemi a lancé un raid sur le village.",
+7237,
+2,
+[
+596,
+631,
+2442
+],
+0
+],
+[
+"الْغَيْرَةُ عَلَى الْمَحَارِمِ مِنَ الْإِيمَانِ.",
+"La jalousie protectrice envers ses proches fait partie de la foi.",
+7238,
+0,
+[
+631,
+5937
+],
+0
+],
+[
+"لَهُ رَأْيٌ مُغَايِرٌ.",
+"Il a un avis différent.",
+7240,
+2,
+[
+316
+],
+0
+],
+[
+"كَظَمَ الرَّجُلُ غَيْظَهُ.",
+"L’homme a contenu sa colère.",
+7241,
+2,
+[],
+0
+],
+[
+"حَزِنَ النَّاسُ لِاغْتِيَالِ الْخَلِيفَةِ.",
+"Les gens se sont attristés de l’assassinat du calife.",
+7242,
+2,
+[
+59,
+3380
+],
+0
+],
+[
+"كَانَ الْخُبْزُ مُتَفَتِّتًا.",
+"Le pain était émietté.",
+7245,
+2,
+[],
+0
+],
+[
+"نَهَى رَسُولُ اللَّهِ ﷺ عَنْ كُلِّ مُسْكِرٍ وَمُفَتِّرٍ.",
+"Le Messager d’Allah ﷺ a interdit tout enivrant et tout débilitant. (hadith rapporté par Abû Dâwûd)",
+7247,
+6,
+[
+36,
+647,
+810,
+2770,
+6546
+],
+1
+],
+[
+"فَتَّشَ الْحَارِسُ الْحَقَائِبَ.",
+"Le gardien a fouillé les valises.",
+7248,
+0,
+[
+221
+],
+0
+],
+[
+"كَانَ الْمَرَضُ فَاتِكًا.",
+"La maladie était meurtrière.",
+7249,
+2,
+[],
+0
+],
+[
+"تَعَوَّذُوا بِاللَّهِ مِنَ الْفِتَنِ مَا ظَهَرَ مِنْهَا وَمَا بَطَنَ.",
+"Cherchez refuge auprès d’Allah contre les troubles, apparents et cachés. (hadith rapporté par Muslim)",
+7250,
+3,
+[
+36
+],
+1
+],
+[
+"إِنَّهُمْ فِتْيَةٌ آمَنُوا بِرَبِّهِمْ.",
+"C’étaient des jeunes gens qui croyaient en leur Seigneur. (al-Kahf, 18:13)",
+7251,
+1,
+[],
+1
+],
+[
+"طَلَبَ النَّاسُ الْفُتْيَا مِنَ الْعَالِمِ.",
+"Les gens ont demandé la fatwa au savant.",
+7252,
+2,
+[
+59,
+624
+],
+0
+],
+[
+"أَفْتَى الْعَالِمُ فِي الْمَسْأَلَةِ.",
+"Le savant a émis un avis juridique sur la question.",
+7253,
+0,
+[
+624,
+726,
+3872
+],
+0
+],
+[
+"فَاجَأَنَا الْمَطَرُ.",
+"La pluie nous a surpris.",
+7254,
+0,
+[
+2637
+],
+0
+],
+[
+"يَأْتِينَ مِنْ كُلِّ فَجٍّ عَمِيقٍ.",
+"Elles viendront de tout chemin éloigné. (al-Ḥajj, 22:27)",
+7255,
+3,
+[
+810,
+2241
+],
+1
+],
+[
+"فَجَرَ الرَّجُلُ فِي شَبَابِهِ ثُمَّ تَابَ.",
+"L’homme s’est débauché dans sa jeunesse, puis s’est repenti.",
+7256,
+0,
+[
+726,
+3164
+],
+0
+],
+[
+"أُولَئِكَ هُمُ الْكَفَرَةُ الْفَجَرَةُ.",
+"Ceux-là sont les mécréants, les débauchés. (ʿAbasa, 80:42)",
+7257,
+3,
+[
+1129
+],
+1
+],
+[
+"سَدَّ الْعُمَّالُ الْفَجْوَةَ فِي الْجِدَارِ.",
+"Les ouvriers ont comblé la brèche dans le mur.",
+7259,
+2,
+[
+726,
+3215
+],
+0
+],
+[
+"وَلَا تَقْرَبُوا الْفَوَاحِشَ مَا ظَهَرَ مِنْهَا وَمَا بَطَنَ.",
+"N’approchez pas des turpitudes, apparentes ou cachées. (al-Anʿâm, 6:151)",
+7261,
+2,
+[],
+1
+],
+[
+"ضَرَبَ الرَّجُلُ عَلَى أَفْخَاذِهِ مُتَعَجِّبًا.",
+"L’homme s’est frappé les cuisses d’étonnement.",
+7263,
+3,
+[
+631
+],
+0
+],
+[
+"لَا تَفْخَرْ بِنَسَبِكَ.",
+"Ne te vante pas de ta lignée.",
+7264,
+1,
+[],
+0
+],
+[
+"نَزَلْنَا فِي دَارٍ فَاخِرَةٍ.",
+"Nous avons séjourné dans une demeure somptueuse.",
+7265,
+3,
+[
+726,
+1624
+],
+0
+],
+[
+"تَفَاخَرَ الْقَوْمُ بِأَمْوَالِهِمْ.",
+"Les gens ont rivalisé de vantardise au sujet de leurs biens.",
+7266,
+0,
+[],
+0
+],
+[
+"إِنَّ اللَّهَ لَا يُحِبُّ كُلَّ مُخْتَالٍ فَخُورٍ.",
+"Allah n’aime pas l’orgueilleux plein de vantardise. (Luqmân, 31:18)",
+7267,
+6,
+[
+36,
+182,
+810
+],
+1
+],
+[
+"أُعْجِبْنَا بِفَخَامَةِ الْقَصْرِ.",
+"Nous avons admiré la magnificence du palais.",
+7268,
+1,
+[],
+0
+],
+[
+"فَخِّمِ الرَّاءَ فِي كَلِمَةِ «رَبّ».",
+"Prononce le râ’ emphatique dans le mot « rabb ».",
+7269,
+0,
+[
+726
+],
+0
+],
+[
+"دَفَعَ الْأَهْلُ الْفِدْيَةَ عَنِ الْأَسِيرِ.",
+"La famille a payé la rançon du captif.",
+7270,
+2,
+[
+647,
+2960
+],
+0
+],
+[
+"تَفَادَى السَّائِقُ الْحَادِثَ.",
+"Le conducteur a évité l’accident.",
+7271,
+0,
+[
+455
+],
+0
+],
+[
+"كَانَ الْإِمَامُ عَالِمًا فَذًّا.",
+"L’imam était un savant exceptionnel.",
+7272,
+3,
+[],
+0
+],
+[
+"أَنْجَبَتِ الْأُمَّةُ رِجَالًا أَفْذَاذًا.",
+"La communauté a produit des hommes d’exception.",
+7273,
+3,
+[
+6308
+],
+0
+],
+[
+"خَرَجْنَا إِلَى الْحَدِيقَةِ لِلتَّفَرُّجِ.",
+"Nous sommes sortis au jardin pour nous détendre.",
+7274,
+3,
+[
+28,
+1402
+],
+0
+],
+[
+"وَالَّذِينَ هُمْ لِفُرُوجِهِمْ حَافِظُونَ.",
+"Et qui préservent leurs parties intimes. (al-Mu’minûn, 23:5)",
+7276,
+2,
+[
+842
+],
+1
+],
+[
+"نَوَى الْحَاجُّ الْإِفْرَادَ.",
+"Le pèlerin a eu l’intention de l’ifrâd.",
+7277,
+2,
+[
+1389,
+5282
+],
+0
+],
+[
+"يُحِبُّ الشَّاعِرُ الِانْفِرَادَ.",
+"Le poète aime l’isolement.",
+7278,
+2,
+[
+182,
+4074
+],
+0
+],
+[
+"يَتَمَيَّزُ أُسْلُوبُهُ بِالتَّفَرُّدِ.",
+"Son style se distingue par sa singularité.",
+7279,
+2,
+[
+7751
+],
+0
+],
+[
+"أَدَّى الْمُسْلِمُ الْفُرُوضَ.",
+"Le musulman a accompli les obligations.",
+7282,
+2,
+[
+437
+],
+0
+],
+[
+"افْتَرَضَ الْعَالِمُ نَظَرِيَّةً جَدِيدَةً.",
+"Le savant a supposé une nouvelle théorie.",
+7284,
+0,
+[
+144,
+624,
+7862
+],
+0
+],
+[
+"لَا تُفَرِّطْ فِي صَلَاتِكَ.",
+"Ne néglige pas ta prière.",
+7286,
+1,
+[
+726
+],
+0
+],
+[
+"تَفَرَّعَ النَّهْرُ إِلَى فُرُوعٍ كَثِيرَةٍ.",
+"Le fleuve s’est ramifié en de nombreux bras.",
+7287,
+0,
+[
+28,
+796
+],
+0
+],
+[
+"بَكَتِ الْأُمُّ عِنْدَ فِرَاقِ ابْنِهَا.",
+"La mère a pleuré à la séparation d’avec son fils.",
+7291,
+3,
+[
+648
+],
+0
+],
+[
+"فَارَقَ الْمُسَافِرُ وَطَنَهُ.",
+"Le voyageur a quitté sa patrie.",
+7292,
+0,
+[
+428
+],
+0
+],
+[
+"افْتَرَقَ الصَّدِيقَانِ بَعْدَ الدِّرَاسَةِ.",
+"Les deux amis se sont séparés après les études.",
+7293,
+0,
+[
+280
+],
+0
+],
+[
+"عَاشَ مُفَارِقًا لِأَهْلِهِ.",
+"Il a vécu éloigné de sa famille.",
+7294,
+1,
+[
+2272
+],
+0
+],
+[
+"لَاحَظَ الْمُعَلِّمُ فُرُوقًا بَيْنَ الْجَوَابَيْنِ.",
+"Le maître a remarqué des différences entre les deux réponses.",
+7295,
+2,
+[
+627,
+2571
+],
+0
+],
+[
+"افْرَنْقَعَ النَّاسُ عَنِ الرَّجُلِ.",
+"Les gens se sont dispersés loin de l’homme.",
+7296,
+0,
+[
+59,
+647
+],
+0
+],
+[
+"الِافْتِرَاءُ عَلَى النَّاسِ ظُلْمٌ.",
+"La calomnie envers les gens est une injustice.",
+7297,
+0,
+[
+59,
+631,
+2102
+],
+0
+],
+[
+"فَزِعَ الطِّفْلُ مِنَ الرَّعْدِ.",
+"L’enfant a été effrayé par le tonnerre.",
+7298,
+0,
+[
+2075,
+3781
+],
+0
+],
+[
+"طَلَبَ التَّاجِرُ فَسْخَ الْعَقْدِ.",
+"Le commerçant a demandé l’annulation du contrat.",
+7299,
+2,
+[
+3149
+],
+0
+],
+[
+"فَسَدَ الطَّعَامُ مِنَ الْحَرِّ.",
+"La nourriture s’est gâtée à cause de la chaleur.",
+7300,
+0,
+[
+555
+],
+0
+],
+[
+"دَرْءُ الْمَفْسَدَةِ مُقَدَّمٌ عَلَى جَلْبِ الْمَصْلَحَةِ.",
+"Écarter le méfait passe avant l’obtention d’un bénéfice.",
+7301,
+1,
+[
+631,
+3248
+],
+0
+],
+[
+"بَيَّنَ الْخَطِيبُ مَفَاسِدَ الْكَذِبِ.",
+"Le prédicateur a exposé les méfaits du mensonge.",
+7302,
+2,
+[
+1551
+],
+0
+],
+[
+"فَلَا رَفَثَ وَلَا فُسُوقَ وَلَا جِدَالَ فِي الْحَجِّ.",
+"Pas de rapports intimes, pas de perversité, pas de dispute pendant le pèlerinage. (al-Baqara, 2:197)",
+7303,
+3,
+[
+726
+],
+1
+],
+[
+"فَشِلَ الْمَشْرُوعُ بِسَبَبِ الْإِهْمَالِ.",
+"Le projet a échoué à cause de la négligence.",
+7305,
+0,
+[
+4057,
+5328
+],
+0
+],
+[
+"كَانَ الْعَرَبُ مِنَ الْفُصَحَاءِ.",
+"Les Arabes faisaient partie des gens éloquents.",
+7307,
+3,
+[],
+0
+],
+[
+"رَفَضَ الشَّعْبُ الِانْفِصَالِيَّةَ.",
+"Le peuple a rejeté le séparatisme.",
+7309,
+2,
+[
+1710
+],
+0
+],
+[
+"فَصَّلَ الْعَالِمُ الْمَسْأَلَةَ.",
+"Le savant a détaillé la question.",
+7310,
+0,
+[
+624,
+3872
+],
+0
+],
+[
+"حَزِنَتِ الْأُسْرَةُ لِانْفِصَالِ الزَّوْجَيْنِ.",
+"La famille s’est attristée de la séparation des époux.",
+7311,
+2,
+[],
+0
+],
+[
+"وَضَعَ الْكَاتِبُ الْفَوَاصِلَ بَيْنَ الْجُمَلِ.",
+"L’écrivain a mis les séparations entre les phrases.",
+7312,
+2,
+[],
+0
+],
+[
+"انْفَضَّ الِاجْتِمَاعُ بَعْدَ الظُّهْرِ.",
+"La réunion s’est dispersée après midi.",
+7313,
+0,
+[
+3265
+],
+0
+],
+[
+"يَتَكَلَّمُ الْعَرَبِيَّةَ فَضْلًا عَنِ الْفَرَنْسِيَّةِ.",
+"Il parle l’arabe, sans compter le français.",
+7314,
+2,
+[
+597,
+647,
+812
+],
+0
+],
+[
+"بَيْنَ الطُّلَّابِ تَفَاضُلٌ فِي الْعِلْمِ.",
+"Il y a une supériorité relative entre les étudiants en savoir.",
+7315,
+2,
+[
+726,
+4274
+],
+0
+],
+[
+"فِي «زَيْدٌ أَطْوَلُ مِنْ عَمْرٍو» «عَمْرٌو» هُوَ الْمُفَضَّلُ عَلَيْهِ.",
+"Dans « Zayd est plus grand que ʿAmr », « ʿAmr » est le terme comparé.",
+7316,
+7,
+[
+569,
+726,
+994
+],
+0
+],
+[
+"يُولَدُ الطِّفْلُ عَلَى الْفِطْرَةِ.",
+"L’enfant naît selon la nature innée.",
+7319,
+3,
+[
+631,
+2075,
+8146
+],
+0
+],
+[
+"عُرِفَ الْقَاضِي بِالْفِطْنَةِ.",
+"Le juge était connu pour sa perspicacité.",
+7322,
+2,
+[
+2456
+],
+0
+],
+[
+"وَلَوْ كُنْتَ فَظًّا غَلِيظَ الْقَلْبِ لَانْفَضُّوا مِنْ حَوْلِكَ.",
+"Si tu avais été rude, au cœur dur, ils se seraient enfuis de ton entourage. (Âl ʿImrân, 3:159)",
+7323,
+2,
+[
+855
+],
+1
+],
+[
+"الظُّلْمُ مِنْ أَفْظَعِ الْجَرَائِمِ.",
+"L’injustice est l’un des crimes les plus atroces.",
+7324,
+2,
+[
+5802
+],
+0
+],
+[
+"«كَانَ» فِي «كَانَ الْمَطَرُ» فِعْلٌ تَامٌّ.",
+"« Kâna » dans « kâna l-maṭaru » (il y eut de la pluie) est un verbe complet.",
+7325,
+4,
+[
+726,
+2637
+],
+0
+],
+[
+"«ظَنَّ» وَ«عَلِمَ» مِنْ أَفْعَالِ الْقُلُوبِ.",
+"« Ẓanna » et « ʿalima » font partie des verbes de cognition.",
+7327,
+4,
+[
+768
+],
+0
+],
+[
+"«احْتِرَامًا» فِي «قُمْتُ احْتِرَامًا لِلْمُعَلِّمِ» مَفْعُولٌ لِأَجْلِهِ.",
+"« Iḥtirâman » dans « je me suis levé par respect pour le maître » est un complément de cause.",
+7328,
+5,
+[
+627,
+726
+],
+0
+],
+[
+"انْفَعَلَ الطَّالِبُ حِينَ سَمِعَ الْخَبَرَ.",
+"L’étudiant s’est ému en entendant la nouvelle.",
+7329,
+0,
+[
+239,
+559
+],
+0
+],
+[
+"تَعِيشُ الْأَفَاعِي فِي الصَّحْرَاءِ.",
+"Les vipères vivent dans le désert.",
+7330,
+1,
+[
+726,
+1967
+],
+0
+],
+[
+"افْتَقَدَ الْمُعَلِّمُ أَحَدَ الطُّلَّابِ.",
+"Le maître a remarqué l’absence d’un étudiant.",
+7331,
+0,
+[
+627,
+1012,
+4274
+],
+0
+],
+[
+"حَارَبَتِ الدَّوْلَةُ الْفَقْرَ.",
+"L’État a combattu la pauvreté.",
+7332,
+2,
+[],
+0
+],
+[
+"لَا تَتَفَلْسَفْ فِي الْأُمُورِ الْوَاضِحَةِ.",
+"Ne philosophe pas sur les choses évidentes.",
+7333,
+1,
+[
+726,
+1133
+],
+0
+],
+[
+"سَارَ الْمُسَافِرُ فِي الْفَلَاةِ.",
+"Le voyageur a marché dans le désert.",
+7335,
+3,
+[
+428,
+457,
+726
+],
+0
+],
+[
+"قَطَعَتِ الْقَافِلَةُ الْفَلَوَاتِ.",
+"La caravane a traversé les déserts.",
+7336,
+2,
+[
+4813
+],
+0
+],
+[
+"أُعْجِبْنَا بِتَفَنُّنِ الْخَطَّاطِ.",
+"Nous avons admiré la virtuosité du calligraphe.",
+7337,
+1,
+[],
+0
+],
+[
+"فِي «أَتَكْذِبُ وَأَنْتَ مُسْلِمٌ؟» اسْتِفْهَامٌ إِنْكَارِيٌّ.",
+"Dans « Mens-tu alors que tu es musulman ? », il y a une interrogation de réprobation.",
+7339,
+4,
+[
+437,
+726
+],
+0
+],
+[
+"كُلُّ مَنْ عَلَيْهَا فَانٍ.",
+"Tout ce qui est sur elle (la terre) doit disparaître. (ar-Raḥmân, 55:26)",
+7340,
+3,
+[
+810
+],
+1
+],
+[
+"الدُّنْيَا دَارُ فَنَاءٍ.",
+"Ce bas monde est une demeure d’anéantissement.",
+7341,
+2,
+[
+1619,
+1624
+],
+0
+],
+[
+"عَمِلَ بِتَفَانٍ فِي خِدْمَةِ النَّاسِ.",
+"Il a travaillé avec dévouement au service des gens.",
+7342,
+1,
+[
+59,
+246,
+726
+],
+0
+],
+[
+"ظَهَرَ التَّفَاوُتُ بَيْنَ الْأَغْنِيَاءِ وَالْفُقَرَاءِ.",
+"La disparité entre riches et pauvres est apparue.",
+7343,
+1,
+[
+2302,
+2371
+],
+0
+],
+[
+"إِنَّ لِلْمُتَّقِينَ مَفَازًا.",
+"Aux pieux, une réussite. (an-Naba’, 78:31)",
+7344,
+2,
+[],
+1
+],
+[
+"يُعَانِي الْمَرِيضُ مِنْ فَقْرِ الدَّمِ.",
+"Le malade souffre d’anémie.",
+7345,
+3,
+[
+876
+],
+0
+],
+[
+"الْإِنْسَانُ مُفْتَقِرٌ إِلَى رَبِّهِ.",
+"L’homme a besoin de son Seigneur.",
+7348,
+1,
+[
+28,
+58
+],
+0
+],
+[
+"رَزَقَهُ اللَّهُ فِقْهًا فِي الدِّينِ.",
+"Allah lui a accordé la compréhension de la religion.",
+7349,
+2,
+[
+36,
+726
+],
+0
+],
+[
+"اخْتَلَفَ الْفُقَهَاءُ فِي هَذِهِ الْمَسْأَلَةِ.",
+"Les juristes ont divergé sur cette question.",
+7351,
+1,
+[
+304,
+726,
+1566,
+3872
+],
+0
+],
+[
+"كَانَ الْإِمَامُ أَفْقَهَ أَهْلِ زَمَانِهِ.",
+"L’imam était le plus savant juriste de son époque.",
+7352,
+2,
+[],
+0
+],
+[
+"تَفَقَّهَ الطَّالِبُ عَلَى يَدِ شَيْخِهِ.",
+"L’étudiant s’est instruit en droit auprès de son maître.",
+7354,
+0,
+[
+559,
+631,
+1063
+],
+0
+],
+[
+"عَابَ النَّاقِدُ تَفَكُّكَ الْأَفْكَارِ.",
+"Le critique a reproché l’incohérence des idées.",
+7355,
+2,
+[
+2375
+],
+0
+],
+[
+"لَمْ يَبْقَ مَعِي إِلَّا فُلُوسٌ قَلِيلَةٌ.",
+"Il ne me reste qu’un peu de menue monnaie.",
+7356,
+4,
+[
+29,
+851,
+2468
+],
+0
+],
+[
+"دَرَسَ الطَّالِبُ الْفَلْسَفَةَ.",
+"L’étudiant a étudié la philosophie.",
+7357,
+2,
+[
+559
+],
+0
+],
+[
+"رَدَّ الْعُلَمَاءُ عَلَى الْفَلَاسِفَةِ.",
+"Les savants ont répondu aux philosophes.",
+7358,
+3,
+[
+631,
+2227
+],
+0
+],
+[
+"عَمَّتِ الْفَوْضَى فِي الشَّارِعِ.",
+"Le désordre a régné dans la rue.",
+7359,
+1,
+[
+472,
+726
+],
+0
+],
+[
+"لَبِسَتِ الْعَرُوسُ خَاتَمًا مِنَ الْفَيْرُوزِ.",
+"La mariée a porté une bague en turquoise.",
+7363,
+4,
+[],
+0
+],
+[
+"طَافَ الْحَاجُّ طَوَافَ الْإِفَاضَةِ.",
+"Le pèlerin a accompli la circumambulation de l’ifâḍa.",
+7365,
+3,
+[
+567,
+568,
+1389
+],
+0
+],
+[
+"تَعِيشُ الْفِيَلَةُ فِي إِفْرِيقِيَا.",
+"Les éléphants vivent en Afrique.",
+7366,
+1,
+[
+726
+],
+0
+],
+[
+"قُبْحُ الْكَلَامِ يَدُلُّ عَلَى سُوءِ الْأَدَبِ.",
+"La laideur des propos dénote une mauvaise éducation.",
+7367,
+0,
+[
+295,
+631,
+2545,
+3988
+],
+0
+],
+[
+"ابْتَعِدْ عَنِ الْقَبَائِحِ.",
+"Éloigne-toi des turpitudes.",
+7368,
+2,
+[
+90,
+647
+],
+0
+],
+[
+"قَبَرَ النَّاسُ الْمَيِّتَ.",
+"Les gens ont enterré le défunt.",
+7369,
+0,
+[
+59
+],
+0
+],
+[
+"ثُمَّ أَمَاتَهُ فَأَقْبَرَهُ.",
+"Puis Il l’a fait mourir et l’a mis au tombeau. (ʿAbasa, 80:21)",
+7370,
+2,
+[],
+1
+],
+[
+"اقْتَبَسَ الْكَاتِبُ آيَةً فِي مَقَالِهِ.",
+"L’écrivain a cité un verset dans son article.",
+7371,
+0,
+[
+726,
+1160
+],
+0
+],
+[
+"أَمَرَ الْقَاضِي بِالْقَبْضِ عَلَى اللِّصِّ.",
+"Le juge a ordonné l’arrestation du voleur.",
+7372,
+2,
+[
+631,
+2456
+],
+0
+],
+[
+"يَتِمُّ الْبَيْعُ بِالْقَبْضِ.",
+"La vente s’accomplit par la prise de possession.",
+7373,
+2,
+[],
+0
+],
+[
+"اللَّهُ بِيَدِهِ الْقَبْضُ وَالْبَسْطُ.",
+"Allah détient la restriction et l’accroissement (de la subsistance).",
+7374,
+2,
+[
+36
+],
+0
+],
+[
+"دَرَسَتِ الطَّبِيبَةُ عِلْمَ الْقِبَالَةِ.",
+"La doctoresse a étudié l’obstétrique.",
+7375,
+3,
+[
+546
+],
+0
+],
+[
+"قَابَلَ الشَّاعِرُ بَيْنَ الْفَرَحِ وَالْحُزْنِ.",
+"Le poète a mis en contraste la joie et la tristesse.",
+7376,
+0,
+[
+4074
+],
+0
+],
+[
+"يَسْكُنُ فِي الْبَيْتِ الْمُقَابِلِ.",
+"Il habite dans la maison d’en face.",
+7377,
+3,
+[
+726
+],
+0
+],
+[
+"فِي «يُحِلُّ لَهُمُ الطَّيِّبَاتِ وَيُحَرِّمُ عَلَيْهِمُ الْخَبَائِثَ» مُقَابَلَةٌ.",
+"Dans « il leur rend licites les bonnes choses et leur interdit les mauvaises », il y a un parallélisme antithétique.",
+7378,
+7,
+[
+726
+],
+0
+],
+[
+"يَتِمُّ الْعَقْدُ بِالْإِيجَابِ وَالْقَبُولِ.",
+"Le contrat se conclut par l’offre et l’acceptation.",
+7380,
+3,
+[
+8015
+],
+0
+],
+[
+"لَا تَقْتُرْ عَلَى أَهْلِكَ.",
+"Ne lésine pas avec ta famille.",
+7381,
+1,
+[
+631,
+2796
+],
+0
+],
+[
+"تَرْهَقُهَا قَتَرَةٌ.",
+"Recouverts de noirceur. (ʿAbasa, 80:41)",
+7382,
+1,
+[],
+1
+],
+[
+"لَا إِسْرَافَ وَلَا تَقْتِيرَ.",
+"Ni gaspillage ni parcimonie.",
+7383,
+3,
+[
+6514
+],
+0
+],
+[
+"قَدَحَ الْمُحَدِّثُونَ فِي صِحَّةِ الرِّوَايَةِ.",
+"Les traditionnistes ont mis en doute l’authenticité de la transmission.",
+7386,
+0,
+[
+726
+],
+0
+],
+[
+"نَجَحَ الطَّالِبُ بِتَقْدِيرِ مُمْتَازٍ.",
+"L’étudiant a réussi avec la mention excellent.",
+7390,
+2,
+[
+559,
+914,
+2679
+],
+0
+],
+[
+"بَيْتُ الْمَقْدِسِ أَرْضُ الْقُدُسِ.",
+"Bayt al-Maqdis est la terre de sainteté.",
+7391,
+3,
+[
+1241
+],
+0
+],
+[
+"يُقَدِّسُ الْمُسْلِمُونَ كَلَامَ اللَّهِ.",
+"Les musulmans sanctifient la parole d’Allah.",
+7393,
+0,
+[
+36,
+5009
+],
+0
+],
+[
+"التَّقْدِيسُ لِلَّهِ وَحْدَهُ.",
+"La sanctification est pour Allah seul.",
+7394,
+0,
+[
+1014
+],
+0
+],
+[
+"بَنَى الْأَقْدَمُونَ هَذِهِ الْقَلْعَةَ.",
+"Les anciens ont bâti cette citadelle.",
+7395,
+1,
+[
+304,
+7500
+],
+0
+],
+[
+"تَرَكَ الْقُدَمَاءُ آثَارًا كَثِيرَةً.",
+"Les anciens ont laissé de nombreux vestiges.",
+7396,
+1,
+[
+796
+],
+0
+],
+[
+"اسْتَقْدَمَتِ الشَّرِكَةُ عُمَّالًا مِنَ الْخَارِجِ.",
+"L’entreprise a fait venir des ouvriers de l’étranger.",
+7397,
+0,
+[
+247,
+4066
+],
+0
+],
+[
+"تَمَّ اسْتِقْدَامُ الْأَطِبَّاءِ.",
+"La venue des médecins a été organisée.",
+7398,
+1,
+[
+2052,
+3161
+],
+0
+],
+[
+"غَسَلَتِ الْأُمُّ الثَّوْبَ الْقَذِرَ.",
+"La mère a lavé le vêtement sale.",
+7399,
+3,
+[],
+0
+],
+[
+"جَمَعَ الْعُمَّالُ الْقَاذُورَاتِ.",
+"Les ouvriers ont ramassé les ordures.",
+7400,
+2,
+[],
+0
+],
+[
+"قَذَفَ الْبَحْرُ الْأَمْوَاجَ عَلَى الشَّاطِئِ.",
+"La mer a projeté les vagues sur le rivage.",
+7402,
+0,
+[
+631,
+1907
+],
+0
+],
+[
+"يُجْلَدُ الْقَاذِفُ إِذَا لَمْ يَأْتِ بِالشُّهُودِ.",
+"Le diffamateur est flagellé s’il n’apporte pas de témoins.",
+7404,
+1,
+[
+851,
+1933,
+5819
+],
+0
+],
+[
+"بَرَّأَ الْقَاضِي الْمَقْذُوفَ.",
+"Le juge a innocenté la personne diffamée.",
+7405,
+2,
+[
+2456,
+3049
+],
+0
+],
+[
+"أَزَالَ الْقَذَى مِنْ عَيْنِهِ.",
+"Il a ôté la saleté de son œil.",
+7406,
+1,
+[
+379
+],
+0
+],
+[
+"نَظَّفَ الطِّفْلُ الْأَقْذَاءَ عَنْ وَجْهِهِ.",
+"L’enfant a nettoyé les saletés de son visage.",
+7407,
+2,
+[
+647,
+2075,
+5199
+],
+0
+],
+[
+"كَتَبَ الْقُرَّاءُ آرَاءَهُمْ فِي الْكِتَابِ.",
+"Les lecteurs ont écrit leurs avis sur le livre.",
+7408,
+1,
+[
+726
+],
+0
+],
+[
+"اقْتَرَبَ مَوْعِدُ السَّفَرِ.",
+"La date du voyage s’est approchée.",
+7411,
+0,
+[
+426,
+1041
+],
+0
+],
+[
+"بَيْنَهُمَا قَرَابَةٌ.",
+"Il y a une parenté entre eux deux.",
+7412,
+1,
+[],
+0
+],
+[
+"تَقَارَبَتِ الْآرَاءُ بَعْدَ النِّقَاشِ.",
+"Les avis se sont rapprochés après la discussion.",
+7413,
+0,
+[
+1655
+],
+0
+],
+[
+"حَدَثَ تَقَارُبٌ بَيْنَ الْبَلَدَيْنِ.",
+"Un rapprochement a eu lieu entre les deux pays.",
+7414,
+1,
+[],
+0
+],
+[
+"زَارَنِي أَقْرِبَائِي فِي الْعِيدِ.",
+"Mes parents m’ont rendu visite pour la fête.",
+7415,
+1,
+[
+726
+],
+0
+],
+[
+"زَارَ الرَّجُلُ الْأَقَارِبَ فِي الْعِيدِ.",
+"L’homme a rendu visite à ses proches pour la fête.",
+7416,
+2,
+[
+376,
+726
+],
+0
+],
+[
+"قَدَّمَ ابْنَا آدَمَ قُرْبَانًا.",
+"Les deux fils d’Âdam ont présenté une offrande.",
+7418,
+3,
+[
+5507
+],
+0
+],
+[
+"عَالَجَ الطَّبِيبُ الْقُرُوحَ.",
+"Le médecin a soigné les plaies.",
+7419,
+2,
+[
+546,
+619
+],
+0
+],
+[
+"لَمْ يَهْدَأْ لَهُ قَرَارٌ.",
+"Il n’a pas trouvé de repos.",
+7421,
+3,
+[
+851,
+5290
+],
+0
+],
+[
+"وَلَكُمْ فِي الْأَرْضِ مُسْتَقَرٌّ وَمَتَاعٌ إِلَى حِينٍ.",
+"Et vous aurez sur la terre séjour et jouissance pour un temps. (al-Baqara, 2:36)",
+7422,
+3,
+[
+28,
+239,
+726,
+1109,
+5020
+],
+1
+],
+[
+"عَاشَ الْأَبُ قَرِيرَ الْعَيْنِ بِأَبْنَائِهِ.",
+"Le père a vécu comblé par ses enfants.",
+7423,
+2,
+[
+2272
+],
+0
+],
+[
+"هَبَّتْ رِيحٌ قَارِسَةٌ.",
+"Un vent glacial a soufflé.",
+7424,
+2,
+[],
+0
+],
+[
+"أَكَلَ الْمُسَافِرُ قُرْصًا مِنَ الْخُبْزِ.",
+"Le voyageur a mangé une galette de pain.",
+7425,
+2,
+[
+428
+],
+0
+],
+[
+"أَكَلْنَا قُرْصَ الْعَسَلِ.",
+"Nous avons mangé un rayon de miel.",
+7426,
+1,
+[
+4411
+],
+0
+],
+[
+"دَلَّتِ الْقَرِينَةُ عَلَى الْمَعْنَى الْمَجَازِيِّ.",
+"L’indice contextuel a indiqué le sens figuré.",
+7432,
+1,
+[
+631,
+2255
+],
+0
+],
+[
+"زَارَ الدُّعَاةُ الْقُرَى الْبَعِيدَةَ.",
+"Les prédicateurs ont visité les villages éloignés.",
+7433,
+2,
+[
+91,
+376,
+3641
+],
+0
+],
+[
+"وَأَقِيمُوا الْوَزْنَ بِالْقِسْطِ.",
+"Et donnez le poids avec équité. (ar-Raḥmân, 55:9)",
+7435,
+2,
+[],
+1
+],
+[
+"وَأَقْسِطُوا إِنَّ اللَّهَ يُحِبُّ الْمُقْسِطِينَ.",
+"Et soyez équitables, car Allah aime les équitables. (al-Ḥujurât, 49:9)",
+7436,
+0,
+[
+36,
+182
+],
+1
+],
+[
+"«بِاللَّهِ عَلَيْكَ» إِقْسَامٌ.",
+"« Bi-Llâhi ʿalayka » (je t’en conjure par Allah) est une adjuration.",
+7438,
+2,
+[
+36,
+632
+],
+0
+],
+[
+"تَقَسَّمَ الْوَرَثَةُ الْمَالَ.",
+"Les héritiers se sont partagé l’argent.",
+7440,
+0,
+[],
+0
+],
+[
+"عَامَلَ الْحَيَوَانَ بِقَسْوَةٍ.",
+"Il a traité l’animal avec dureté.",
+7442,
+2,
+[
+240
+],
+0
+],
+[
+"لَا يَرْحَمُ الْقَاسِي أَحَدًا.",
+"L’homme dur n’a pitié de personne.",
+7443,
+2,
+[
+1678
+],
+0
+],
+[
+"عَابَ النَّاقِدُ قِصَرَ الْعِبَارَةِ.",
+"Le critique a reproché la trop grande concision de l’expression.",
+7447,
+2,
+[],
+0
+],
+[
+"فِي «مَا مُحَمَّدٌ إِلَّا رَسُولٌ» قَصْرٌ.",
+"Dans « Muḥammad n’est qu’un messager », il y a une restriction.",
+7448,
+5,
+[
+29,
+726
+],
+0
+],
+[
+"قَصَرَ الْمُسَافِرُ صَلَاةَ الظُّهْرِ.",
+"Le voyageur a raccourci la prière de midi.",
+7449,
+0,
+[
+428,
+523
+],
+0
+],
+[
+"قَصُرَ فَهْمُهُ عَنِ الْمَسْأَلَةِ.",
+"Sa compréhension n’a pas atteint la question.",
+7450,
+0,
+[
+647,
+3872
+],
+0
+],
+[
+"لَا يَتَصَرَّفُ الْقَاصِرُ فِي مَالِهِ.",
+"Le mineur ne dispose pas de son argent.",
+7451,
+2,
+[
+726
+],
+0
+],
+[
+"هَذَا الْحُكْمُ قَاصِرٌ عَلَى الرِّجَالِ.",
+"Ce statut est réservé aux hommes.",
+7452,
+2,
+[
+303,
+631,
+1670
+],
+0
+],
+[
+"سَكَنَ الْأُمَرَاءُ فِي الْقُصُورِ.",
+"Les princes ont habité dans les palais.",
+7453,
+3,
+[
+726,
+2985
+],
+0
+],
+[
+"فِي «إِنَّمَا الْعِلْمُ بِالتَّعَلُّمِ» «الْعِلْمُ» هُوَ الْمَقْصُورُ.",
+"Dans « le savoir ne s’acquiert que par l’apprentissage », « le savoir » est le restreint.",
+7454,
+6,
+[
+726,
+994
+],
+0
+],
+[
+"فِي «إِنَّمَا الْعِلْمُ بِالتَّعَلُّمِ» «بِالتَّعَلُّمِ» هُوَ الْمَقْصُورُ عَلَيْهِ.",
+"Dans la même phrase, « par l’apprentissage » est ce sur quoi porte la restriction.",
+7455,
+6,
+[
+726,
+994
+],
+0
+],
+[
+"وَلَكُمْ فِي الْقِصَاصِ حَيَاةٌ.",
+"C’est dans le talion que vous aurez la préservation de la vie. (al-Baqara, 2:179)",
+7457,
+2,
+[
+726,
+1521
+],
+1
+],
+[
+"وَعِنَبًا وَقَضْبًا.",
+"Et des raisins et des légumes. (ʿAbasa, 80:28)",
+7458,
+1,
+[],
+1
+],
+[
+"ضَرَبَ الْمُعَلِّمُ عَلَى الطَّاوِلَةِ بِالْقِضَابِ.",
+"Le maître a frappé la table avec des baguettes.",
+7459,
+4,
+[
+627,
+631
+],
+0
+],
+[
+"شَاهَدْنَا انْقِضَاضَ الصَّقْرِ عَلَى الْأَرْنَبِ.",
+"Nous avons vu le faucon fondre sur le lièvre.",
+7461,
+1,
+[
+631,
+4185
+],
+0
+],
+[
+"نَظَرَ الْقَاضِي فِي الْقَضِيَّةِ.",
+"Le juge a examiné l’affaire.",
+7465,
+3,
+[
+726,
+941,
+2456
+],
+0
+],
+[
+"نَاقَشَ الْمُؤْتَمَرُ قَضَايَا الْأُمَّةِ.",
+"Le congrès a débattu des questions de la communauté.",
+7466,
+2,
+[
+2987,
+5231
+],
+0
+],
+[
+"طَالَ التَّقَاضِي بَيْنَ الطَّرَفَيْنِ.",
+"Le procès entre les deux parties s’est prolongé.",
+7467,
+1,
+[
+4308
+],
+0
+],
+[
+"الْبَلَاغَةُ مُطَابَقَةُ الْكَلَامِ لِمُقْتَضَى الْحَالِ.",
+"L’éloquence, c’est l’adaptation du discours à ce que requiert la situation.",
+7468,
+3,
+[
+2545
+],
+0
+],
+[
+"انْقَضَى الشِّتَاءُ.",
+"L’hiver s’est écoulé.",
+7469,
+0,
+[
+464
+],
+0
+],
+[
+"سَمِعْنَا صَوْتَ قَطْرِ الْمَاءِ.",
+"Nous avons entendu le bruit de l’eau qui gouttait.",
+7472,
+2,
+[],
+0
+],
+[
+"قَطَرَ الْمَاءُ مِنَ السَّقْفِ.",
+"L’eau a goutté du plafond.",
+7473,
+0,
+[],
+0
+],
+[
+"تَلْعَبُ الْقِطَطُ فِي الْحَدِيقَةِ.",
+"Les chats jouent dans le jardin.",
+7474,
+1,
+[
+726,
+1402
+],
+0
+],
+[
+"يَقْطَعُ الْحَاجُّ التَّلْبِيَةَ عِنْدَ رَمْيِ جَمْرَةِ الْعَقَبَةِ.",
+"Le pèlerin cesse la talbiya en lapidant Jamrat al-ʿAqaba.",
+7476,
+0,
+[
+648,
+1389
+],
+0
+],
+[
+"قَدَّمَ الْعَالِمُ دَلِيلًا قَاطِعًا.",
+"Le savant a présenté une preuve décisive.",
+7477,
+3,
+[
+624
+],
+0
+],
+[
+"اقْتَطَعَ الْمُدِيرُ جُزْءًا مِنَ الرَّاتِبِ.",
+"Le directeur a prélevé une partie du salaire.",
+7478,
+0,
+[
+3680,
+3737
+],
+0
+],
+[
+"نَهَى الْإِسْلَامُ عَنِ التَّقَاطُعِ.",
+"L’islam a interdit la rupture des liens.",
+7479,
+3,
+[
+647,
+2770
+],
+0
+],
+[
+"أَعْلَنَ النَّاسُ مُقَاطَعَةَ الْبِضَاعَةِ.",
+"Les gens ont annoncé le boycott de la marchandise.",
+7482,
+2,
+[
+59,
+3084
+],
+0
+],
+[
+"فِي كَلِمَةِ «كِتَابٌ» ثَلَاثَةُ مَقَاطِعَ.",
+"Le mot « kitâbun » compte trois syllabes.",
+7484,
+4,
+[
+132,
+726
+],
+0
+],
+[
+"انْقَطَعَ الْمَطَرُ بَعْدَ أُسْبُوعٍ.",
+"La pluie a cessé après une semaine.",
+7485,
+0,
+[
+394,
+2637
+],
+0
+],
+[
+"سَاعَدَتِ الْبَلَدِيَّةُ الْقَاطِنِينَ فِي الْحَيِّ.",
+"La municipalité a aidé les résidents du quartier.",
+7486,
+2,
+[
+726
+],
+0
+],
+[
+"سَاقَ الرُّعَاةُ قُطْعَانَ الْغَنَمِ.",
+"Les bergers ont mené les troupeaux de moutons.",
+7487,
+2,
+[
+4003
+],
+0
+],
+[
+"وَضَعَ الْعُمَّالُ قَاعِدَةَ الْبِنَاءِ.",
+"Les ouvriers ont posé la fondation du bâtiment.",
+7488,
+2,
+[],
+0
+],
+[
+"طُولُ الْقُعُودِ يُتْعِبُ الظَّهْرَ.",
+"Rester longtemps assis fatigue le dos.",
+7490,
+1,
+[
+1260,
+4309
+],
+0
+],
+[
+"تَعَلَّمَ الطَّالِبُ قَوَاعِدَ النَّحْوِ.",
+"L’étudiant a appris les règles de grammaire.",
+7491,
+2,
+[
+559
+],
+0
+],
+[
+"لَبِسْتُ الْقُفَّازَ فِي الشِّتَاءِ.",
+"J’ai mis le gant en hiver.",
+7492,
+1,
+[
+464,
+726
+],
+0
+],
+[
+"أَغْلَقَ الْحَارِسُ الْبَابَ بِقُفْلٍ.",
+"Le gardien a fermé la porte avec un cadenas.",
+7493,
+3,
+[],
+0
+],
+[
+"يَكُونُ الْإِقْلَابُ عِنْدَ الْبَاءِ.",
+"L’iqlâb a lieu devant le bâ’.",
+7496,
+1,
+[
+648,
+5676
+],
+0
+],
+[
+"حَافَظَ أَهْلُ الْقَرْيَةِ عَلَى التَّقَالِيدِ.",
+"Les villageois ont préservé les traditions.",
+7497,
+4,
+[
+631,
+1462,
+2442
+],
+0
+],
+[
+"تَقَلَّصَ الْقُمَاشُ بَعْدَ الْغَسْلِ.",
+"Le tissu a rétréci après le lavage.",
+7499,
+0,
+[],
+0
+],
+[
+"صَعِدْنَا إِلَى الْقَلْعَةِ.",
+"Nous sommes montés à la citadelle.",
+7500,
+2,
+[
+28
+],
+0
+],
+[
+"قَلِقَتِ الْأُمُّ عَلَى ابْنِهَا.",
+"La mère s’est inquiétée pour son fils.",
+7502,
+0,
+[
+631
+],
+0
+],
+[
+"أَقْلَقَنِي تَأَخُّرُهُ.",
+"Son retard m’a inquiété.",
+7503,
+0,
+[],
+0
+],
+[
+"حَدَثَتِ الْقَلَاقِلُ فِي الْبِلَادِ.",
+"Des troubles ont éclaté dans le pays.",
+7505,
+1,
+[
+726
+],
+0
+],
+[
+"أَقَلَّتِ السَّفِينَةُ الْمُسَافِرِينَ.",
+"Le navire a transporté les voyageurs.",
+7506,
+0,
+[
+429
+],
+0
+],
+[
+"نَجَحَ الْمُحَامِي فِي إِقْنَاعِ الْقَاضِي.",
+"L’avocat a réussi à persuader le juge.",
+7513,
+3,
+[
+726,
+2456,
+2679
+],
+0
+],
+[
+"تَقَهْقَرَ الْجَيْشُ أَمَامَ الْعَدُوِّ.",
+"L’armée a reculé devant l’ennemi.",
+7514,
+0,
+[
+180,
+596
+],
+0
+],
+[
+"خَزَّنَ أَهْلُ الْقَرْيَةِ الْأَقْوَاتَ.",
+"Les villageois ont stocké les vivres.",
+7515,
+3,
+[
+2442
+],
+0
+],
+[
+"رَمَى الصَّيَّادُ بِالْقَوْسِ.",
+"Le chasseur a tiré à l’arc.",
+7516,
+2,
+[
+363,
+2011
+],
+0
+],
+[
+"كَتَبَ الْمَعْنَى بَيْنَ قَوْسَيْنِ.",
+"Il a écrit le sens entre parenthèses.",
+7517,
+3,
+[
+2255
+],
+0
+],
+[
+"قَوَّضَ الزِّلْزَالُ الْبُيُوتَ.",
+"Le séisme a démoli les maisons.",
+7518,
+0,
+[
+1242
+],
+0
+],
+[
+"لَمْ تَقُمْ لِلْعَدُوِّ قَائِمَةٌ بَعْدَ الْمَعْرَكَةِ.",
+"L’ennemi ne s’est pas relevé après la bataille.",
+7520,
+1,
+[
+596,
+851,
+2168,
+2488
+],
+0
+],
+[
+"صَلَّى الرِّجَالُ قِيَامًا.",
+"Les hommes ont prié debout.",
+7522,
+2,
+[
+524,
+1670
+],
+0
+],
+[
+"قَاوَمَ الشَّعْبُ الِاسْتِعْمَارَ.",
+"Le peuple a résisté à la colonisation.",
+7523,
+0,
+[
+2239
+],
+0
+],
+[
+"وَكَانَ بَيْنَ ذَلِكَ قَوَامًا.",
+"Et qu’ils se tiennent au juste milieu. (al-Furqân, 25:67)",
+7524,
+3,
+[
+302
+],
+1
+],
+[
+"تَعِيشُ فِي إِفْرِيقِيَا أَقْوَامٌ كَثِيرَةٌ.",
+"De nombreux peuples vivent en Afrique.",
+7525,
+3,
+[
+726,
+796
+],
+0
+],
+[
+"لِكُلِّ مَقَامٍ مَقَالٌ.",
+"À chaque situation son discours.",
+7526,
+1,
+[
+810,
+2483
+],
+0
+],
+[
+"طَابَ لَنَا الْمُقَامُ فِي الْمَدِينَةِ.",
+"Le séjour à Médine nous a été agréable.",
+7527,
+2,
+[
+726,
+4316
+],
+0
+],
+[
+"قَرَأْتُ مَقَامَاتِ الْحَرِيرِيِّ.",
+"J’ai lu les maqâmât d’al-Ḥarîrî.",
+7528,
+1,
+[],
+0
+],
+[
+"قَوَّمَ الْمُعَلِّمُ سُلُوكَ الطَّالِبِ.",
+"Le maître a redressé le comportement de l’étudiant.",
+7529,
+0,
+[
+559,
+627,
+3943
+],
+0
+],
+[
+"لِلْجَمَلِ أَرْبَعُ قَوَائِمَ.",
+"Le chameau a quatre pattes.",
+7530,
+2,
+[
+322
+],
+0
+],
+[
+"سَلَكَ الطَّرِيقَ الْقَوِيمَ.",
+"Il a suivi le droit chemin.",
+7531,
+2,
+[
+553
+],
+0
+],
+[
+"هَذَا الْحُكْمُ مُقَيَّدٌ بِشُرُوطٍ.",
+"Ce statut est restreint par des conditions.",
+7534,
+2,
+[
+303
+],
+0
+],
+[
+"قَاسَ الْخَيَّاطُ طُولَ الثَّوْبِ.",
+"Le tailleur a mesuré la longueur du vêtement.",
+7535,
+0,
+[
+268,
+4309
+],
+0
+],
+[
+"هَذَا الْجَمْعُ قِيَاسِيٌّ.",
+"Ce pluriel est régulier.",
+7537,
+2,
+[
+303
+],
+0
+],
+[
+"كَسَرَابٍ بِقِيعَةٍ.",
+"Comme un mirage dans une plaine. (an-Nûr, 24:39)",
+7538,
+1,
+[],
+1
+],
+[
+"اجْتَمَعَ كُبَرَاءُ الْقَوْمِ.",
+"Les grands du peuple se sont réunis.",
+7540,
+1,
+[
+1338
+],
+0
+],
+[
+"اسْتَكْبَرَ فِرْعَوْنُ فِي الْأَرْضِ.",
+"Pharaon s’est enorgueilli sur terre.",
+7541,
+0,
+[
+726,
+1109,
+2343
+],
+0
+],
+[
+"رَفَعَ الْمُؤَذِّنُ الْأَذَانَ بِمُكَبِّرِ الصَّوْتِ.",
+"Le muezzin a fait l’appel au haut-parleur.",
+7542,
+3,
+[
+18,
+2005
+],
+0
+],
+[
+"جَلَسَ الْكَتَبَةُ فِي الدِّيوَانِ.",
+"Les scribes se sont assis dans l’administration.",
+7543,
+1,
+[
+153,
+726,
+3683
+],
+0
+],
+[
+"كَانَ أَهْلُ الْحَيِّ مُتَكَاتِفِينَ.",
+"Les habitants du quartier étaient solidaires.",
+7544,
+3,
+[],
+0
+],
+[
+"كَانَ أَبُو بَكْرٍ أَكْتَمَ النَّاسِ لِلسِّرِّ.",
+"Abû Bakr était le plus discret des gens pour garder un secret.",
+7546,
+3,
+[
+59
+],
+0
+],
+[
+"كَدَحَ الْعَامِلُ طُولَ النَّهَارِ.",
+"L’ouvrier a peiné toute la journée.",
+7548,
+0,
+[
+960,
+4309
+],
+0
+],
+[
+"وَكَذَّبُوا بِآيَاتِنَا كِذَّابًا.",
+"Et ils traitaient de mensonges, effrontément, Nos signes. (an-Naba’, 78:28)",
+7550,
+2,
+[],
+1
+],
+[
+"ضَرَبَتِ الْكَوَارِثُ الْبِلَادَ.",
+"Les catastrophes ont frappé le pays.",
+7551,
+1,
+[],
+0
+],
+[
+"عَادَ الْجَيْشُ كَرَّةً أُخْرَى.",
+"L’armée est revenue une nouvelle fois.",
+7552,
+2,
+[
+180
+],
+0
+],
+[
+"تَكَرَّرَ الْخَطَأُ فِي الْكِتَابِ.",
+"L’erreur s’est répétée dans le livre.",
+7553,
+0,
+[
+726
+],
+0
+],
+[
+"جَمَعَ الطَّالِبُ كَرَارِيسَهُ.",
+"L’étudiant a rassemblé ses cahiers.",
+7554,
+2,
+[
+559
+],
+0
+],
+[
+"ظَهَرَتْ لَهُ كَرَامَةٌ.",
+"Un prodige lui est apparu.",
+7555,
+2,
+[],
+0
+],
+[
+"حَافَظَ عَلَى كَرَامَتِهِ.",
+"Il a préservé sa dignité.",
+7556,
+2,
+[
+631,
+1462
+],
+0
+],
+[
+"زَرَعَتِ الْحَرْبُ الْكَرَاهِيَةَ.",
+"La guerre a semé la haine.",
+7557,
+2,
+[
+1410
+],
+0
+],
+[
+"حَكَمَ الْأَكَاسِرَةُ فَارِسَ.",
+"Les Chosroès ont régné sur la Perse.",
+7559,
+1,
+[
+2339
+],
+0
+],
+[
+"أَعْطَى الْغَنِيُّ الْيَتِيمَ كُسْوَةً لِلْعِيدِ.",
+"Le riche a donné à l’orphelin un habit pour la fête.",
+7560,
+3,
+[
+613,
+1062,
+2301
+],
+0
+],
+[
+"كَانَتِ الْفَتَاةُ كَاعِبًا.",
+"La jeune fille était pubère.",
+7563,
+2,
+[
+695
+],
+0
+],
+[
+"وَكَوَاعِبَ أَتْرَابًا.",
+"Et des jeunes filles d’égale jeunesse. (an-Naba’, 78:33)",
+7564,
+0,
+[],
+1
+],
+[
+"صَنَعَتِ الْأُمُّ الْكَعْكَ لِلْعِيدِ.",
+"La mère a fait des gâteaux pour la fête.",
+7565,
+2,
+[],
+0
+],
+[
+"اخْتَارَ الْمُدِيرُ الْأَكْفَأَ لِلْعَمَلِ.",
+"Le directeur a choisi le plus compétent pour le travail.",
+7566,
+2,
+[
+1589,
+3680
+],
+0
+],
+[
+"إِنَّ الْإِنْسَانَ لَكَفُورٌ.",
+"L’homme est vraiment très ingrat. (al-Ḥajj, 22:66)",
+7568,
+2,
+[
+58
+],
+1
+],
+[
+"رَفَعَ الْمُصَلُّونَ أَكُفَّهُمْ بِالدُّعَاءِ.",
+"Les fidèles ont levé les paumes pour invoquer.",
+7569,
+2,
+[
+1606
+],
+0
+],
+[
+"حَضَرَ الطُّلَّابُ كَافَّةً.",
+"Les étudiants sont venus tous ensemble.",
+7570,
+2,
+[
+209,
+4274
+],
+0
+],
+[
+"كَفَلَ الْعَمُّ الْيَتِيمَ.",
+"L’oncle a pris en charge l’orphelin.",
+7572,
+0,
+[
+1062
+],
+0
+],
+[
+"لَهُ كِفْلٌ مِنَ الْأَجْرِ.",
+"Il a une part de la récompense.",
+7573,
+1,
+[
+1086
+],
+0
+],
+[
+"كَانَ الْأَبُ كَفِيلًا لِابْنِهِ.",
+"Le père était le garant de son fils.",
+7574,
+2,
+[],
+0
+],
+[
+"الْمُجْتَمَعُ الْمُسْلِمُ مُتَكَافِلٌ.",
+"La société musulmane est solidaire.",
+7575,
+2,
+[
+437,
+3266
+],
+0
+],
+[
+"لُفَّ الْمَيِّتُ فِي الْكَفَنِ.",
+"Le défunt a été enveloppé dans le linceul.",
+7576,
+3,
+[
+726
+],
+0
+],
+[
+"اشْتَرَتِ الْجَمْعِيَّةُ أَكْفَانًا لِلْفُقَرَاءِ.",
+"L’association a acheté des linceuls pour les pauvres.",
+7577,
+2,
+[
+2371,
+3269
+],
+0
+],
+[
+"عَيَّنَتِ الشَّرِكَةُ مُوَظَّفِينَ أَكْفَاءَ.",
+"L’entreprise a nommé des employés compétents.",
+7579,
+3,
+[
+4066
+],
+0
+],
+[
+"عِنْدَهُ كِفَايَتُهُ مِنَ الْمَالِ.",
+"Il a le nécessaire en argent.",
+7580,
+1,
+[],
+0
+],
+[
+"لَمَعَ كَوْكَبٌ فِي السَّمَاءِ.",
+"Un astre a brillé dans le ciel.",
+7581,
+1,
+[
+726,
+1843
+],
+0
+],
+[
+"رَعَتِ الْإِبِلُ الْكَلَأَ.",
+"Les chameaux ont brouté le pâturage.",
+7582,
+2,
+[
+2913
+],
+0
+],
+[
+"حَرَسَتِ الْكِلَابُ الْغَنَمَ.",
+"Les chiens ont gardé les moutons.",
+7583,
+1,
+[],
+0
+],
+[
+"لَا تَكُنْ كَلًّا عَلَى غَيْرِكَ.",
+"Ne sois pas un fardeau pour autrui.",
+7584,
+2,
+[
+631
+],
+0
+],
+[
+"دَرَسْنَا الْمَوْضُوعَ دِرَاسَةً كُلِّيَّةً.",
+"Nous avons étudié le sujet de manière globale.",
+7585,
+3,
+[
+280
+],
+0
+],
+[
+"وَضَعَتِ الْعَرُوسُ إِكْلِيلًا مِنَ الْوَرْدِ.",
+"La mariée a mis une couronne de roses.",
+7586,
+2,
+[
+8096
+],
+0
+],
+[
+"زُيِّنَتِ الْقَاعَةُ بِالْأَكَالِيلِ.",
+"La salle a été ornée de couronnes.",
+7587,
+2,
+[],
+0
+],
+[
+"مَاتَ الشَّيْخُ كَمَدًا عَلَى ابْنِهِ.",
+"Le vieil homme est mort de chagrin pour son fils.",
+7588,
+2,
+[
+631,
+909
+],
+0
+],
+[
+"كَمُلَ الْبِنَاءُ بَعْدَ سَنَةٍ.",
+"La construction s’est achevée après un an.",
+7589,
+0,
+[],
+0
+],
+[
+"بَيْنَ الْجُمْلَتَيْنِ كَمَالُ الِاتِّصَالِ.",
+"Entre les deux propositions, il y a une liaison parfaite.",
+7590,
+2,
+[
+2849
+],
+0
+],
+[
+"كَمَّلَ الطَّالِبُ عَمَلَهُ.",
+"L’étudiant a complété son travail.",
+7591,
+0,
+[
+559
+],
+0
+],
+[
+"طَوَى الرَّجُلُ كُمَّ قَمِيصِهِ.",
+"L’homme a retroussé la manche de sa chemise.",
+7592,
+2,
+[],
+0
+],
+[
+"الْجَوَارِ الْكُنَّسِ.",
+"Qui courent et se cachent. (at-Takwîr, 81:16)",
+7594,
+1,
+[],
+1
+],
+[
+"رَجَعَ الْغَزَالُ إِلَى كِنَاسِهِ.",
+"La gazelle est revenue à son gîte.",
+7595,
+3,
+[
+28,
+4559
+],
+0
+],
+[
+"زَارَ السَّائِحُ كَنِيسَةً قَدِيمَةً.",
+"Le touriste a visité une ancienne église.",
+7596,
+2,
+[
+376,
+744
+],
+0
+],
+[
+"فِي الْمَدِينَةِ كَنَائِسُ قَدِيمَةٌ.",
+"Il y a d’anciennes églises dans la ville.",
+7597,
+2,
+[
+726,
+744
+],
+0
+],
+[
+"«فُلَانٌ كَثِيرُ الرَّمَادِ» كِنَايَةٌ عَنِ الْكَرَمِ.",
+"« Un tel a beaucoup de cendres » est une métonymie de la générosité.",
+7598,
+3,
+[
+647,
+796,
+2517,
+6400
+],
+0
+],
+[
+"حَذَّرَ الْإِسْلَامُ مِنْ إِتْيَانِ الْكَاهِنِ.",
+"L’islam a mis en garde contre le fait d’aller voir le devin.",
+7599,
+4,
+[
+3354
+],
+0
+],
+[
+"كَذَبَ الْكَهَنَةُ عَلَى النَّاسِ.",
+"Les devins ont menti aux gens.",
+7600,
+1,
+[
+59,
+631
+],
+0
+],
+[
+"شَرِبَ الرَّاعِي مِنَ الْكُوزِ.",
+"Le berger a bu à la cruche.",
+7602,
+3,
+[],
+0
+],
+[
+"انْكَوَى الطِّفْلُ بِالْمَاءِ الْحَارِّ.",
+"L’enfant s’est brûlé avec l’eau chaude.",
+7606,
+0,
+[
+2075
+],
+0
+],
+[
+"نَجَا الْأَمِيرُ مِنْ مَكَائِدِ أَعْدَائِهِ.",
+"Le prince a échappé aux complots de ses ennemis.",
+7607,
+3,
+[
+2688
+],
+0
+],
+[
+"الرَّجُلُ الْكَيِّسُ يُفَكِّرُ فِي عَوَاقِبِ الْأُمُورِ.",
+"L’homme avisé réfléchit aux conséquences des choses.",
+7608,
+1,
+[
+718,
+726,
+1133
+],
+0
+],
+[
+"شَرَحَ الْمُعَلِّمُ كَيْفِيَّةَ الْوُضُوءِ.",
+"Le maître a expliqué la manière de faire les ablutions.",
+7609,
+2,
+[
+627
+],
+0
+],
+[
+"اشْتَغَلَ التَّكْيِيفُ فِي الصَّيْفِ.",
+"La climatisation a fonctionné en été.",
+7610,
+1,
+[
+537,
+726,
+1915
+],
+0
+],
+[
+"وَجَدَ الْغَوَّاصُ لَآلِئَ جَمِيلَةً.",
+"Le plongeur a trouvé de belles perles.",
+7611,
+2,
+[
+161
+],
+0
+],
+[
+"اللُّؤْمُ ضِدُّ الْكَرَمِ.",
+"La bassesse est le contraire de la générosité.",
+7612,
+0,
+[
+2025,
+2517
+],
+0
+],
+[
+"لَؤُمَ الرَّجُلُ فَبَخِلَ عَلَى أَهْلِهِ.",
+"L’homme est devenu vil et a été avare envers sa famille.",
+7613,
+0,
+[
+631
+],
+0
+],
+[
+"لَا تُجَالِسِ اللِّئَامَ.",
+"Ne fréquente pas les gens vils.",
+7614,
+2,
+[
+5825
+],
+0
+],
+[
+"لِلشَّيْخِ لُبٌّ رَاجِحٌ.",
+"Le vieil homme a une intelligence sûre.",
+7616,
+1,
+[],
+0
+],
+[
+"هَذَا لُبَابُ الْمَوْضُوعِ.",
+"C’est la quintessence du sujet.",
+7617,
+1,
+[
+303
+],
+0
+],
+[
+"إِنَّمَا يَتَذَكَّرُ أُولُو الْأَلْبَابِ.",
+"Seuls les doués d’intelligence réfléchissent. (ar-Raʿd, 13:19)",
+7618,
+3,
+[
+5565,
+6262
+],
+1
+],
+[
+"لَبِثَ الضَّيْفُ عِنْدَنَا ثَلَاثَةَ أَيَّامٍ.",
+"L’invité est resté chez nous trois jours.",
+7619,
+0,
+[
+132,
+1070,
+2044
+],
+0
+],
+[
+"اشْتَرَيْتُ لِبَاسًا لِلْعِيدِ.",
+"J’ai acheté un vêtement pour la fête.",
+7621,
+1,
+[],
+0
+],
+[
+"وَضَعَ الْبَنَّاءُ اللَّبِنَةَ الْأَخِيرَةَ.",
+"Le maçon a posé la dernière brique.",
+7622,
+2,
+[],
+0
+],
+[
+"اللَّحْدُ لَنَا وَالشَّقُّ لِغَيْرِنَا.",
+"La niche funéraire est pour nous, la fosse droite pour les autres. (hadith rapporté par Abû Dâwûd)",
+7624,
+0,
+[],
+1
+],
+[
+"وَقَعَتْ أَحْدَاثٌ مُتَلَاحِقَةٌ.",
+"Des événements successifs se sont produits.",
+7626,
+2,
+[],
+0
+],
+[
+"حَارَبَ النَّحْوِيُّونَ اللَّحْنَ.",
+"Les grammairiens ont combattu les fautes de langue.",
+7627,
+2,
+[
+5915
+],
+0
+],
+[
+"لَحَنَ الْقَارِئُ فِي الْقِرَاءَةِ.",
+"Le lecteur a fait une faute en lisant.",
+7628,
+0,
+[
+726,
+748,
+2429
+],
+0
+],
+[
+"لَذَّ الطَّعَامُ بَعْدَ الْجُوعِ.",
+"La nourriture a été délicieuse après la faim.",
+7629,
+0,
+[
+175,
+555
+],
+0
+],
+[
+"يَسْتَلْزِمُ الْعَمَلُ الصَّبْرَ.",
+"Le travail nécessite de la patience.",
+7633,
+0,
+[],
+0
+],
+[
+"اشْتَرَيْنَا مُسْتَلْزَمَاتِ الْمَدْرَسَةِ.",
+"Nous avons acheté les fournitures scolaires.",
+7634,
+1,
+[],
+0
+],
+[
+"احْفَظْ لِسَانَكَ.",
+"Garde ta langue.",
+7636,
+1,
+[],
+0
+],
+[
+"تَلَاشَى الضَّبَابُ بِطُلُوعِ الشَّمْسِ.",
+"Le brouillard s’est dissipé au lever du soleil.",
+7637,
+0,
+[
+490,
+6813
+],
+0
+],
+[
+"قَبَضَتِ الشُّرْطَةُ عَلَى اللُّصُوصِ.",
+"La police a arrêté les voleurs.",
+7638,
+3,
+[
+631
+],
+0
+],
+[
+"عَامَلَ الطِّفْلَ بِلُطْفٍ.",
+"Il a traité l’enfant avec douceur.",
+7639,
+2,
+[
+2075
+],
+0
+],
+[
+"لَاطَفَ الْجَدُّ حَفِيدَهُ.",
+"Le grand-père a cajolé son petit-fils.",
+7640,
+0,
+[],
+0
+],
+[
+"اشْتَرَى الْأَبُ لُعْبَةً لِابْنِهِ.",
+"Le père a acheté un jouet à son fils.",
+7642,
+2,
+[
+477
+],
+0
+],
+[
+"لَا يَسْمَعُونَ فِيهَا لَغْوًا وَلَا كِذَّابًا.",
+"Ils n’y entendront ni futilité ni mensonge. (an-Naba’, 78:35)",
+7643,
+3,
+[
+7550
+],
+1
+],
+[
+"أَعْلَنَتِ الشَّرِكَةُ إِلْغَاءَ الرِّحْلَةِ.",
+"La compagnie a annoncé l’annulation du voyage.",
+7644,
+2,
+[
+328,
+4066
+],
+0
+],
+[
+"كَانَتْ لَهُ لَفْتَةٌ جَمِيلَةٌ فِي الدَّرْسِ.",
+"Il a eu une belle remarque pendant la leçon.",
+7645,
+2,
+[
+161,
+726
+],
+0
+],
+[
+"كَثْرَةُ التَّلَفُّتِ فِي الصَّلَاةِ مَكْرُوهَةٌ.",
+"Regarder souvent autour de soi pendant la prière est réprouvé.",
+7646,
+1,
+[
+523,
+726,
+2511
+],
+0
+],
+[
+"لَفَّتِ الْأُمُّ الطِّفْلَ بِالْغِطَاءِ.",
+"La mère a enveloppé l’enfant dans la couverture.",
+7648,
+0,
+[
+2075,
+4571
+],
+0
+],
+[
+"كَانَ لِلْخُلَفَاءِ أَلْقَابٌ كَثِيرَةٌ.",
+"Les califes avaient de nombreux titres.",
+7651,
+2,
+[
+796
+],
+0
+],
+[
+"وَمَا يُلَقَّاهَا إِلَّا الَّذِينَ صَبَرُوا.",
+"Mais ne la reçoivent que ceux qui endurent. (Fuṣṣilat, 41:35)",
+7654,
+1,
+[
+29,
+842
+],
+1
+],
+[
+"تَلَقَّى الطَّالِبُ الْعِلْمَ عَنْ شُيُوخِهِ.",
+"L’étudiant a reçu le savoir de ses maîtres.",
+7655,
+0,
+[
+559,
+647
+],
+0
+],
+[
+"تَلَاقَى الْأَصْدِقَاءُ بَعْدَ غِيَابٍ.",
+"Les amis se sont rencontrés après une absence.",
+7656,
+0,
+[
+512,
+2307
+],
+0
+],
+[
+"قَرَأْتُ لَمَحَاتٍ مِنْ حَيَاةِ الْعَالِمِ.",
+"J’ai lu des aperçus de la vie du savant.",
+7657,
+1,
+[
+624,
+1521
+],
+0
+],
+[
+"الَّذِينَ يَجْتَنِبُونَ كَبَائِرَ الْإِثْمِ وَالْفَوَاحِشَ إِلَّا اللَّمَمَ.",
+"Ceux qui évitent les grands péchés et les turpitudes, à part les fautes légères. (an-Najm, 53:32)",
+7659,
+6,
+[
+29,
+842,
+7261
+],
+1
+],
+[
+"لَهِجَ لِسَانُهُ بِذِكْرِ اللَّهِ.",
+"Sa langue ne cessait d’évoquer Allah.",
+7661,
+0,
+[
+36
+],
+0
+],
+[
+"تَلَهَّى الطِّفْلُ بِاللُّعْبَةِ.",
+"L’enfant s’est distrait avec le jouet.",
+7662,
+0,
+[
+2075,
+7642
+],
+0
+],
+[
+"تَابَ الْمُتَلَوِّثُونَ بِالْمَعَاصِي.",
+"Ceux qui étaient souillés de péchés se sont repentis.",
+7663,
+1,
+[
+2184,
+3164
+],
+0
+],
+[
+"لَاذَ الْخَائِفُ بِالْمَسْجِدِ.",
+"Celui qui avait peur s’est réfugié dans la mosquée.",
+7664,
+0,
+[
+399,
+3603
+],
+0
+],
+[
+"قَدَّمَ الْمُضِيفُ كُلَّ لَوْنٍ مِنَ الطَّعَامِ.",
+"L’hôte a servi toutes sortes de plats.",
+7665,
+3,
+[
+555,
+810
+],
+0
+],
+[
+"ذَاقَ أَلْوَانًا مِنَ الْعَذَابِ.",
+"Il a goûté toutes sortes de tourments.",
+7666,
+1,
+[
+2148
+],
+0
+],
+[
+"حَمَلَ الْقَائِدُ اللِّوَاءَ.",
+"Le chef a porté l’étendard.",
+7667,
+2,
+[
+2479
+],
+0
+],
+[
+"اللِّيرَةُ عُمْلَةُ تُرْكِيَا.",
+"La livre est la monnaie de la Turquie.",
+7668,
+0,
+[
+116,
+641
+],
+0
+],
+[
+"لَايَنَ الْمُعَلِّمُ الطَّالِبَ الصَّعْبَ.",
+"Le maître a ménagé l’élève difficile.",
+7669,
+0,
+[
+559,
+627
+],
+0
+],
+[
+"عَامَلَ خَصْمَهُ بِمُلَايَنَةٍ.",
+"Il a traité son adversaire avec ménagement.",
+7670,
+2,
+[],
+0
+],
+[
+"يَذْبَحُ الْمُتَمَتِّعُ هَدْيًا.",
+"Celui qui fait le tamattuʿ égorge une offrande.",
+7671,
+1,
+[],
+0
+],
+[
+"دَرَسَ الْمُحَدِّثُ مَتْنَ الْحَدِيثِ.",
+"Le traditionniste a étudié le texte du hadith.",
+7675,
+2,
+[
+1399
+],
+0
+],
+[
+"بَنَى الْعُمَّالُ جِدَارًا مَتِينًا.",
+"Les ouvriers ont bâti un mur solide.",
+7676,
+3,
+[],
+0
+],
+[
+"بَيْنَ الصُّورَتَيْنِ تَمَاثُلٌ.",
+"Il y a une similitude entre les deux images.",
+7679,
+2,
+[],
+0
+],
+[
+"لَا مَثِيلَ لِهَذَا الْعَمَلِ.",
+"Ce travail n’a pas son pareil.",
+7680,
+1,
+[
+303
+],
+0
+],
+[
+"عَالَجَ الطَّبِيبُ الْتِهَابَ الْمَثَانَةِ.",
+"Le médecin a soigné l’inflammation de la vessie.",
+7681,
+3,
+[
+546,
+619,
+7660
+],
+0
+],
+[
+"بَنَى الْأَجْدَادُ الْمَجْدَ.",
+"Les ancêtres ont bâti la gloire.",
+7682,
+2,
+[
+5778
+],
+0
+],
+[
+"كَانَ الرَّجُلُ مَاجِدًا كَرِيمًا.",
+"L’homme était noble et généreux.",
+7683,
+2,
+[],
+0
+],
+[
+"ذَكَرَ الشَّاعِرُ أَمْجَادَ قَوْمِهِ.",
+"Le poète a évoqué les hauts faits de son peuple.",
+7684,
+2,
+[
+4074
+],
+0
+],
+[
+"فَأَبَوَاهُ يُهَوِّدَانِهِ أَوْ يُنَصِّرَانِهِ أَوْ يُمَجِّسَانِهِ.",
+"Ce sont ses parents qui en font un juif, un chrétien ou un mazdéen. (hadith rapporté par al-Bukhârî)",
+7685,
+5,
+[
+63
+],
+1
+],
+[
+"كَانَ سَلْمَانُ مَجُوسِيًّا ثُمَّ أَسْلَمَ.",
+"Salmân était mazdéen, puis il a embrassé l’islam.",
+7686,
+2,
+[],
+0
+],
+[
+"يَمْحَقُ اللَّهُ الرِّبَا وَيُرْبِي الصَّدَقَاتِ.",
+"Allah anéantit l’usure et fait fructifier les aumônes. (al-Baqara, 2:276)",
+7687,
+0,
+[
+36
+],
+1
+],
+[
+"امْتَحَنَ اللَّهُ عِبَادَهُ بِالْمَصَائِبِ.",
+"Allah a éprouvé Ses serviteurs par les malheurs.",
+7688,
+0,
+[
+36,
+4203
+],
+0
+],
+[
+"كَانَ النَّبِيُّ ﷺ يَتَوَضَّأُ بِالْمُدِّ وَيَغْتَسِلُ بِالصَّاعِ.",
+"Le Prophète ﷺ faisait ses ablutions avec un mudd et la grande ablution avec un ṣâʿ. (hadith rapporté par al-Bukhârî et Muslim)",
+7690,
+3,
+[
+679,
+917,
+1038
+],
+1
+],
+[
+"فِي «الضَّالِّينَ» مَدٌّ لَازِمٌ.",
+"Dans « aḍ-ḍâllîn », il y a une prolongation obligatoire.",
+7691,
+2,
+[
+543,
+726
+],
+0
+],
+[
+"فِي «الطَّامَّةُ» مَدٌّ لَازِمٌ مُثَقَّلٌ.",
+"Dans « aṭ-ṭâmma », il y a une prolongation obligatoire lourde.",
+7692,
+2,
+[
+726,
+6916
+],
+0
+],
+[
+"فِي «آلْآنَ» مَدٌّ لَازِمٌ مُخَفَّفٌ.",
+"Dans « â-l-âna », il y a une prolongation obligatoire légère.",
+7693,
+2,
+[
+726
+],
+0
+],
+[
+"الْأَلِفُ وَالْوَاوُ وَالْيَاءُ حُرُوفُ الْمُدُودِ.",
+"L’alif, le wâw et le yâ’ sont les lettres de prolongation.",
+7694,
+4,
+[],
+0
+],
+[
+"عَاشَ الشَّيْخُ عُمُرًا مَدِيدًا.",
+"Le vieil homme a vécu longtemps.",
+7695,
+3,
+[
+2272
+],
+0
+],
+[
+"تَرَكَ الْمِرَاءَ وَإِنْ كَانَ مُحِقًّا.",
+"Il a délaissé la polémique stérile, même en ayant raison.",
+7697,
+1,
+[],
+0
+],
+[
+"مَرِحَ الْأَطْفَالُ فِي الْحَدِيقَةِ.",
+"Les enfants se sont amusés dans le jardin.",
+7699,
+0,
+[
+726,
+1402,
+2076
+],
+0
+],
+[
+"قَالَ الْمُعَلِّمُ: مَرْحَى! أَحْسَنْتَ.",
+"Le maître a dit : bravo ! Tu as bien fait.",
+7700,
+2,
+[
+627,
+773
+],
+0
+],
+[
+"قَضَى الْجَيْشُ عَلَى التَّمَرُّدِ.",
+"L’armée a mis fin à la rébellion.",
+7701,
+3,
+[
+180,
+631
+],
+0
+],
+[
+"بُنِيَتِ الْأَعْمِدَةُ مِنَ الْمَرْمَرِ.",
+"Les colonnes ont été bâties en marbre.",
+7703,
+3,
+[
+4484
+],
+0
+],
+[
+"مَزَجَتِ الْأُمُّ الْحَلِيبَ بِالْعَسَلِ.",
+"La mère a mélangé le lait avec le miel.",
+7706,
+0,
+[
+226,
+4411
+],
+0
+],
+[
+"نَتَجَ اللَّوْنُ الْأَخْضَرُ مِنَ امْتِزَاجِ الْأَزْرَقِ وَالْأَصْفَرِ.",
+"Le vert résulte du mélange du bleu et du jaune.",
+7708,
+4,
+[
+1747
+],
+0
+],
+[
+"مَزَحَ الرَّجُلُ مَعَ أَصْحَابِهِ.",
+"L’homme a plaisanté avec ses amis.",
+7709,
+0,
+[
+888
+],
+0
+],
+[
+"لَا تُكْثِرْ مِنَ الْمُزَاحِ.",
+"Ne plaisante pas trop.",
+7710,
+3,
+[],
+0
+],
+[
+"مَزَّقَ الطِّفْلُ الْوَرَقَةَ.",
+"L’enfant a déchiré la feuille.",
+7711,
+0,
+[
+1018,
+2075
+],
+0
+],
+[
+"تَمَزَّقَ الثَّوْبُ.",
+"Le vêtement s’est déchiré.",
+7712,
+0,
+[],
+0
+],
+[
+"انْتَشَرَتِ الْمَسِيحِيَّةُ فِي أُورُوبَّا.",
+"Le christianisme s’est répandu en Europe.",
+7713,
+1,
+[
+726,
+1156
+],
+0
+],
+[
+"مَسَّهُمُ الْجُوعُ فِي الطَّرِيقِ.",
+"La faim les a atteints en chemin.",
+7714,
+0,
+[
+175,
+553,
+726
+],
+0
+],
+[
+"التَّمَسُّكُ بِالْقُرْآنِ عِصْمَةٌ.",
+"L’attachement au Coran est une protection.",
+7715,
+0,
+[
+749
+],
+0
+],
+[
+"كَانَ الْبِنَاءُ مُتَمَاسِكًا.",
+"Le bâtiment était solide.",
+7716,
+2,
+[],
+0
+],
+[
+"مَسَّى الْمُسَافِرُونَ فِي الْقَرْيَةِ.",
+"Les voyageurs ont atteint le soir au village.",
+7717,
+0,
+[
+726,
+2442
+],
+0
+],
+[
+"انْتَشَرَ الْعِلْمُ فِي الْأَمْصَارِ.",
+"Le savoir s’est répandu dans les cités.",
+7718,
+3,
+[
+726,
+2714
+],
+0
+],
+[
+"لَا يَعْلَمُ مَصِيرَهُ إِلَّا اللَّهُ.",
+"Seul Allah connaît son destin.",
+7719,
+2,
+[
+29,
+36
+],
+0
+],
+[
+"مَضْغُ الطَّعَامِ جَيِّدًا يُسَاعِدُ عَلَى الْهَضْمِ.",
+"Bien mâcher la nourriture aide à la digestion.",
+7720,
+0,
+[
+416,
+555,
+631
+],
+0
+],
+[
+"مَضَغَ الْجَمَلُ الْعُشْبَ.",
+"Le chameau a mâché l’herbe.",
+7721,
+0,
+[
+2176
+],
+0
+],
+[
+"أَلَا وَإِنَّ فِي الْجَسَدِ مُضْغَةً إِذَا صَلَحَتْ صَلَحَ الْجَسَدُ كُلُّهُ.",
+"Il y a dans le corps un morceau de chair qui, s’il est sain, rend tout le corps sain. (hadith rapporté par al-Bukhârî et Muslim)",
+7722,
+4,
+[
+29,
+726,
+3243
+],
+1
+],
+[
+"تَمَّ إِمْضَاءُ الْعَقْدِ.",
+"Le contrat a été exécuté.",
+7724,
+1,
+[
+3161
+],
+0
+],
+[
+"أَصَابَ الطِّفْلَ مَغْصٌ.",
+"L’enfant a eu une colique.",
+7726,
+2,
+[
+2075,
+4199
+],
+0
+],
+[
+"الْكِبْرُ خُلُقٌ مَمْقُوتٌ.",
+"L’orgueil est un trait détesté.",
+7727,
+2,
+[],
+0
+],
+[
+"بَنَى الْمَلِكُ حِصْنًا مَكِينًا.",
+"Le roi a bâti une forteresse solide.",
+7729,
+3,
+[],
+0
+],
+[
+"عَمِلَ عَلَى تَمْكِينِ الْعَدْلِ.",
+"Il a œuvré à la consolidation de la justice.",
+7730,
+2,
+[
+631
+],
+0
+],
+[
+"امْتِلَاكُ الْبَيْتِ حُلْمُ كُلِّ شَابٍّ.",
+"Posséder une maison est le rêve de chaque jeune.",
+7731,
+0,
+[
+810,
+1869,
+3444
+],
+0
+],
+[
+"رَفَضَ تَمَلُّكَ أَمْوَالِ غَيْرِهِ.",
+"Il a refusé de s’approprier les biens d’autrui.",
+7732,
+1,
+[
+1710,
+2664
+],
+0
+],
+[
+"سَقَطَتْ مَمَالِكُ كَثِيرَةٌ.",
+"De nombreux royaumes sont tombés.",
+7733,
+1,
+[
+796
+],
+0
+],
+[
+"شَعَرَ الطَّالِبُ بِالْمَلَلِ.",
+"L’étudiant a ressenti de l’ennui.",
+7734,
+2,
+[
+559
+],
+0
+],
+[
+"تَمَنَّعَ الضَّيْفُ ثُمَّ قَبِلَ الدَّعْوَةَ.",
+"L’invité s’est fait prier puis a accepté l’invitation.",
+7736,
+0,
+[
+2044
+],
+0
+],
+[
+"بَلَغَ الطَّالِبُ الْمُنَى.",
+"L’étudiant a réalisé ses vœux.",
+7738,
+2,
+[
+559,
+1219
+],
+0
+],
+[
+"كَانَتْ أُمْنِيَّتُهُ زِيَارَةَ مَكَّةَ.",
+"Son souhait était de visiter La Mecque.",
+7739,
+1,
+[
+378
+],
+0
+],
+[
+"لَا تَعِشْ عَلَى الْأَمَانِيِّ.",
+"Ne vis pas de souhaits.",
+7740,
+3,
+[
+631
+],
+0
+],
+[
+"أَلَمْ نَجْعَلِ الْأَرْضَ مِهَادًا.",
+"N’avons-Nous pas fait de la terre une couche ? (an-Naba’, 78:6)",
+7742,
+3,
+[
+33,
+1109
+],
+1
+],
+[
+"أَنْجَزَ الْجُنْدِيُّ الْمُهِمَّةَ.",
+"Le soldat a accompli la mission.",
+7743,
+2,
+[
+1355,
+2684
+],
+0
+],
+[
+"تَعَلَّمَ الشَّبَابُ مِهَنًا مُخْتَلِفَةً.",
+"Les jeunes ont appris différents métiers.",
+7744,
+2,
+[
+260,
+1870
+],
+0
+],
+[
+"يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
+"Il fait vivre et Il fait mourir, et Il est capable de toute chose. (al-Ḥadîd, 57:2)",
+7747,
+1,
+[
+498,
+631,
+810,
+994,
+2423
+],
+1
+],
+[
+"ارْتَفَعَ الْمَوْجُ فِي الْبَحْرِ.",
+"Les vagues se sont élevées en mer.",
+7748,
+1,
+[
+726,
+1714
+],
+0
+],
+[
+"لِهَذَا الْجِهَازِ مِيزَةٌ خَاصَّةٌ.",
+"Cet appareil a une caractéristique particulière.",
+7749,
+2,
+[
+303
+],
+0
+],
+[
+"«مَاءً» فِي «اشْتَرَيْتُ لِتْرًا مَاءً» تَمْيِيزٌ.",
+"« Mâ’an » dans « j’ai acheté un litre d’eau » est un complément de spécification.",
+7752,
+5,
+[
+726
+],
+0
+],
+[
+"«خُلُقًا» فِي «حَسُنَ زَيْدٌ خُلُقًا» تَمْيِيزٌ مَلْحُوظٌ.",
+"« Khuluqan » dans « Zayd est beau de caractère » est un tamyîz de la phrase.",
+7753,
+5,
+[
+726
+],
+0
+],
+[
+"«كِتَابًا» فِي «عِنْدِي عِشْرُونَ كِتَابًا» تَمْيِيزٌ مَلْفُوظٌ.",
+"« Kitâban » dans « j’ai vingt livres » est un tamyîz du mot.",
+7754,
+5,
+[
+603,
+649,
+726
+],
+0
+],
+[
+"«لِتْرًا» فِي «اشْتَرَيْتُ لِتْرًا مَاءً» هُوَ الْمُمَيَّزُ.",
+"« Litran » dans « j’ai acheté un litre d’eau » est le terme spécifié.",
+7755,
+6,
+[
+726,
+994
+],
+0
+],
+[
+"لِلُّغَةِ الْعَرَبِيَّةِ مُمَيِّزَاتٌ كَثِيرَةٌ.",
+"La langue arabe a de nombreuses caractéristiques.",
+7756,
+2,
+[
+597,
+796,
+847
+],
+0
+],
+[
+"بَيْنَ الْقَرْيَتَيْنِ مِيلٌ وَاحِدٌ.",
+"Il y a un mille entre les deux villages.",
+7757,
+2,
+[],
+0
+],
+[
+"سَارَتِ الْقَافِلَةُ أَمْيَالًا كَثِيرَةً.",
+"La caravane a parcouru de nombreux milles.",
+7759,
+2,
+[
+796,
+4813
+],
+0
+],
+[
+"تَخْتَلِفُ مُيُولُ الطُّلَّابِ.",
+"Les penchants des étudiants diffèrent.",
+7760,
+1,
+[
+4274
+],
+0
+],
+[
+"أَنْبَأَنِي صَدِيقِي بِالْخَبَرِ.",
+"Mon ami m’a informé de la nouvelle.",
+7761,
+0,
+[],
+0
+],
+[
+"نَبَّأَ الرَّجُلُ قَوْمَهُ بِمَا حَدَثَ.",
+"L’homme a annoncé à son peuple ce qui s’était passé.",
+7762,
+0,
+[],
+0
+],
+[
+"أَنْبَتَ اللَّهُ الزَّرْعَ بِالْمَطَرِ.",
+"Allah a fait pousser les cultures par la pluie.",
+7763,
+0,
+[
+36,
+1743,
+2637
+],
+0
+],
+[
+"تَأَثَّرَ النَّاسُ بِنَبَرَاتِ صَوْتِهِ.",
+"Les gens ont été touchés par les accents de sa voix.",
+7764,
+2,
+[
+59
+],
+0
+],
+[
+"صَعِدَ الْخُطَبَاءُ الْمَنَابِرَ.",
+"Les prédicateurs sont montés sur les chaires.",
+7765,
+2,
+[
+1984,
+6113
+],
+0
+],
+[
+"قَاسَ الطَّبِيبُ نَبْضَ الْمَرِيضِ.",
+"Le médecin a pris le pouls du malade.",
+7766,
+2,
+[
+546,
+876
+],
+0
+],
+[
+"شَرَحَ الْعَالِمُ الْحُكْمَ الْمُسْتَنْبَطَ مِنَ الْآيَةِ.",
+"Le savant a expliqué le statut déduit du verset.",
+7768,
+3,
+[
+624,
+1160
+],
+0
+],
+[
+"عُرِفَ الطِّفْلُ بِالنَّبَاهَةِ.",
+"L’enfant était connu pour son intelligence.",
+7770,
+2,
+[
+2075
+],
+0
+],
+[
+"نَبَا السَّيْفُ عَنِ الضَّرِيبَةِ.",
+"Le sabre a dévié de sa cible.",
+7771,
+0,
+[
+647,
+1866
+],
+0
+],
+[
+"ظَهَرَتْ نَتَائِجُ الِامْتِحَانِ.",
+"Les résultats de l’examen sont parus.",
+7773,
+1,
+[
+5035
+],
+0
+],
+[
+"تَنَاثَرَتِ الْأَوْرَاقُ فِي الْهَوَاءِ.",
+"Les feuilles se sont éparpillées dans l’air.",
+7777,
+0,
+[
+726,
+2807
+],
+0
+],
+[
+"اسْتَنْجَدَ الْغَرِيقُ بِالنَّاسِ.",
+"Celui qui se noyait a appelé les gens à l’aide.",
+7778,
+0,
+[
+59
+],
+0
+],
+[
+"طَلَبَ النَّجْوَةَ مِنَ الْهَلَاكِ.",
+"Il a cherché le salut contre la perdition.",
+7780,
+1,
+[
+5320
+],
+0
+],
+[
+"نَاجَى الْعَبْدُ رَبَّهُ فِي اللَّيْلِ.",
+"Le serviteur s’est entretenu en secret avec son Seigneur la nuit.",
+7781,
+0,
+[
+726,
+859
+],
+0
+],
+[
+"وَآتُوا النِّسَاءَ صَدُقَاتِهِنَّ نِحْلَةً.",
+"Et donnez aux épouses leur dot, de bonne grâce. (an-Nisâ’, 4:4)",
+7784,
+3,
+[
+2710
+],
+1
+],
+[
+"سَكَنَ فِي نَاحِيَةٍ مِنَ الْمَدِينَةِ.",
+"Il a habité dans un coin de la ville.",
+7785,
+2,
+[
+726
+],
+0
+],
+[
+"زَارَ الْأَمِيرُ النَّوَاحِيَ.",
+"Le prince a visité les environs.",
+7786,
+2,
+[
+376
+],
+0
+],
+[
+"انْتَخَبَ الشَّعْبُ رَئِيسًا جَدِيدًا.",
+"Le peuple a élu un nouveau président.",
+7787,
+0,
+[],
+0
+],
+[
+"زُرِعَ النَّخِيلُ فِي الْوَاحَةِ.",
+"Les palmiers ont été plantés dans l’oasis.",
+7789,
+1,
+[
+726,
+1743,
+8161
+],
+0
+],
+[
+"يُفِيدُ الْأَمْرُ هُنَا النَّدْبَ.",
+"L’ordre exprime ici la recommandation.",
+7790,
+3,
+[],
+0
+],
+[
+"انْتَدَبَ الشَّبَابُ لِمُسَاعَدَةِ الْمُصَابِينَ.",
+"Les jeunes se sont portés volontaires pour aider les sinistrés.",
+7792,
+0,
+[
+417,
+1870
+],
+0
+],
+[
+"صَدَرَ تَنْدِيدٌ بِالِاعْتِدَاءِ.",
+"Une dénonciation de l’agression a été publiée.",
+7793,
+1,
+[
+2145
+],
+0
+],
+[
+"نَدَرَ الْمَطَرُ هَذَا الْعَامَ.",
+"La pluie a été rare cette année.",
+7794,
+0,
+[
+303,
+2637
+],
+0
+],
+[
+"وَفَى الرَّجُلُ بِنُذُورِهِ.",
+"L’homme a accompli ses vœux.",
+7795,
+2,
+[
+2870
+],
+0
+],
+[
+"جَاءَ النَّذِيرُ يُحَذِّرُ الْقَوْمَ.",
+"L’avertisseur est venu mettre le peuple en garde.",
+7796,
+1,
+[
+179,
+3354
+],
+0
+],
+[
+"نَزَحَ السُّكَّانُ مِنَ الْقَرْيَةِ.",
+"Les habitants ont émigré du village.",
+7797,
+0,
+[
+2442,
+3931
+],
+0
+],
+[
+"لُقِّنَ الشَّهَادَةَ فِي النَّزْعِ.",
+"On lui a soufflé l’attestation de foi à l’agonie.",
+7798,
+3,
+[
+726,
+6702
+],
+0
+],
+[
+"يُسْتَحَبُّ نَزْعُ الشَّوْكِ مِنَ الطَّرِيقِ.",
+"Il est recommandé d’arracher les épines du chemin.",
+7799,
+1,
+[
+553,
+4114
+],
+0
+],
+[
+"ظَهَرَتْ لَدَيْهِ نَزْعَةٌ أَدَبِيَّةٌ.",
+"Une tendance littéraire est apparue chez lui.",
+7800,
+2,
+[],
+0
+],
+[
+"نَازَعَهُ أَخُوهُ الْأَمْرَ.",
+"Son frère lui a disputé l’affaire.",
+7801,
+0,
+[],
+0
+],
+[
+"انْتَزَعَ اللِّصُّ الْحَقِيبَةَ.",
+"Le voleur a arraché le sac.",
+7802,
+0,
+[
+220
+],
+0
+],
+[
+"التَّنَازُعُ يُضْعِفُ الْجَمَاعَةَ.",
+"La dispute affaiblit le groupe.",
+7803,
+0,
+[
+160
+],
+0
+],
+[
+"وَلَا تَنَازَعُوا فَتَفْشَلُوا.",
+"Ne vous disputez pas, sinon vous fléchirez. (al-Anfâl, 8:46)",
+7804,
+1,
+[],
+1
+],
+[
+"نَازَلَ الْفَارِسُ خَصْمَهُ.",
+"Le cavalier a affronté son adversaire.",
+7806,
+0,
+[],
+0
+],
+[
+"اجْتَمَعَ نُزَلَاءُ الْفُنْدُقِ فِي الْقَاعَةِ.",
+"Les pensionnaires de l’hôtel se sont réunis dans la salle.",
+7807,
+1,
+[
+722,
+726,
+1338
+],
+0
+],
+[
+"تَنَازَلَ الرَّجُلُ عَنْ حَقِّهِ.",
+"L’homme a renoncé à son droit.",
+7808,
+0,
+[
+647
+],
+0
+],
+[
+"نَزَّلَ اللَّهُ الْقُرْآنَ عَلَى قَلْبِ نَبِيِّهِ.",
+"Allah a fait descendre le Coran sur le cœur de Son Prophète.",
+7809,
+0,
+[
+36,
+631,
+749
+],
+0
+],
+[
+"لِلْعُلَمَاءِ مَنَازِلُ رَفِيعَةٌ.",
+"Les savants ont des rangs élevés.",
+7811,
+1,
+[
+2227
+],
+0
+],
+[
+"أَكْرَمَ صَاحِبُ الْبَيْتِ نَزِيلَهُ.",
+"Le maître de maison a honoré son hôte.",
+7812,
+3,
+[
+2518
+],
+0
+],
+[
+"اشْتَهَرَتِ الْعَرَبُ بِحِفْظِ النَّسَبِ.",
+"Les Arabes sont célèbres pour la préservation de leur lignée.",
+7813,
+3,
+[],
+0
+],
+[
+"تَخْتَلِفُ نِسَبُ النَّجَاحِ بَيْنَ الْمَدَارِسِ.",
+"Les proportions de réussite diffèrent selon les écoles.",
+7814,
+1,
+[
+921,
+1599
+],
+0
+],
+[
+"عَرَفَ الْعَالِمُ أَنْسَابَ الْقَبَائِلِ.",
+"Le savant connaissait les généalogies des tribus.",
+7815,
+2,
+[
+624,
+4734
+],
+0
+],
+[
+"بَيْنَ أَجْزَاءِ الْبِنَاءِ تَنَاسُبٌ.",
+"Il y a une proportion entre les parties du bâtiment.",
+7816,
+3,
+[
+5807
+],
+0
+],
+[
+"افْتَخَرَ بِانْتِسَابِهِ إِلَى أُسْرَةٍ عَالِمَةٍ.",
+"Il était fier de son affiliation à une famille de savants.",
+7817,
+1,
+[
+28,
+4630
+],
+0
+],
+[
+"طَبَعَ الْمُوَظَّفُ نَسْخًا مِنَ الرِّسَالَةِ.",
+"L’employé a imprimé une copie de la lettre.",
+7819,
+2,
+[
+1040,
+2055
+],
+0
+],
+[
+"نَسَخَ الطَّالِبُ الدَّرْسَ فِي دَفْتَرِهِ.",
+"L’étudiant a copié la leçon dans son cahier.",
+7820,
+0,
+[
+559,
+726
+],
+0
+],
+[
+"طُبِعَتْ أَلْفُ نُسَخٍ مِنَ الْكِتَابِ.",
+"Mille exemplaires du livre ont été imprimés.",
+7821,
+2,
+[],
+0
+],
+[
+"«كَانَ» وَ«إِنَّ» مِنَ النَّوَاسِخِ.",
+"« Kâna » et « inna » font partie des abrogatifs.",
+7823,
+4,
+[],
+0
+],
+[
+"أُعْجِبْتُ بِتَنَاسُقِ الْأَلْوَانِ.",
+"J’ai admiré l’harmonie des couleurs.",
+7824,
+1,
+[],
+0
+],
+[
+"تَمَّ التَّنْسِيقُ بَيْنَ الْفِرَقِ.",
+"La coordination entre les équipes a été réalisée.",
+7825,
+1,
+[
+3161
+],
+0
+],
+[
+"أَدَّى الْحُجَّاجُ النُّسُكَ.",
+"Les pèlerins ont accompli les rites.",
+7826,
+2,
+[
+1390
+],
+0
+],
+[
+"عَاشَ الرَّجُلُ نَاسِكًا فِي الْبَادِيَةِ.",
+"L’homme a vécu en ascète dans le désert.",
+7827,
+2,
+[
+726,
+2272,
+3047
+],
+0
+],
+[
+"اجْتَمَعَ النُّسَّاكُ فِي الْمَسْجِدِ.",
+"Les ascètes se sont réunis à la mosquée.",
+7829,
+1,
+[
+399,
+726,
+1338
+],
+0
+],
+[
+"حَفِظَ الْإِسْلَامُ النَّسْلَ.",
+"L’islam a préservé la descendance.",
+7830,
+2,
+[],
+0
+],
+[
+"وَقَالَ نِسْوَةٌ فِي الْمَدِينَةِ.",
+"Et des femmes dirent dans la ville. (Yûsuf, 12:30)",
+7831,
+1,
+[
+726,
+773
+],
+1
+],
+[
+"خَدَمَ الْعَالِمُ الْإِنْسَانِيَّةَ.",
+"Le savant a servi l’humanité.",
+7832,
+2,
+[
+624,
+3509
+],
+0
+],
+[
+"تَنَاسَى الرَّجُلُ إِسَاءَةَ جَارِهِ.",
+"L’homme a feint d’oublier le tort de son voisin.",
+7833,
+0,
+[],
+0
+],
+[
+"كَتَبَ الْبَاحِثُ عَنْ نَشْأَةِ النَّحْوِ.",
+"Le chercheur a écrit sur l’origine de la grammaire.",
+7834,
+3,
+[
+647
+],
+0
+],
+[
+"التَّنْشِئَةُ الصَّالِحَةُ تَبْدَأُ فِي الْبَيْتِ.",
+"La bonne éducation commence à la maison.",
+7836,
+0,
+[
+522,
+726
+],
+0
+],
+[
+"نَاشَدَ الرَّجُلُ النَّاسَ أَنْ يُسَاعِدُوهُ.",
+"L’homme a imploré les gens de l’aider.",
+7839,
+0,
+[
+59
+],
+0
+],
+[
+"بَيَّنَ الْعَالِمُ حُكْمَ النُّشْرَةِ.",
+"Le savant a expliqué le statut du désenvoûtement.",
+7840,
+3,
+[
+624
+],
+0
+],
+[
+"ثُمَّ إِذَا شَاءَ أَنْشَرَهُ.",
+"Puis Il le ressuscitera quand Il voudra. (ʿAbasa, 80:22)",
+7841,
+3,
+[
+497
+],
+1
+],
+[
+"قَطَعَ النَّجَّارُ الْخَشَبَ بِالْمِنْشَارِ.",
+"Le menuisier a coupé le bois avec la scie.",
+7842,
+3,
+[
+1540,
+2683
+],
+0
+],
+[
+"قَامَ الطُّلَّابُ إِلَى الْعَمَلِ بِنَشْطٍ.",
+"Les étudiants se sont mis au travail avec empressement.",
+7843,
+4,
+[
+28,
+4274
+],
+0
+],
+[
+"نَشِطَ الطَّالِبُ بَعْدَ الرَّاحَةِ.",
+"L’étudiant est devenu actif après le repos.",
+7844,
+0,
+[
+364,
+559
+],
+0
+],
+[
+"كَانَ أَخِي أَنْشَطَ الطُّلَّابِ.",
+"Mon frère était le plus actif des étudiants.",
+7845,
+2,
+[
+4274
+],
+0
+],
+[
+"وَالنَّاشِطَاتِ نَشْطًا.",
+"Et par ceux qui (les âmes) retirent doucement ! (an-Nâziʿât, 79:2)",
+7846,
+0,
+[],
+1
+],
+[
+"أَصَابَهُ النَّصَبُ بَعْدَ الْعَمَلِ.",
+"La fatigue l’a gagné après le travail.",
+7847,
+1,
+[
+2004
+],
+0
+],
+[
+"حَرَّمَ الْإِسْلَامُ الذَّبْحَ عَلَى الْأَنْصَابِ.",
+"L’islam a interdit d’égorger sur les pierres dressées.",
+7848,
+4,
+[
+631
+],
+0
+],
+[
+"حَضَرَ النَّاسُ حَفْلَ تَنْصِيبِ الْحَاكِمِ.",
+"Les gens ont assisté à la cérémonie d’investiture du gouvernant.",
+7849,
+3,
+[
+59,
+209
+],
+0
+],
+[
+"تُوبُوا إِلَى اللَّهِ تَوْبَةً نَصُوحًا.",
+"Repentez-vous à Allah d’un repentir sincère. (at-Taḥrîm, 66:8)",
+7851,
+4,
+[
+28,
+36,
+5722
+],
+1
+],
+[
+"اسْتَنْصَرَ الْمَظْلُومُ بِالنَّاسِ.",
+"L’opprimé a demandé secours aux gens.",
+7852,
+0,
+[
+59,
+2106
+],
+0
+],
+[
+"حَاوَلَ الْمُسْتَعْمِرُ أَنْ يُنَصِّرَ النَّاسَ.",
+"Le colonisateur a tenté de christianiser les gens.",
+7853,
+3,
+[
+59,
+236
+],
+0
+],
+[
+"أَنْصَفَ الْقَاضِي الْمَظْلُومَ.",
+"Le juge a été équitable envers l’opprimé.",
+7854,
+0,
+[
+2106,
+2456
+],
+0
+],
+[
+"تَصَدَّقَ بِنَصِيفٍ مِنَ التَّمْرِ.",
+"Il a fait l’aumône d’un demi-mudd de dattes.",
+7855,
+1,
+[
+1269,
+1978
+],
+0
+],
+[
+"نَاضَلَ الشَّعْبُ مِنْ أَجْلِ حُرِّيَّتِهِ.",
+"Le peuple a lutté pour sa liberté.",
+7857,
+0,
+[],
+0
+],
+[
+"طَالَ نِضَالُ الشَّعْبِ.",
+"La lutte du peuple a été longue.",
+7858,
+1,
+[
+4308
+],
+0
+],
+[
+"لَا تُؤْكَلُ النَّطِيحَةُ.",
+"La bête tuée d’un coup de corne ne se mange pas.",
+7859,
+2,
+[],
+0
+],
+[
+"مِنْ نُطْفَةٍ خَلَقَهُ فَقَدَّرَهُ.",
+"D’une goutte de sperme, Il l’a créé et lui a donné ses proportions. (ʿAbasa, 80:19)",
+7860,
+1,
+[
+4744
+],
+1
+],
+[
+"طَلَبَ الْمَدِينُ إِنْظَارًا.",
+"Le débiteur a demandé un délai.",
+7861,
+2,
+[],
+0
+],
+[
+"دَرَسْنَا نَظَرِيَّةً جَدِيدَةً فِي الْفِيزْيَاءِ.",
+"Nous avons étudié une nouvelle théorie en physique.",
+7862,
+1,
+[
+144,
+726,
+4722
+],
+0
+],
+[
+"لَيْسَ لَهُ نَظِيرٌ فِي عِلْمِهِ.",
+"Il n’a pas son semblable en savoir.",
+7863,
+2,
+[
+726,
+857
+],
+0
+],
+[
+"جَمَعَ الْعَالِمُ الْمَسْأَلَةَ مَعَ نَظَائِرِهَا.",
+"Le savant a regroupé la question avec ses semblables.",
+7864,
+4,
+[
+624,
+888,
+3872
+],
+0
+],
+[
+"تَفَوَّقَ عَلَى نُظَرَائِهِ.",
+"Il a surpassé ses pairs.",
+7865,
+2,
+[
+631
+],
+0
+],
+[
+"تَنَظَّفَ الْوَلَدُ قَبْلَ الْعِيدِ.",
+"L’enfant s’est lavé avant la fête.",
+7866,
+0,
+[],
+0
+],
+[
+"وَضَعَتِ الدَّوْلَةُ أَنْظِمَةً جَدِيدَةً.",
+"L’État a mis en place de nouveaux systèmes.",
+7867,
+2,
+[
+144,
+8096
+],
+0
+],
+[
+"حَفِظَ الطَّالِبُ مَنْظُومَةً فِي النَّحْوِ.",
+"L’étudiant a mémorisé un poème didactique de grammaire.",
+7869,
+2,
+[
+559,
+726
+],
+0
+],
+[
+"نَعَتَ الشَّاعِرُ الْخَلِيفَةَ بِالْكَرَمِ.",
+"Le poète a qualifié le calife de généreux.",
+7870,
+0,
+[
+2517,
+4074
+],
+0
+],
+[
+"يَتْبَعُ النَّعْتُ الْمَنْعُوتَ فِي إِعْرَابِهِ.",
+"L’épithète suit le qualifié dans sa déclinaison.",
+7871,
+1,
+[
+726,
+7873
+],
+0
+],
+[
+"وَصَفَهُ النَّاسُ بِنُعُوتٍ حَسَنَةٍ.",
+"Les gens l’ont décrit par de beaux qualificatifs.",
+7872,
+2,
+[
+59,
+1446
+],
+0
+],
+[
+"«الطَّالِبُ» فِي «الطَّالِبُ الْمُجْتَهِدُ» هُوَ الْمَنْعُوتُ.",
+"« Aṭ-ṭâlib » dans « l’étudiant appliqué » est le qualifié.",
+7873,
+5,
+[
+559,
+726,
+994,
+1364
+],
+0
+],
+[
+"حُمِلَ النَّعْشُ إِلَى الْمَقْبَرَةِ.",
+"Le cercueil a été porté au cimetière.",
+7874,
+1,
+[
+28
+],
+0
+],
+[
+"لَمْ يَجِدِ الْمَاءُ مَنْفَذًا.",
+"L’eau n’a pas trouvé d’issue.",
+7875,
+3,
+[
+851
+],
+0
+],
+[
+"نَعَقَ الْغُرَابُ فَوْقَ الشَّجَرَةِ.",
+"Le corbeau a crié au-dessus de l’arbre.",
+7876,
+0,
+[
+725,
+1876,
+7180
+],
+0
+],
+[
+"مَتَاعًا لَكُمْ وَلِأَنْعَامِكُمْ.",
+"Pour votre jouissance, vous et vos bestiaux. (an-Nâziʿât, 79:33)",
+7877,
+2,
+[],
+1
+],
+[
+"لِلْأَمِيرِ نُفُوذٌ كَبِيرٌ.",
+"Le prince a une grande influence.",
+7878,
+1,
+[
+789
+],
+0
+],
+[
+"نَفَرَ الْمُسْلِمُونَ لِلْجِهَادِ.",
+"Les musulmans sont partis en campagne.",
+7879,
+0,
+[
+1360
+],
+0
+],
+[
+"بَشِّرُوا وَلَا تُنَفِّرُوا.",
+"Annoncez la bonne nouvelle et ne rebutez pas. (hadith rapporté par al-Bukhârî et Muslim)",
+7880,
+2,
+[],
+1
+],
+[
+"فِي «مُسْتَشْزِرَاتٌ» تَنَافُرُ الْحُرُوفِ.",
+"Dans « mustashzirât », il y a une cacophonie.",
+7881,
+2,
+[
+726
+],
+0
+],
+[
+"جَلَسْنَا قُرْبَ النَّافُورَةِ.",
+"Nous nous sommes assis près de la fontaine.",
+7882,
+2,
+[],
+0
+],
+[
+"لَا تُصَلِّي النُّفَسَاءُ حَتَّى تَطْهُرَ.",
+"L’accouchée ne prie pas jusqu’à ce qu’elle soit purifiée.",
+7883,
+2,
+[
+4296
+],
+0
+],
+[
+"نَافَسَ الطَّالِبُ زُمَلَاءَهُ فِي الْخَيْرِ.",
+"L’étudiant a rivalisé avec ses camarades dans le bien.",
+7884,
+0,
+[
+559,
+726
+],
+0
+],
+[
+"النَّفَقَةُ عَلَى الْأَوْلَادِ وَاجِبَةٌ.",
+"La pension des enfants est obligatoire.",
+7887,
+0,
+[
+631,
+2890
+],
+0
+],
+[
+"نَفَى الْخَلِيفَةُ الْمُفْسِدَ مِنَ الْبَلَدِ.",
+"Le calife a exilé le corrupteur du pays.",
+7888,
+0,
+[
+4668
+],
+0
+],
+[
+"الْفِعْلُ بَعْدَ «لَمْ» مَنْفِيٌّ.",
+"Le verbe après « lam » est à la forme négative.",
+7889,
+3,
+[
+851
+],
+0
+],
+[
+"دَخَلَ اللِّصُّ مِنْ نَقْبٍ فِي الْجِدَارِ.",
+"Le voleur est entré par une brèche dans le mur.",
+7890,
+3,
+[
+270,
+726,
+3215
+],
+0
+],
+[
+"لَبِسَتِ الْمَرْأَةُ النِّقَابَ.",
+"La femme a porté le niqab.",
+7891,
+2,
+[
+3723
+],
+0
+],
+[
+"دَفَعَ الثَّمَنَ نَقْدًا.",
+"Il a payé le prix comptant.",
+7892,
+2,
+[
+3189
+],
+0
+],
+[
+"كَتَبَ الْأُسْتَاذُ نَقْدًا لِلْقَصِيدَةِ.",
+"Le professeur a écrit une critique du poème.",
+7893,
+2,
+[
+1110,
+7446
+],
+0
+],
+[
+"مَدَحَ النُّقَّادُ الرِّوَايَةَ.",
+"Les critiques ont fait l’éloge du roman.",
+7894,
+1,
+[
+2612
+],
+0
+],
+[
+"دُقَّ النَّاقُوسُ فِي الْكَنِيسَةِ.",
+"La cloche a sonné dans l’église.",
+7895,
+1,
+[
+726,
+3655,
+7596
+],
+0
+],
+[
+"أُعْجِبْنَا بِنَقْشِ الْخَاتَمِ.",
+"Nous avons admiré l’inscription de la bague.",
+7896,
+1,
+[
+3502
+],
+0
+],
+[
+"عَلَى الْجِدَارِ نُقُوشٌ قَدِيمَةٌ.",
+"Il y a d’anciennes inscriptions sur le mur.",
+7897,
+2,
+[
+631,
+744,
+3215
+],
+0
+],
+[
+"لَا تَنْتَقِصْ مِنْ قَدْرِ النَّاسِ.",
+"Ne dénigre pas la valeur des gens.",
+7898,
+1,
+[
+59
+],
+0
+],
+[
+"ظَهَرَ نُقْصَانٌ فِي الْمَالِ.",
+"Un manque est apparu dans l’argent.",
+7899,
+1,
+[
+726
+],
+0
+],
+[
+"الْكَذِبُ نَقِيصَةٌ.",
+"Le mensonge est un défaut.",
+7900,
+1,
+[],
+0
+],
+[
+"وُضِعَ النَّقْطُ عَلَى الْحُرُوفِ فِي زَمَنِ التَّابِعِينَ.",
+"Les points ont été posés sur les lettres à l’époque des Successeurs.",
+7901,
+1,
+[
+631,
+726,
+1757
+],
+0
+],
+[
+"نَقَطَ الطَّالِبُ الْحُرُوفَ.",
+"L’étudiant a mis les points sur les lettres.",
+7902,
+0,
+[
+559
+],
+0
+],
+[
+"لِلتَّاءِ نُقْطَتَانِ.",
+"Le tâ’ a deux points.",
+7903,
+1,
+[
+1253
+],
+0
+],
+[
+"كَثُرَ تَنَقُّلُهُ بَيْنَ الْمُدُنِ.",
+"Ses déplacements entre les villes se sont multipliés.",
+7905,
+1,
+[
+2619,
+4874
+],
+0
+],
+[
+"أُعْجِبْنَا بِنَقَاءِ الْمَاءِ.",
+"Nous avons admiré la pureté de l’eau.",
+7907,
+1,
+[],
+0
+],
+[
+"نَكَبَتْهُمُ الْحَرْبُ.",
+"La guerre les a frappés d’un malheur.",
+7908,
+0,
+[
+1410
+],
+0
+],
+[
+"«يَا رَجُلًا خُذْ بِيَدِي» نَكِرَةٌ غَيْرُ مَقْصُودَةٍ.",
+"« Ô un homme (quelconque), prends-moi la main » : indéfini non visé.",
+7910,
+4,
+[],
+0
+],
+[
+"«يَا رَجُلُ» نَكِرَةٌ مَقْصُودَةٌ.",
+"« Ô homme ! » (s’adressant à un homme précis) : indéfini visé.",
+7911,
+2,
+[],
+0
+],
+[
+"دَخَلَ الْمَلِكُ الْمَدِينَةَ مُتَنَكِّرًا.",
+"Le roi est entré dans la ville déguisé.",
+7913,
+3,
+[
+270
+],
+0
+],
+[
+"أَصَابَتِ الْمَرِيضَ نَكْسَةٌ.",
+"Le malade a fait une rechute.",
+7914,
+2,
+[
+876
+],
+0
+],
+[
+"قَابَلَ الدَّعْوَةَ بِاسْتِنْكَافٍ.",
+"Il a reçu l’invitation avec dédain.",
+7915,
+2,
+[
+732
+],
+0
+],
+[
+"فَأَخَذَهُ اللَّهُ نَكَالَ الْآخِرَةِ وَالْأُولَى.",
+"Allah le saisit alors de la punition exemplaire de l’au-delà et d’ici-bas. (an-Nâziʿât, 79:25)",
+7916,
+2,
+[
+36,
+1094
+],
+1
+],
+[
+"أَصَابَ الْعَدُوَّ نِكَايَةً كَبِيرَةً.",
+"Il a infligé un grand préjudice à l’ennemi.",
+7917,
+2,
+[
+596,
+789,
+4199
+],
+0
+],
+[
+"لِلْكَاتِبِ نَمَطٌ خَاصٌّ.",
+"L’écrivain a un style propre.",
+7918,
+1,
+[
+1544
+],
+0
+],
+[
+"أَشَارَ بِأُنْمُلَتِهِ.",
+"Il a désigné du bout du doigt.",
+7919,
+1,
+[
+495
+],
+0
+],
+[
+"سَاعَدَ الْمَطَرُ عَلَى نَمَاءِ الزَّرْعِ.",
+"La pluie a favorisé la croissance des cultures.",
+7920,
+3,
+[
+416,
+631,
+1743,
+2637
+],
+0
+],
+[
+"يَنْتَمِي الْعَالِمُ إِلَى أُسْرَةٍ كَرِيمَةٍ.",
+"Le savant appartient à une famille noble.",
+7921,
+0,
+[
+28,
+624,
+4886
+],
+0
+],
+[
+"انْطَلَقَ الْفَرَسُ فِي نَهْبِ الْأَرْضِ.",
+"Le cheval s’est élancé dans une course rapide.",
+7922,
+3,
+[
+726,
+1109,
+2338,
+4285
+],
+0
+],
+[
+"نَهَبَتِ الْخَيْلُ الْأَرْضَ.",
+"Les chevaux ont dévoré l’espace.",
+7923,
+0,
+[
+1109
+],
+0
+],
+[
+"لِكُلٍّ جَعَلْنَا مِنْكُمْ شِرْعَةً وَمِنْهَاجًا.",
+"À chacun de vous, Nous avons assigné une législation et une voie. (al-Mâ’ida, 5:48)",
+7926,
+4,
+[
+810
+],
+1
+],
+[
+"نَاهَزَ الشَّيْخُ الثَّمَانِينَ.",
+"Le vieil homme avoisinait les quatre-vingts ans.",
+7927,
+0,
+[],
+0
+],
+[
+"عَرَفَتِ الْبِلَادُ نَهْضَةً عِلْمِيَّةً.",
+"Le pays a connu une renaissance scientifique.",
+7929,
+2,
+[],
+0
+],
+[
+"هَذَا بَلَدٌ نَاهِضٌ.",
+"C’est un pays en essor.",
+7930,
+2,
+[
+303
+],
+0
+],
+[
+"كَانَتْ خُطْبَتُهُ اسْتِنْهَاضًا لِلْهِمَمِ.",
+"Son sermon était une stimulation des ardeurs.",
+7931,
+2,
+[
+5331
+],
+0
+],
+[
+"نَهِلَ الطَّالِبُ مِنْ عِلْمِ شَيْخِهِ.",
+"L’étudiant a bu à satiété du savoir de son maître.",
+7932,
+0,
+[
+559
+],
+0
+],
+[
+"صَبَرَ عَلَى نَوَائِبِ الدَّهْرِ.",
+"Il a patienté face aux calamités du temps.",
+7933,
+2,
+[
+631,
+3671
+],
+0
+],
+[
+"يُجَرُّ الْمَمْنُوعُ مِنَ الصَّرْفِ بِالْفَتْحَةِ نِيَابَةً عَنِ الْكَسْرَةِ.",
+"Le diptote se met au cas indirect avec la fatḥa en remplacement de la kasra.",
+7935,
+5,
+[
+647,
+2531
+],
+0
+],
+[
+"أَنَارَ الْقَمَرُ الطَّرِيقَ.",
+"La lune a éclairé le chemin.",
+7937,
+0,
+[
+553,
+2472
+],
+0
+],
+[
+"يَهْتَدِي الْبَحَّارَةُ بِالْمَنَارَةِ.",
+"Les marins se guident grâce au phare.",
+7938,
+2,
+[
+5301
+],
+0
+],
+[
+"نَوَّرَ اللَّهُ قَلْبَهُ بِالْإِيمَانِ.",
+"Allah a illuminé son cœur par la foi.",
+7939,
+0,
+[
+36
+],
+0
+],
+[
+"وَقَعَتْ مُنَاوَشَاتٌ عَلَى الْحُدُودِ.",
+"Des escarmouches ont eu lieu à la frontière.",
+7940,
+1,
+[
+631
+],
+0
+],
+[
+"نِيطَ بِهِ أَمْرُ الْقَافِلَةِ.",
+"On lui a confié la responsabilité de la caravane.",
+7941,
+0,
+[
+4813
+],
+0
+],
+[
+"رَعَتِ النُّوقُ فِي الْوَادِي.",
+"Les chamelles ont pâturé dans la vallée.",
+7942,
+1,
+[
+726,
+2825
+],
+0
+],
+[
+"نَاوَلَنِي أَخِي الْكِتَابَ.",
+"Mon frère m’a tendu le livre.",
+7943,
+0,
+[],
+0
+],
+[
+"الْمُنَاوَلَةُ مِنْ طُرُقِ تَحَمُّلِ الْحَدِيثِ.",
+"La remise de main en main est l’un des modes de réception du hadith.",
+7945,
+0,
+[],
+0
+],
+[
+"زَرَعَ الْفَلَّاحُ نَوَاةَ التَّمْرِ.",
+"Le paysan a planté le noyau de datte.",
+7946,
+2,
+[
+1269,
+1743
+],
+0
+],
+[
+"أَشْعَلَ الْمُسَافِرُونَ النِّيرَانَ.",
+"Les voyageurs ont allumé des feux.",
+7947,
+2,
+[
+1912
+],
+0
+],
+[
+"إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ.",
+"Les actes ne valent que par les intentions. (hadith rapporté par al-Bukhârî et Muslim)",
+7948,
+2,
+[
+2242
+],
+1
+],
+[
+"أَصَابَهُ هُبُوطٌ فِي الضَّغْطِ.",
+"Il a eu une baisse de tension.",
+7950,
+1,
+[
+726,
+2004
+],
+0
+],
+[
+"طَالَ الْهَجْرُ بَيْنَ الصَّدِيقَيْنِ.",
+"La brouille entre les deux amis s’est prolongée.",
+7951,
+1,
+[
+4308
+],
+0
+],
+[
+"لَا تُهَجِّنْ عَمَلَ غَيْرِكَ.",
+"Ne dénigre pas le travail d’autrui.",
+7952,
+1,
+[],
+0
+],
+[
+"لَمْ يَخَفْ مِنَ التَّهْدِيدِ.",
+"Il n’a pas eu peur de la menace.",
+7954,
+3,
+[
+851,
+1554
+],
+0
+],
+[
+"هَدَّمَ الزِّلْزَالُ الْبُيُوتَ.",
+"Le séisme a démoli les maisons.",
+7958,
+0,
+[
+1242
+],
+0
+],
+[
+"اسْتَهْدَى الْعَبْدُ رَبَّهُ.",
+"Le serviteur a demandé à son Seigneur de le guider.",
+7960,
+0,
+[],
+0
+],
+[
+"كَانَ الْهُرُوبُ مُسْتَحِيلًا.",
+"La fuite était impossible.",
+7961,
+1,
+[],
+0
+],
+[
+"هُرِعَ النَّاسُ إِلَى مَكَانِ الْحَادِثِ.",
+"Les gens se sont précipités sur le lieu de l’accident.",
+7962,
+0,
+[
+28,
+59,
+822
+],
+0
+],
+[
+"لَا تَسْتَهْزِئْ بِأَحَدٍ.",
+"Ne te moque de personne.",
+7964,
+1,
+[
+1012
+],
+0
+],
+[
+"اهْتَزَّتِ الْأَرْضُ بِالزِّلْزَالِ.",
+"La terre a tremblé sous l’effet du séisme.",
+7965,
+0,
+[
+1109
+],
+0
+],
+[
+"لَحِقَتْ الْهَزِيمَةُ بِالْعَدُوِّ.",
+"La défaite a frappé l’ennemi.",
+7966,
+1,
+[
+596
+],
+0
+],
+[
+"تَوَالَتْ هَزَائِمُ الْجَيْشِ.",
+"Les défaites de l’armée se sont succédé.",
+7967,
+1,
+[
+180
+],
+0
+],
+[
+"هَشَّ الرَّجُلُ لِرُؤْيَةِ صَدِيقِهِ.",
+"L’homme s’est épanoui en voyant son ami.",
+7968,
+0,
+[
+6286
+],
+0
+],
+[
+"تَهَشَّمَ الزُّجَاجُ.",
+"Le verre s’est brisé.",
+7969,
+0,
+[
+3844
+],
+0
+],
+[
+"كَانَتِ السَّيَّارَةُ مُهَشَّمَةً.",
+"La voiture était brisée.",
+7970,
+2,
+[
+458
+],
+0
+],
+[
+"صَعِدْنَا إِلَى الْهِضَابِ.",
+"Nous sommes montés sur les plateaux.",
+7971,
+2,
+[
+28
+],
+0
+],
+[
+"هَفَا الْعَالِمُ فِي مَسْأَلَةٍ.",
+"Le savant a failli sur une question.",
+7972,
+0,
+[
+624,
+726,
+3872
+],
+0
+],
+[
+"يَهْفُو قَلْبُهُ إِلَى مَكَّةَ.",
+"Son cœur aspire à La Mecque.",
+7973,
+0,
+[
+28
+],
+0
+],
+[
+"تَجَاوَزَ عَنْ هَفْوَةِ صَدِيقِهِ.",
+"Il a passé outre la faute légère de son ami.",
+7974,
+2,
+[
+647,
+3308
+],
+0
+],
+[
+"زَرَعَ الْفَلَّاحُ هِكْتَارًا مِنَ الْقَمْحِ.",
+"Le paysan a cultivé un hectare de blé.",
+7975,
+2,
+[
+1743,
+2471
+],
+0
+],
+[
+"الْكَذِبُ طَرِيقُ الْهَلَكَةِ.",
+"Le mensonge est le chemin de la perdition.",
+7976,
+2,
+[
+553
+],
+0
+],
+[
+"هَمَسَ الْوَلَدُ فِي أُذُنِ أُمِّهِ.",
+"L’enfant a chuchoté à l’oreille de sa mère.",
+7978,
+0,
+[
+726
+],
+0
+],
+[
+"أَهَمَّهُ أَمْرُ أَوْلَادِهِ.",
+"L’affaire de ses enfants le préoccupait.",
+7979,
+0,
+[],
+0
+],
+[
+"تَجَاوَزَ الْقَاضِي عَنِ الْهَنَوَاتِ.",
+"Le juge a passé outre les peccadilles.",
+7981,
+3,
+[
+647,
+2456,
+3308
+],
+0
+],
+[
+"قَدَّمَ النَّاسُ التَّهَانِيَ بِالْعِيدِ.",
+"Les gens ont présenté leurs félicitations pour la fête.",
+7982,
+2,
+[
+59
+],
+0
+],
+[
+"حَدَثَ انْفِجَارٌ هَائِلٌ.",
+"Une énorme explosion s’est produite.",
+7984,
+2,
+[],
+0
+],
+[
+"أَصَابَهُمْ هَوْلٌ شَدِيدٌ.",
+"Une grande épouvante les a saisis.",
+7985,
+1,
+[
+467
+],
+0
+],
+[
+"ذَكَرَ الْخَطِيبُ أَهْوَالَ يَوْمِ الْقِيَامَةِ.",
+"Le prédicateur a évoqué les horreurs du Jour de la Résurrection.",
+7986,
+2,
+[
+1069,
+1551
+],
+0
+],
+[
+"رَفَضَ الْحُرُّ الْهَوَانَ.",
+"L’homme libre a refusé l’humiliation.",
+7989,
+2,
+[
+1710
+],
+0
+],
+[
+"الذُّلُّ لِغَيْرِ اللَّهِ مَهَانَةٌ.",
+"S’abaisser devant un autre qu’Allah est un avilissement.",
+7990,
+3,
+[
+36
+],
+0
+],
+[
+"أَلَمْ نَخْلُقْكُمْ مِنْ مَاءٍ مَهِينٍ.",
+"Ne vous avons-Nous pas créés d’une eau vile ? (al-Mursalât, 77:20)",
+7991,
+4,
+[
+33
+],
+1
+],
+[
+"يَهْوَى أَخِي الْقِرَاءَةَ.",
+"Mon frère aime la lecture.",
+7992,
+0,
+[
+748
+],
+0
+],
+[
+"الْأَمْرُ هَيِّنٌ إِنْ شَاءَ اللَّهُ.",
+"L’affaire est facile, si Allah le veut.",
+7993,
+1,
+[
+36,
+497
+],
+0
+],
+[
+"لَا تَتَّبِعْ أَهْوَاءَ النَّاسِ.",
+"Ne suis pas les passions des gens.",
+7994,
+2,
+[
+59,
+3146
+],
+0
+],
+[
+"لِلْعَالِمِ هَيْبَةٌ بَيْنَ النَّاسِ.",
+"Le savant jouit d’un grand prestige parmi les gens.",
+7995,
+1,
+[
+59,
+624
+],
+0
+],
+[
+"انْهَارَ الْجِسْرُ الْقَدِيمُ.",
+"Le vieux pont s’est effondré.",
+7996,
+0,
+[
+744,
+3242
+],
+0
+],
+[
+"أَدَّى الْمَطَرُ إِلَى انْهِيَارِ الْبَيْتِ.",
+"La pluie a entraîné l’effondrement de la maison.",
+7997,
+3,
+[
+28,
+2637
+],
+0
+],
+[
+"سَارَ الشَّاعِرُ هَيْمَانَ فِي الصَّحْرَاءِ.",
+"Le poète a erré, éperdu d’amour, dans le désert.",
+7998,
+2,
+[
+457,
+726,
+1967,
+4074
+],
+0
+],
+[
+"هَيْهَاتَ هَيْهَاتَ لِمَا تُوعَدُونَ.",
+"Loin, très loin, ce qu’on vous promet ! (al-Mu’minûn, 23:36)",
+8000,
+0,
+[],
+1
+],
+[
+"وَإِذَا الْمَوْءُودَةُ سُئِلَتْ.",
+"Et quand on demandera à la fillette enterrée vivante… (at-Takwîr, 81:8)",
+8001,
+1,
+[],
+1
+],
+[
+"اجْتَنِبُوا السَّبْعَ الْمُوبِقَاتِ.",
+"Évitez les sept péchés destructeurs. (hadith rapporté par al-Bukhârî et Muslim)",
+8002,
+2,
+[],
+1
+],
+[
+"ثَبَتَ الْقُرْآنُ بِالتَّوَاتُرِ.",
+"Le Coran est établi par une transmission massive.",
+8003,
+2,
+[
+749
+],
+0
+],
+[
+"انْتَظَرَ الصَّيَّادُ الرِّيَاحَ الْمُوَاتِيَةَ.",
+"Le pêcheur a attendu les vents favorables.",
+8005,
+3,
+[
+942,
+2011,
+3823
+],
+0
+],
+[
+"وَثَبَ النَّمِرُ عَلَى الْغَزَالِ.",
+"Le tigre a bondi sur la gazelle.",
+8006,
+0,
+[
+631,
+2764,
+4559
+],
+0
+],
+[
+"هَذَا الْخَبَرُ أَوْثَقُ مِنَ الْأَوَّلِ.",
+"Cette nouvelle est plus sûre que la première.",
+8008,
+2,
+[
+303
+],
+0
+],
+[
+"كَسَرَ الْمُسْلِمُونَ الْوَثَنَ.",
+"Les musulmans ont brisé l’idole.",
+8009,
+2,
+[],
+0
+],
+[
+"أَسْلَمَ الرَّجُلُ الْوَثَنِيُّ.",
+"L’homme idolâtre a embrassé l’islam.",
+8010,
+2,
+[],
+0
+],
+[
+"حَارَبَ الْإِسْلَامُ الْوَثَنِيَّةَ.",
+"L’islam a combattu l’idolâtrie.",
+8011,
+2,
+[
+5915
+],
+0
+],
+[
+"فَاجْتَنِبُوا الرِّجْسَ مِنَ الْأَوْثَانِ.",
+"Écartez-vous de la souillure des idoles. (al-Ḥajj, 22:30)",
+8012,
+3,
+[],
+1
+],
+[
+"كَانَ يُنْفِقُ مِنْ جِدَتِهِ.",
+"Il dépensait selon son aisance.",
+8014,
+3,
+[
+2749
+],
+0
+],
+[
+"يَتِمُّ الْبَيْعُ بِالْإِيجَابِ وَالْقَبُولِ.",
+"La vente s’accomplit par l’offre et l’acceptation.",
+8015,
+2,
+[],
+0
+],
+[
+"تَغْلِبُ الْوِجْدَانِيَّةُ عَلَى شِعْرِ الرُّومَانْسِيِّينَ.",
+"L’affectivité domine la poésie des romantiques.",
+8016,
+1,
+[
+631
+],
+0
+],
+[
+"أَلْقَى الْمُدِيرُ كَلِمَةً وَجِيزَةً.",
+"Le directeur a prononcé un bref discours.",
+8017,
+3,
+[
+849,
+3680
+],
+0
+],
+[
+"هَذَا التَّعْبِيرُ أَوْجَزُ مِنْ ذَلِكَ.",
+"Cette expression est plus concise que celle-là.",
+8018,
+2,
+[
+302,
+303,
+4341
+],
+0
+],
+[
+"الْإِيجَازُ مِنَ الْبَلَاغَةِ.",
+"La concision fait partie de l’éloquence.",
+8019,
+0,
+[],
+0
+],
+[
+"«وَلَكُمْ فِي الْقِصَاصِ حَيَاةٌ» مِنْ إِيجَازِ الْقِصَرِ.",
+"« C’est dans le talion que vous aurez la préservation de la vie » relève de la concision sans ellipse.",
+8020,
+5,
+[
+726,
+1521,
+7457
+],
+0
+],
+[
+"أَوْجَعَهُ الضَّرْبُ.",
+"Le coup lui a fait mal.",
+8022,
+0,
+[],
+0
+],
+[
+"قُلُوبٌ يَوْمَئِذٍ وَاجِفَةٌ.",
+"Ce jour-là, il y aura des cœurs tremblants. (an-Nâziʿât, 79:8)",
+8023,
+2,
+[
+768
+],
+1
+],
+[
+"ظَهَرَ الْوُجُومُ عَلَى وُجُوهِ الْحَاضِرِينَ.",
+"Un silence morne est apparu sur les visages des présents.",
+8024,
+1,
+[
+631
+],
+0
+],
+[
+"لَا يَغْتَرُّ الْمُؤْمِنُ بِالْجَاهِ.",
+"Le croyant ne se laisse pas tromper par le prestige.",
+8025,
+3,
+[
+46
+],
+0
+],
+[
+"أُحِبُّ الْكُتُبَ، وَعَلَى وَجْهِ الْخُصُوصِ كُتُبَ التَّارِيخِ.",
+"J’aime les livres, en particulier les livres d’histoire.",
+8026,
+3,
+[
+631,
+6101
+],
+0
+],
+[
+"اخْتَلَفَتْ وُجُهَاتُ النَّظَرِ.",
+"Les points de vue ont divergé.",
+8027,
+1,
+[],
+0
+],
+[
+"اجْتَمَعَ وُجُوهُ النَّاسِ عِنْدَ الْأَمِيرِ.",
+"Les notables se sont réunis chez le prince.",
+8028,
+1,
+[
+59,
+648,
+1338
+],
+0
+],
+[
+"شَعَرَ الْمُسَافِرُ بِالْوَحْدَةِ.",
+"Le voyageur a ressenti la solitude.",
+8029,
+2,
+[
+428
+],
+0
+],
+[
+"فِي الْقَصِيدَةِ الْحَدِيثَةِ وَحْدَةٌ عُضْوِيَّةٌ.",
+"Le poème moderne présente une unité organique.",
+8030,
+3,
+[
+726,
+7446
+],
+0
+],
+[
+"يُؤْمِنُ الْمُسْلِمُ بِوَحْدَانِيَّةِ اللَّهِ.",
+"Le musulman croit en l’unicité d’Allah.",
+8032,
+2,
+[
+36,
+437
+],
+0
+],
+[
+"أَصَابَتْهُ الْوَحْشَةُ فِي الْغُرْبَةِ.",
+"La solitude angoissée l’a gagné à l’étranger.",
+8033,
+1,
+[
+726
+],
+0
+],
+[
+"تَعِيشُ الْوُحُوشُ فِي الْغَابَةِ.",
+"Les fauves vivent dans la forêt.",
+8034,
+1,
+[
+726,
+4600
+],
+0
+],
+[
+"غَرِقَتِ السَّيَّارَةُ فِي الْأَوْحَالِ.",
+"La voiture s’est enlisée dans la boue.",
+8035,
+3,
+[
+458,
+726
+],
+0
+],
+[
+"بَيْنَهُمَا وُدٌّ قَدِيمٌ.",
+"Il y a entre eux une ancienne affection.",
+8036,
+1,
+[
+744
+],
+0
+],
+[
+"طَافَ الْحَاجُّ طَوَافَ الْوَدَاعِ.",
+"Le pèlerin a fait la circumambulation d’adieu.",
+8037,
+3,
+[
+567,
+568,
+1389
+],
+0
+],
+[
+"وَرِثَ الِابْنُ مَالَ أَبِيهِ.",
+"Le fils a hérité de l’argent de son père.",
+8038,
+0,
+[
+97
+],
+0
+],
+[
+"اجْتَمَعَ الْوَرَثَةُ لِقِسْمَةِ الْمَالِ.",
+"Les héritiers se sont réunis pour partager les biens.",
+8039,
+1,
+[
+1338
+],
+0
+],
+[
+"حَافَظَتِ الْأُمَّةُ عَلَى تُرَاثِهَا.",
+"La communauté a préservé son patrimoine.",
+8041,
+3,
+[
+631
+],
+0
+],
+[
+"بَيَّنَ الْفُقَهَاءُ أَسْبَابَ التَّوَارُثِ.",
+"Les juristes ont exposé les causes de la transmission successorale.",
+8042,
+3,
+[
+1775,
+7351
+],
+0
+],
+[
+"تَوَارَثَ الْأَبْنَاءُ الصَّنْعَةَ عَنْ آبَائِهِمْ.",
+"Les fils ont hérité le métier de leurs pères.",
+8043,
+0,
+[
+647,
+1226,
+6793
+],
+0
+],
+[
+"تَوَالَى وُرُودُ الْأَخْبَارِ.",
+"L’arrivée des nouvelles s’est succédé.",
+8044,
+1,
+[],
+0
+],
+[
+"وَنَحْنُ أَقْرَبُ إِلَيْهِ مِنْ حَبْلِ الْوَرِيدِ.",
+"Et Nous sommes plus près de lui que sa veine jugulaire. (Qâf, 50:16)",
+8045,
+5,
+[
+185,
+751,
+923
+],
+1
+],
+[
+"وَقَعَ الرَّجُلُ فِي وَرْطَةٍ.",
+"L’homme s’est retrouvé dans une impasse.",
+8049,
+3,
+[
+726
+],
+0
+],
+[
+"وَرَّطَهُ أَصْحَابُهُ فِي الْمُشْكِلَةِ.",
+"Ses amis l’ont impliqué dans le problème.",
+8050,
+0,
+[
+726,
+1928
+],
+0
+],
+[
+"تَوَرَّطَ التَّاجِرُ فِي دَيْنٍ كَبِيرٍ.",
+"Le commerçant s’est empêtré dans une grosse dette.",
+8051,
+0,
+[
+301,
+726,
+789,
+3149
+],
+0
+],
+[
+"عُرِفَ الْإِمَامُ بِالْوَرَعِ.",
+"L’imam était connu pour sa piété scrupuleuse.",
+8052,
+2,
+[],
+0
+],
+[
+"كَانَ الْقَاضِي رَجُلًا وَرِعًا.",
+"Le juge était un homme pieux.",
+8053,
+3,
+[
+2456
+],
+0
+],
+[
+"أُصِيبَ الْعَجُوزُ فِي وَرِكِهِ.",
+"Le vieillard s’est blessé à la hanche.",
+8054,
+3,
+[
+726,
+2126
+],
+0
+],
+[
+"النَّبِيُّ ﷺ خَيْرُ الْوَرَى.",
+"Le Prophète ﷺ est la meilleure des créatures.",
+8055,
+2,
+[
+917
+],
+0
+],
+[
+"تَوَارَى الْقَمَرُ خَلْفَ السَّحَابِ.",
+"La lune s’est cachée derrière les nuages.",
+8056,
+0,
+[
+2472,
+3890
+],
+0
+],
+[
+"فِي الْبَيْتِ تَوْرِيَةٌ لَطِيفَةٌ.",
+"Il y a une fine équivoque dans le vers.",
+8057,
+2,
+[
+726
+],
+0
+],
+[
+"اجْتَمَعَ الْوُزَرَاءُ.",
+"Les ministres se sont réunis.",
+8058,
+1,
+[
+1338
+],
+0
+],
+[
+"يَسْبَحُ الْوَزُّ فِي الْبِرْكَةِ.",
+"Les oies nagent dans la mare.",
+8060,
+1,
+[
+726
+],
+0
+],
+[
+"إِنَّ اللَّهَ لَيَزَعُ بِالسُّلْطَانِ مَا لَا يَزَعُ بِالْقُرْآنِ.",
+"Allah retient par le pouvoir ce qu’Il ne retient pas par le Coran. (parole attribuée à ʿUthmân)",
+8061,
+2,
+[
+36,
+749,
+6561
+],
+1
+],
+[
+"تَوَزَّعَ الطُّلَّابُ عَلَى الْفُصُولِ.",
+"Les étudiants se sont répartis dans les classes.",
+8062,
+0,
+[
+631,
+708,
+4274
+],
+0
+],
+[
+"يَحْتَاجُ الْجِسْمُ إِلَى غِذَاءٍ مُتَوَازِنٍ.",
+"Le corps a besoin d’une alimentation équilibrée.",
+8063,
+4,
+[
+28,
+233,
+670
+],
+0
+],
+[
+"يُوَازِي الطَّرِيقُ النَّهْرَ.",
+"La route est parallèle au fleuve.",
+8064,
+0,
+[
+553
+],
+0
+],
+[
+"تَتَوَسَّطُ الْمَدِينَةُ الْبِلَادَ.",
+"La ville se situe au milieu du pays.",
+8067,
+0,
+[],
+0
+],
+[
+"أَنْفَقَ مِنْ سَعَتِهِ.",
+"Il a dépensé selon son aisance.",
+8068,
+2,
+[
+2749
+],
+0
+],
+[
+"اتَّسَعَتِ الْمَدِينَةُ.",
+"La ville s’est agrandie.",
+8069,
+0,
+[],
+0
+],
+[
+"وَسَّعَ اللَّهُ رِزْقَهُ.",
+"Allah a élargi sa subsistance.",
+8070,
+0,
+[
+36
+],
+0
+],
+[
+"الْقِرَاءَةُ وَسِيلَةٌ لِلتَّعَلُّمِ.",
+"La lecture est un moyen d’apprendre.",
+8071,
+1,
+[
+748
+],
+0
+],
+[
+"تَوَسَّلَ الْعَبْدُ إِلَى رَبِّهِ بِأَسْمَائِهِ الْحُسْنَى.",
+"Le serviteur a imploré son Seigneur par Ses plus beaux noms.",
+8072,
+0,
+[
+28,
+1449
+],
+0
+],
+[
+"«مِفْتَاحٌ» اسْمُ آلَةٍ.",
+"« Miftâḥ » (clé) est un nom d’instrument.",
+8073,
+1,
+[
+1157,
+2320
+],
+0
+],
+[
+"«الشَّجَرَةُ» اسْمُ ذَاتٍ.",
+"« Ash-shajara » (l’arbre) est un nom concret.",
+8074,
+1,
+[
+1876
+],
+0
+],
+[
+"«مَوْعِدٌ» قَدْ يَكُونُ اسْمَ زَمَانٍ.",
+"« Mawʿid » peut être un nom de temps.",
+8075,
+3,
+[
+737,
+1041
+],
+0
+],
+[
+"«زَيْدٌ» اسْمٌ ظَاهِرٌ وَ«هُوَ» ضَمِيرٌ.",
+"« Zayd » est un nom explicite et « huwa » un pronom.",
+8076,
+1,
+[
+994,
+6851
+],
+0
+],
+[
+"«أَكْبَرُ» اسْمُ تَفْضِيلٍ.",
+"« Akbar » est un élatif.",
+8077,
+1,
+[],
+0
+],
+[
+"«مَسْجِدٌ» اسْمُ مَكَانٍ.",
+"« Masjid » est un nom de lieu.",
+8078,
+1,
+[
+399,
+822
+],
+0
+],
+[
+"«سَمَاءٌ» اسْمٌ مَمْدُودٌ.",
+"« Samâ’ » est un nom à alif prolongé.",
+8079,
+1,
+[
+1843
+],
+0
+],
+[
+"«مِصْرِيٌّ» اسْمٌ مَنْسُوبٌ.",
+"« Miṣriyy » (égyptien) est un nom de relation.",
+8080,
+1,
+[],
+0
+],
+[
+"يَتَّسِمُ الْعَالِمُ بِالتَّوَاضُعِ.",
+"Le savant se caractérise par l’humilité.",
+8081,
+0,
+[
+624
+],
+0
+],
+[
+"كَانَتِ الْإِبِلُ مَوْسُومَةً.",
+"Les chameaux étaient marqués.",
+8082,
+2,
+[
+2913
+],
+0
+],
+[
+"قَدَّمَ النَّاسُ الْمُوَاسَاةَ لِلْيَتِيمِ.",
+"Les gens ont apporté leur consolation à l’orphelin.",
+8083,
+2,
+[
+59,
+1062
+],
+0
+],
+[
+"كَانَ الْخَطَرُ وَشِيكًا.",
+"Le danger était imminent.",
+8084,
+2,
+[],
+0
+],
+[
+"الْوِشَايَةُ تُفْسِدُ بَيْنَ الْأَصْدِقَاءِ.",
+"La délation sème la discorde entre amis.",
+8085,
+0,
+[
+512
+],
+0
+],
+[
+"«حَسَنٌ» صِفَةٌ مُشَبَّهَةٌ.",
+"« Ḥasan » est un adjectif assimilé.",
+8086,
+1,
+[],
+0
+],
+[
+"ذَكَرَ الْكَاتِبُ أَوْصَافَ الْمَكَانِ.",
+"L’écrivain a donné les descriptions du lieu.",
+8087,
+2,
+[
+822
+],
+0
+],
+[
+"أَوْصَلَ السَّائِقُ الْمُسَافِرِينَ.",
+"Le chauffeur a conduit les voyageurs à destination.",
+8088,
+0,
+[
+455
+],
+0
+],
+[
+"هَذَا الشَّرْحُ أَوْضَحُ مِنْ ذَلِكَ.",
+"Cette explication est plus claire que celle-là.",
+8090,
+2,
+[
+302,
+303
+],
+0
+],
+[
+"طَلَبَ الطَّالِبُ إِيضَاحًا.",
+"L’étudiant a demandé un éclaircissement.",
+8091,
+2,
+[
+559
+],
+0
+],
+[
+"تَنْتَهِي عِدَّةُ الْحَامِلِ بِالْوَضْعِ.",
+"La période de viduité de la femme enceinte prend fin à l’accouchement.",
+8092,
+3,
+[
+2130
+],
+0
+],
+[
+"وَضْعُ الْيَدِ الْيُمْنَى عَلَى الْيُسْرَى فِي الصَّلَاةِ سُنَّةٌ.",
+"Poser la main droite sur la gauche dans la prière est une sunna.",
+8093,
+0,
+[
+523,
+631,
+726,
+1063,
+2907,
+2911
+],
+0
+],
+[
+"تَحَسَّنَ وَضْعُ الْمَرِيضِ.",
+"L’état du malade s’est amélioré.",
+8094,
+1,
+[
+876
+],
+0
+],
+[
+"وَضَعَ أَبُو الْأَسْوَدِ عِلْمَ النَّحْوِ.",
+"Abû al-Aswad a fondé la grammaire.",
+8095,
+0,
+[
+1855
+],
+0
+],
+[
+"وَضَعَتِ الْمَرْأَةُ طِفْلًا جَمِيلًا.",
+"La femme a accouché d’un bel enfant.",
+8096,
+0,
+[
+3723
+],
+0
+],
+[
+"وَضَعَ الْقَانُونُ حَدًّا لِلظُّلْمِ.",
+"La loi a mis fin à l’injustice.",
+8097,
+0,
+[
+4834
+],
+0
+],
+[
+"يُرَاعِي النَّحْوِيُّونَ كَلَامَ الْوَاضِعِ.",
+"Les grammairiens tiennent compte de l’usage du locuteur originel.",
+8098,
+3,
+[
+5009
+],
+0
+],
+[
+"حَذَّرَ الْعُلَمَاءُ مِنَ الْحَدِيثِ الْمَوْضُوعِ.",
+"Les savants ont mis en garde contre le hadith forgé.",
+8099,
+4,
+[
+2227,
+3354
+],
+0
+],
+[
+"يَحْرُمُ وَطْءُ الْحَائِضِ.",
+"Les rapports avec la femme en période de règles sont interdits.",
+8100,
+1,
+[
+3488
+],
+0
+],
+[
+"كَشَفَ الْقَاضِي تَوَاطُؤَ الشُّهُودِ.",
+"Le juge a dévoilé la collusion des témoins.",
+8101,
+2,
+[
+1933,
+2456
+],
+0
+],
+[
+"وَطَّدَ الْخَلِيفَةُ الْأَمْنَ.",
+"Le calife a consolidé la sécurité.",
+8102,
+0,
+[],
+0
+],
+[
+"اشْتَاقَ الْمُغْتَرِبُونَ إِلَى أَوْطَانِهِمْ.",
+"Les expatriés ont eu la nostalgie de leurs patries.",
+8103,
+3,
+[
+28
+],
+0
+],
+[
+"لَقَدْ نَصَرَكُمُ اللَّهُ فِي مَوَاطِنَ كَثِيرَةٍ.",
+"Allah vous a secourus en maints endroits. (at-Tawba, 9:25)",
+8105,
+4,
+[
+36,
+726,
+737,
+796
+],
+1
+],
+[
+"حَصَلَ أَخِي عَلَى وَظِيفَةٍ فِي الْوِزَارَةِ.",
+"Mon frère a obtenu un emploi au ministère.",
+8106,
+3,
+[
+631,
+726,
+1022
+],
+0
+],
+[
+"لِلْقَلْبِ وَظَائِفُ كَثِيرَةٌ.",
+"Le cœur a de nombreuses fonctions.",
+8107,
+1,
+[
+796
+],
+0
+],
+[
+"وَاعَدَنِي صَدِيقِي فِي الْمَسْجِدِ.",
+"Mon ami m’a donné rendez-vous à la mosquée.",
+8108,
+0,
+[
+399,
+726
+],
+0
+],
+[
+"خَافَ الْكَافِرُ مِنَ الْوَعِيدِ.",
+"Le mécréant a craint la menace.",
+8109,
+3,
+[
+807,
+1580
+],
+0
+],
+[
+"احْتَرِمِ الْمَوَاعِيدَ.",
+"Respecte les rendez-vous.",
+8110,
+1,
+[
+3374
+],
+0
+],
+[
+"أَبْكَى الْوَاعِظُ النَّاسَ.",
+"Le prédicateur a fait pleurer les gens.",
+8111,
+1,
+[
+59,
+5658
+],
+0
+],
+[
+"اتَّعَظَ الْعَاقِلُ بِغَيْرِهِ.",
+"L’homme sensé a tiré la leçon de ce qui est arrivé à autrui.",
+8112,
+0,
+[
+2212
+],
+0
+],
+[
+"زَادَ وَعْيُ النَّاسِ بِأَهَمِّيَّةِ الصِّحَّةِ.",
+"La conscience des gens de l’importance de la santé a augmenté.",
+8113,
+1,
+[
+59,
+2804
+],
+0
+],
+[
+"غُسِلَتِ الْأَوْعِيَةُ.",
+"Les récipients ont été lavés.",
+8114,
+1,
+[],
+0
+],
+[
+"نَزَعَ الصُّلْحُ الْأَوْغَارَ مِنَ الصُّدُورِ.",
+"La réconciliation a ôté la rancune des cœurs.",
+8115,
+2,
+[
+510
+],
+0
+],
+[
+"تَتَوَافَرُ الْمِيَاهُ فِي الشِّتَاءِ.",
+"L’eau est disponible en hiver.",
+8118,
+0,
+[
+464,
+726,
+2665
+],
+0
+],
+[
+"عَاشَ الْقَوْمُ فِي وِفَاقٍ.",
+"Les gens ont vécu en accord.",
+8119,
+3,
+[
+726,
+2272
+],
+0
+],
+[
+"بَقِيَ الْأَوْفِيَاءُ مَعَ الْقَائِدِ.",
+"Les fidèles sont restés avec le chef.",
+8122,
+1,
+[
+888,
+1213,
+2479
+],
+0
+],
+[
+"أَحْرَمَ الْحُجَّاجُ مِنَ الْمِيقَاتِ.",
+"Les pèlerins sont entrés en état de sacralisation au mîqât.",
+8123,
+3,
+[
+199,
+1390
+],
+0
+],
+[
+"تَوَقَّدَتِ النَّارُ فِي الْمَوْقِدِ.",
+"Le feu s’est embrasé dans le foyer.",
+8124,
+0,
+[
+726,
+964,
+1044
+],
+0
+],
+[
+"لَا تُؤْكَلُ الْمَوْقُوذَةُ.",
+"La bête assommée ne se mange pas.",
+8125,
+2,
+[],
+0
+],
+[
+"كَانَ الشَّيْخُ مُوَقَّرًا بَيْنَ النَّاسِ.",
+"Le vieil homme était vénéré parmi les gens.",
+8126,
+2,
+[
+59
+],
+0
+],
+[
+"تَتَمَيَّزُ الرِّوَايَةُ بِالْوَاقِعِيَّةِ.",
+"Le roman se distingue par son réalisme.",
+8128,
+2,
+[],
+0
+],
+[
+"وَقَعَ حَادِثٌ فِي الطَّرِيقِ.",
+"Un accident est survenu sur la route.",
+8129,
+0,
+[
+553,
+726
+],
+0
+],
+[
+"نَخْشَى وُقُوعَ الْمَطَرِ الشَّدِيدِ.",
+"Nous craignons la survenue d’une forte pluie.",
+8130,
+1,
+[
+467,
+2637
+],
+0
+],
+[
+"رَوَى الْمُؤَرِّخُ وَقَائِعَ الْمَعْرَكَةِ.",
+"L’historien a relaté les faits de la bataille.",
+8131,
+2,
+[
+2168
+],
+0
+],
+[
+"وَقَّعَ الْمُدِيرُ عَلَى الْوَرَقَةِ.",
+"Le directeur a signé le document.",
+8132,
+0,
+[
+631,
+1018,
+3680
+],
+0
+],
+[
+"تَقَدَّمَ الْجُنُودُ إِلَى مَوَاقِعِهِمْ.",
+"Les soldats ont avancé vers leurs positions.",
+8133,
+3,
+[
+28,
+1354
+],
+0
+],
+[
+"هَذَا حَدِيثٌ مَوْقُوفٌ عَلَى الصَّحَابِيِّ.",
+"C’est un hadith mawqûf, arrêté au Compagnon.",
+8134,
+2,
+[
+303,
+631,
+1397
+],
+0
+],
+[
+"يَحْتَاجُ الْوُقُوفُ عَلَى الْحَقِيقَةِ إِلَى بَحْثٍ.",
+"Connaître la vérité demande une recherche.",
+8135,
+1,
+[
+28,
+233,
+631,
+1470
+],
+0
+],
+[
+"تَوَقَّى الْمُسَافِرُ الْبَرْدَ بِالثِّيَابِ.",
+"Le voyageur s’est prémuni contre le froid par des vêtements.",
+8136,
+0,
+[
+428,
+1288
+],
+0
+],
+[
+"عُرِفَ الْإِمَامُ بِالتُّقَى.",
+"L’imam était connu pour sa piété.",
+8137,
+2,
+[],
+0
+],
+[
+"اجْتَمَعَ الْأَتْقِيَاءُ فِي الْمَسْجِدِ.",
+"Les pieux se sont réunis à la mosquée.",
+8138,
+1,
+[
+399,
+726,
+1338
+],
+0
+],
+[
+"«نَفْسُهُ» فِي «جَاءَ الْأَمِيرُ نَفْسُهُ» تَوْكِيدٌ.",
+"« Nafsuhu » dans « l’émir est venu lui-même » est un corroboratif.",
+8139,
+5,
+[
+179,
+726
+],
+0
+],
+[
+"«جَاءَ جَاءَ زَيْدٌ» تَوْكِيدٌ لَفْظِيٌّ.",
+"« Est venu, est venu Zayd » est une corroboration par répétition.",
+8140,
+3,
+[
+179
+],
+0
+],
+[
+"«كُلُّهُمْ» فِي «حَضَرَ الطُّلَّابُ كُلُّهُمْ» تَوْكِيدٌ مَعْنَوِيٌّ.",
+"« Kulluhum » dans « les étudiants sont tous venus » est une corroboration sémantique.",
+8141,
+5,
+[
+209,
+726,
+4274
+],
+0
+],
+[
+"وَاللَّهُ عَلَى مَا نَقُولُ وَكِيلٌ.",
+"Et Allah est garant de ce que nous disons. (al-Qaṣaṣ, 28:28)",
+8143,
+4,
+[
+36,
+631
+],
+1
+],
+[
+"اسْتَقْبَلَ وَكِيلُ الْكُلِّيَّةِ الطُّلَّابَ.",
+"Le vice-doyen de la faculté a accueilli les étudiants.",
+8144,
+1,
+[
+735,
+4274
+],
+0
+],
+[
+"لَعَنَ رَسُولُ اللَّهِ ﷺ آكِلَ الرِّبَا وَمُوكِلَهُ.",
+"Le Messager d’Allah ﷺ a maudit celui qui consomme l’usure et celui qui la fait payer. (hadith rapporté par Muslim)",
+8145,
+5,
+[
+36
+],
+1
+],
+[
+"أَظْهَرَ الْجُنُودُ الْوَلَاءَ لِلْوَطَنِ.",
+"Les soldats ont montré leur loyauté envers la patrie.",
+8147,
+2,
+[
+1354,
+2858,
+4330
+],
+0
+],
+[
+"وَلَّى اللِّصُّ هَارِبًا.",
+"Le voleur s’est enfui.",
+8148,
+0,
+[],
+0
+],
+[
+"اللَّهُ وَلِيُّ الَّذِينَ آمَنُوا.",
+"Allah est l’allié de ceux qui croient. (al-Baqara, 2:257)",
+8149,
+1,
+[
+36,
+842
+],
+1
+],
+[
+"تَوَلَّاهُ عَمُّهُ بَعْدَ مَوْتِ أَبِيهِ.",
+"Son oncle l’a pris en charge après la mort de son père.",
+8150,
+0,
+[],
+0
+],
+[
+"تَمَّ الِاسْتِيلَاءُ عَلَى الْقَلْعَةِ.",
+"La prise de la citadelle a eu lieu.",
+8151,
+1,
+[
+631,
+3161,
+7500
+],
+0
+],
+[
+"كَانَ كَثِيرٌ مِنَ الْعُلَمَاءِ مِنَ الْمَوَالِي.",
+"Beaucoup de savants étaient des affranchis (mawâlî).",
+8153,
+5,
+[
+796,
+2227
+],
+0
+],
+[
+"لِلطِّفْلِ مَوْهِبَةٌ فِي الرَّسْمِ.",
+"L’enfant a un talent pour le dessin.",
+8154,
+1,
+[
+343,
+726,
+2075
+],
+0
+],
+[
+"وَجَعَلْنَا سِرَاجًا وَهَّاجًا.",
+"Et Nous en avons fait une lampe éclatante. (an-Naba’, 78:13)",
+8155,
+2,
+[],
+1
+],
+[
+"تَبَيَّنَ أَنَّ الْخَبَرَ وَهْمٌ.",
+"Il s’est avéré que la nouvelle était une illusion.",
+8156,
+3,
+[
+5698
+],
+0
+],
+[
+"أَوْهَمَ اللِّصُّ النَّاسَ أَنَّهُ تَاجِرٌ.",
+"Le voleur a fait croire aux gens qu’il était commerçant.",
+8157,
+0,
+[
+59,
+3149
+],
+0
+],
+[
+"لَا تَتَّهِمْ أَحَدًا بِغَيْرِ دَلِيلٍ.",
+"N’accuse personne sans preuve.",
+8158,
+1,
+[
+1615
+],
+0
+],
+[
+"وَلَا تَهِنُوا وَلَا تَحْزَنُوا.",
+"Ne faiblissez pas et ne vous affligez pas. (Âl ʿImrân, 3:139)",
+8159,
+1,
+[],
+1
+],
+[
+"تُكْتَبُ الْوَاوُ الْفَارِقَةُ فِي «عَمْرٍو».",
+"Le wâw distinctif s’écrit dans « ʿAmr ».",
+8160,
+1,
+[
+726
+],
+0
+],
+[
+"نَزَلَتِ الْقَافِلَةُ فِي الْوَاحَةِ.",
+"La caravane a fait halte dans l’oasis.",
+8161,
+3,
+[
+726,
+4813
+],
+0
+],
+[
+"لَا يَأْسَ مَعَ الْحَيَاةِ.",
+"Pas de désespoir tant qu’il y a la vie.",
+8162,
+1,
+[
+888,
+1521
+],
+0
+],
+[
+"وَصَلَ الْبَحَّارَةُ إِلَى الْيَابِسَةِ.",
+"Les marins ont atteint la terre ferme.",
+8163,
+3,
+[
+28
+],
+0
+],
+[
+"عَانَى الطِّفْلُ مِنَ الْيُتْمِ.",
+"L’enfant a souffert de l’orphelinage.",
+8164,
+3,
+[
+2075
+],
+0
+],
+[
+"إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ وَالْأَنْصَابُ وَالْأَزْلَامُ رِجْسٌ.",
+"Le vin, les jeux de hasard, les pierres dressées et les flèches divinatoires ne sont qu’une souillure. (al-Mâ’ida, 5:90)",
+8166,
+2,
+[
+6447,
+7848
+],
+1
+],
+[
+"لَبِسَتِ الْمَلِكَةُ عِقْدًا مِنَ الْيَاقُوتِ.",
+"La reine a porté un collier de rubis.",
+8167,
+4,
+[],
+0
+],
+[
+"بَقِيَ الْحَارِسُ مُتَيَقِّظًا طُولَ اللَّيْلِ.",
+"Le gardien est resté vigilant toute la nuit.",
+8168,
+2,
+[
+859,
+1213,
+4309
+],
+0
+],
+[
+"أَعْلَمُ ذَلِكَ عِلْمَ الْيَقِينِ.",
+"Je le sais d’une science certaine.",
+8169,
+3,
+[
+302
+],
+0
+],
+[
+"أَيْقَنَ الْمُؤْمِنُ بِلِقَاءِ رَبِّهِ.",
+"Le croyant a été certain de la rencontre de son Seigneur.",
+8170,
+0,
+[
+46
+],
+0
+],
+[
+"تَيَقَّنَ الطَّالِبُ مِنْ صِحَّةِ جَوَابِهِ.",
+"L’étudiant s’est assuré de la justesse de sa réponse.",
+8171,
+0,
+[
+559
+],
+0
+],
+[
+"الْيَنُّ عُمْلَةُ الْيَابَانِ.",
+"Le yen est la monnaie du Japon.",
+8172,
+0,
+[
+641,
+2901
 ],
 0
 ]
