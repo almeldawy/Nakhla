@@ -6,6 +6,8 @@ name: APK Android
 on:
   push:
     branches: [main]
+    # modifier la publicité (pub.json, pubs/) ne reconstruit pas l'APK : l'appli lit ces fichiers sur le site
+    paths-ignore: ['pub.json', 'pubs/**']
   workflow_dispatch:
 
 permissions:
@@ -44,7 +46,7 @@ jobs:
           W=android/app/src/main/assets/www
           rm -rf "$W" && mkdir -p "$W"
           rsync -a --exclude '.git' --exclude '.github' --exclude 'android' --exclude 'outils' \
-                   --exclude 'README.md' --exclude 'LISEZ-MOI.txt' ./ "$W/"
+                   --exclude 'README.md' --exclude 'LISEZ-MOI.txt' --exclude 'pub.json' --exclude 'pubs' ./ "$W/"
           echo "Fichiers inclus : $(find "$W" -type f | wc -l)"
           test -f "$W/index.html" && test -f "$W/js/app.js" && test -f "$W/data/vocabulaire.js"
 

@@ -46,6 +46,8 @@ self.addEventListener("message", e => {
 self.addEventListener("fetch", e => {
   const req = e.request;
   if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
+  /* Publicité : toujours lue sur le réseau (pub.js garde lui-même la dernière version) */
+  if (/\/(pub\.json|pubs\/)/.test(new URL(req.url).pathname)) return;
   e.respondWith((async () => {
     const hit = await caches.match(req, { ignoreSearch: true });
     if (hit) return hit;
