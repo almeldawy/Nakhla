@@ -897,3 +897,15 @@ header{min-width:0}header h1{min-width:0;flex:1 1 auto}header .brand{overflow:hi
 @media (max-width:400px){.cjfs{grid-template-columns:repeat(4,1fr)}}
 .cjsh td.cjw{cursor:pointer;border-radius:8px}.cjsh td.cjw:active,.cjsh td.cjw:focus-visible{background:var(--bg2);outline:2px solid var(--b)}
 .cjsh table{border-collapse:collapse;width:100%;color:var(--fg)}.cjsh th,.cjsh td{padding:6px 10px;border-bottom:1px solid var(--line);text-align:center;vertical-align:middle}.cjsh th{background:var(--bg2);font-size:.85rem}.cjsh tbody tr:last-child td{border-bottom:0}.cjsh td.ar{font-size:1.2rem}
+/* Bouton flottant « Reprendre » du parcours */
+.resf{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(86px + env(safe-area-inset-bottom,0px));z-index:35;display:flex;align-items:center;gap:8px;max-width:calc(100vw - 32px);background:var(--b);color:#fff;border:0;border-bottom:4px solid rgba(0,0,0,.28);border-radius:99px;padding:10px 18px 9px;font:inherit;font-weight:800;font-size:.92rem;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer;white-space:nowrap}
+.resf span:last-child{overflow:hidden;text-overflow:ellipsis}
+.resf .rfa{font-size:1.15rem;line-height:1}
+.resf:active{transform:translateX(-50%) translateY(2px);border-bottom-width:2px}
+.resf:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
+body:has(.ex,.end) .resf{display:none}
+@media (min-width:1024px){.resf{bottom:28px;left:calc(232px + (100vw - 232px) / 2)}}
+.nd.hlr{animation:hlr .6s ease-in-out 3}
+@keyframes hlr{50%{transform:scale(1.18);box-shadow:0 0 0 10px color-mix(in srgb,var(--b) 35%,transparent)}}
+@media (prefers-reduced-motion:reduce){.nd.hlr{animation:none;outline:4px solid var(--b);outline-offset:4px}}
+.nvcur{font-style:normal;font-size:.7rem;font-weight:800;background:var(--b);color:#fff;border-radius:99px;padding:1px 7px;margin-left:4px;vertical-align:middle}

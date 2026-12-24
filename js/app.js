@@ -54,7 +54,20 @@ const NVS=()=>[...new Set(LESSONS.map(l=>l.nv||1))].sort();
 const curNv=()=>{const a=NVS();return a.includes(S.nv)?S.nv:a[0]||1};
 const lnum=i=>LESSONS.slice(0,i+1).filter(l=>(l.nv||1)==nvOf(i)).length;
 const arN=s=>String(s).replace(/[\u064B-\u065F\u0670\u0640]/g,"").replace(/[أإآٱ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه");
-const nvBar=()=>NVS().length>1?`<div class="nvsel" role="group" aria-label="Choisir le niveau">${NVS().map(n=>{const ws=LESSONS.filter(l=>(l.nv||1)==n).flatMap(l=>l.w),m=ws.filter(w=>lvl(w)>=3).length,vu=ws.filter(w=>S.due[w.id]!==undefined).length;return`<button type="button" class="th-${THK[n-1]} ${n==curNv()?"on":""}" data-nv="${n}" aria-pressed="${n==curNv()}"><b>${THN[THK[n-1]][0]}</b><small>${vu}/${ws.length} vus</small><small>${m} maîtrisé${m>1?"s":""}</small></button>`}).join("")}</div>`:"";
+const nvBar=()=>NVS().length>1?`<div class="nvsel" role="group" aria-label="Choisir le niveau">${NVS().map(n=>{const ws=LESSONS.filter(l=>(l.nv||1)==n).flatMap(l=>l.w),m=ws.filter(w=>lvl(w)>=3).length,vu=ws.filter(w=>S.due[w.id]!==undefined).length;return`<button type="button" class="th-${THK[n-1]} ${n==curNv()?"on":""}" data-nv="${n}" aria-pressed="${n==curNv()}"><b>${THN[THK[n-1]][0]}${n==firstOpenNv()?' <em class="nvcur">en cours</em>':""}</b><small>${vu}/${ws.length} vus</small><small>${m} maîtrisé${m>1?"s":""}</small></button>`}).join("")}</div>`:"";
+/* « Reprendre » : première étape du parcours pas encore faite (niveau affiché d’abord, sinon le premier niveau inachevé) */
+function nextStep(nv){for(let li=0;li<LESSONS.length;li++){const l=LESSONS[li];if((l.nv||1)!=nv)continue;const CH=chunks(l.w);for(let ci=0;ci<CH.length;ci++)if(!CH[ci].every(w=>S.due[w.id]!==undefined))return{li,ci,nv}}return null}
+const firstOpenNv=()=>{const t=NVS().map(nextStep).find(Boolean);return t?t.nv:0};
+const resumeTarget=()=>nextStep(curNv())||NVS().map(nextStep).find(Boolean)||null;
+function flashStep(n){if(!n)return;n.classList.remove("hlr");void n.offsetWidth;n.classList.add("hlr");setTimeout(()=>n.classList.remove("hlr"),1900)}
+function resumeFab(v){const RT=resumeTarget();if(!RT)return;const other=RT.nv!=curNv(),RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const fb=document.createElement("button");fb.className="resf";fb.type="button";fb.hidden=!other;
+ const lab=`Reprendre · ${other?THN[THK[RT.nv-1]][0]+", l":"L"}eçon ${lnum(RT.li)}${other?"":", étape "+(RT.ci+1)}`;
+ fb.innerHTML=`<span class="rfa" aria-hidden="true">${other?"→":"↓"}</span><span>${esc(lab)}</span>`;fb.setAttribute("aria-label",lab);v.appendChild(fb);
+ if(other){fb.onclick=()=>{S.nv=RT.nv;_cn=null;save();FC=1;render();setTimeout(()=>flashStep(document.querySelector(".nd.cu")),450)};return}
+ const n=v.querySelector(`.nd[data-l="${RT.li}"][data-c="${RT.ci}"]`);if(!n){fb.remove();return}
+ fb.onclick=()=>{n.scrollIntoView({behavior:RM?"auto":"smooth",block:"center"});setTimeout(()=>flashStep(n),RM?0:450)};
+ if("IntersectionObserver"in window){new IntersectionObserver(es=>es.forEach(e=>{fb.hidden=e.isIntersecting;if(!e.isIntersecting)fb.querySelector(".rfa").textContent=e.boundingClientRect.top<0?"↑":"↓"}),{rootMargin:"-80px 0px -120px 0px"}).observe(n)}else fb.hidden=false}
 const nvWire=v=>v.querySelectorAll("[data-nv]").forEach(b=>b.onclick=()=>{S.nv=+b.dataset.nv;_cn=null;save();render();scrollTo(0,0)});
 const STRN=w=>{if(S.due[w.id]===undefined)return["nv","Nouveau"];const l=lvl(w);return l<=1?["fb","Faible"]:l<3?["mo","Moyen"]:["so","Maîtrisé"]};
 const dA=a=>String(a).replace(/ \(\d+\)$/,"");
@@ -319,7 +332,7 @@ function vPath(v){
   h+=`<div class="rg chest" style="transform:translateX(${OFS[n++%8]}px)"><button class="ndc ${ck}" data-k="${li}" aria-label="Coffre de la leçon${ck=="op"?", déjà ouvert":ck=="rdy"?", prêt à ouvrir":", verrouillé"}">${chestSvg(ck=="op")}</button></div>`;
   h+=`<div class="sq">${l.xw.length?`<div><button class="ndq xp ${l.xw.every(w=>lvl(w)>=2)?"dn":""}" data-x="${li}" aria-label="Expressions de la leçon">${IC(I.chat)}</button><small class="xl">Expressions</small></div>`:""}<div><button class="ndq tr" data-l="${li}" data-c="-1" aria-label="Révision de la leçon">${IC(I.cup)}</button><small class="xl">Révision</small></div>${(()=>{const a=PHL[li]||[];if(!a.length)return"";const o=a.filter(phOpen),dn=o.length&&o.every(p=>lvl(p)>=2);return`<div><button class="ndq ph ${o.length?(dn?"dn":"on"):""}" data-p="${li}" aria-label="Phrases de la leçon">${IC(I.quote)}</button><small class="xl">Phrases ${o.length}/${a.length}</small></div>`})()}</div></div></div>`;
  });
- v.innerHTML=h+"</div>";if(FC){FC=0;const c=v.querySelector(".nd.cu");if(c)setTimeout(()=>c.scrollIntoView({block:"center"}),30)}if($("#hdm"))$("#hdm").onclick=()=>{tab="rev";render()};if($("#cud"))$("#cud").onclick=cuDayOpen;
+ v.innerHTML=h+"</div>";resumeFab(v);if(FC){FC=0;const c=v.querySelector(".nd.cu");if(c)setTimeout(()=>c.scrollIntoView({block:"center"}),30)}if($("#hdm"))$("#hdm").onclick=()=>{tab="rev";render()};if($("#cud"))$("#cud").onclick=cuDayOpen;
  $("#auto").onclick=autoGo;if($("#upd"))$("#upd").onclick=()=>{try{NA.openUrl(PWA.upd.url)}catch(e){}};$("#rv").onclick=()=>session(reviewSet(),"Révision",ALL);if($("#pk"))$("#pk").onclick=pickSheet;$("#qk").onclick=questSheet;if($("#prv"))$("#prv").onclick=()=>session(phDue().slice(0,6),"Révision des phrases",null);
 
  v.querySelectorAll("[data-x]").forEach(b=>b.onclick=()=>xsheet(LESSONS[+b.dataset.x]));v.querySelectorAll("[data-g]").forEach(b=>b.onclick=()=>guideSheet(LESSONS[+b.dataset.g]));v.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>openChest(+b.dataset.k,b));v.querySelectorAll("[data-pm]").forEach(b=>b.onclick=()=>pmTalk(b));pulseChips();v.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>phSheet(+b.dataset.p));
