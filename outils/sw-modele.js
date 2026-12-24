@@ -7,6 +7,9 @@ const url = f => new URL(f, self.registration.scope).href;
 let done = 0;
 
 /* Met en cache chaque fichier séparément : un échec n'empêche pas les autres */
+let filling = null;
+/* un seul remplissage à la fois ; relançable par la page si un fichier a échoué */
+function fillOnce() { if (!filling) filling = fill().finally(() => { filling = null; }); return filling; }
 async function fill() {
   const c = await caches.open(CACHE);
   done = 0;
@@ -24,22 +27,25 @@ async function fill() {
 }
 async function count() {
   const c = await caches.open(CACHE);
-  let n = 0;
-  for (const f of FILES) if (await c.match(url(f))) n++;
-  return n;
+  const miss = [];
+  for (const f of FILES) if (!(await c.match(url(f)))) miss.push(f);
+  return miss;
 }
 
-self.addEventListener("install", e => { e.waitUntil(fill().then(() => self.skipWaiting())); });
+self.addEventListener("install", e => { e.waitUntil(fillOnce().then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => {
   e.waitUntil(
     caches.keys()
       .then(k => Promise.all(k.filter(x => x.startsWith("nakhla-") && x !== CACHE).map(x => caches.delete(x))))
       .then(() => self.clients.claim())
-      .then(fill) /* complète ce qui aurait échoué à l'installation */
+      .then(fillOnce) /* complète ce qui aurait échoué à l'installation */
   );
 });
 self.addEventListener("message", e => {
-  if (e.data === "status") count().then(n => e.ports[0] && e.ports[0].postMessage({ done: n, total: FILES.length, version: VERSION }));
+  const reply = () => count().then(m => e.ports[0] && e.ports[0].postMessage({ done: FILES.length - m.length, total: FILES.length, missing: m, version: VERSION }));
+  if (e.data === "status") e.waitUntil(reply());
+  /* nouvel essai demandé par la page pour les fichiers manquants */
+  if (e.data === "fill") e.waitUntil(fillOnce().then(reply));
 });
 
 /* Cache d'abord (paramètres d'URL ignorés), puis réseau ; ce qui vient du réseau est ajouté au cache */

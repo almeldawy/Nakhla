@@ -647,9 +647,9 @@ const isStandalone=()=>matchMedia("(display-mode: standalone)").matches||navigat
 const isIOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
 const isChromium=!/Firefox|FxiOS/.test(navigator.userAgent)&&!!(navigator.userAgentData&&navigator.userAgentData.brands&&navigator.userAgentData.brands.some(b=>/Chrom|Edge/.test(b.brand)))||(/Chrome|CriOS|Edg\//.test(navigator.userAgent)&&!/Firefox|FxiOS/.test(navigator.userAgent));
 function instMode(){if(APK||isStandalone())return null;if(PWA.installed)return"done";if(PWA.dip)return"prompt";if(isIOS)return"ios";if(isChromium&&!PWA.refused)return null;return"other"}
-function offHtml(){if(APK){let v="";try{v=NA.versionName()}catch(e){}return"✓ Application Android : tout fonctionne hors connexion"+(v?" · version "+v:"")}if(PWA.st=="ok")return"✓ Application entière disponible hors connexion"+(PWA.v?" · version "+PWA.v.slice(0,7):"");if(PWA.st=="dl")return"Téléchargement pour l’utilisation hors connexion… "+(PWA.total?Math.floor(100*PWA.done/PWA.total):0)+" %";return""}
+function offHtml(){if(APK){let v="";try{v=NA.versionName()}catch(e){}return"✓ Application Android : tout fonctionne hors connexion"+(v?" · version "+v:"")}if(PWA.st=="ok")return"✓ Application entière disponible hors connexion"+(PWA.v?" · version "+PWA.v.slice(0,7):"");if(PWA.st=="part"){const n=PWA.total-PWA.done;return"✓ Disponible hors connexion, sauf "+n+(n>1?" fichiers non téléchargés":" fichier non téléchargé")+" (nouvel essai à la prochaine ouverture)"}if(PWA.st=="dl")return"Téléchargement pour l’utilisation hors connexion… "+(PWA.total?Math.floor(100*PWA.done/PWA.total):0)+" %";return""}
 function instHtml(cls){const m=instMode();if(!m)return"";if(m=="done")return`<p class="instok">✓ Application installée</p>`;return`<button class="instb ${cls||""}" data-inst>${IC(I.dl)}Installer l’application</button>`}
-function pwaRefresh(){document.querySelectorAll("[data-instw]").forEach(w=>{const h=instHtml(w.dataset.instw);if(w.innerHTML!==h)w.innerHTML=h});document.querySelectorAll("[data-offst]").forEach(e=>{e.textContent=offHtml();e.classList.toggle("ok",PWA.st=="ok")})}
+function pwaRefresh(){document.querySelectorAll("[data-instw]").forEach(w=>{const h=instHtml(w.dataset.instw);if(w.innerHTML!==h)w.innerHTML=h});document.querySelectorAll("[data-offst]").forEach(e=>{e.textContent=offHtml();e.classList.toggle("ok",PWA.st=="ok"||PWA.st=="part")})}
 function helpSheet(title,body){const d=document.createElement("div");d.className="ov";d.innerHTML=`<div class="sh" role="dialog" aria-label="${title}"><h3>${title}</h3>${body}<button class="btn sec" style="width:100%;margin-top:14px">J’ai compris</button></div>`;d.onclick=e=>{if(e.target===d)d.remove()};d.querySelector("button").onclick=()=>d.remove();document.body.appendChild(d)}
 const SHARE_IC='<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="icône Partager"><path d="M12 3v12"/><path d="m8 7 4-4 4 4"/><path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/></svg>';
 function doInstall(){const m=instMode();
@@ -670,8 +670,12 @@ if(!APK&&"serviceWorker"in navigator&&/^https?:$/.test(location.protocol)&&typeo
  try{if(localStorage.getItem("nk-maj")){localStorage.removeItem("nk-maj");setTimeout(updDonePopup,600)}}catch(e){}
  PWA.st="dl";
  try{const bc=new BroadcastChannel("nakhla-sw");bc.onmessage=e=>{const d=e.data||{};if(d.t=="progress"){PWA.done=d.done;PWA.total=d.total;if(PWA.st!="ok")PWA.st=d.done>=d.total?"ok":"dl";pwaRefresh()}}}catch(e){}
- const ask=w=>new Promise(ok=>{const ch=new MessageChannel();ch.port1.onmessage=e=>ok(e.data);w.postMessage("status",[ch.port2]);setTimeout(()=>ok(null),4000)});
- const check=()=>navigator.serviceWorker.ready.then(r=>r.active&&ask(r.active)).then(d=>{if(!d)return;PWA.v=d.version;PWA.done=d.done;PWA.total=d.total;PWA.st=d.done>=d.total?"ok":"dl";pwaRefresh();if(PWA.st!="ok")setTimeout(check,1500)});
+ const ask=(w,m,t)=>new Promise(ok=>{const ch=new MessageChannel();ch.port1.onmessage=e=>ok(e.data);w.postMessage(m,[ch.port2]);setTimeout(()=>ok(null),t)});
+ /* État hors connexion : si des fichiers manquent, on demande au service worker de les retélécharger (3 essais espacés), sans interroger en boucle */
+ let tries=0;
+ const put=d=>{PWA.v=d.version;PWA.done=d.done;PWA.total=d.total;PWA.miss=d.missing||[];PWA.st=d.done>=d.total?"ok":"dl";pwaRefresh()};
+ const check=()=>navigator.serviceWorker.ready.then(r=>r.active&&ask(r.active,"status",4000).then(d=>{if(!d)return;put(d);if(PWA.st=="ok")return;
+  return ask(r.active,"fill",120000).then(d2=>{if(!d2)return;put(d2);if(PWA.st=="ok")return;tries++;if(tries<3)setTimeout(check,15000*tries);else{PWA.st="part";pwaRefresh()}})}));
  const hadCtl=!!navigator.serviceWorker.controller;let reloaded=false;
  navigator.serviceWorker.register("sw.js").then(r=>{check();r.update&&r.update().catch(()=>{});navigator.serviceWorker.addEventListener("controllerchange",()=>{/* nouvelle version installée : on recharge tout de suite si rien n’est en cours */if(hadCtl)try{localStorage.setItem("nk-maj","1")}catch(e){}if(hadCtl&&!reloaded&&!document.querySelector(".ex,.end,.ov")){reloaded=true;location.reload()}else check()})}).catch(()=>{PWA.st="";pwaRefresh()});
 }
