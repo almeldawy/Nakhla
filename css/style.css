@@ -909,3 +909,14 @@ body:has(.ex,.end) .resf{display:none}
 @keyframes hlr{50%{transform:scale(1.18);box-shadow:0 0 0 10px color-mix(in srgb,var(--b) 35%,transparent)}}
 @media (prefers-reduced-motion:reduce){.nd.hlr{animation:none;outline:4px solid var(--b);outline-offset:4px}}
 .nvcur{font-style:normal;font-size:.7rem;font-weight:800;background:var(--b);color:#fff;border-radius:99px;padding:1px 7px;margin-left:4px;vertical-align:middle}
+/* Lectures */
+.lcsh .gun{margin-top:12px}
+.lcti{font-size:1.7rem;text-align:center;line-height:1.6}.lcfr{text-align:center;margin:0 0 6px}
+.lctx{font-size:1.55rem;line-height:2.3;text-align:justify;margin:10px 0;padding:14px;border:1.5px solid var(--line);border-radius:16px;background:var(--card)}
+.lcw{font:inherit;color:inherit;background:none;border:0;padding:0 1px;border-radius:6px;cursor:pointer}
+.lcw:hover{background:var(--bg2)}.lcw.on{background:color-mix(in srgb,var(--b) 25%,transparent);outline:2px solid var(--b)}
+.lcw:focus-visible{outline:2px solid var(--b)}
+.lcpop{border:2px solid var(--b);border-radius:16px;padding:10px 14px;margin:6px 0 10px;background:var(--card);text-align:center}
+.lcpw{font-size:1.6rem;line-height:1.6}.lcpg{margin:2px 0 4px;font-weight:700}.lcpl{margin:6px 0 0}.lcpb{font-size:1.25rem}
+.lctr{margin-top:8px}.lctr summary{cursor:pointer;font-weight:800;padding:8px 0}.lcp{border-top:1px solid var(--line);padding:8px 0}
+.lcp .gblk{font-size:1.3rem;line-height:1.9;margin:0}.lcp .gfr{margin:4px 0 0}.lcp .sp.sm{display:inline-grid;vertical-align:middle;margin-inline-end:8px}

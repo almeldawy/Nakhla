@@ -80,7 +80,7 @@ function gItems(l,rev){
   ...(()=>{const f=sh(l.completer);const o=[];["f","i","h"].forEach(t=>{const a=f.filter(x=>x.t==t);o.push(...a.slice(0,Math.ceil(N.f/3)))});return o.slice(0,N.f)})().map(x=>({k:"fill",...x})),...sh(l.definir).slice(0,N.d).map(x=>({k:"def",...x}))];
  const out=sh(it);const d=out.findIndex(x=>x.k=="def");if(d>0&&!rev){out.unshift(out.splice(d,1)[0])}return out}
 function gRun(l,rev){
- const q=gItems(l,rev),n0=q.length;let done=0,ok=0,tot=0,miss=0,xp=0,combo=0;
+ const q=l.mini?[...l.ex]:gItems(l,rev),n0=q.length;let done=0,ok=0,tot=0,miss=0,xp=0,combo=0;
  const top=()=>`<div class="top"><button class="x" id="x" aria-label="Quitter">${IC(I.x)}</button><div class="bar"><i style="width:${done/n0*100}%"></i></div><b>${combo>=3?"🔥 "+combo:""}</b><span class="tm">${nk("happy",52)}</span></div>`;
  const quit=()=>{S.ps=null;if(xp>0){const m=[];bumpStreak(m);addXP(xp,m)}save();FC=1;render()};
  const step=()=>{if(!q.length)return fin();const e=q.shift();window.gCur=e;scrollTo(0,0);app.className="exv";let body="",ans=null;
@@ -117,17 +117,18 @@ function gRun(l,rev){
     grade(c,`${c?"":`<div class="gleg">Entouré de jaune : mot oublié ; barré : mot en trop.</div>`}<div>${esc(e.fr)}</div><div class="gkey">${[...new Set(e.t)].map(gBadge).join("")}</div>`)}}
  };
  const fin=()=>{const t=today(),msgs=[];if(!miss)xp+=10;const acc=Math.round(ok/tot*100)||0;
-  const g=S.gr[l.id]||{n:0,lv:0,best:0,due:0};g.n++;g.best=Math.max(g.best||0,acc);
+  const g=l.mini?{n:1,lv:0,best:acc,due:Date.now()}:(S.gr[l.id]||{n:0,lv:0,best:0,due:0});if(!l.mini){g.n++;g.best=Math.max(g.best||0,acc);
   /* règle : monte d’un cran si ≥ 80 % de bonnes réponses du premier coup, sinon redescend */
-  g.lv=acc>=80?Math.min(GIV.length,(g.lv||0)+(rev||g.n==1?1:0)||1):Math.max(0,(g.lv||0)-1);g.due=Date.now()+GIV[Math.max(0,g.lv-1)]*864e5*(.9+Math.random()*.2);S.gr[l.id]=g;
+  g.lv=acc>=80?Math.min(GIV.length,(g.lv||0)+(rev||g.n==1?1:0)||1):Math.max(0,(g.lv||0)-1);g.due=Date.now()+GIV[Math.max(0,g.lv-1)]*864e5*(.9+Math.random()*.2);S.gr[l.id]=g;}
   const s0=S.last===t?-1:curStreak();bumpStreak(msgs);const sUp=s0>=0&&S.last===t;const gg=addXP(xp,msgs);S.ses++;const qq=dq();qq.ses++;if(!miss)qq.perf++;
   let gm=5+(!miss?10:0);QS.forEach(([n,f,gl,r],i)=>{if(f(qq)>=gl&&!qq.cl.includes(i)){qq.cl.push(i);gm+=r;msgs.push(`🎯 Quête : ${n} (+💎${r})`)}});S.gem+=gm;gm+=gg;S.ps=null;save();
   document.querySelectorAll(".cpop").forEach(x=>x.remove());scrollTo(0,0);app.className="endv";
   const nx=Math.round((g.due-Date.now())/864e5);
-  app.innerHTML=`<div class="end"><div class="enk">${nk(acc>=80?"wow":"cheer",170)}</div><h2 class="eh">${!miss?"Sans faute !":acc>=80?"Règle acquise !":"Bien joué, continue !"}</h2><div class="sub" style="margin-top:-6px">Grammaire · ${esc(l.fr)}</div><div class="est"><div class="es y"><small>Total XP</small><div>${IC(I.star)}<b data-cu="${xp}" data-pre="+">+${xp}</b></div></div><div class="es g"><small>Précision</small><div>${IC(I.check)}<b data-cu="${acc}" data-suf="%">${acc}%</b></div></div><div class="es b"><small>Gemmes</small><div>${IC(I.gem)}<b data-cu="${gm}" data-pre="+">+${gm}</b></div></div></div><div class="card"><b>📏 Révision de la règle</b><div class="sub" style="margin-top:4px">${acc>=80?`La règle reviendra ${nx<=1?"demain":"dans "+nx+" jours"}, pour l’ancrer dans la mémoire.`:"Moins de 80 % : la règle reviendra demain. Relisez la leçon si besoin."}</div></div>${msgs.map(m=>`<p>${m}</p>`).join("")}</div><div class="fbar"><div class="row" style="gap:10px"><button class="btn sec" id="c" style="flex:1">${acc>=80?"Retour":"Relire la leçon"}</button><button class="btn" id="cn" style="flex:2">Continuer</button></div></div>`;
+  app.innerHTML=`<div class="end"><div class="enk">${nk(acc>=80?"wow":"cheer",170)}</div><h2 class="eh">${!miss?"Sans faute !":acc>=80?(l.mini?"Bien révisé !":"Règle acquise !"):"Bien joué, continue !"}</h2><div class="sub" style="margin-top:-6px">${l.mini?esc(l.fr):"Grammaire · "+esc(l.fr)}</div><div class="est"><div class="es y"><small>Total XP</small><div>${IC(I.star)}<b data-cu="${xp}" data-pre="+">+${xp}</b></div></div><div class="es g"><small>Précision</small><div>${IC(I.check)}<b data-cu="${acc}" data-suf="%">${acc}%</b></div></div><div class="es b"><small>Gemmes</small><div>${IC(I.gem)}<b data-cu="${gm}" data-pre="+">+${gm}</b></div></div></div>${l.mini?"":`<div class="card"><b>📏 Révision de la règle</b><div class="sub" style="margin-top:4px">${acc>=80?`La règle reviendra ${nx<=1?"demain":"dans "+nx+" jours"}, pour l’ancrer dans la mémoire.`:"Moins de 80 % : la règle reviendra demain. Relisez la leçon si besoin."}</div></div>`}${msgs.map(m=>`<p>${m}</p>`).join("")}</div><div class="fbar"><div class="row" style="gap:10px"><button class="btn sec" id="c" style="flex:1">${l.mini?"Retour":acc>=80?"Retour":"Relire la leçon"}</button><button class="btn" id="cn" style="flex:2">${l.mini?"Séance suivante":"Continuer"}</button></div></div>`;
   const go=()=>{countUp(app);confetti();fan()};
   if(sUp){const cs=curStreak(),d=document.createElement("div");d.className="ov stov";d.innerHTML=`<div class="stbox" role="dialog" aria-label="Série"><div class="bflame">${FLAME}<b data-cu="${cs}">${cs}</b></div><h2>${cs>1?"jours de série !":"jour de série !"}</h2><p class="sub">Reviens demain pour continuer !</p>${weekHtml()}<button class="btn" id="skx" style="width:100%;margin-top:18px">Continuer</button></div>`;document.body.appendChild(d);countUp(d);fan();d.querySelector("#skx").onclick=()=>{d.remove();go()}}else go();
   const cf=()=>document.querySelectorAll(".cf,.stov").forEach(x=>x.remove());
+  if(l.mini){$("#c").onclick=()=>{cf();S.pv="voc";tab="path";FC=1;render()};$("#cn").onclick=()=>{cf();autoGo()};return}
   $("#c").onclick=()=>{cf();if(acc>=80){S.pv="gram";tab="path";FC=1;render()}else gLesson(l)};$("#cn").onclick=()=>{cf();S.pv="gram";tab="path";FC=1;render()}};
  step();
 }
