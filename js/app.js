@@ -659,7 +659,7 @@ function doInstall(){const m=instMode();
 addEventListener("beforeinstallprompt",e=>{e.preventDefault();PWA.dip=e;pwaRefresh()});
 addEventListener("appinstalled",()=>{PWA.dip=null;PWA.installed=true;pwaRefresh()});
 /* Fenêtre « nouvelle version » affichée à l’ouverture, dès que rien d’autre n’est à l’écran (séance, autre fenêtre, annonce) */
-function whenFree(f,t=0){if(document.querySelector(".ex,.end,.ov,#pub-fond")){if(t<240)setTimeout(()=>whenFree(f,t+1),500);return}f()}
+function whenFree(f,t=0){if(document.querySelector(".ex,.end,.ov,#vit-fond")){if(t<240)setTimeout(()=>whenFree(f,t+1),500);return}f()}
 function updPopup(){if(PWA.updShown)return;PWA.updShown=1;whenFree(()=>{const d=document.createElement("div");d.className="ov";d.innerHTML=`<div class="sh updsh" role="dialog" aria-label="Nouvelle version disponible"><div class="updi">🌴</div><h3>Nouvelle version disponible</h3><p class="sub">${esc(PWA.upd.v)}</p><p>Une mise à jour de Nakhla est prête. Téléchargez-la puis installez-la par-dessus l’application actuelle : votre progression est conservée.</p><button class="btn" id="updg" style="width:100%">Télécharger la mise à jour</button><button class="btn sec" id="updx" style="width:100%;margin-top:10px">Plus tard</button></div>`;
  d.querySelector("#updg").onclick=()=>{try{NA.openUrl(PWA.upd.url)}catch(e){}d.remove()};d.querySelector("#updx").onclick=()=>d.remove();d.onclick=e=>{if(e.target===d)d.remove()};document.body.appendChild(d)})}
 function updDonePopup(){whenFree(()=>{const d=document.createElement("div");d.className="ov";d.innerHTML=`<div class="sh updsh" role="dialog" aria-label="Application mise à jour"><div class="updi">🌴</div><h3>Nakhla a été mis à jour</h3><p>La nouvelle version est installée et fonctionne aussi hors connexion. Votre progression est conservée.</p><button class="btn" id="updx" style="width:100%">Continuer</button></div>`;d.querySelector("#updx").onclick=()=>d.remove();d.onclick=e=>{if(e.target===d)d.remove()};document.body.appendChild(d)})}
@@ -673,7 +673,9 @@ if(!APK&&"serviceWorker"in navigator&&/^https?:$/.test(location.protocol)&&typeo
  const ask=(w,m,t)=>new Promise(ok=>{const ch=new MessageChannel();ch.port1.onmessage=e=>ok(e.data);w.postMessage(m,[ch.port2]);setTimeout(()=>ok(null),t)});
  /* État hors connexion : si des fichiers manquent, on demande au service worker de les retélécharger (3 essais espacés), sans interroger en boucle */
  let tries=0;
- const put=d=>{PWA.v=d.version;PWA.done=d.done;PWA.total=d.total;PWA.miss=d.missing||[];PWA.st=d.done>=d.total?"ok":"dl";pwaRefresh()};
+ /* l’annonce d’ouverture est facultative : si un bloqueur l’empêche, l’appli reste « disponible hors connexion » */
+ const OPT=["js/vitrine.js"];
+ const put=d=>{PWA.v=d.version;PWA.miss=(d.missing||[]).filter(f=>!OPT.includes(f));PWA.total=d.total;PWA.done=d.missing?d.total-PWA.miss.length:d.done;PWA.st=PWA.done>=PWA.total?"ok":"dl";pwaRefresh()};
  const check=()=>navigator.serviceWorker.ready.then(r=>r.active&&ask(r.active,"status",4000).then(d=>{if(!d)return;put(d);if(PWA.st=="ok")return;
   return ask(r.active,"fill",120000).then(d2=>{if(!d2)return;put(d2);if(PWA.st=="ok")return;tries++;if(tries<3)setTimeout(check,15000*tries);else{PWA.st="part";pwaRefresh()}})}));
  const hadCtl=!!navigator.serviceWorker.controller;let reloaded=false;

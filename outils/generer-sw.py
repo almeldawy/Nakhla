@@ -3,8 +3,8 @@
 À relancer après chaque modification du site :  python3 outils/generer-sw.py"""
 import hashlib, json, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-EXCL_DIR = {"outils", ".git", ".github", "android", "pubs"}
-EXCL_FILE = {"sw.js", "pub.json", ".DS_Store", "Thumbs.db", "README.md", "LISEZ-MOI.txt"}  # documentation : inutile hors connexion (et README.md n’est pas servi tel quel par GitHub Pages)
+EXCL_DIR = {"outils", ".git", ".github", "android", "vitrine"}
+EXCL_FILE = {"sw.js", "vitrine.json", ".DS_Store", "Thumbs.db", "README.md", "LISEZ-MOI.txt"}  # documentation : inutile hors connexion (et README.md n’est pas servi tel quel par GitHub Pages)
 files = []
 for d, dirs, fs in os.walk(ROOT):
     dirs[:] = sorted(x for x in dirs if x not in EXCL_DIR and not x.startswith("."))

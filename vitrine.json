@@ -1,11 +1,11 @@
 {
   "active": false,
   "frequence": "jour",
-  "pubs": [
+  "annonces": [
     {
       "id": "exemple-1",
       "active": true,
-      "image": "pubs/exemple.jpg",
+      "image": "vitrine/exemple.jpg",
       "titre": "Titre de l'annonce",
       "texte": "Une ou deux phrases de présentation.",
       "action": "En savoir plus",

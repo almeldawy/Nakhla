@@ -1,7 +1,7 @@
 /* Service worker de Nakhla — fichier GÉNÉRÉ par outils/generer-sw.py, ne pas modifier à la main. */
-const VERSION = "f0cf69542b62";
+const VERSION = "114be30521c5";
 const CACHE = "nakhla-" + VERSION;
-const FILES = ["./", "index.html", "assets/icons/apple-touch-icon.png", "assets/icons/favicon-32.png", "assets/icons/icon-192.png", "assets/icons/icon-512.png", "assets/icons/icon-maskable-192.png", "assets/icons/icon-maskable-512.png", "assets/icons/logo.png", "css/style.css", "data/astuces.js", "data/conj.js", "data/curiosites.js", "data/gram/c.js", "data/gram/cp.js", "data/gram/ex2.js", "data/gram/n1.js", "data/gram/n2.js", "data/gram/n3.js", "data/gram/n4.js", "data/gram/s2.js", "data/gram/s3.js", "data/gram/s4.js", "data/gram/w.js", "data/grammaire.js", "data/vocabulaire.js", "data/vocabulaire.json", "favicon.ico", "fonts/LICENSE-Amiri.txt", "fonts/LICENSE-Nunito.txt", "fonts/amiri-arabic-400-normal.woff2", "fonts/amiri-arabic-700-normal.woff2", "fonts/arabe.woff", "fonts/nunito-latin-500-normal.woff2", "fonts/nunito-latin-700-normal.woff2", "fonts/nunito-latin-800-normal.woff2", "fonts/nunito-latin-900-normal.woff2", "js/android.js", "js/app.js", "js/conj.js", "js/curiosites.js", "js/grammaire.js", "js/pub.js", "manifest.webmanifest", "sounds/completed.mp3", "sounds/correct.mp3", "sounds/wrong.mp3"];
+const FILES = ["./", "index.html", "assets/icons/apple-touch-icon.png", "assets/icons/favicon-32.png", "assets/icons/icon-192.png", "assets/icons/icon-512.png", "assets/icons/icon-maskable-192.png", "assets/icons/icon-maskable-512.png", "assets/icons/logo.png", "css/style.css", "data/astuces.js", "data/conj.js", "data/curiosites.js", "data/gram/c.js", "data/gram/cp.js", "data/gram/ex2.js", "data/gram/n1.js", "data/gram/n2.js", "data/gram/n3.js", "data/gram/n4.js", "data/gram/s2.js", "data/gram/s3.js", "data/gram/s4.js", "data/gram/w.js", "data/grammaire.js", "data/vocabulaire.js", "data/vocabulaire.json", "favicon.ico", "fonts/LICENSE-Amiri.txt", "fonts/LICENSE-Nunito.txt", "fonts/amiri-arabic-400-normal.woff2", "fonts/amiri-arabic-700-normal.woff2", "fonts/arabe.woff", "fonts/nunito-latin-500-normal.woff2", "fonts/nunito-latin-700-normal.woff2", "fonts/nunito-latin-800-normal.woff2", "fonts/nunito-latin-900-normal.woff2", "js/android.js", "js/app.js", "js/conj.js", "js/curiosites.js", "js/grammaire.js", "js/vitrine.js", "manifest.webmanifest", "sounds/completed.mp3", "sounds/correct.mp3", "sounds/wrong.mp3"];
 const BC = typeof BroadcastChannel == "function" ? new BroadcastChannel("nakhla-sw") : null;
 const url = f => new URL(f, self.registration.scope).href;
 let done = 0;
@@ -52,8 +52,8 @@ self.addEventListener("message", e => {
 self.addEventListener("fetch", e => {
   const req = e.request;
   if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
-  /* Publicité : toujours lue sur le réseau (pub.js garde lui-même la dernière version) */
-  if (/\/(pub\.json|pubs\/)/.test(new URL(req.url).pathname)) return;
+  /* Annonce d’ouverture : toujours lue sur le réseau (vitrine.js garde lui-même la dernière version) */
+  if (/\/(vitrine\.json|vitrine\/)/.test(new URL(req.url).pathname)) return;
   e.respondWith((async () => {
     const hit = await caches.match(req, { ignoreSearch: true });
     if (hit) return hit;

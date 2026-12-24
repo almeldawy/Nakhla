@@ -1,25 +1,25 @@
 /* ==========================================================================
    Emplacement publicitaire d'ouverture.
-   Tout se règle dans le fichier pub.json du site (adresse donnée par
-   l'attribut data-pub de la balise <script>), sans toucher à ce code :
-     - "active": false  → aucune pub ne s'affiche ;
-     - chaque pub : image et/ou titre + texte, lien, durée, bouton « Passer »,
+   Tout se règle dans le fichier vitrine.json du site (adresse donnée par
+   l'attribut data-vitrine de la balise <script>), sans toucher à ce code :
+     - "active": false  → aucune annonce ne s'affiche ;
+     - chaque annonce : image et/ou titre + texte, lien, durée, bouton « Passer »,
        dates de début et de fin, fréquence.
    La dernière version reçue (et ses images) est gardée sur l'appareil :
-   la pub s'affiche aussi hors connexion. Si rien ne convient, rien ne
+   l'annonce s'affiche aussi hors connexion. Si rien ne convient, rien ne
    s'affiche et l'appli s'ouvre normalement.
-   Aperçu sans tenir compte des dates ni de la fréquence : ajouter ?pub=apercu
+   Aperçu sans tenir compte des dates ni de la fréquence : ajouter ?vitrine=apercu
    à l'adresse du site.
    ========================================================================== */
 (function () {
   "use strict";
   var script = document.currentScript;
-  var URL_PUB = script && script.getAttribute("data-pub");
+  var URL_PUB = script && script.getAttribute("data-vitrine");
   if (!URL_PUB) return;
   var ACCUEIL = (script.getAttribute("data-accueil") || "").split(",");
   var BASE = URL_PUB.replace(/[^\/]*$/, "");
-  var K_CFG = "pub-config", K_VUES = "pub-vues", K_IMG = "pub-img:";
-  var APERCU = /[?&]pub=apercu\b/.test(location.search);
+  var K_CFG = "vit-config", K_VUES = "vit-vues", K_IMG = "vit-img:";
+  var APERCU = /[?&]vitrine=apercu\b/.test(location.search);
   var debut = Date.now();
 
   /* --- stockage (jamais bloquant) --- */
@@ -42,10 +42,10 @@
   }
 
   function choisir(cfg) {
-    if (!cfg || !Array.isArray(cfg.pubs)) return null;
+    if (!cfg || !Array.isArray(cfg.annonces||cfg.pubs)) return null;
     if (cfg.active === false && !APERCU) return null;
     var j = auj(), vues = lire(K_VUES) || {};
-    var ok = cfg.pubs.filter(function (p) {
+    var ok = (cfg.annonces||cfg.pubs).filter(function (p) {
       if (!p || !p.id || (!p.image && !p.titre && !p.texte)) return false;
       if (APERCU) return true;
       if (p.active === false) return false;
@@ -77,7 +77,7 @@
   }
   function nettoyer(cfg) {
     var garder = {};
-    (cfg.pubs || []).forEach(function (p) { if (p && p.image) garder[K_IMG + p.image] = 1; });
+    ((cfg.annonces||cfg.pubs) || []).forEach(function (p) { if (p && p.image) garder[K_IMG + p.image] = 1; });
     try {
       for (var i = localStorage.length - 1; i >= 0; i--) {
         var k = localStorage.key(i);
@@ -95,11 +95,11 @@
       .then(function (r) { if (!r.ok) throw 0; return r.json(); })
       .then(function (cfg) {
         clearTimeout(minuterie);
-        if (!cfg || !Array.isArray(cfg.pubs)) throw 0;
+        if (!cfg || !Array.isArray(cfg.annonces||cfg.pubs)) throw 0;
         ecrire(K_CFG, cfg);
         nettoyer(cfg);
         var j = auj();
-        cfg.pubs.forEach(function (p) {
+        (cfg.annonces||cfg.pubs).forEach(function (p) {
           if (p && p.image && p.active !== false && (!p.fin || j <= p.fin)) garderImage(p.image);
         });
         return cfg;
@@ -108,50 +108,50 @@
   }
 
   /* --- affichage --- */
-  var CSS = "#pub-fond{position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom));background:rgba(8,12,10,.72);opacity:0;transition:opacity .3s}" +
-    "#pub-fond.vu{opacity:1}" +
-    "#pub-boite{--pf:#fff;--pt:#1d1d1b;--pm:#6b6b66;--pl:#e4e1d8;--pa:#1d6b50;position:relative;width:min(440px,100%);max-height:100%;overflow:auto;background:var(--pf);color:var(--pt);border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.45);font:15px/1.45 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;transform:scale(.96);transition:transform .3s}" +
-    "#pub-fond.vu #pub-boite{transform:none}" +
-    "@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #pub-boite{--pf:#1b2421;--pt:#f1ede3;--pm:#a9b3ad;--pl:#2e3b36;--pa:#4fb38b}}" +
-    ":root[data-theme=dark] #pub-boite{--pf:#1b2421;--pt:#f1ede3;--pm:#a9b3ad;--pl:#2e3b36;--pa:#4fb38b}" +
-    "#pub-boite .pub-tag{position:absolute;top:10px;left:10px;z-index:1;background:rgba(0,0,0,.55);color:#fff;font-size:11px;letter-spacing:.04em;padding:2px 8px;border-radius:99px}" +
-    "#pub-boite a.pub-lien{display:block;color:inherit;text-decoration:none}" +
-    "#pub-boite img{display:block;width:100%;max-height:62vh;object-fit:contain;background:#000;border-radius:18px 18px 0 0}" +
-    "#pub-boite .pub-txt{padding:14px 18px 4px}" +
-    "#pub-boite h2{margin:0 0 6px;font-size:18px;line-height:1.3}" +
-    "#pub-boite p{margin:0;color:var(--pm)}" +
-    "#pub-boite .pub-action{display:inline-block;margin-top:10px;color:var(--pa);font-weight:600}" +
-    "#pub-boite .pub-bas{display:flex;align-items:center;gap:12px;padding:12px 18px 16px}" +
-    "#pub-boite .pub-barre{flex:1;height:4px;background:var(--pl);border-radius:4px;overflow:hidden}" +
-    "#pub-boite .pub-barre i{display:block;height:100%;width:100%;background:var(--pa);transform-origin:left;transition:transform 1s linear}" +
-    "#pub-boite .pub-cpt{font-size:13px;color:var(--pm);min-width:2.5em;text-align:right}" +
-    "#pub-boite button{font:inherit;font-weight:600;border:1px solid var(--pl);background:transparent;color:var(--pt);border-radius:99px;padding:6px 16px;cursor:pointer;visibility:hidden}" +
-    "#pub-boite button.vu{visibility:visible}" +
-    "@media(prefers-reduced-motion:reduce){#pub-fond,#pub-boite,#pub-boite .pub-barre i{transition:none}}";
+  var CSS = "#vit-fond{position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom));background:rgba(8,12,10,.72);opacity:0;transition:opacity .3s}" +
+    "#vit-fond.vu{opacity:1}" +
+    "#vit-boite{--pf:#fff;--pt:#1d1d1b;--pm:#6b6b66;--pl:#e4e1d8;--pa:#1d6b50;position:relative;width:min(440px,100%);max-height:100%;overflow:auto;background:var(--pf);color:var(--pt);border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.45);font:15px/1.45 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;transform:scale(.96);transition:transform .3s}" +
+    "#vit-fond.vu #vit-boite{transform:none}" +
+    "@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #vit-boite{--pf:#1b2421;--pt:#f1ede3;--pm:#a9b3ad;--pl:#2e3b36;--pa:#4fb38b}}" +
+    ":root[data-theme=dark] #vit-boite{--pf:#1b2421;--pt:#f1ede3;--pm:#a9b3ad;--pl:#2e3b36;--pa:#4fb38b}" +
+    "#vit-boite .vit-tag{position:absolute;top:10px;left:10px;z-index:1;background:rgba(0,0,0,.55);color:#fff;font-size:11px;letter-spacing:.04em;padding:2px 8px;border-radius:99px}" +
+    "#vit-boite a.vit-lien{display:block;color:inherit;text-decoration:none}" +
+    "#vit-boite img{display:block;width:100%;max-height:62vh;object-fit:contain;background:#000;border-radius:18px 18px 0 0}" +
+    "#vit-boite .vit-txt{padding:14px 18px 4px}" +
+    "#vit-boite h2{margin:0 0 6px;font-size:18px;line-height:1.3}" +
+    "#vit-boite p{margin:0;color:var(--pm)}" +
+    "#vit-boite .vit-action{display:inline-block;margin-top:10px;color:var(--pa);font-weight:600}" +
+    "#vit-boite .vit-bas{display:flex;align-items:center;gap:12px;padding:12px 18px 16px}" +
+    "#vit-boite .vit-barre{flex:1;height:4px;background:var(--pl);border-radius:4px;overflow:hidden}" +
+    "#vit-boite .vit-barre i{display:block;height:100%;width:100%;background:var(--pa);transform-origin:left;transition:transform 1s linear}" +
+    "#vit-boite .vit-cpt{font-size:13px;color:var(--pm);min-width:2.5em;text-align:right}" +
+    "#vit-boite button{font:inherit;font-weight:600;border:1px solid var(--pl);background:transparent;color:var(--pt);border-radius:99px;padding:6px 16px;cursor:pointer;visibility:hidden}" +
+    "#vit-boite button.vu{visibility:visible}" +
+    "@media(prefers-reduced-motion:reduce){#vit-fond,#vit-boite,#vit-boite .vit-barre i{transition:none}}";
 
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return "&#" + c.charCodeAt(0) + ";"; }); }
 
   function afficher(p, src) {
     var duree = nombre(p.duree, 5, 2, 60), passer = nombre(p.passer_apres, 2, 0, duree);
     var lien = lienSur(p.lien);
-    var st = document.createElement("style"); st.id = "pub-style"; st.textContent = CSS;
+    var st = document.createElement("style"); st.id = "vit-style"; st.textContent = CSS;
     document.head.appendChild(st);
     var fond = document.createElement("div");
-    fond.id = "pub-fond";
+    fond.id = "vit-fond";
     var corps = (src ? '<img src="' + esc(src) + '" alt="' + esc(p.titre || "Annonce") + '">' : "") +
-      (p.titre || p.texte || (lien && p.action) ? '<div class="pub-txt">' +
+      (p.titre || p.texte || (lien && p.action) ? '<div class="vit-txt">' +
         (p.titre ? "<h2>" + esc(p.titre) + "</h2>" : "") +
         (p.texte ? "<p>" + esc(p.texte) + "</p>" : "") +
-        (lien && p.action ? '<span class="pub-action">' + esc(p.action) + " ›</span>" : "") + "</div>" : "");
-    fond.innerHTML = '<div id="pub-boite" role="dialog" aria-modal="true" aria-label="Annonce">' +
-      '<span class="pub-tag">Annonce</span>' +
-      (lien ? '<a class="pub-lien" href="' + esc(lien) + '" target="_blank" rel="noopener">' + corps + "</a>" : corps) +
-      '<div class="pub-bas"><div class="pub-barre"><i></i></div><span class="pub-cpt"></span>' +
+        (lien && p.action ? '<span class="vit-action">' + esc(p.action) + " ›</span>" : "") + "</div>" : "");
+    fond.innerHTML = '<div id="vit-boite" role="dialog" aria-modal="true" aria-label="Annonce">' +
+      '<span class="vit-tag">Annonce</span>' +
+      (lien ? '<a class="vit-lien" href="' + esc(lien) + '" target="_blank" rel="noopener">' + corps + "</a>" : corps) +
+      '<div class="vit-bas"><div class="vit-barre"><i></i></div><span class="vit-cpt"></span>' +
       '<button type="button">Passer</button></div></div>';
     document.body.appendChild(fond);
     window.PUB_OUVERTE = true;
 
-    var barre = fond.querySelector(".pub-barre i"), cpt = fond.querySelector(".pub-cpt"),
+    var barre = fond.querySelector(".vit-barre i"), cpt = fond.querySelector(".vit-cpt"),
         bouton = fond.querySelector("button"), reste = duree, fini = false;
     function maj() {
       barre.style.transform = "scaleX(" + Math.max(0, reste - 1) / duree + ")";
@@ -166,7 +166,7 @@
       setTimeout(function () {
         fond.remove(); st.remove();
         window.PUB_OUVERTE = false;
-        try { window.dispatchEvent(new Event("pub-fermee")); } catch (e) {}
+        try { window.dispatchEvent(new Event("vit-fermee")); } catch (e) {}
       }, 300);
     }
     function clavier(e) { if (e.key === "Escape" && bouton.classList.contains("vu")) fermer(); }
@@ -178,7 +178,7 @@
     }, 1000);
     bouton.addEventListener("click", fermer);
     document.addEventListener("keydown", clavier);
-    var a = fond.querySelector("a.pub-lien");
+    var a = fond.querySelector("a.vit-lien");
     if (a) a.addEventListener("click", function () { setTimeout(fermer, 50); });
     barre.style.transition = "none"; barre.style.transform = "scaleX(1)";
     requestAnimationFrame(function () {
