@@ -25,9 +25,14 @@ const gTok=s=>s.split(/\s+/).filter(Boolean);
 /* un proclitique d’une lettre (وَ فَ بِ لِ) s’écrit collé au mot suivant */
 const gJoin=(toks,hl)=>toks.map((w,i)=>{const pro=/^[وفبل][َُِ]?$/.test(w);const h=hl!==undefined&&(Array.isArray(hl)?hl[i]:hl===i);return`<span class="gw${h?" "+(typeof h=="string"?"t-"+h:"hl"):""}">${esc(w)}</span>${pro?"":" "}`}).join("");
 const gBadge=t=>`<span class="gb t-${t}"><span class="ar">${GTY[t][0]}</span> ${GTY[t][1]}</span>`;
-function gSeg(){const vo=S.pv!=="gram"&&S.pv!=="conj";return`<div class="gseg gseg3" role="tablist"><button role="tab" data-pv="voc" aria-selected="${vo}" class="${vo?"on":""}">${IC(I.book)}Vocabulaire</button><button role="tab" data-pv="gram" aria-selected="${S.pv==="gram"}" class="${S.pv==="gram"?"on":""}"><span class="ar">النَّحْو</span> Grammaire${gDueCount()?`<i class="gdot">${gDueCount()}</i>`:""}</button><button role="tab" data-pv="conj" aria-selected="${S.pv==="conj"}" class="${S.pv==="conj"?"on":""}"><span class="ar">التَّصْرِيف</span> Conjugaison</button></div>`}
+function gSeg(){const pv=["gram","conj","lect","conv"].includes(S.pv)?S.pv:"voc";
+ let cd=0;try{cd=typeof gdDue=="function"?gdDue().length+gdNewToday().length:0}catch(e){}
+ const T=[["voc",`<span class="ar">الْمُفْرَدَات</span>`,"Vocabulaire",0],["gram",`<span class="ar">النَّحْو</span>`,"Grammaire",gDueCount()],["conj",`<span class="ar">التَّصْرِيف</span>`,"Conjugaison",0]];
+ if(typeof LECT!="undefined")T.push(["lect",`<span class="ar">الْقِرَاءَة</span>`,"Lecture",0]);
+ if(typeof GUIDE!="undefined")T.push(["conv",`<span class="ar">الْمُحَادَثَة</span>`,"Conversation",cd]);
+ return`<div class="gseg gseg${T.length}" role="tablist">${T.map(([k,ic,n,b])=>`<button role="tab" data-pv="${k}" aria-selected="${pv===k}" class="${pv===k?"on":""}">${ic} ${n}${b?`<i class="gdot">${b}</i>`:""}</button>`).join("")}</div>`}
 function gSegWire(v){v.querySelectorAll("[data-pv]").forEach(b=>b.onclick=()=>{S.pv=b.dataset.pv;save();render()})}
-function vPathOrGram(v){(S.pv==="gram"?vGram:S.pv==="conj"&&typeof vConj=="function"?vConj:vPath)(v);v.insertAdjacentHTML("afterbegin",gSeg());gSegWire(v)}
+function vPathOrGram(v){(S.pv==="gram"?vGram:S.pv==="conj"&&typeof vConj=="function"?vConj:S.pv==="lect"&&typeof vLect=="function"?vLect:S.pv==="conv"&&typeof vConv=="function"?vConv:vPath)(v);v.insertAdjacentHTML("afterbegin",gSeg());gSegWire(v);const o=v.querySelector(".gseg .on");if(o&&o.scrollIntoView)try{o.parentNode.scrollLeft=o.offsetLeft-o.parentNode.clientWidth/2+o.clientWidth/2}catch(e){}}
 const gB=()=>(GRAMMAIRE.livres||[]);
 const gOf=id=>gL().filter(l=>l.livre===id);
 const gRg=l=>l.regles||(l.r||[]).map(([ar,fr])=>({ar,fr}));

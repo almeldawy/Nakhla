@@ -14,14 +14,21 @@ function gdPlay(list,onLine){try{speechSynthesis.cancel()}catch(e){}let i=0;
  const nx=()=>{if(i>=list.length){onLine&&onLine(-1);return}onLine&&onLine(i);
   try{const u=new SpeechSynthesisUtterance(list[i].replace(/\(.*?\)/g,""));u.lang="ar-SA";const av=arVoice();if(av)u.voice=av;u.onend=()=>{i++;setTimeout(nx,350)};u.onerror=()=>onLine&&onLine(-1);speechSynthesis.speak(u)}catch(e){onLine&&onLine(-1)}};
  nx()}
-function gdList(){gdInit();const d=document.createElement("div");d.className="ov";
+function gdListHtml(){gdInit();
  const tot=GUIDE.reduce((a,t)=>a+gdNT(t),0),np=GUIDE.reduce((a,t)=>a+t.s.length,0),lr=GUIDE.reduce((a,t)=>a+gdLearned(t),0),nd=GUIDE.reduce((a,t)=>a+(t.d||[]).length,0);
- d.innerHTML=`<div class="sh gdsh" role="dialog" aria-label="Guide de conversation"><h3>Guide de conversation</h3><p class="sub">${tot} phrases en ${GUIDE.length} thèmes : ${np} phrases à apprendre, leurs variantes (féminin, pluriel, forme polie) et ${nd} petits dialogues. Chaque phrase travaillée revient ensuite en révision à intervalles croissants ; elle est acquise après deux bonnes réponses de suite.</p>
+ return`<h3>Guide de conversation</h3><p class="sub">${tot} phrases en ${GUIDE.length} thèmes : ${np} phrases à apprendre, leurs variantes (féminin, pluriel, forme polie) et ${nd} petits dialogues. Chaque phrase travaillée revient ensuite en révision à intervalles croissants ; elle est acquise après deux bonnes réponses de suite.</p>
  ${gdRevCard()}<div class="gdtot"><b>${lr}</b> / ${np} phrases acquises</div>
- <div class="cjvl">${GUIDE.map((t,k)=>{const l=gdLearned(t),dn=(t.d||[]).length;return`<button class="glr gdt" data-k="${k}"><span class="glt"><span class="ar">${esc(t.ta)}</span><b>${t.n}. ${esc(t.t)}</b><small class="sub">${t.s.length} phrases${dn?` · ${dn} dialogue${dn>1?"s":""}`:""} · ${l} acquises</small><span class="gdbar"><i style="width:${Math.round(l/t.s.length*100)}%"></i></span></span></button>`}).join("")}</div></div>`;
+ <div class="cjvl">${GUIDE.map((t,k)=>{const l=gdLearned(t),dn=(t.d||[]).length;return`<button class="glr gdt" data-k="${k}"><span class="glt"><span class="ar">${esc(t.ta)}</span><b>${t.n}. ${esc(t.t)}</b><small class="sub">${t.s.length} phrases${dn?` · ${dn} dialogue${dn>1?"s":""}`:""}${S.gdf[t.n]?" · suivi en révision":""} · ${l} acquises</small><span class="gdbar"><i style="width:${Math.round(l/t.s.length*100)}%"></i></span></span></button>`}).join("")}</div>`}
+// retour à la liste : l'onglet Conversation s'il est affiché, sinon la fenêtre
+const gdOnTab=()=>typeof tab!="undefined"&&tab==="path"&&S.pv==="conv";
+function gdHome(){if(gdOnTab()){closeOv();render()}else gdList()}
+function gdList(){const d=document.createElement("div");d.className="ov";
+ d.innerHTML=`<div class="sh gdsh" role="dialog" aria-label="Guide de conversation">${gdListHtml()}</div>`;
  closeOv();document.body.appendChild(d);d.onclick=e=>{if(e.target===d)d.remove()};
  gdRevWire(d,gdList);
  d.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{d.remove();gdTheme(+b.dataset.k)})}
+/* onglet « Conversation » de la page d'accueil */
+function vConv(v){v.classList.add("v-tp");v.innerHTML=`<div class="tabpg gdpg0">${gdListHtml()}</div>`;gdRevWire(v,gdHome);v.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>gdTheme(+b.dataset.k))}
 function gdTheme(k,hide){const t=GUIDE[k];gdInit();const fol=!!S.gdf[t.n];const d=document.createElement("div");d.className="ov";const dn=(t.d||[]).length;
  d.innerHTML=`<div class="sh gdsh" role="dialog" aria-label="${esc(t.t)}"><div class="ar lcti">${esc(t.ta)}</div><p class="lcfr"><b>${t.n}. ${esc(t.t)}</b> · ${t.s.length} phrases</p>
  <div class="row" style="gap:8px;flex-wrap:wrap;justify-content:center;margin:6px 0 10px"><button class="btn" id="gdq">S’entraîner</button>${dn?`<button class="btn sec" id="gdd">Dialogues (${dn})</button>`:""}<button class="btn sec" id="gdh">${hide?"Afficher le français":"Masquer le français"}</button><button class="btn sec${fol?" gdfon":""}" id="gdfo" aria-pressed="${fol}">${fol?"✓ Suivi en révision":"Suivre en révision"}</button></div>
@@ -32,7 +39,7 @@ function gdTheme(k,hide){const t=GUIDE[k];gdInit();const fol=!!S.gdf[t.n];const 
  d.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>speak(b.dataset.say));
  d.querySelectorAll(".gdr").forEach(b=>b.onclick=()=>{b.nextElementSibling.hidden=false;b.remove()});
  d.querySelectorAll(".gdvb").forEach(b=>b.onclick=()=>{const x=b.nextElementSibling;x.hidden=!x.hidden;b.setAttribute("aria-expanded",String(!x.hidden));b.textContent=(x.hidden?"Variantes":"Masquer les variantes")+(x.hidden?` (${x.children.length})`:"")});
- d.querySelector("#gdh").onclick=()=>gdTheme(k,!hide);d.querySelector("#gdb").onclick=gdList;
+ d.querySelector("#gdh").onclick=()=>gdTheme(k,!hide);d.querySelector("#gdb").onclick=gdHome;
  if(dn)d.querySelector("#gdd").onclick=()=>gdDialogs(k);
  d.querySelector("#gdfo").onclick=()=>{S.gdf[t.n]=fol?0:1;save();toast(fol?"Thème retiré des nouvelles phrases (les phrases déjà commencées restent en révision).":"Thème suivi : "+GD_NEW+" nouvelles phrases par jour dans la révision.");gdTheme(k,hide)};
  d.querySelector("#gdq").onclick=()=>gdQuiz(k)}
@@ -78,7 +85,7 @@ function gdRevCard(){gdInit();const due=gdDue().length,nw=gdNewToday().length,fo
 function gdRevWire(root,after){const b=root.querySelector("#gdrv");if(b)b.onclick=()=>gdReview(after)}
 function gdReview(after){const due=gdDue().slice(0,GD_MAX),nw=gdNewToday();const items=[...due,...nw].map(gdByKey).filter(Boolean);
  if(!items.length){toast("Rien à réviser pour l’instant.");return}
- gdRun(items,"Révision des phrases",after||gdList,new Set(nw))}
+ gdRun(items,"Révision des phrases",after||gdHome,new Set(nw))}
 function gdQuiz(k){const t=GUIDE[k];gdInit();
  // priorité aux phrases à revoir, puis aux moins sues
  const sc=i=>{const r=S.gdr[gdK(t.n,i)];return r?(r.d<=today()?-1:r.l):0};

@@ -940,3 +940,12 @@ body:has(.ex,.end) .resf{display:none}
 /* Guide, conjugaison, lectures : plein écran sur téléphone (contenu long) */
 @media (max-width:639px){.ov:has(>.gdsh),.ov:has(>.cjsh),.ov:has(>.lcsh){align-items:stretch}
  .sh.gdsh,.sh.cjsh,.sh.lcsh{max-height:none;height:100%;max-width:none;border-radius:0;padding-top:calc(14px + env(safe-area-inset-top,0px))}}
+/* Onglets de l'accueil : Vocabulaire, Grammaire, Conjugaison, Lecture, Conversation */
+.gseg.gseg4{grid-template-columns:repeat(4,1fr)}.gseg.gseg5{grid-template-columns:repeat(5,1fr)}
+.gseg.gseg4 button,.gseg.gseg5 button{flex-direction:column;gap:2px;font-size:.85rem;padding:8px 4px}
+@media (max-width:640px){.gseg.gseg4,.gseg.gseg5{gap:2px;padding:3px}
+ .gseg.gseg4 button,.gseg.gseg5 button{min-width:0;padding:7px 1px;font-size:.68rem;letter-spacing:-.01em;white-space:nowrap}
+ .gseg.gseg4 button .ar,.gseg.gseg5 button .ar{font-size:.92rem}}
+@media (max-width:390px){.gseg.gseg5 button{font-size:.6rem;letter-spacing:-.02em}.gseg.gseg5 button .ar{font-size:.82rem}}
+.tabpg{grid-column:1/-1;min-width:0}.tabpg>h3{margin:4px 0 6px}.tabpg .gdrc{margin:12px 0}
+.v-path.v-tp{display:block}.v-tp .gseg{margin-bottom:16px}

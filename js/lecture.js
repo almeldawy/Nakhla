@@ -15,12 +15,15 @@ function lcWord(lemma){if(!lemma)return null;if(!LC_V){LC_V={};(typeof ALL!="und
  const first=lemma.split(" ")[0];return LC_V[lcPlain(first)]||null}
 function lcStats(t){let n=0,k=0;t.s.forEach(([a])=>a.split(/\s+/).forEach(tok=>{const g=lcGloss(tok);if(!g||!g[1])return;const w=lcWord(g[1]);if(!w)return;n++;if(S.due[w.id]!==undefined)k++}));return n?Math.round(k/n*100):0}
 const lcId=t=>"lc"+LECT.indexOf(t);
-function lcList(){const d=document.createElement("div");d.className="ov";S.lect=S.lect||{};const cn=typeof curNv=="function"?curNv():1;
- const lv=[...new Set(LECT.map(t=>t.nv))];
- d.innerHTML=`<div class="sh lcsh" role="dialog" aria-label="Lectures"><h3>Lectures</h3><p class="sub">De courts textes classés par niveau. Touchez un mot pour voir son sens ; la traduction est donnée phrase par phrase.</p>
- ${lv.map(n=>`<div class="gun">Niveau ${n}${n==cn?" · votre niveau":""}</div><div class="cjvl">${LECT.filter(t=>t.nv==n).map(t=>{const id=lcId(t),pc=lcStats(t);return`<button class="glr lci" data-i="${LECT.indexOf(t)}"><span class="glt"><span class="ar">${esc(t.ta)}</span><b>${esc(t.t)}</b><small class="sub">${S.lect[id]?"✓ lu · ":""}mots connus : ${pc} %</small></span></button>`}).join("")}</div>`).join("")}</div>`;
+function lcListHtml(){S.lect=S.lect||{};const cn=typeof curNv=="function"?curNv():1;const lv=[...new Set(LECT.map(t=>t.nv))];
+ return`<h3>Lectures</h3><p class="sub">De courts textes classés par niveau. Touchez un mot pour voir son sens ; la traduction est donnée phrase par phrase.</p>
+ ${lv.map(n=>`<div class="gun">Niveau ${n}${n==cn?" · votre niveau":""}</div><div class="cjvl">${LECT.filter(t=>t.nv==n).map(t=>{const id=lcId(t),pc=lcStats(t);return`<button class="glr lci" data-i="${LECT.indexOf(t)}"><span class="glt"><span class="ar">${esc(t.ta)}</span><b>${esc(t.t)}</b><small class="sub">${S.lect[id]?"✓ lu · ":""}mots connus : ${pc} %</small></span></button>`}).join("")}</div>`).join("")}`}
+function lcList(){const d=document.createElement("div");d.className="ov";
+ d.innerHTML=`<div class="sh lcsh" role="dialog" aria-label="Lectures">${lcListHtml()}</div>`;
  closeOv();document.body.appendChild(d);d.onclick=e=>{if(e.target===d)d.remove()};
  d.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>{d.remove();lcRead(+b.dataset.i)})}
+/* onglet « Lecture » de la page d'accueil */
+function vLect(v){v.classList.add("v-tp");v.innerHTML=`<div class="tabpg lcpg0">${lcListHtml()}</div>`;v.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>lcRead(+b.dataset.i))}
 function lcRead(i){const t=LECT[i],id=lcId(t);S.lect=S.lect||{};
  const d=document.createElement("div");d.className="ov";
  const body=t.s.map(([a],si)=>`<span class="lcs" data-s="${si}">${a.split(/\s+/).map(tok=>`<button class="lcw" data-t="${esc(tok)}">${esc(tok)}</button>`).join(" ")}</span>`).join(" ");
