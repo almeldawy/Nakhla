@@ -934,3 +934,6 @@ body:has(.ex,.end) .resf{display:none}
 .gdw{display:block;font-size:.8rem;font-weight:800;color:var(--b)}.gdln.b .gdw{color:var(--g)}
 .gdln.b{background:color-mix(in srgb,var(--line) 35%,transparent)}.gdln.hl{border-color:var(--b);box-shadow:0 0 0 2px color-mix(in srgb,var(--b) 30%,transparent)}
 .gddx{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.gddx .chip{font-size:.8rem}.gddx .chip.on{border-color:var(--b);color:var(--b)}
+.gdbd{display:inline-grid;place-items:center;min-width:1.3em;height:1.3em;padding:0 .3em;border-radius:99px;background:var(--r);color:#fff;font-size:.72rem;margin-inline-start:4px}
+.gdfx{text-align:center;margin:0 0 10px}#gdfo.gdfon{border-color:var(--g);color:var(--g)}
+.gdrc{margin:0 0 10px}.gdrc .wk{height:90px;margin-top:18px!important}.gdsh .gdrc .wk i{background:var(--b)}
