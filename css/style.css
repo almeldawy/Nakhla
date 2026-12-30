@@ -928,3 +928,9 @@ body:has(.ex,.end) .resf{display:none}
 .gdr{font:inherit;font-size:.85rem;font-weight:700;color:var(--b);background:none;border:0;padding:4px 0;cursor:pointer}
 .gdqa{font-size:1.5rem;text-align:center;line-height:1.9}.gdqf{font-size:1.1rem;text-align:center;font-weight:700}
 .gdo{display:grid;gap:8px;margin-top:12px}.gdo .opt.ar{font-size:1.2rem;line-height:1.8}
+.gdvb{font:inherit;font-size:.85rem;font-weight:700;color:var(--b);background:none;border:0;padding:6px 0 0;cursor:pointer;display:block}
+.gdv{display:grid;gap:6px;margin-top:6px;padding-inline-start:10px;border-inline-start:3px solid var(--line)}
+.gdvi .gblk{font-size:1.15rem}.gdvl{display:block;font-size:.78rem;font-weight:700;color:var(--mut,#777)}
+.gdw{display:block;font-size:.8rem;font-weight:800;color:var(--b)}.gdln.b .gdw{color:var(--g)}
+.gdln.b{background:color-mix(in srgb,var(--line) 35%,transparent)}.gdln.hl{border-color:var(--b);box-shadow:0 0 0 2px color-mix(in srgb,var(--b) 30%,transparent)}
+.gddx{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.gddx .chip{font-size:.8rem}.gddx .chip.on{border-color:var(--b);color:var(--b)}

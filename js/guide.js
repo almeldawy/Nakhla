@@ -1,27 +1,54 @@
 /* ==========================================================================
-   Guide de conversation : 800 phrases en 20 thèmes. Chaque phrase : l’arabe
-   (vocalisé, audio) puis le français, dans des blocs séparés.
-   Entraînement : arabe → français, français → arabe, écoute → arabe.
+   Guide de conversation : phrases par thème (arabe vocalisé + audio, puis le
+   français, dans des blocs séparés), variantes (féminin, pluriel, forme polie)
+   et petits dialogues. Entraînement : arabe → français, français → arabe,
+   écoute → arabe.
    ========================================================================== */
 const gdK=(n,i)=>n+"-"+i;
 const gdLearned=t=>t.s.filter((_,i)=>((S.gd||{})[gdK(t.n,i)]||0)>=2).length;
+const gdNV=t=>t.s.reduce((a,p)=>a+(p[2]?p[2].length:0),0);
+const gdND=t=>(t.d||[]).reduce((a,d)=>a+d.l.length,0);
+const gdNT=t=>t.s.length+gdNV(t)+gdND(t);
+// lecture enchaînée (dialogue)
+function gdPlay(list,onLine){try{speechSynthesis.cancel()}catch(e){}let i=0;
+ const nx=()=>{if(i>=list.length){onLine&&onLine(-1);return}onLine&&onLine(i);
+  try{const u=new SpeechSynthesisUtterance(list[i].replace(/\(.*?\)/g,""));u.lang="ar-SA";const av=arVoice();if(av)u.voice=av;u.onend=()=>{i++;setTimeout(nx,350)};u.onerror=()=>onLine&&onLine(-1);speechSynthesis.speak(u)}catch(e){onLine&&onLine(-1)}};
+ nx()}
 function gdList(){S.gd=S.gd||{};const d=document.createElement("div");d.className="ov";
- const tot=GUIDE.reduce((a,t)=>a+t.s.length,0),lr=GUIDE.reduce((a,t)=>a+gdLearned(t),0);
- d.innerHTML=`<div class="sh gdsh" role="dialog" aria-label="Guide de conversation"><h3>Guide de conversation</h3><p class="sub">${tot} phrases utiles en 20 thèmes, pour le voyage et la vie de tous les jours. Une phrase est acquise après deux bonnes réponses à l’entraînement.</p>
- <div class="gdtot"><b>${lr}</b> / ${tot} phrases acquises</div>
- <div class="cjvl">${GUIDE.map((t,k)=>{const l=gdLearned(t);return`<button class="glr gdt" data-k="${k}"><span class="glt"><span class="ar">${esc(t.ta)}</span><b>${t.n}. ${esc(t.t)}</b><small class="sub">${t.s.length} phrases · ${l} acquises</small><span class="gdbar"><i style="width:${Math.round(l/t.s.length*100)}%"></i></span></span></button>`}).join("")}</div></div>`;
+ const tot=GUIDE.reduce((a,t)=>a+gdNT(t),0),np=GUIDE.reduce((a,t)=>a+t.s.length,0),lr=GUIDE.reduce((a,t)=>a+gdLearned(t),0),nd=GUIDE.reduce((a,t)=>a+(t.d||[]).length,0);
+ d.innerHTML=`<div class="sh gdsh" role="dialog" aria-label="Guide de conversation"><h3>Guide de conversation</h3><p class="sub">${tot} phrases en ${GUIDE.length} thèmes : ${np} phrases à apprendre, leurs variantes (féminin, pluriel, forme polie) et ${nd} petits dialogues. Une phrase est acquise après deux bonnes réponses à l’entraînement.</p>
+ <div class="gdtot"><b>${lr}</b> / ${np} phrases acquises</div>
+ <div class="cjvl">${GUIDE.map((t,k)=>{const l=gdLearned(t),dn=(t.d||[]).length;return`<button class="glr gdt" data-k="${k}"><span class="glt"><span class="ar">${esc(t.ta)}</span><b>${t.n}. ${esc(t.t)}</b><small class="sub">${t.s.length} phrases${dn?` · ${dn} dialogue${dn>1?"s":""}`:""} · ${l} acquises</small><span class="gdbar"><i style="width:${Math.round(l/t.s.length*100)}%"></i></span></span></button>`}).join("")}</div></div>`;
  closeOv();document.body.appendChild(d);d.onclick=e=>{if(e.target===d)d.remove()};
  d.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{d.remove();gdTheme(+b.dataset.k)})}
-function gdTheme(k,hide){const t=GUIDE[k];S.gd=S.gd||{};const d=document.createElement("div");d.className="ov";
+function gdTheme(k,hide){const t=GUIDE[k];S.gd=S.gd||{};const d=document.createElement("div");d.className="ov";const dn=(t.d||[]).length;
  d.innerHTML=`<div class="sh gdsh" role="dialog" aria-label="${esc(t.t)}"><div class="ar lcti">${esc(t.ta)}</div><p class="lcfr"><b>${t.n}. ${esc(t.t)}</b> · ${t.s.length} phrases</p>
- <div class="row" style="gap:8px;flex-wrap:wrap;justify-content:center;margin:6px 0 10px"><button class="btn" id="gdq">S’entraîner</button><button class="btn sec" id="gdh">${hide?"Afficher le français":"Masquer le français"}</button></div>
- <div class="gdl">${t.s.map(([a,f],i)=>{const ok=(S.gd[gdK(t.n,i)]||0)>=2;return`<div class="gdp${ok?" ok":""}"><p class="ar gblk"><button class="sp sm" data-say="${esc(a)}" aria-label="Écouter">${SPK}</button>${esc(a)}</p>${hide?`<button class="gdr" data-i="${i}">Voir la traduction</button><p class="gfr" hidden>${esc(f)}</p>`:`<p class="gfr">${esc(f)}</p>`}</div>`}).join("")}</div>
+ <div class="row" style="gap:8px;flex-wrap:wrap;justify-content:center;margin:6px 0 10px"><button class="btn" id="gdq">S’entraîner</button>${dn?`<button class="btn sec" id="gdd">Dialogues (${dn})</button>`:""}<button class="btn sec" id="gdh">${hide?"Afficher le français":"Masquer le français"}</button></div>
+ <div class="gdl">${t.s.map((p,i)=>{const[a,f,v]=p;const ok=(S.gd[gdK(t.n,i)]||0)>=2;return`<div class="gdp${ok?" ok":""}"><p class="ar gblk"><button class="sp sm" data-say="${esc(a)}" aria-label="Écouter">${SPK}</button>${esc(a)}</p>${hide?`<button class="gdr" data-i="${i}">Voir la traduction</button><p class="gfr" hidden>${esc(f)}</p>`:`<p class="gfr">${esc(f)}</p>`}${v?`<button class="gdvb" aria-expanded="false">Variantes (${v.length})</button><div class="gdv" hidden>${v.map(([lb,va,vf])=>`<div class="gdvi"><small class="gdvl">${esc(lb)}</small><p class="ar gblk"><button class="sp sm" data-say="${esc(va)}" aria-label="Écouter">${SPK}</button>${esc(va)}</p><p class="gfr">${esc(vf)}</p></div>`).join("")}</div>`:""}</div>`}).join("")}</div>
  <button class="btn sec" id="gdb" style="width:100%;margin-top:12px">Tous les thèmes</button></div>`;
  closeOv();document.body.appendChild(d);d.onclick=e=>{if(e.target===d)d.remove()};
  d.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>speak(b.dataset.say));
  d.querySelectorAll(".gdr").forEach(b=>b.onclick=()=>{b.nextElementSibling.hidden=false;b.remove()});
+ d.querySelectorAll(".gdvb").forEach(b=>b.onclick=()=>{const x=b.nextElementSibling;x.hidden=!x.hidden;b.setAttribute("aria-expanded",String(!x.hidden));b.textContent=(x.hidden?"Variantes":"Masquer les variantes")+(x.hidden?` (${x.children.length})`:"")});
  d.querySelector("#gdh").onclick=()=>gdTheme(k,!hide);d.querySelector("#gdb").onclick=gdList;
+ if(dn)d.querySelector("#gdd").onclick=()=>gdDialogs(k);
  d.querySelector("#gdq").onclick=()=>gdQuiz(k)}
+function gdDialogs(k,j,hide){const t=GUIDE[k],D=t.d||[];j=j||0;const g=D[j];const d=document.createElement("div");d.className="ov";
+ d.innerHTML=`<div class="sh gdsh" role="dialog" aria-label="Dialogues"><div class="ar lcti">${esc(g.ta)}</div><p class="lcfr"><b>${esc(g.t)}</b> · dialogue ${j+1} / ${D.length}</p>
+ <div class="row" style="gap:8px;flex-wrap:wrap;justify-content:center;margin:6px 0 10px"><button class="btn" id="gdpa">▶ Écouter tout le dialogue</button><button class="btn sec" id="gdh">${hide?"Afficher le français":"Masquer le français"}</button></div>
+ <div class="gdl gddl">${g.l.map(([w,a,f],i)=>`<div class="gdp gdln${i%2?" b":""}" data-l="${i}"><small class="gdw">${esc(w)}</small><p class="ar gblk"><button class="sp sm" data-say="${esc(a)}" aria-label="Écouter">${SPK}</button>${esc(a)}</p>${hide?`<button class="gdr">Voir la traduction</button><p class="gfr" hidden>${esc(f)}</p>`:`<p class="gfr">${esc(f)}</p>`}</div>`).join("")}</div>
+ <div class="row" style="gap:8px;margin-top:12px"><button class="btn sec" id="gdpv" style="flex:1"${j?"":" disabled"}>Précédent</button><button class="btn sec" id="gdnx" style="flex:1"${j<D.length-1?"":" disabled"}>Suivant</button></div>
+ <div class="cjvl gddx">${D.map((x,i)=>`<button class="chip${i===j?" on":""}" data-j="${i}">${i+1}. ${esc(x.t)}</button>`).join("")}</div>
+ <button class="btn sec" id="gdb" style="width:100%;margin-top:12px">Retour au thème</button></div>`;
+ closeOv();document.body.appendChild(d);const stop=()=>{try{speechSynthesis.cancel()}catch(e){}};d.onclick=e=>{if(e.target===d){stop();d.remove()}};
+ d.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>speak(b.dataset.say));
+ d.querySelectorAll(".gdr").forEach(b=>b.onclick=()=>{b.nextElementSibling.hidden=false;b.remove()});
+ const ln=[...d.querySelectorAll(".gdln")];
+ d.querySelector("#gdpa").onclick=()=>gdPlay(g.l.map(x=>x[1]),i=>ln.forEach((e,n)=>e.classList.toggle("hl",n===i)));
+ d.querySelector("#gdh").onclick=()=>{stop();gdDialogs(k,j,!hide)};
+ d.querySelector("#gdpv").onclick=()=>{stop();gdDialogs(k,j-1,hide)};d.querySelector("#gdnx").onclick=()=>{stop();gdDialogs(k,j+1,hide)};
+ d.querySelectorAll("[data-j]").forEach(b=>b.onclick=()=>{stop();gdDialogs(k,+b.dataset.j,hide)});
+ d.querySelector("#gdb").onclick=()=>{stop();gdTheme(k)}}
 function gdQuiz(k){const t=GUIDE[k],N=Math.min(10,t.s.length);S.gd=S.gd||{};
  // priorité aux phrases pas encore acquises
  const idx=shuffle(t.s.map((_,i)=>i)).sort((a,b)=>(S.gd[gdK(t.n,a)]||0)-(S.gd[gdK(t.n,b)]||0)).slice(0,N);
