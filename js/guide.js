@@ -95,7 +95,7 @@ function gdRun(items,title,back,news){gdInit();news=news||new Set();const Q=item
   const opts=shuffle([i,...others]);const isAr=mode!=="af";
   const q=mode==="af"?`<p class="cjqq">Que signifie cette phrase ?</p><p class="ar gblk gdqa">${esc(a)}</p>`:mode==="fa"?`<p class="cjqq">Comment dit-on en arabe :</p><p class="gfr gdqf">${esc(f)}</p>`:`<p class="cjqq">Écoutez, puis choisissez la phrase entendue.</p><div style="text-align:center"><button class="sp spl" id="gdpl" aria-label="Écouter">${SPK}</button></div>`;
   const tag=news.has(key)&&!again.has(key)?" · nouvelle phrase":again.has(key)?" · à nouveau":"";
-  d.innerHTML=`<div class="sh gdsh" role="dialog" aria-label="Entraînement"><small class="sub">${esc(title)} · ${Math.min(n,N0)} / ${N0}${tag}</small><small class="sub" style="display:block">${esc(t.t)}</small>${q}<div class="gdo">${opts.map(j=>`<button class="opt${isAr?" ar":""}" data-j="${j}">${esc(isAr?t.s[j][0]:t.s[j][1])}</button>`).join("")}</div><div id="gdfb"></div></div>`;
+  d.innerHTML=`<div class="sh gdsh" role="dialog" aria-label="Entraînement"><small class="sub">${esc(title)} · ${Math.min(n,N0)} / ${N0}${tag}</small>${title!==t.t?`<small class="sub" style="display:block">${esc(t.t)}</small>`:""}${q}<div class="gdo">${opts.map(j=>`<button class="opt${isAr?" ar":""}" data-j="${j}">${esc(isAr?t.s[j][0]:t.s[j][1])}</button>`).join("")}</div><div id="gdfb"></div></div>`;
   if(mode==="la"){speak(a);d.querySelector("#gdpl").onclick=()=>speak(a)}
   d.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{if(d.querySelector(".opt.ok"))return;const good=+b.dataset.j===i;
    if(!again.has(key))gdMark(key,good);

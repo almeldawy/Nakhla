@@ -937,3 +937,6 @@ body:has(.ex,.end) .resf{display:none}
 .gdbd{display:inline-grid;place-items:center;min-width:1.3em;height:1.3em;padding:0 .3em;border-radius:99px;background:var(--r);color:#fff;font-size:.72rem;margin-inline-start:4px}
 .gdfx{text-align:center;margin:0 0 10px}#gdfo.gdfon{border-color:var(--g);color:var(--g)}
 .gdrc{margin:0 0 10px}.gdrc .wk{height:90px;margin-top:18px!important}.gdsh .gdrc .wk i{background:var(--b)}
+/* Guide, conjugaison, lectures : plein écran sur téléphone (contenu long) */
+@media (max-width:639px){.ov:has(>.gdsh),.ov:has(>.cjsh),.ov:has(>.lcsh){align-items:stretch}
+ .sh.gdsh,.sh.cjsh,.sh.lcsh{max-height:none;height:100%;max-width:none;border-radius:0;padding-top:calc(14px + env(safe-area-inset-top,0px))}}
