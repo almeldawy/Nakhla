@@ -920,3 +920,11 @@ body:has(.ex,.end) .resf{display:none}
 .lcpw{font-size:1.6rem;line-height:1.6}.lcpg{margin:2px 0 4px;font-weight:700}.lcpl{margin:6px 0 0}.lcpb{font-size:1.25rem}
 .lctr{margin-top:8px}.lctr summary{cursor:pointer;font-weight:800;padding:8px 0}.lcp{border-top:1px solid var(--line);padding:8px 0}
 .lcp .gblk{font-size:1.3rem;line-height:1.9;margin:0}.lcp .gfr{margin:4px 0 0}.lcp .sp.sm{display:inline-grid;vertical-align:middle;margin-inline-end:8px}
+/* Guide de conversation */
+.gdtot{text-align:center;font-size:1.05rem;margin:4px 0 10px}
+.gdbar{display:block;height:6px;border-radius:3px;background:var(--line);margin-top:6px;overflow:hidden}.gdbar i{display:block;height:100%;background:var(--g)}
+.gdl{display:grid;gap:8px}.gdp{border:1.5px solid var(--line);border-radius:14px;padding:8px 12px}.gdp.ok{border-color:var(--g)}
+.gdp .gblk{font-size:1.3rem;line-height:1.9;margin:0}.gdp .gfr{margin:4px 0 0}.gdp .sp.sm{display:inline-grid;vertical-align:middle;margin-inline-end:8px}
+.gdr{font:inherit;font-size:.85rem;font-weight:700;color:var(--b);background:none;border:0;padding:4px 0;cursor:pointer}
+.gdqa{font-size:1.5rem;text-align:center;line-height:1.9}.gdqf{font-size:1.1rem;text-align:center;font-weight:700}
+.gdo{display:grid;gap:8px;margin-top:12px}.gdo .opt.ar{font-size:1.2rem;line-height:1.8}
