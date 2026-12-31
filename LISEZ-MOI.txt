@@ -17,7 +17,7 @@ CONTENU
 - js/app.js                  logique de l'application
 - data/vocabulaire.js        vocabulaire chargé par l'application (8 173 mots)
 - data/vocabulaire.json      même vocabulaire au format JSON (copie de référence)
-- sounds/, fonts/, icons/    sons, polices (Nunito, Amiri – licence SIL OFL), icônes
+- sounds/, fonts/, icons/    sons, polices (Baloo Bhaijaan 2, Amiri – licence SIL OFL), icônes
 - manifest.webmanifest, sw.js  installation et mode hors ligne
 
 FORMAT D'UN MOT (dans vocabulaire.json / vocabulaire.js)

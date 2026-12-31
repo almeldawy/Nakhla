@@ -1,4 +1,3 @@
-@font-face{font-family:"ArabeLocal";src:url("../fonts/arabe.woff") format("woff");font-weight:normal;font-style:normal;font-display:swap}
 :root{--bg:#fff7e6;--bg2:#ffe9bd;--fg:#3b2a1a;--mut:#8a7458;--card:#fffdf7;--line:#ecd9ae;--g:#2f9e5b;--gd:#1f7a42;--r:#e4572e;--rd:#b8401c;--b:#0d9488;--y:#f2a900;--yd:#c98700;--gl:#d9f2d3;--rl:#fde0d2;--bl:#d3f1ec;--glow:#ffd98a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
 
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1d19;--bg2:#12261f;--fg:#f3ead7;--mut:#a5b5aa;--card:#172b24;--line:#27463b;--gl:#1d4a2a;--rl:#4d2a1c;--bl:#10392f;--glow:#2c5d4b;color-scheme:dark}}
@@ -7,7 +6,7 @@
 
 html,body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
 #app{max-width:520px;margin:0 auto;padding:12px 16px 96px}
-.ar{font-family:"ArabeLocal","Noto Naskh Arabic","Amiri",serif;direction:rtl;unicode-bidi:isolate}
+.ar{font-family:"Noto Naskh Arabic","Amiri",serif;direction:rtl;unicode-bidi:isolate}
 header{display:flex;align-items:center;gap:8px;margin-bottom:10px}header h1{flex:1;font-size:1.25rem;margin:0;color:var(--gd)}
 .chip{font-weight:800;background:var(--card);border:2px solid var(--line);border-radius:20px;padding:4px 10px;font-size:.95rem}
 button{font:inherit;color:inherit;cursor:pointer}button:disabled{cursor:default}
@@ -52,7 +51,7 @@ nav button{flex:1;max-width:170px;background:none;border:0;padding:8px;font-size
 .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:8px}.cal i{aspect-ratio:1;border-radius:6px;background:var(--line)}.cal i.on{background:var(--g)}.cal i.gl{background:var(--y)}
 .bds{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.bdg{text-align:center;font-size:.72rem;padding:8px 4px;border:2px solid var(--line);border-radius:12px}.bdg b{display:block;font-size:1.8rem}.bdg.off{opacity:.35;filter:grayscale(1)}
 
-html,body{font-family:ui-rounded,"SF Pro Rounded","Nunito","AmiriL","Segoe UI",system-ui,sans-serif}
+html,body{font-family:ui-rounded,"SF Pro Rounded","AmiriL","Segoe UI",system-ui,sans-serif}
 body{background:radial-gradient(circle at 88% -8%,var(--glow) 0,transparent 38%),linear-gradient(var(--bg),var(--bg2)) fixed;min-height:100vh}
 .card{border-radius:22px;box-shadow:0 4px 0 var(--line)}.opt{border-radius:18px}.btn{border-radius:999px;padding:13px 22px}
 .unit{background:linear-gradient(135deg,var(--g),var(--gd));border-radius:22px;position:relative;overflow:hidden}
@@ -135,12 +134,6 @@ html.rm *{animation:none!important}
 .fbar:has(.cx){flex-wrap:wrap}.fbar:has(.cx) .fm{flex-basis:100%}.fbar:has(.cx)>.btn{width:100%}
 
 /* ===== Oasis (jour) / Nuit du désert ===== */
-@font-face{font-family:"Nunito";src:url("../fonts/nunito-latin-500-normal.woff2") format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:"Nunito";src:url("../fonts/nunito-latin-700-normal.woff2") format("woff2");font-weight:600 700;font-display:swap}
-@font-face{font-family:"Nunito";src:url("../fonts/nunito-latin-800-normal.woff2") format("woff2");font-weight:800;font-display:swap}
-@font-face{font-family:"Nunito";src:url("../fonts/nunito-latin-900-normal.woff2") format("woff2");font-weight:900;font-display:swap}
-@font-face{font-family:"AmiriL";src:url("../fonts/amiri-arabic-400-normal.woff2") format("woff2");font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
-@font-face{font-family:"AmiriL";src:url("../fonts/amiri-arabic-700-normal.woff2") format("woff2");font-weight:700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
 :root{--bg:#F7F1E3;--bg2:#EFE5CC;--fg:#2B2118;--mut:#6E5E4B;--card:#FFFFFF;--line:#E6D9BC;--line2:#CDBB94;--g:#1E5B45;--gd:#123A2C;--r:#C2410C;--rd:#8F2F08;--b:#1F3A5F;--y:#D4A23A;--yd:#A87C22;--gl:#DCEFE4;--rl:#F8D9CC;--bl:#E9EEF5;--glow:#F2D58A;--dune:#EADBB6;--paper:#FBF6EA;--paperl:#D9C9A3;--okt:#14402F;--kot:#7A2A0E;--acc:#8A5A1F;
  --si:#8A5A1F;--sid:#5E3C12;--pr:#1F3A5F;--prd:#142843;--cr:#1E5B45;--crd:#123A2C;--so:#A44A2A;--sod:#74311A;
  --pl-so:#DCEFE4;--plt-so:#14402F;--pl-mo:#F8E7BF;--plt-mo:#6B4413;--pl-fb:#F8D9CC;--plt-fb:#8A2E12;--pl-nv:#EDE6D6;--plt-nv:#5A4C3B;--fire:#C2410C;--gemc:#1F3A5F}
@@ -150,9 +143,15 @@ html.rm *{animation:none!important}
 :root[data-theme="dark"]{--bg:#0F1A2B;--bg2:#13213A;--fg:#F3EAD7;--mut:#A9B4C6;--card:#172338;--line:#26354F;--line2:#1B2740;--g:#2E8A62;--gd:#1B5E42;--r:#E0673A;--rd:#A9441F;--b:#9CC0EA;--y:#E0B04F;--yd:#B8862E;--gl:#123A2C;--rl:#45201A;--bl:#1C2C47;--glow:#3A3320;--dune:#16253D;--paper:#1B2A42;--paperl:#33476A;--okt:#CFEBDD;--kot:#F8C9B6;--acc:#E0B04F;
  --si:#7A4E1A;--sid:#4E3210;--pr:#2C4F7C;--prd:#1C3555;--cr:#22694F;--crd:#154532;--so:#8E3F23;--sod:#5E2915;
  --pl-so:#123A2C;--plt-so:#9FE0C0;--pl-mo:#3D2F12;--plt-mo:#F2CF7E;--pl-fb:#45201A;--plt-fb:#F4B4A0;--pl-nv:#26354F;--plt-nv:#C9D2E0;--fire:#F08A4B;--gemc:#9CC0EA;color-scheme:dark}
-html,body{font-family:"Nunito",ui-rounded,system-ui,sans-serif}
+/* Baloo Bhaijaan 2 : une seule police, ronde, pour le français et l'arabe.
+   Amiri ne sert plus que pour les signes absents de Baloo (ﷺ). */
+@font-face{font-family:"Baloo";src:url("../fonts/baloo-bhaijaan-2-arabic-wght-normal.woff2") format("woff2");font-weight:400 800;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200F,U+25CC,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"Baloo";src:url("../fonts/baloo-bhaijaan-2-latin-ext-wght-normal.woff2") format("woff2");font-weight:400 800;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Baloo";src:url("../fonts/baloo-bhaijaan-2-latin-wght-normal.woff2") format("woff2");font-weight:400 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-200B,U+2010-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:"AmiriL";src:url("../fonts/amiri-arabic-400-normal.woff2") format("woff2");font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+html,body{font-family:"Baloo","AmiriL",ui-rounded,system-ui,sans-serif;line-height:1.36}
 body{background:radial-gradient(circle at 88% -8%,var(--glow) 0,transparent 40%),var(--bg) fixed}
-.ar{font-family:"AmiriL","Amiri","ArabeLocal","Noto Naskh Arabic",serif;line-height:1.75}
+.ar{font-family:"Baloo","AmiriL","Noto Naskh Arabic",sans-serif;line-height:1.75}
 .ic{width:1.2em;height:1.2em;flex:none;vertical-align:-.22em}
 /* en-tête */
 header h1{gap:6px;color:var(--fg)}header h1 .nk{width:34px;height:40px}.brand{font-weight:900;font-size:1.15rem;letter-spacing:.2px}
