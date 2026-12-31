@@ -42,7 +42,7 @@ function cuPauseQ(){const Q=cuAll().filter(c=>c.k=="q"),n=Q.filter(c=>!cuGot(c.i
 function cuPause(c,top,onDone){
  scrollTo(0,0);app.className="exv";
  app.innerHTML=top()+`<div class="ex cupz"><div class="cupk">${nk("happy",96)}</div><div class="pmb cupb">Petite pause curiosité ! 🧐</div>
- <div class="card cuqc"><div class="sub cul">Vrai ou faux ?</div><p class="cuq">${esc(c.s)}</p><div class="tf"><button type="button" data-v="1">✓ Vrai</button><button type="button" data-v="0">✗ Faux</button></div><div id="cur"></div></div></div><div class="fbar" id="fb"></div>`;
+ <div class="card cuqc"><div class="sub cul">Vrai ou faux ?</div><p class="cuq">${esc(c.s)}</p><div class="tf"><button type="button" data-v="1">✓ Vrai</button><button type="button" data-v="0">✗ Faux</button></div><div id="cur"></div></div></div><div class="fbar" id="fb"></div>`;if(window.papierQuiz)papierQuiz();
  $("#x").onclick=()=>onDone(null,true);
  app.querySelectorAll(".tf button").forEach(b=>b.onclick=()=>{const ans=b.dataset.v=="1",ok=ans===c.v;
   app.querySelectorAll(".tf button").forEach(x=>{x.disabled=true;if((x.dataset.v=="1")===c.v)x.classList.add("ok");else if(x===b)x.classList.add("ko")});

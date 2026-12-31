@@ -13,6 +13,7 @@ METTRE À JOUR LE SITE
 CONTENU
 - index.html                 page
 - css/style.css              styles (téléphone, tablette, ordinateur ; thèmes jour / nuit)
+- css/papier.css, js/papier.js  apparence « papier découpé » (couleurs, dunes, décor), par-dessus style.css
 - js/app.js                  logique de l'application
 - data/vocabulaire.js        vocabulaire chargé par l'application (8 173 mots)
 - data/vocabulaire.json      même vocabulaire au format JSON (copie de référence)

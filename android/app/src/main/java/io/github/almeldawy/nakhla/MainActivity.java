@@ -58,6 +58,8 @@ public class MainActivity extends Activity {
         root.setBackgroundColor(getResources().getColor(R.color.bg, getTheme()));
         root.addView(web, new FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
         setContentView(root);
+        // L'écran ne s'éteint pas pendant l'étude
+        getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
 
         // Plein écran : barres du système masquées (réapparaissent un instant par glissement)
         WindowCompat.setDecorFitsSystemWindows(getWindow(), false);
