@@ -52,7 +52,7 @@ header .chip:not(.c-th){background:var(--card);box-shadow:3px 4px 0 var(--ombre)
 header{padding-top:2px;gap:7px}.brand{font-size:1.3rem}
 .cuf .chip,.gddx .chip,.cjts .chip{border:0}.cuf .chip.on,.gddx .chip.on,.cjts .chip.on{background:var(--b);color:var(--on)}
 .qchip.warn{background:var(--rl)}
-.offst{color:var(--fg)}.offst.ok,.instok{color:var(--okt)}.v-path .offst:not(:empty){background:var(--card);border-radius:10px 14px 9px 15px;padding:4px 10px;width:max-content;max-width:100%;margin:12px auto 0}
+.offst{color:var(--fg)}.offst.ok,.instok{color:var(--okt)}.v-path .offst:not(:empty){background:var(--card);border-radius:10px 14px 9px 15px;padding:4px 10px;width:max-content;max-width:100%;box-sizing:border-box;margin:12px auto 0}
 .v-path .offst.ok{color:var(--g)}
 .in,.bkcode{border:2px solid var(--line2);border-radius:15px 20px 13px 21px}
 /* onglets */
