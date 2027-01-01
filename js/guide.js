@@ -107,7 +107,7 @@ function gdRun(items,title,back,news){gdInit();news=news||new Set();const Q=item
   d.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{if(d.querySelector(".opt.ok"))return;const good=+b.dataset.j===i;
    if(!again.has(key))gdMark(key,good);
    if(good)ok++;else if(!again.has(key)){again.add(key);Q.push([k,i])}
-   d.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(+x.dataset.j===i)x.classList.add("ok");else if(x===b)x.classList.add("ko")});
+   d.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(+x.dataset.j===i)x.classList.add("ok");else if(x===b)x.classList.add("ko")});if(window.fxAnswer)fxAnswer(good,b);
    if(mode!=="la")try{speak(a)}catch(e){}
    const r=S.gdr[key];const when=good&&!again.has(key)?`<p class="sub">Prochaine révision : ${GD_INT[r.l]===1?"demain":"dans "+GD_INT[r.l]+" jours"}.</p>`:!good?`<p class="sub">Elle reviendra en fin de séance, puis demain.</p>`:"";
    d.querySelector("#gdfb").innerHTML=`<div class="gnote gpi"><p><b>${good?"Bonne réponse.":"La bonne réponse :"}</b></p><p class="ar gblk">${esc(a)}</p><p>${esc(f)}</p>${when}</div><button class="btn" id="gdn" style="width:100%;margin-top:10px">${Q.length?"Question suivante":"Voir le résultat"}</button>`;

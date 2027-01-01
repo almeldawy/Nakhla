@@ -287,7 +287,7 @@ function render(){
  _cn=null;
  if(lastTab!==tab){lastTab=tab;scrollTo(0,0)}
  app.innerHTML=`<header><h1><button class="hnk" aria-label="Nakhla, la mascotte">${nk("happy",40)}</button><span class="brand">Nakhla</span></h1><span class="chip c-fire">${IC(I.fire)}${curStreak()}</span><span class="chip c-gem" title="${S.gem} gemmes">${IC(I.gem)}${kfmt(S.gem)}</span><span class="chip c-star" title="${S.days[today()]||0} XP aujourd’hui sur ${S.goal}">${IC(I.star)}${(S.days[today()]||0)>=S.goal?kfmt(S.days[today()]||0):(S.days[today()]||0)+"/"+S.goal}</span><button class="chip c-th" id="th" aria-label="Changer de thème (jour / nuit)">${IC(isDark()?I.sun:I.moon)}</button></header><main id="v"></main><nav><span class="navlogo" aria-hidden="true"><span class="hnk">${nk("happy",50)}</span><b>Nakhla</b></span>${[["path",I.map,"Parcours"],["rev",I.rev,"Révision"],["words",I.book,"Mots"],["me",I.user,"Profil"],["info",I.info,"À propos"]].map(([k,i,n])=>`<button data-t="${k}" class="${tab==k?"on":""}">${IC(i)}${n}</button>`).join("")}</nav>`;
- $("#th").onclick=()=>{theme();render()};app.querySelectorAll(".hnk").forEach(b=>b.onclick=()=>{const v=b.querySelector(".nk");if(v){v.classList.remove("hop");void v.getBoundingClientRect();v.classList.add("hop")}});app.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{tab=b.dataset.t;render()});
+ $("#th").onclick=()=>{const go=()=>{theme();render()};window.fxTheme?fxTheme(go):go()};app.querySelectorAll(".hnk").forEach(b=>b.onclick=()=>{const v=b.querySelector(".nk");if(v){v.classList.remove("hop");void v.getBoundingClientRect();v.classList.add("hop")}});app.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{tab=b.dataset.t;render()});
  app.className="main";$("#v").className="v-"+tab;({path:vPathOrGram,rev:vRev,words:vWords,me:vMe,info:vInfo})[tab]($("#v"));
  if(window.papier)papier();
 }
@@ -540,7 +540,7 @@ function session(ws,title,pool,mode){const isAuto=window.AUTO_RUN;window.AUTO_RU
  HWON=[];const ex0=[...S.ex],gd=new Set(),FL=new Set();let pk=null,cush=0,pz=0;const ncu=[];let combo=0,xp=0,ok=0,tot=0,done=0,cur,miss=0;const q=mode=="ex"?ws.map(w=>({w,t:"flash"})):plan(ws),n0=q.length;
  const top=()=>`<div class="top"><button class="x" id="x" aria-label="Quitter">${IC(I.x)}</button><div class="bar"><i style="width:${done/n0*100}%"></i></div><b>${combo>=3?"🔥 "+combo:""}</b><span class="tm">${nk("happy",52)}</span></div>`;
  const grade=(c,w)=>{
-  tot++;const e=cur;const mo=c?(combo+1>=5?"cool":combo+1>=3?"wink":"cheer"):"sad",tm=$(".tm");uk(mo);if(tm){tm.innerHTML=nk(mo,52);const sv=tm.firstChild;if(sv)sv.classList.add(c?"hop":"shk")}
+  tot++;if(window.fxAnswer)fxAnswer(c);const e=cur;const mo=c?(combo+1>=5?"cool":combo+1>=3?"wink":"cheer"):"sad",tm=$(".tm");uk(mo);if(tm){tm.innerHTML=nk(mo,52);const sv=tm.firstChild;if(sv)sv.classList.add(c?"hop":"shk")}
   if(w&&!e.retry&&!w.x)srs(w,c,gd);else if(w&&!e.retry&&!(w.ph&&c&&gd.has(w.id))){if(w.ph)gd.add(w.id);const l=lvl(w),nl=c?Math.min(5,l+1):Math.max(0,l-1);S.lv[w.id]=nl;S.due[w.id]=Date.now()+IV[nl]*864e5}
   if(w&&!w.x&&!w.ph){if(!c&&!e.retry)FL.add(w.id);else if(c&&e.retry&&FL.has(w.id)){FL.delete(w.id);S.due[w.id]=Date.now()+864e5*(.9+Math.random()*.2)}}
   if(c){ok++;combo++;xp+=e.t=="flash"?5:(e.retry?5:10)+(combo>=5?2:0);sGood(combo);if(combo==3||combo==5||combo%10==0)comboPop(combo)}else{combo=0;miss++;sBad()}

@@ -83,7 +83,7 @@ function cjQuiz(ids,title){let n=0,ok=0;const N=10;
   <div class="cjvb"><span class="sub">Verbe :</span> <span class="ar">${esc(q.v.t.acc[7])} – ${esc(q.v.t.ind[7])}</span></div>
   <div class="cjo">${q.o.map(w=>`<button class="opt ar" data-w="${esc(w)}">${esc(w)}</button>`).join("")}</div><div id="cjfb"></div></div>`;
   d.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{if(d.querySelector(".opt.ok"))return;const good=b.dataset.w===q.ans;if(good)ok++;
-   d.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(x.dataset.w===q.ans)x.classList.add("ok");else if(x===b)x.classList.add("ko")});
+   d.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(x.dataset.w===q.ans)x.classList.add("ok");else if(x===b)x.classList.add("ko")});if(window.fxAnswer)fxAnswer(good,b);
    try{speak(q.ans)}catch(e){}
    d.querySelector("#cjfb").innerHTML=`<div class="gnote gpi"><p><b>${good?"Bonne réponse.":"La bonne réponse :"}</b></p><p class="ar gblk">${esc(q.ans)}</p><p>${esc(CJ_PFR[q.p])}, ${esc(CJ_TN[q.k])} du verbe « ${esc(q.v.fr)} ».</p></div><button class="btn" id="cjn" style="width:100%;margin-top:10px">${n>=N?"Voir le résultat":"Question suivante"}</button>`;
    d.querySelector("#cjn").onclick=step})};

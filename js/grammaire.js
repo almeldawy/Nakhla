@@ -98,7 +98,7 @@ function gRun(l,rev){
   if(e.k=="t")body=`<div class="h">${esc(e.h)}</div><div class="q gq"><button class="sp" id="sp" aria-label="Écouter">${SPK}</button><div class="ar gsent gtap">${gTok(e.p).map((w,i)=>`<button class="gtk" data-i="${i}" aria-pressed="false">${esc(w)}</button>`).join("")}</div></div>`;
   app.innerHTML=top()+`<div class="ex">${body}</div><div class="fbar" id="fb">${e.k=="tap"||e.k=="t"?'<button class="btn" id="vf" style="width:100%">Vérifier</button>':""}</div>`;if(window.papierQuiz)papierQuiz();
   $("#x").onclick=quit;const sp=$("#sp");if(sp)sp.onclick=()=>speak(e.k=="tap"?e.p.join(" "):e.k=="q"?gPlain(e.q):e.p);
-  const grade=(c,extra)=>{tot++;const mo=c?(combo+1>=5?"cool":combo+1>=3?"wink":"cheer"):"sad",tm=$(".tm");if(tm){tm.innerHTML=nk(mo,52);const sv=tm.firstChild;if(sv)sv.classList.add(c?"hop":"shk")}
+  const grade=(c,extra)=>{tot++;if(window.fxAnswer)fxAnswer(c);const mo=c?(combo+1>=5?"cool":combo+1>=3?"wink":"cheer"):"sad",tm=$(".tm");if(tm){tm.innerHTML=nk(mo,52);const sv=tm.firstChild;if(sv)sv.classList.add(c?"hop":"shk")}
    if(c){ok++;combo++;xp+=e.retry?5:10;sGood(combo);if(combo==3||combo==5)comboPop(combo)}else{combo=0;miss++;sBad()}
    S.ps={xp,d:today()};save();const fb=$("#fb");fb.className="fbar "+(c?"ok":"ko");
    fb.innerHTML=`<div class="fm gfx"><span class="fi">${IC(c?I.check:I.x)}</span><b>${c?PR[Math.random()*4|0]+(combo>=3?" 🔥×"+combo:""):"Pas tout à fait…"}</b>${extra||""}</div><button class="btn ${c?"":"red"}" id="nx">Continuer</button>`;

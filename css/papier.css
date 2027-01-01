@@ -152,3 +152,21 @@ body:has(.resf:not([hidden])) .totop{bottom:calc(164px + env(safe-area-inset-bot
 body:has(.ov,.ex,.end) .totop{opacity:0;pointer-events:none}
 @media(min-width:1024px){.totop{bottom:28px;right:28px}body:has(.resf:not([hidden])) .totop{bottom:28px}}
 @media(prefers-reduced-motion:reduce){.totop,.totop .tt-pg{transition:opacity .15s}.totop.fly .tt-ar{animation:none}}
+/* Animations : bonne réponse (saut + papier plié en ✓), mauvaise réponse (frisson) */
+.fxj{animation:fxj .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes fxj{0%{transform:none}35%{transform:translateY(-9px) rotate(-1.2deg)}65%{transform:translateY(1px) rotate(.4deg)}100%{transform:none}}
+.fxs{animation:fxs .42s ease-in-out}
+@keyframes fxs{0%,100%{transform:none}15%{transform:translateX(-6px) rotate(-1.5deg)}35%{transform:translateX(5px) rotate(1.2deg)}55%{transform:translateX(-3px) rotate(-.6deg)}75%{transform:translateX(2px)}}
+.fxok{position:fixed;z-index:90;pointer-events:none;display:grid;place-items:center;background:var(--or,#FFCF5C);border-radius:9px 12px 8px 13px;box-shadow:3px 4px 0 rgba(20,5,5,.35);
+ transform-origin:50% 0;animation:fxpli 1s cubic-bezier(.25,.9,.3,1) forwards}
+.fxok svg{width:72%;height:72%}.fxok path{fill:none;stroke:var(--br,#3C1D12);stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:40;stroke-dashoffset:40;animation:fxtrait .35s .28s ease-out forwards}
+@keyframes fxpli{0%{transform:perspective(300px) rotateX(-95deg) rotate(-14deg) scale(.7);opacity:0}30%{transform:perspective(300px) rotateX(18deg) rotate(6deg) scale(1.05);opacity:1}45%{transform:perspective(300px) rotateX(0) rotate(4deg) scale(1)}80%{transform:rotate(4deg) translateY(0);opacity:1}100%{transform:rotate(10deg) translateY(-18px) scale(.8);opacity:0}}
+@keyframes fxtrait{to{stroke-dashoffset:0}}
+/* Parcours : couches du décor déplacées par js/fx.js ; étoiles qui scintillent la nuit */
+.ppc .pxs,.ppc .pxf,.ppd .pdx{will-change:transform}
+.et path{transform-box:fill-box;transform-origin:center}
+:root[data-theme="dark"] .et path{animation:fxsc 3.2s ease-in-out infinite}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .et path{animation:fxsc 3.2s ease-in-out infinite}}
+.et path:nth-child(3n){animation-delay:-1.1s!important}.et path:nth-child(3n+1){animation-delay:-2.2s!important;animation-duration:4s!important}
+@keyframes fxsc{0%,100%{opacity:1}50%{opacity:.45}}
+@media(prefers-reduced-motion:reduce){.fxj,.fxs,.fxok,.et path{animation:none!important}.fxok{display:none}}
