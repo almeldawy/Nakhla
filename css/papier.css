@@ -135,3 +135,20 @@ nav button.on{color:var(--acc);background:var(--bg2);border-radius:13px 17px 11p
 .gseg button.on small{color:inherit!important}
 .card .tf button:not(.ok):not(.ko),.anec .acts button,.anec .cuwi{background:var(--bg2);box-shadow:none;border:0}
 @media(max-width:345px){.gseg.gseg5{gap:0;padding:2px}.gseg.gseg5 button{font-size:.53rem}}
+/* Bouton « Revenir en haut » (disque de papier, anneau de progression) */
+.totop{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(98px + env(safe-area-inset-bottom,0px));z-index:36;width:56px;height:56px;padding:0;border:0;cursor:pointer;
+ background:#FFF6E2;border-radius:52% 48% 46% 54%;box-shadow:4px 5px 0 rgba(20,5,5,.35);display:grid;place-items:center;
+ opacity:0;transform:translateY(14px) rotate(-8deg) scale(.6);pointer-events:none;transition:opacity .2s,transform .28s cubic-bezier(.3,1.6,.5,1),bottom .25s}
+.totop.on{opacity:1;transform:none;pointer-events:auto}
+.totop svg{width:56px;height:56px;transform:rotate(-90deg)}
+.totop .tt-tr{fill:none;stroke:rgba(60,29,18,.14);stroke-width:4}
+.totop .tt-pg{fill:none;stroke:var(--or,#FFCF5C);stroke-width:4;stroke-linecap:round;transition:stroke-dashoffset .12s linear}
+.totop .tt-ar{fill:none;stroke:var(--br,#3C1D12);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;transform:rotate(90deg);transform-origin:28px 28px}
+.totop:active{transform:translate(3px,4px);box-shadow:1px 1px 0 rgba(20,5,5,.35)}
+.totop:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
+.totop.fly .tt-ar{animation:ttfly .55s cubic-bezier(.4,0,.2,1)}
+@keyframes ttfly{0%{transform:rotate(90deg) translateX(0)}45%{transform:rotate(90deg) translateX(-14px);opacity:0}46%{transform:rotate(90deg) translateX(14px);opacity:0}100%{transform:rotate(90deg) translateX(0);opacity:1}}
+body:has(.resf:not([hidden])) .totop{bottom:calc(164px + env(safe-area-inset-bottom,0px))}
+body:has(.ov,.ex,.end) .totop{opacity:0;pointer-events:none}
+@media(min-width:1024px){.totop{bottom:28px;right:28px}body:has(.resf:not([hidden])) .totop{bottom:28px}}
+@media(prefers-reduced-motion:reduce){.totop,.totop .tt-pg{transition:opacity .15s}.totop.fly .tt-ar{animation:none}}
